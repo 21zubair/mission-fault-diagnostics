@@ -5,7 +5,8 @@
 | Facts for the entries with `"src": "bauler"` in `data/datasets.json` | awesome-bearing-dataset and BearingDatasets by Victor Bauler, https://github.com/VictorBauler | MIT, text below |
 | Formula rendering | KaTeX 0.16.11 | MIT, `assets/vendor/katex/LICENSE` |
 | Markdown rendering | marked 14.1.3 | MIT, `assets/vendor/marked-LICENSE.txt` |
-| Fonts | Barlow and Barlow Condensed | SIL OFL 1.1, `assets/fonts/OFL.txt` |
+| 3D graphics | three.js 0.170.0, with OrbitControls and RoomEnvironment | MIT, `assets/vendor/three/LICENSE` |
+| Fonts | Barlow | SIL OFL 1.1, `assets/fonts/OFL.txt` |
 
 The datasets and papers themselves are only linked. Each keeps its own licence.
 

@@ -47,6 +47,13 @@ for m in fleet["machines"]:
     for p in m["parts"]:
         need(p["fault"] in faults, f"machine {m['id']}: unknown fault {p['fault']}")
 
+anatomy = read("data/anatomy.json")
+for c in anatomy["components"]:
+    parts, groups = {p["id"] for p in c["parts"]}, {g["id"] for g in c["groups"]}
+    for f in c["faults"]:
+        need(f["part"] in parts, f"anatomy {c['id']}/{f['id']}: unknown part {f['part']}")
+        need(f["group"] in groups, f"anatomy {c['id']}/{f['id']}: unknown group {f['group']}")
+
 if "--links" in sys.argv:
     for x in papers["papers"] + data["datasets"]:
         try:
@@ -56,5 +63,5 @@ if "--links" in sys.argv:
             if getattr(e, "code", 0) in (404, 410) or not hasattr(e, "code"):  # 403 usually means "no robots", not a dead link
                 print("CHECK LINK", x["id"], x["url"], e)
 
-print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(data['datasets'])} datasets, {len(routes)} pages")
+print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults")
 sys.exit(bool(errors))

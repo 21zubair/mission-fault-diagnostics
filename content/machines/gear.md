@@ -35,3 +35,5 @@ The **spacing** tells you which shaft is guilty. The **shape** tells you what ki
 **The difference signal** is what remains when you remove the mesh tones and their nearest sidebands from that average. Its kurtosis is the classic indicator FM4: near 3 for a healthy gear, higher when one or two teeth misbehave.
 
 > **Hunting tooth.** Designers choose tooth numbers without a common factor, such as 20 and 41, so every pair of teeth meets before any pair meets twice. The wear spreads evenly.
+
+> **See it in 3D.** [Take this component apart](#anatomy-gears) and look at each fault up close.

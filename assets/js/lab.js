@@ -52,7 +52,7 @@
     L.tell = html => { if (L._s !== html) { L._s = html; L.say.innerHTML = html; } };
     L.layout = (left, right) => { const rows = el('div', { class: 'rows' + (left && right ? '' : ' one') }); if (left) rows.append(el('div', { class: 'machine' }, left)); if (right) rows.append(el('div', { class: 'plots' }, ...[].concat(right))); host.append(rows, bar, L.say); };
     L.io = new IntersectionObserver(es => { L.seen = es[es.length - 1].isIntersecting; kick(); }, { rootMargin: '80px' }); L.io.observe(host);
-    live.add(L); return L;
+    L.wake = () => { L.dirty = true; kick(); }; live.add(L); return L;
   }
 
   /* ---------- plotting ---------- */
@@ -89,12 +89,18 @@
     const L = 46, T = o.title ? 27 : 8, B = o.tilt ? 62 : 36, x0 = o.x + L, y0 = o.y + T, w = o.w - L - 12, h = o.h - T - B, top = o.max || Math.max(...o.items.map(i => i.v), 1e-9) * 1.1, n = o.items.length, bw = w / n;
     g.textAlign = 'left'; g.font = '600 15px Barlow, sans-serif'; g.fillStyle = color('ink'); if (o.title) g.fillText(o.title, o.x + 14, o.y + 18);
     g.font = '13.5px Barlow, sans-serif'; g.lineWidth = 1; tick(0, top, 3).forEach(v => { const y = Math.round(y0 + h - v / top * h) + .5; g.strokeStyle = color('grid'); g.beginPath(); g.moveTo(x0, y); g.lineTo(x0 + w, y); g.stroke(); g.fillStyle = color('muted'); g.textAlign = 'right'; g.fillText(o.fmt ? o.fmt(v) : short(v), x0 - 7, y + 4.5); });
-    let hit = null; o.items.forEach((it, i) => { const pad = Math.min(bw * .14, 14), bh = Math.max(0, Math.min(1, it.v / top)) * h, x = x0 + i * bw + pad; g.fillStyle = it.color || color('c1'); g.beginPath(); g.roundRect(x, y0 + h - bh, Math.max(1, bw - 2 * pad), bh, bw > 12 ? [4, 4, 0, 0] : 0); g.fill(); if (it.label != null && (bw > 22 || i % Math.ceil(24 / bw) === 0)) { g.fillStyle = color('muted'); g.textAlign = 'center'; const parts = String(it.label).split('\n'); parts.forEach((p, k) => g.fillText(p, x0 + (i + .5) * bw, y0 + h + 17 + k * 15)); } if (it.show) { g.fillStyle = color('ink'); g.textAlign = 'center'; g.font = '600 14px Barlow, sans-serif'; g.fillText(it.show, x0 + (i + .5) * bw, y0 + h - bh - 6); g.font = '13.5px Barlow, sans-serif'; } if (g.p && g.p.x >= x0 + i * bw && g.p.x < x0 + (i + 1) * bw && g.p.y > y0 && g.p.y < y0 + h) hit = [it, x0 + (i + .5) * bw]; });
+    let hit = null; o.items.forEach((it, i) => { const pad = Math.min(bw * .14, 14), bh = Math.max(0, Math.min(1, it.v / top)) * h, x = x0 + i * bw + pad; g.fillStyle = it.color || color('c1'); g.beginPath(); g.roundRect(x, y0 + h - bh, Math.max(1, bw - 2 * pad), bh, bw > 12 ? [4, 4, 0, 0] : 0); g.fill(); if (it.label != null && (it.keep || bw > 22 || i % Math.ceil(24 / bw) === 0)) { g.fillStyle = color('muted'); g.textAlign = 'center'; const parts = String(it.label).split('\n'); parts.forEach((p, k) => g.fillText(p, x0 + (i + .5) * bw, y0 + h + 17 + k * 15)); } if (it.show) { g.fillStyle = color('ink'); g.textAlign = 'center'; g.font = '600 14px Barlow, sans-serif'; g.fillText(it.show, x0 + (i + .5) * bw, y0 + h - bh - 6); g.font = '13.5px Barlow, sans-serif'; } if (g.p && g.p.x >= x0 + i * bw && g.p.x < x0 + (i + 1) * bw && g.p.y > y0 && g.p.y < y0 + h) hit = [it, x0 + (i + .5) * bw]; });
     g.strokeStyle = color('muted'); g.beginPath(); g.moveTo(x0, y0 + h + .5); g.lineTo(x0 + w, y0 + h + .5); g.stroke();
     if (hit) tag(g, (hit[0].name || String(hit[0].label ?? '').replace('\n', ' ')) + ': ' + (o.fmt || short)(hit[0].v), hit[1] + 6, g.p.y, x0 + w);
     return { x0, y0, w, h };
   }
   const legend = (g, items, x, y) => { g.font = '14px Barlow, sans-serif'; g.textAlign = 'left'; items.forEach(([n, c]) => { g.fillStyle = c; g.beginPath(); g.arc(x + 5, y - 4.5, 5, 0, 7); g.fill(); g.fillStyle = color('ink'); g.fillText(n, x + 15, y); x += g.measureText(n).width + 34; }); };
 
-  window.Lab = { reset: () => { cache = {}; }, define: (id, fn) => defs[id] = fn, build, color, plot, bars, legend, el, short, still, mount(rootEl) { rootEl.querySelectorAll('[data-lab]').forEach(h => { const f = defs[h.dataset.lab]; if (f) try { f(h, h.dataset); } catch (e) { console.error(h.dataset.lab, e); h.textContent = 'This lab could not start. Reload the page to try again.'; } }); kick(); } };
+  function heat(g, box, cols, ymax, dy) { // one hue: page background to blue to ink
+    const parse = s => (s.match(/[\d.]+/g) || [0, 0, 0]).slice(0, 3).map(Number), A = parse(color('bg')), B = parse(color('c1')), C = parse(color('ink')), rows = Math.min(cols[0].length, Math.floor(ymax / dy)), im = new ImageData(cols.length, rows); let mx = 0; cols.forEach(c => { for (let i = 2; i < rows; i++) if (c[i] > mx) mx = c[i]; });
+    cols.forEach((c, i) => { for (let j = 0; j < rows; j++) { let v = Math.max(0, 1 + Math.log10(c[j] / mx + 1e-6) / 1.7), k = 4 * ((rows - 1 - j) * cols.length + i); const u = v < .6 ? v / .6 : 1, w = v < .6 ? 0 : (v - .6) / .4; for (let z = 0; z < 3; z++) im.data[k + z] = (A[z] + (B[z] - A[z]) * u) * (1 - w) + C[z] * w; im.data[k + 3] = 255; } });
+    const o = document.createElement('canvas'); o.width = cols.length; o.height = rows; o.getContext('2d').putImageData(im, 0, 0); g.imageSmoothingEnabled = true; g.drawImage(o, box.x0, box.y0, box.w, box.h);
+  }
+
+  window.Lab = { heat, reset: () => { cache = {}; }, define: (id, fn) => defs[id] = fn, build, color, plot, bars, legend, el, short, still, mount(rootEl) { rootEl.querySelectorAll('[data-lab]').forEach(h => { const f = defs[h.dataset.lab]; if (f) try { f(h, h.dataset); } catch (e) { console.error(h.dataset.lab, e); h.textContent = 'This lab could not start. Reload the page to try again.'; } }); kick(); } };
 })();

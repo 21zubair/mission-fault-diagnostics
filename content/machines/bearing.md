@@ -33,3 +33,5 @@ Two quick checks: BPFO + BPFI always equals $n f_r$, and for many common bearing
 - **Damage grows.** A spall gets longer, its edges round off, and debris roughens everything. Impacts that were sharp become noise.
 
 > **Check yourself.** Set 9 balls, a ratio of 0.205 and 1770 rpm. Why is the inner-race signal weaker on average, even though the defect has the same size?
+
+> **See it in 3D.** [Take this component apart](#anatomy-bearing) and look at each fault up close.

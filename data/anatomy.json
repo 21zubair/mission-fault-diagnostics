@@ -1,0 +1,2632 @@
+{
+ "components": [
+  {
+   "id": "bearing",
+   "name": "Rolling bearing",
+   "text": "Nine balls roll between two grooved rings. The cage keeps them apart, the seal keeps grease in. The contact between ball and ring is a tiny ellipse, yet it carries the whole load, so nearly all damage starts there.",
+   "signal": {
+    "spr": 256,
+    "N": 16384,
+    "tones": [
+     [
+      1,
+      0.12
+     ]
+    ],
+    "noise": 0.13,
+    "lim": 16,
+    "ymax": 110,
+    "win": 32,
+    "turns": 4,
+    "show": 3,
+    "marks": [
+     [
+      1,
+      "shaft",
+      0
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "id": "outer",
+     "name": "Outer ring",
+     "text": "Sits still in the housing. The load always presses on the same zone, so that zone tires first.",
+     "made": "Hardened bearing steel, ground and polished raceway"
+    },
+    {
+     "id": "inner",
+     "name": "Inner ring",
+     "text": "Turns with the shaft. Every point of its raceway passes through the load once per turn.",
+     "made": "Hardened bearing steel"
+    },
+    {
+     "id": "balls",
+     "name": "Balls",
+     "text": "Roll and spin at the same time. A defect strikes both rings in every spin.",
+     "made": "Bearing steel, or silicon nitride in hybrid bearings"
+    },
+    {
+     "id": "cage",
+     "name": "Cage",
+     "text": "Spaces the balls and turns at about 0.4 times shaft speed. It carries little load until the lubricant fails.",
+     "made": "Pressed steel, brass or polyamide"
+    },
+    {
+     "id": "seal",
+     "name": "Seal",
+     "text": "Keeps grease in and dirt out. When it fails, most other faults follow.",
+     "made": "Rubber on a steel plate"
+    }
+   ],
+   "groups": [
+    {
+     "id": "fatigue",
+     "name": "Rolling contact fatigue",
+     "text": "Repeated rolling stress starts cracks below or at the surface."
+    },
+    {
+     "id": "wear",
+     "name": "Wear",
+     "text": "Material is rubbed away because the oil film is too thin or dirty."
+    },
+    {
+     "id": "corrosion",
+     "name": "Corrosion",
+     "text": "Water, acids or tiny movements attack the steel."
+    },
+    {
+     "id": "electric",
+     "name": "Electrical erosion",
+     "text": "Current jumps through the oil film and melts tiny spots."
+    },
+    {
+     "id": "plastic",
+     "name": "Plastic deformation",
+     "text": "The steel is dented, not worn."
+    },
+    {
+     "id": "fracture",
+     "name": "Cracking and fracture",
+     "text": "A part splits."
+    }
+   ],
+   "faults": [
+    {
+     "id": "spall-outer",
+     "name": "Spall on the outer race",
+     "group": "fatigue",
+     "part": "outer",
+     "what": "A flake has broken out of the raceway and left a rough crater. Every ball drops into it.",
+     "cause": "Fatigue below the surface after many load cycles, sooner with overload, misalignment or dirty oil.",
+     "grows": "A crack forms just under the surface, rises, and a flake lifts. The crater then grows in the rolling direction.",
+     "found": "Impacts at BPFO, all of similar strength because the defect stays in the load zone. Use the envelope spectrum.",
+     "sig": {
+      "imp": {
+       "rate": 3.51,
+       "size": 1.5
+      },
+      "env": true,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ],
+       [
+        3.51,
+        "BPFO"
+       ],
+       [
+        7.02,
+        "2×"
+       ],
+       [
+        10.53,
+        "3×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "spall-inner",
+     "name": "Spall on the inner race",
+     "group": "fatigue",
+     "part": "inner",
+     "what": "The same crater on the turning ring. It moves in and out of the load zone once per turn.",
+     "cause": "Fatigue, often where a tight fit adds stress to the ring.",
+     "grows": "As on the outer ring, but the whole circumference is at risk.",
+     "found": "Impacts at BPFI that swell once per turn. The envelope shows BPFI with sidebands one shaft speed apart.",
+     "sig": {
+      "imp": {
+       "rate": 5.49,
+       "size": 1.7,
+       "load": 1
+      },
+      "env": true,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ],
+       [
+        5.49,
+        "BPFI"
+       ],
+       [
+        10.98,
+        "2×"
+       ],
+       [
+        4.49,
+        "",
+        0
+       ],
+       [
+        6.49,
+        "",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "spall-ball",
+     "name": "Spall on a ball",
+     "group": "fatigue",
+     "part": "balls",
+     "what": "One ball has lost a flake. It hits the inner and outer ring in turn.",
+     "cause": "Fatigue or an inclusion in the steel.",
+     "grows": "Grows quickly, because debris from the ball damages both raceways.",
+     "found": "Impacts near twice the ball spin frequency, grouped at the cage frequency. The signal comes and goes, because the ball changes its axis.",
+     "sig": {
+      "imp": {
+       "rate": 4.325,
+       "size": 1.5,
+       "load": 0.39,
+       "jitter": 0.03
+      },
+      "env": true,
+      "marks": [
+       [
+        0.39,
+        "cage",
+        0
+       ],
+       [
+        4.325,
+        "2×BSF"
+       ],
+       [
+        8.65,
+        "2×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "distress",
+     "name": "Surface distress",
+     "group": "fatigue",
+     "part": "inner",
+     "what": "The polished track turns grey and dull. Under a microscope it is covered with tiny pits.",
+     "cause": "The oil film is thinner than the surface roughness, so peaks touch.",
+     "grows": "Micro-cracks join and flakes only a few micrometres deep come off. It can lead to a real spall.",
+     "found": "The noise floor rises at high frequency. No clear line appears at first, so entropy and RMS in a high band help.",
+     "sig": {
+      "hiss": {
+       "res": 60,
+       "size": 1.6
+      },
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ]
+      ],
+      "lim": 100
+     }
+    },
+    {
+     "id": "abrasive",
+     "name": "Abrasive wear",
+     "group": "wear",
+     "part": "outer",
+     "what": "Fine scratches run along the track and the surface looks matt.",
+     "cause": "Hard particles in the grease, or too little of it.",
+     "grows": "Clearance grows, the balls no longer follow the ideal path, and noise rises.",
+     "found": "Slow growth of broadband noise. Iron and silicon rise in the oil or grease analysis.",
+     "sig": {
+      "hiss": {
+       "res": 50,
+       "size": 1.2,
+       "load": 1
+      },
+      "lim": 100,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "smear",
+     "name": "Smearing, adhesive wear",
+     "group": "wear",
+     "part": "inner",
+     "what": "Metal has been torn off and welded on again in streaks.",
+     "cause": "Balls slide instead of rolling: too little load, sudden acceleration, or stiff cold grease.",
+     "grows": "Starts in seconds. The rough streaks then become starting points for fatigue.",
+     "found": "Bursts of high-frequency noise at start-up or at low load. Acoustic emission sees it well.",
+     "sig": {
+      "hiss": {
+       "res": 60,
+       "size": 2.2,
+       "load": 0.39
+      },
+      "lim": 100,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "rust",
+     "name": "Moisture corrosion",
+     "group": "corrosion",
+     "part": "outer",
+     "what": "Brown patches and pits eat into the raceway.",
+     "cause": "Condensed water or a leaking seal, often while the machine stands still.",
+     "grows": "Pits form at the contact points and then act like many small spalls.",
+     "found": "Many weak, irregular impacts and a raised noise floor. Check the grease for water.",
+     "sig": {
+      "imp": {
+       "rate": 8.072999999999999,
+       "size": 0.5,
+       "jitter": 0.35
+      },
+      "hiss": {
+       "res": 60,
+       "size": 0.9
+      },
+      "env": true,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ],
+       [
+        3.51,
+        "BPFO"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "fret",
+     "name": "Fretting corrosion",
+     "group": "corrosion",
+     "part": "outer",
+     "what": "Red-brown or black oxide on the outside of the ring, where it sits in the housing.",
+     "cause": "A loose fit lets the ring creep by micrometres.",
+     "grows": "The fit gets looser, the ring starts to turn, and a crack can start at the oxide.",
+     "found": "Rising clearance and harmonics of shaft speed. Visible only when the bearing is removed.",
+     "sig": {
+      "tones": [
+       [
+        1,
+        0.25
+       ],
+       [
+        2,
+        0.22
+       ],
+       [
+        3,
+        0.15
+       ],
+       [
+        4,
+        0.1
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×"
+       ],
+       [
+        2,
+        "2×"
+       ],
+       [
+        3,
+        "3×"
+       ]
+      ],
+      "lim": 10
+     }
+    },
+    {
+     "id": "false-brinell",
+     "name": "False brinelling",
+     "group": "corrosion",
+     "part": "inner",
+     "what": "Shallow, polished hollows with rusty edges, spaced exactly like the balls.",
+     "cause": "The bearing stands still while the machine around it vibrates, for example during transport or in a standby pump.",
+     "grows": "Each small swing wipes the film away and removes a little metal.",
+     "found": "As soon as the machine runs: impacts at BPFO or BPFI and loud noise, although the bearing is new.",
+     "sig": {
+      "imp": {
+       "rate": 5.49,
+       "size": 1.2
+      },
+      "env": true,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ],
+       [
+        5.49,
+        "BPFI"
+       ],
+       [
+        10.98,
+        "2×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "craters",
+     "name": "Electrical pitting",
+     "group": "electric",
+     "part": "inner",
+     "what": "Small round craters with melted rims.",
+     "cause": "A strong current flashes through the oil film, for example from welding with a wrong earth connection.",
+     "grows": "Each crater is a stress raiser and starts fatigue early.",
+     "found": "Random impacts and a raised noise floor. Measure shaft voltage.",
+     "sig": {
+      "imp": {
+       "rate": 7.7,
+       "size": 0.7,
+       "jitter": 0.6
+      },
+      "hiss": {
+       "res": 60,
+       "size": 0.6
+      },
+      "env": true,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "flute",
+     "name": "Fluting",
+     "group": "electric",
+     "part": "outer",
+     "what": "A washboard of grey stripes across the track.",
+     "cause": "Small currents pass all the time, typically in motors and generators fed by a frequency converter.",
+     "grows": "First the surface looks frosted. Then a regular pattern of ridges builds up.",
+     "found": "A hump of evenly spaced lines at high frequency, spaced at BPFO. The cure is insulation or shaft earthing, not just a new bearing.",
+     "sig": {
+      "tones": [
+       [
+        56.49,
+        0.35
+       ],
+       [
+        60,
+        0.6
+       ],
+       [
+        63.51,
+        0.35
+       ],
+       [
+        67.02,
+        0.18
+       ],
+       [
+        52.980000000000004,
+        0.18
+       ]
+      ],
+      "hiss": {
+       "res": 60,
+       "size": 0.5
+      },
+      "lim": 100,
+      "marks": [
+       [
+        60,
+        "ridges passing"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "brinell",
+     "name": "Overload dents",
+     "group": "plastic",
+     "part": "inner",
+     "what": "Smooth, bright dents at ball spacing, with a raised rim.",
+     "cause": "A blow or a heavy static load, often a hammer used for mounting.",
+     "grows": "The dents do not grow by themselves, but spalls start at the raised rims.",
+     "found": "BPFI or BPFO from the first minute after mounting.",
+     "sig": {
+      "imp": {
+       "rate": 5.49,
+       "size": 1.1,
+       "load": 1
+      },
+      "env": true,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ],
+       [
+        5.49,
+        "BPFI"
+       ],
+       [
+        10.98,
+        "2×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "debris",
+     "name": "Particle dents",
+     "group": "plastic",
+     "part": "outer",
+     "what": "Many small dents scattered over the track.",
+     "cause": "Hard particles are rolled over: sand, metal chips, broken gear material.",
+     "grows": "Each dent has a raised edge that breaks the oil film. Fatigue begins there.",
+     "found": "Random clicks and rising noise. Filter the oil and find where the particles come from.",
+     "sig": {
+      "imp": {
+       "rate": 9.3,
+       "size": 0.55,
+       "jitter": 0.8
+      },
+      "hiss": {
+       "res": 60,
+       "size": 0.5
+      },
+      "env": true,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "ring-crack",
+     "name": "Cracked inner ring",
+     "group": "fracture",
+     "part": "inner",
+     "what": "A crack runs across the whole ring.",
+     "cause": "Too tight a fit, a blow, or a spall that went deep.",
+     "grows": "Fast. The ring loses its grip on the shaft and can burst.",
+     "found": "BPFI with strong harmonics and 1×. Temperature jumps. Stop the machine.",
+     "sig": {
+      "imp": {
+       "rate": 5.49,
+       "size": 2,
+       "load": 1
+      },
+      "tones": [
+       [
+        1,
+        0.4
+       ],
+       [
+        2,
+        0.2
+       ]
+      ],
+      "env": true,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ],
+       [
+        5.49,
+        "BPFI"
+       ],
+       [
+        10.98,
+        "2×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "cage-break",
+     "name": "Broken cage",
+     "group": "fracture",
+     "part": "cage",
+     "what": "One bridge of the cage has snapped, and the balls can bunch up.",
+     "cause": "Lost lubrication, strong vibration or fast speed changes.",
+     "grows": "Pieces jam between balls and rings, and the bearing can seize within minutes.",
+     "found": "Unsteady signal, amplitude changes at the cage frequency, about 0.4×. Often there is little warning.",
+     "sig": {
+      "am": [
+       [
+        0.39,
+        0.9
+       ]
+      ],
+      "imp": {
+       "rate": 4.325,
+       "size": 1,
+       "load": 0.39,
+       "jitter": 0.4
+      },
+      "hiss": {
+       "res": 60,
+       "size": 0.8,
+       "load": 0.39
+      },
+      "env": true,
+      "marks": [
+       [
+        0.39,
+        "cage"
+       ],
+       [
+        1,
+        "shaft",
+        0
+       ]
+      ],
+      "lim": 8
+     }
+    },
+    {
+     "id": "overheat",
+     "name": "Overheating",
+     "group": "wear",
+     "part": "inner",
+     "what": "Straw, brown and blue colours show how hot the steel became.",
+     "cause": "Lubricant gone, too much preload or too high a speed.",
+     "grows": "The steel softens, the film collapses, and all other faults speed up.",
+     "found": "Temperature first. Then strong broadband noise.",
+     "sig": {
+      "hiss": {
+       "res": 60,
+       "size": 2.6
+      },
+      "lim": 100,
+      "marks": [
+       [
+        1,
+        "shaft",
+        0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "gears",
+   "name": "Gear pair",
+   "text": "A small gear, the pinion, drives a large wheel. The teeth roll near the middle of the flank and slide above and below it. Pressure is highest where they roll, sliding is highest at root and tip, and bending is highest at the root. That map tells you where each fault appears.",
+   "signal": {
+    "spr": 256,
+    "N": 16384,
+    "tones": [
+     [
+      17,
+      0.5
+     ],
+     [
+      34,
+      0.2,
+      1
+     ],
+     [
+      51,
+      0.1,
+      2
+     ],
+     [
+      1,
+      0.05
+     ]
+    ],
+    "noise": 0.1,
+    "lim": 60,
+    "ymax": 80,
+    "win": 64,
+    "turns": 6,
+    "show": 3,
+    "marks": [
+     [
+      17,
+      "mesh",
+      0
+     ],
+     [
+      34,
+      "2×",
+      0
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "id": "pinion",
+     "name": "Pinion, 17 teeth",
+     "text": "The smaller gear. Each of its teeth works more often than a wheel tooth, so it usually fails first.",
+     "made": "Case-hardened steel, ground flanks"
+    },
+    {
+     "id": "wheel",
+     "name": "Wheel, 26 teeth",
+     "text": "The larger gear, with a thin web and holes to save weight.",
+     "made": "Case-hardened or through-hardened steel"
+    },
+    {
+     "id": "shafts",
+     "name": "Shafts",
+     "text": "Carry the torque. If they bend, the load moves to one end of the tooth.",
+     "made": "Alloy steel"
+    },
+    {
+     "id": "keys",
+     "name": "Keys",
+     "text": "Lock gear and shaft together. A worn key gives backlash and knocking.",
+     "made": "Carbon steel, shown in brass colour"
+    }
+   ],
+   "groups": [
+    {
+     "id": "wear",
+     "name": "Wear and scuffing",
+     "text": "Damage from sliding contact, without fatigue."
+    },
+    {
+     "id": "contact",
+     "name": "Contact fatigue",
+     "text": "Repeated pressure on the flank breaks out small pieces."
+    },
+    {
+     "id": "bending",
+     "name": "Bending fatigue and breakage",
+     "text": "The tooth bends like a short beam and cracks at the root."
+    },
+    {
+     "id": "other",
+     "name": "Plastic flow and corrosion",
+     "text": "The surface yields or rusts."
+    }
+   ],
+   "faults": [
+    {
+     "id": "abrasive",
+     "name": "Abrasive wear",
+     "group": "wear",
+     "part": "pinion",
+     "what": "Fine scratches run from root to tip and the flank loses its shape.",
+     "cause": "Hard particles in the oil.",
+     "grows": "The profile thins above and below the pitch line, backlash grows.",
+     "found": "Mesh harmonics grow, mostly the second and third. Particles in the oil.",
+     "sig": {
+      "tones": [
+       [
+        17,
+        0.25
+       ],
+       [
+        34,
+        0.45,
+        1
+       ],
+       [
+        51,
+        0.4,
+        2
+       ]
+      ],
+      "marks": [
+       [
+        17,
+        "mesh",
+        0
+       ],
+       [
+        34,
+        "2×",
+        0
+       ],
+       [
+        51,
+        "3×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "scuff",
+     "name": "Scuffing",
+     "group": "wear",
+     "part": "pinion",
+     "what": "Rough, torn streaks in the sliding direction.",
+     "cause": "The oil film breaks down under heat and the flanks weld for an instant.",
+     "grows": "Can appear in one overload. Strongest at tip and root, where sliding is highest.",
+     "found": "A sudden rise of broadband noise and temperature.",
+     "sig": {
+      "hiss": {
+       "res": 60,
+       "size": 1.8
+      },
+      "tones": [
+       [
+        34,
+        0.25,
+        1
+       ]
+      ],
+      "marks": [
+       [
+        17,
+        "mesh",
+        0
+       ],
+       [
+        34,
+        "2×",
+        0
+       ]
+      ],
+      "lim": 100,
+      "ymax": 110
+     }
+    },
+    {
+     "id": "micropit",
+     "name": "Micropitting",
+     "group": "contact",
+     "part": "pinion",
+     "what": "A dull grey band, made of pits too small to see one by one.",
+     "cause": "A thin oil film on rough flanks. Common in wind turbine gearboxes.",
+     "grows": "The band spreads and changes the tooth shape, which moves the load.",
+     "found": "Hard to see in vibration. Slow growth of mesh harmonics and noise; confirm by inspection.",
+     "sig": {
+      "hiss": {
+       "res": 60,
+       "size": 0.8
+      },
+      "tones": [
+       [
+        34,
+        0.12,
+        1
+       ]
+      ],
+      "marks": [
+       [
+        17,
+        "mesh",
+        0
+       ],
+       [
+        34,
+        "2×",
+        0
+       ]
+      ],
+      "lim": 100
+     }
+    },
+    {
+     "id": "macropit",
+     "name": "Pitting",
+     "group": "contact",
+     "part": "pinion",
+     "what": "Visible pits, first near the pitch line.",
+     "cause": "Contact pressure above the fatigue limit of the surface.",
+     "grows": "Pits join. On hardened gears they rarely stop by themselves.",
+     "found": "Sidebands around the mesh frequency, one shaft speed apart, and small impacts once per turn.",
+     "sig": {
+      "burst": {
+       "order": 1,
+       "width": 0.05,
+       "depth": 0.9
+      },
+      "am": [
+       [
+        1,
+        0.25
+       ]
+      ],
+      "marks": [
+       [
+        17,
+        "mesh",
+        0
+       ],
+       [
+        14,
+        ""
+       ],
+       [
+        15,
+        ""
+       ],
+       [
+        16,
+        "−1"
+       ],
+       [
+        18,
+        "+1"
+       ],
+       [
+        19,
+        ""
+       ],
+       [
+        20,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "id": "spall",
+     "name": "Spalling",
+     "group": "contact",
+     "part": "pinion",
+     "what": "A large, deep crater on the flank.",
+     "cause": "Pits that joined, or a crack that began below the hard case.",
+     "grows": "Fast. The load moves to neighbouring teeth.",
+     "found": "Clear impacts once per turn and many sidebands.",
+     "sig": {
+      "burst": {
+       "order": 1,
+       "width": 0.04,
+       "depth": 1.6
+      },
+      "imp": {
+       "rate": 1,
+       "size": 1.2,
+       "res": 45,
+       "decay": 14
+      },
+      "marks": [
+       [
+        17,
+        "mesh",
+        0
+       ],
+       [
+        14,
+        ""
+       ],
+       [
+        15,
+        ""
+       ],
+       [
+        16,
+        "−1"
+       ],
+       [
+        18,
+        "+1"
+       ],
+       [
+        19,
+        ""
+       ],
+       [
+        20,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "id": "crack",
+     "name": "Root crack",
+     "group": "bending",
+     "part": "pinion",
+     "what": "A crack starts in the fillet at the root and grows into the gear body.",
+     "cause": "Repeated bending, a notch from grinding, or one overload.",
+     "grows": "Slow at first, then faster with each cycle, until the tooth breaks.",
+     "found": "The cracked tooth bends more, so the mesh tone dips once per turn. Average the signal over many turns, then look at the residual.",
+     "sig": {
+      "burst": {
+       "order": 1,
+       "width": 0.035,
+       "depth": -1.1
+      },
+      "marks": [
+       [
+        17,
+        "mesh",
+        0
+       ],
+       [
+        14,
+        ""
+       ],
+       [
+        15,
+        ""
+       ],
+       [
+        16,
+        "−1"
+       ],
+       [
+        18,
+        "+1"
+       ],
+       [
+        19,
+        ""
+       ],
+       [
+        20,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "id": "broken",
+     "name": "Broken tooth",
+     "group": "bending",
+     "part": "pinion",
+     "what": "The tooth has snapped off. The stump shows smooth beach marks from the slow crack and a rough zone from the final break.",
+     "cause": "A root crack that was missed, or a foreign object.",
+     "grows": "The next teeth carry the shock and can break one after another.",
+     "found": "One hard knock per turn, visible in the raw signal. The spectrum shows wide sidebands and 1×.",
+     "sig": {
+      "imp": {
+       "rate": 1,
+       "size": 2.6,
+       "res": 45,
+       "decay": 11
+      },
+      "burst": {
+       "order": 1,
+       "width": 0.035,
+       "depth": -1
+      },
+      "tones": [
+       [
+        1,
+        0.3
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×"
+       ],
+       [
+        17,
+        "mesh",
+        0
+       ],
+       [
+        14,
+        ""
+       ],
+       [
+        15,
+        ""
+       ],
+       [
+        16,
+        "−1"
+       ],
+       [
+        18,
+        "+1"
+       ],
+       [
+        19,
+        ""
+       ],
+       [
+        20,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "id": "ripple",
+     "name": "Plastic flow",
+     "group": "other",
+     "part": "pinion",
+     "what": "The flank is rippled, like sand under water.",
+     "cause": "Pressure and sliding above the yield strength of a soft gear.",
+     "grows": "The profile is lost and backlash grows.",
+     "found": "Mesh harmonics rise. Usually found by inspection.",
+     "sig": {
+      "tones": [
+       [
+        17,
+        0.2
+       ],
+       [
+        34,
+        0.3,
+        1
+       ],
+       [
+        51,
+        0.2
+       ]
+      ],
+      "marks": [
+       [
+        17,
+        "mesh",
+        0
+       ],
+       [
+        34,
+        "2×",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "rust",
+     "name": "Corrosion",
+     "group": "other",
+     "part": "pinion",
+     "what": "Rust and pits on the flanks.",
+     "cause": "Water in the oil or a long standstill.",
+     "grows": "Pits weaken the root and start fatigue cracks.",
+     "found": "Raised noise, water in the oil analysis.",
+     "sig": {
+      "hiss": {
+       "res": 60,
+       "size": 1
+      },
+      "marks": [
+       [
+        17,
+        "mesh",
+        0
+       ],
+       [
+        34,
+        "2×",
+        0
+       ]
+      ],
+      "lim": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "planetary",
+   "name": "Planetary gearbox",
+   "text": "Three planets roll between a central sun and a fixed ring. The load is shared, so the gearbox is small and strong. But the planets move past the sensor, and that alone changes the signal even when everything is healthy.",
+   "signal": {
+    "spr": 256,
+    "N": 16384,
+    "tones": [
+     [
+      13.5,
+      0.5
+     ],
+     [
+      12.75,
+      0.12
+     ],
+     [
+      14.25,
+      0.12
+     ],
+     [
+      27.0,
+      0.2,
+      1
+     ],
+     [
+      0.25,
+      0.05
+     ]
+    ],
+    "noise": 0.1,
+    "lim": 36,
+    "ymax": 70,
+    "win": 64,
+    "turns": 8,
+    "show": 5,
+    "marks": [
+     [
+      13.5,
+      "mesh",
+      0
+     ],
+     [
+      27.0,
+      "2×",
+      0
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "id": "ring",
+     "name": "Ring gear",
+     "text": "Fixed to the housing, teeth on the inside. The sensor sits on it.",
+     "made": "Nitrided or hardened steel, painted outside"
+    },
+    {
+     "id": "planets",
+     "name": "Planet gears",
+     "text": "Each tooth works on both sides: against the sun and against the ring. That reverses the bending in every turn.",
+     "made": "Case-hardened steel"
+    },
+    {
+     "id": "sun",
+     "name": "Sun gear",
+     "text": "Meets every planet, so each tooth is loaded three times per relative turn. It floats to share the load.",
+     "made": "Case-hardened steel"
+    },
+    {
+     "id": "bearings",
+     "name": "Planet bearings",
+     "text": "Rollers inside the planets. They carry the highest load and are the hardest to monitor.",
+     "made": "Bearing steel"
+    },
+    {
+     "id": "carrier",
+     "name": "Carrier",
+     "text": "Holds the planet pins and turns slowly, here at a quarter of the sun speed.",
+     "made": "Cast iron or steel"
+    }
+   ],
+   "groups": [
+    {
+     "id": "gear",
+     "name": "Tooth faults",
+     "text": "Wear, contact fatigue and bending fatigue on sun, planets and ring."
+    },
+    {
+     "id": "bearing",
+     "name": "Bearing faults",
+     "text": "Fatigue of the planet bearing."
+    },
+    {
+     "id": "structure",
+     "name": "Structure",
+     "text": "Cracks in ring and carrier."
+    }
+   ],
+   "faults": [
+    {
+     "id": "sun-pit",
+     "name": "Pitting on the sun",
+     "group": "gear",
+     "part": "sun",
+     "what": "Pits near the pitch line of a sun tooth.",
+     "cause": "The sun has the most load cycles of all gears.",
+     "grows": "Pits join and spread to the next teeth.",
+     "found": "Bursts at 2.25× sun speed: three planets, minus the carrier motion. Sidebands around mesh at that spacing.",
+     "sig": {
+      "burst": {
+       "order": 2.25,
+       "width": 0.09,
+       "depth": 1.2
+      },
+      "am": [
+       [
+        1,
+        0.2
+       ]
+      ],
+      "marks": [
+       [
+        13.5,
+        "mesh",
+        0
+       ],
+       [
+        11.25,
+        "−2.25"
+       ],
+       [
+        15.75,
+        "+2.25"
+       ],
+       [
+        18.0,
+        ""
+       ],
+       [
+        9.0,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "id": "sun-wear",
+     "name": "Wear on the sun",
+     "group": "gear",
+     "part": "sun",
+     "what": "All flanks are scratched and thinner.",
+     "cause": "Particles that circulate in the oil.",
+     "grows": "Backlash grows and load sharing gets worse.",
+     "found": "Mesh harmonics grow.",
+     "sig": {
+      "tones": [
+       [
+        13.5,
+        0.2
+       ],
+       [
+        27.0,
+        0.5,
+        1
+       ]
+      ],
+      "marks": [
+       [
+        13.5,
+        "mesh",
+        0
+       ],
+       [
+        27.0,
+        "2×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "sun-scuff",
+     "name": "Scuffing on the sun",
+     "group": "gear",
+     "part": "sun",
+     "what": "Torn streaks in the sliding direction.",
+     "cause": "Oil film failure at high load or low speed.",
+     "grows": "Sudden, after one overload.",
+     "found": "Broadband noise and heat.",
+     "sig": {
+      "hiss": {
+       "res": 50,
+       "size": 1.6
+      },
+      "marks": [
+       [
+        13.5,
+        "mesh",
+        0
+       ]
+      ],
+      "lim": 90
+     }
+    },
+    {
+     "id": "planet-crack",
+     "name": "Cracked planet tooth",
+     "group": "gear",
+     "part": "planets",
+     "what": "A crack at the root of one planet tooth.",
+     "cause": "The tooth bends in both directions, which lowers its fatigue strength by roughly a third.",
+     "grows": "Grows into the rim and can split the planet.",
+     "found": "Bursts at 0.75× sun speed for one flank, 1.5× if both meshes show it. They fade as the planet moves away from the sensor.",
+     "sig": {
+      "burst": {
+       "order": 1.5,
+       "width": 0.06,
+       "depth": -1.1
+      },
+      "am": [
+       [
+        0.25,
+        0.3
+       ]
+      ],
+      "marks": [
+       [
+        13.5,
+        "mesh",
+        0
+       ],
+       [
+        12.75,
+        "−0.75"
+       ],
+       [
+        14.25,
+        "+0.75"
+       ],
+       [
+        15.0,
+        ""
+       ],
+       [
+        12.0,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "id": "planet-broken",
+     "name": "Broken planet tooth",
+     "group": "gear",
+     "part": "planets",
+     "what": "The tooth is gone and the stump hits both sun and ring.",
+     "cause": "A missed crack or a hard particle in the mesh.",
+     "grows": "Debris passes through every mesh, so the damage multiplies.",
+     "found": "Knocks at 0.75× and 1.5× sun speed, visible in the raw signal.",
+     "sig": {
+      "imp": {
+       "rate": 1.5,
+       "size": 2.2,
+       "res": 45,
+       "decay": 11,
+       "load": 0.25
+      },
+      "marks": [
+       [
+        0.75,
+        "0.75×"
+       ],
+       [
+        1.5,
+        "1.5×"
+       ],
+       [
+        13.5,
+        "mesh",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "planet-bearing",
+     "name": "Spall in the planet bearing",
+     "group": "bearing",
+     "part": "planets",
+     "what": "A crater in the bore of the planet, where the rollers run.",
+     "cause": "High load and an oil film that is hard to maintain.",
+     "grows": "Grows unseen. A frequent cause of gearbox failure in wind turbines.",
+     "found": "Weak impacts, hidden under the gears and moving with the planet. Remove the gear tones first, then use the envelope.",
+     "sig": {
+      "imp": {
+       "rate": 5.6,
+       "size": 0.9,
+       "load": 0.25
+      },
+      "env": true,
+      "lim": 20,
+      "marks": [
+       [
+        0.25,
+        "carrier",
+        0
+       ],
+       [
+        5.6,
+        "outer race"
+       ],
+       [
+        11.2,
+        "2×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "ring-crack",
+     "name": "Cracked ring gear",
+     "group": "structure",
+     "part": "ring",
+     "what": "A crack runs from a tooth root through the rim.",
+     "cause": "Thin rim, bolt loads or a hard shift.",
+     "grows": "Opens each time a planet passes.",
+     "found": "Bursts each time a planet passes the crack, at 0.75× sun speed. The position in the carrier turn stays the same.",
+     "sig": {
+      "burst": {
+       "order": 0.75,
+       "width": 0.05,
+       "depth": 1.6
+      },
+      "tones": [
+       [
+        0.75,
+        0.2
+       ],
+       [
+        12.75,
+        0.2
+       ],
+       [
+        14.25,
+        0.2
+       ]
+      ],
+      "marks": [
+       [
+        0.75,
+        "0.75×"
+       ],
+       [
+        13.5,
+        "mesh",
+        0
+       ],
+       [
+        12.75,
+        ""
+       ],
+       [
+        14.25,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "id": "carrier-crack",
+     "name": "Cracked carrier",
+     "group": "structure",
+     "part": "carrier",
+     "what": "A crack in the plate near a planet pin.",
+     "cause": "Bending of the pin at each load change. Known from helicopter gearboxes.",
+     "grows": "One planet falls behind and the load is no longer shared.",
+     "found": "The usual sidebands around mesh change their size, because the planets are no longer evenly spaced.",
+     "sig": {
+      "am": [
+       [
+        0.25,
+        0.6
+       ]
+      ],
+      "tones": [
+       [
+        0.25,
+        0.2
+       ]
+      ],
+      "marks": [
+       [
+        0.25,
+        "carrier"
+       ],
+       [
+        13.5,
+        "mesh",
+        0
+       ],
+       [
+        13.25,
+        ""
+       ],
+       [
+        13.75,
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "rotor",
+   "name": "Shaft, disc and coupling",
+   "text": "A disc on a shaft between two bearings, driven through a flexible coupling. This is the core of pumps, fans, compressors and turbines. The movements here are drawn much larger than in reality, so that you can see them.",
+   "signal": {
+    "spr": 64,
+    "N": 16384,
+    "tones": [
+     [
+      1,
+      0.15
+     ],
+     [
+      2,
+      0.04
+     ]
+    ],
+    "noise": 0.07,
+    "lim": 8,
+    "ymax": 9,
+    "win": 256,
+    "turns": 48,
+    "show": 6,
+    "marks": [
+     [
+      1,
+      "1×",
+      0
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "id": "shaft",
+     "name": "Shaft",
+     "text": "Carries torque and bends a little under every load.",
+     "made": "Alloy steel"
+    },
+    {
+     "id": "disc",
+     "name": "Disc",
+     "text": "Stands for an impeller, fan or turbine wheel. Its mass makes balance important.",
+     "made": "Steel, with holes for balance weights"
+    },
+    {
+     "id": "bearings",
+     "name": "Bearing pedestals",
+     "text": "Hold the shaft and pass its forces to the base. Sensors usually sit here.",
+     "made": "Cast iron, painted"
+    },
+    {
+     "id": "coupling",
+     "name": "Coupling",
+     "text": "Two jaws with an elastic star between them. It forgives small alignment errors.",
+     "made": "Aluminium and polyurethane"
+    },
+    {
+     "id": "drive",
+     "name": "Drive end",
+     "text": "The shaft of the motor.",
+     "made": "Steel"
+    },
+    {
+     "id": "base",
+     "name": "Base plate",
+     "text": "Must be flat and stiff. A soft foot looks like many other faults.",
+     "made": "Steel or concrete"
+    }
+   ],
+   "groups": [
+    {
+     "id": "mass",
+     "name": "Mass and shape",
+     "text": "The weight or the shaft itself is not centred."
+    },
+    {
+     "id": "align",
+     "name": "Alignment",
+     "text": "Two shafts do not share one line."
+    },
+    {
+     "id": "support",
+     "name": "Support and contact",
+     "text": "Something is loose, or something touches."
+    },
+    {
+     "id": "crack",
+     "name": "Crack",
+     "text": "The shaft opens and closes as it turns."
+    }
+   ],
+   "faults": [
+    {
+     "id": "unbalance",
+     "name": "Unbalance",
+     "group": "mass",
+     "part": "disc",
+     "what": "A heavy spot, drawn in red, pulls the disc outwards.",
+     "cause": "Uneven casting, lost balance weight, dirt or a broken blade.",
+     "grows": "The force grows with the square of speed.",
+     "found": "A clean sine at 1×. Horizontal and vertical phase differ by about 90 degrees.",
+     "sig": {
+      "tones": [
+       [
+        1,
+        1.5
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "bent",
+     "name": "Bent shaft",
+     "group": "mass",
+     "part": "shaft",
+     "what": "The shaft has a permanent bow.",
+     "cause": "Heat on one side, a long standstill, or a blow.",
+     "grows": "Loads the bearings in every turn.",
+     "found": "1× in radial and axial direction. The two ends move against each other axially, with a phase difference near 180 degrees.",
+     "sig": {
+      "tones": [
+       [
+        1,
+        1.1
+       ],
+       [
+        2,
+        0.35,
+        1
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×"
+       ],
+       [
+        2,
+        "2×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "parallel",
+     "name": "Parallel misalignment",
+     "group": "align",
+     "part": "coupling",
+     "what": "The two shafts are parallel but not on one line.",
+     "cause": "Poor alignment, or a housing that grew with heat.",
+     "grows": "Wears the coupling star and overloads the bearings.",
+     "found": "2× is high in the radial direction, often higher than 1×.",
+     "sig": {
+      "tones": [
+       [
+        1,
+        0.4
+       ],
+       [
+        2,
+        1.1,
+        0.6
+       ],
+       [
+        3,
+        0.25
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×",
+        0
+       ],
+       [
+        2,
+        "2×"
+       ],
+       [
+        3,
+        "3×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "angular",
+     "name": "Angular misalignment",
+     "group": "align",
+     "part": "coupling",
+     "what": "The two shafts meet at an angle.",
+     "cause": "Poor alignment or a sinking foundation.",
+     "grows": "Bends the coupling once per turn.",
+     "found": "Strong axial vibration at 1× and 2×.",
+     "sig": {
+      "tones": [
+       [
+        1,
+        0.9
+       ],
+       [
+        2,
+        0.6,
+        1
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×"
+       ],
+       [
+        2,
+        "2×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "loose",
+     "name": "Looseness",
+     "group": "support",
+     "part": "bearings",
+     "what": "The bolts have backed out and the pedestal lifts in every turn.",
+     "cause": "Bolts not tightened, or a cracked foot.",
+     "grows": "Hammers its own seat wider.",
+     "found": "Many harmonics of 1×, sometimes half orders. The waveform is cut off on one side.",
+     "sig": {
+      "tones": [
+       [
+        0.5,
+        0.25
+       ],
+       [
+        1,
+        0.8
+       ],
+       [
+        1.5,
+        0.18
+       ],
+       [
+        2,
+        0.5,
+        1
+       ],
+       [
+        3,
+        0.35,
+        2
+       ],
+       [
+        4,
+        0.25
+       ],
+       [
+        5,
+        0.18
+       ],
+       [
+        6,
+        0.12
+       ]
+      ],
+      "cut": 0.9,
+      "marks": [
+       [
+        0.5,
+        "½×"
+       ],
+       [
+        1,
+        "1×"
+       ],
+       [
+        2,
+        "2×"
+       ],
+       [
+        3,
+        "3×"
+       ],
+       [
+        4,
+        ""
+       ],
+       [
+        5,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "id": "rub",
+     "name": "Rotor rub",
+     "group": "support",
+     "part": "disc",
+     "what": "The disc touches the casing. The spot turns blue from heat.",
+     "cause": "Too little clearance, heat growth, or strong unbalance.",
+     "grows": "Heat bends the shaft, and the bend makes the rub stronger.",
+     "found": "Fractions of shaft speed such as ½× and ⅓×, plus noise. The shaft orbit is flattened on one side.",
+     "sig": {
+      "tones": [
+       [
+        0.5,
+        0.45
+       ],
+       [
+        0.3333333333333333,
+        0.2
+       ],
+       [
+        1,
+        0.6
+       ],
+       [
+        1.5,
+        0.25
+       ],
+       [
+        2,
+        0.3
+       ]
+      ],
+      "cut": 1.05,
+      "noise": 0.15,
+      "marks": [
+       [
+        0.3333333333333333,
+        "⅓×"
+       ],
+       [
+        0.5,
+        "½×"
+       ],
+       [
+        1,
+        "1×",
+        0
+       ],
+       [
+        1.5,
+        "1½×"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "crack",
+     "name": "Cracked shaft",
+     "group": "crack",
+     "part": "shaft",
+     "what": "A crack across the shaft, starting at a change of diameter.",
+     "cause": "Repeated bending with every turn.",
+     "grows": "Slow and silent for months, then sudden.",
+     "found": "2× grows. The clearest sign: during run-up, vibration peaks when speed passes half the critical speed.",
+     "sig": {
+      "tones": [
+       [
+        1,
+        0.4
+       ],
+       [
+        2,
+        0.85,
+        1
+       ],
+       [
+        3,
+        0.2
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×",
+        0
+       ],
+       [
+        2,
+        "2×"
+       ],
+       [
+        3,
+        "3×"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "blade",
+   "name": "Turbine disc and blades",
+   "text": "Forty blades hang in a disc by roots shaped like a fir tree. In service each blade pulls outwards with a force of many tonnes, in gas hotter than its own melting point. Only cooling air through the small holes and a ceramic coat keep it alive.",
+   "signal": {
+    "spr": 512,
+    "N": 32768,
+    "tones": [
+     [
+      40,
+      0.4
+     ],
+     [
+      80,
+      0.12,
+      1
+     ],
+     [
+      1,
+      0.05
+     ]
+    ],
+    "noise": 0.1,
+    "lim": 90,
+    "ymax": 110,
+    "win": 128,
+    "turns": 4,
+    "show": 2,
+    "marks": [
+     [
+      40,
+      "blade-pass",
+      0
+     ],
+     [
+      80,
+      "2×",
+      0
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "id": "foil",
+     "name": "Aerofoil",
+     "text": "Turns the hot gas and takes its energy. Twisted, because the tip moves faster than the root.",
+     "made": "Nickel superalloy, often a single crystal, with a ceramic coat"
+    },
+    {
+     "id": "root",
+     "name": "Fir-tree root",
+     "text": "Spreads the pull over several teeth.",
+     "made": "The same casting, ground to shape"
+    },
+    {
+     "id": "blades",
+     "name": "Blade row",
+     "text": "Forty equal blades. One heavier or missing blade unbalances the whole rotor.",
+     "made": "Nickel superalloy"
+    },
+    {
+     "id": "disc",
+     "name": "Disc",
+     "text": "Carries all blades. If it bursts, no casing can hold it, so its life is strictly counted.",
+     "made": "Forged nickel alloy"
+    }
+   ],
+   "groups": [
+    {
+     "id": "impact",
+     "name": "Impact and erosion",
+     "text": "Particles and objects strike the blade."
+    },
+    {
+     "id": "heat",
+     "name": "Heat and chemistry",
+     "text": "Hot gas attacks coat and metal."
+    },
+    {
+     "id": "mech",
+     "name": "Mechanical fatigue",
+     "text": "Pull, bending and vibration open cracks."
+    }
+   ],
+   "faults": [
+    {
+     "id": "fod",
+     "name": "Foreign object damage",
+     "group": "impact",
+     "part": "foil",
+     "what": "A nick or dent in the leading edge.",
+     "cause": "A stone, a bolt, ice or a bird.",
+     "grows": "The notch concentrates stress, and a fatigue crack starts there.",
+     "found": "A small step in 1× at the moment of impact. Then borescope inspection.",
+     "sig": {
+      "tones": [
+       [
+        1,
+        0.4
+       ]
+      ],
+      "burst": {
+       "order": 1,
+       "width": 0.012,
+       "depth": 1
+      },
+      "marks": [
+       [
+        1,
+        "1×"
+       ],
+       [
+        40,
+        "blade-pass",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "erosion",
+     "name": "Erosion",
+     "group": "impact",
+     "part": "foil",
+     "what": "The leading edge is rough and blunt.",
+     "cause": "Sand, dust or volcanic ash.",
+     "grows": "The profile is lost, and so is efficiency. Cooling holes can block.",
+     "found": "Slow loss of efficiency and higher exhaust gas temperature. Vibration changes little.",
+     "sig": {
+      "hiss": {
+       "res": 60,
+       "size": 0.35
+      },
+      "marks": [
+       [
+        40,
+        "blade-pass",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "coating",
+     "name": "Lost thermal coating",
+     "group": "heat",
+     "part": "foil",
+     "what": "The ceramic coat has flaked off and bare metal shows.",
+     "cause": "Heating and cooling in every flight, and oxide growing under the coat.",
+     "grows": "The bare spot runs hotter and oxidises quickly.",
+     "found": "Invisible in vibration. Use a borescope, a pyrometer or an infrared camera.",
+     "sig": {
+      "marks": [
+       [
+        40,
+        "blade-pass",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "hotcorr",
+     "name": "Hot corrosion",
+     "group": "heat",
+     "part": "foil",
+     "what": "Greenish, blistered layers near the platform.",
+     "cause": "Salt and sulphur in air and fuel melt on the blade.",
+     "grows": "Eats through the protective layer into the alloy.",
+     "found": "Found by borescope. Common near the sea.",
+     "sig": {
+      "marks": [
+       [
+        40,
+        "blade-pass",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "creep",
+     "name": "Creep and tip rub",
+     "group": "heat",
+     "part": "foil",
+     "what": "The blade has become longer and untwisted. Its tip touches the casing.",
+     "cause": "Years of pull at high temperature.",
+     "grows": "Creep speeds up near the end of life.",
+     "found": "Tip clearance sensors, and noise once per turn from the rub.",
+     "sig": {
+      "burst": {
+       "order": 1,
+       "width": 0.02,
+       "depth": 1.2
+      },
+      "tones": [
+       [
+        1,
+        0.4
+       ]
+      ],
+      "hiss": {
+       "res": 70,
+       "size": 0.8,
+       "load": 1
+      },
+      "marks": [
+       [
+        1,
+        "1×"
+       ],
+       [
+        40,
+        "blade-pass",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "crack",
+     "name": "Fatigue crack near the root",
+     "group": "mech",
+     "part": "foil",
+     "what": "A crack in the aerofoil just above the platform.",
+     "cause": "Vibration at a natural frequency, on top of the steady pull.",
+     "grows": "Grows with each start and stop, then with each vibration cycle.",
+     "found": "Blade tip timing: the cracked blade arrives a little early or late. Casing vibration is nearly blind to it.",
+     "sig": {
+      "burst": {
+       "order": 1,
+       "width": 0.012,
+       "depth": 0.6
+      },
+      "marks": [
+       [
+        40,
+        "blade-pass",
+        0
+       ],
+       [
+        39,
+        ""
+       ],
+       [
+        41,
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "id": "broken",
+     "name": "Broken blade",
+     "group": "mech",
+     "part": "foil",
+     "what": "Part of the blade is gone.",
+     "cause": "A crack or an impact.",
+     "grows": "The piece hits the blades behind it.",
+     "found": "A sudden jump of 1×, and sidebands around blade-pass.",
+     "sig": {
+      "tones": [
+       [
+        1,
+        1.4
+       ]
+      ],
+      "burst": {
+       "order": 1,
+       "width": 0.012,
+       "depth": -1
+      },
+      "marks": [
+       [
+        1,
+        "1×"
+       ],
+       [
+        40,
+        "blade-pass",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "fretting",
+     "name": "Fretting in the fir tree",
+     "group": "mech",
+     "part": "foil",
+     "what": "Dark oxide on the contact faces of the root.",
+     "cause": "Tiny sliding between blade and disc.",
+     "grows": "Starts cracks in the most loaded place.",
+     "found": "Only by taking the blade out: eddy current or dye inspection.",
+     "sig": {
+      "marks": [
+       [
+        40,
+        "blade-pass",
+        0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "motor",
+   "name": "Induction motor",
+   "text": "Coils in the stator create a turning magnetic field. It pulls the rotor cage along, always a little slower than the field itself. That small difference, the slip, is the key to finding rotor faults. The example here has four poles on a 50 Hz supply and runs at 1,455 rpm.",
+   "signal": {
+    "spr": 64,
+    "N": 32768,
+    "tones": [
+     [
+      1,
+      0.1
+     ],
+     [
+      4.124,
+      0.22
+     ]
+    ],
+    "noise": 0.07,
+    "lim": 8,
+    "ymax": 9,
+    "win": 512,
+    "turns": 120,
+    "show": 16,
+    "marks": [
+     [
+      1,
+      "1×",
+      0
+     ],
+     [
+      4.124,
+      "2× supply",
+      0
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "id": "housing",
+     "name": "Housing",
+     "text": "Holds everything and sheds heat through its fins.",
+     "made": "Cast iron or aluminium"
+    },
+    {
+     "id": "shields",
+     "name": "End shields",
+     "text": "Carry the bearings and centre the rotor.",
+     "made": "Cast iron"
+    },
+    {
+     "id": "stator",
+     "name": "Stator core",
+     "text": "Thin steel sheets with 24 slots for the coils.",
+     "made": "Insulated electrical steel sheets"
+    },
+    {
+     "id": "winding",
+     "name": "Winding",
+     "text": "Three sets of coils. Their insulation is only a fraction of a millimetre thick.",
+     "made": "Enamelled copper wire"
+    },
+    {
+     "id": "rotor",
+     "name": "Rotor cage",
+     "text": "Bars joined by two end rings, cast into a steel core.",
+     "made": "Aluminium or copper"
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft",
+     "text": "Brings the torque out.",
+     "made": "Steel"
+    },
+    {
+     "id": "bearings",
+     "name": "Bearings",
+     "text": "The part that fails most often in many surveys.",
+     "made": "Bearing steel"
+    },
+    {
+     "id": "fan",
+     "name": "Fan",
+     "text": "Blows air over the fins. If it stops, the winding overheats.",
+     "made": "Plastic or aluminium"
+    }
+   ],
+   "groups": [
+    {
+     "id": "stator",
+     "name": "Stator faults",
+     "text": "Insulation between wires, phases or to earth breaks down."
+    },
+    {
+     "id": "rotor",
+     "name": "Rotor faults",
+     "text": "Bars and rings crack, or the rotor is off centre."
+    },
+    {
+     "id": "mech",
+     "name": "Mechanical faults",
+     "text": "Bearings and cooling."
+    }
+   ],
+   "faults": [
+    {
+     "id": "short",
+     "name": "Turn-to-turn short",
+     "group": "stator",
+     "part": "winding",
+     "what": "A few turns of one coil are burnt black.",
+     "cause": "Insulation aged by heat, vibration, or steep voltage pulses from a converter.",
+     "grows": "A shorted turn heats its neighbours. It can burn through within minutes.",
+     "found": "One phase draws more current. Vibration grows at twice the supply frequency.",
+     "sig": {
+      "tones": [
+       [
+        4.124,
+        1.1
+       ],
+       [
+        2.062,
+        0.2
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×",
+        0
+       ],
+       [
+        4.124,
+        "2× supply"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "overheat",
+     "name": "Overheated winding",
+     "group": "stator",
+     "part": "winding",
+     "what": "All coils have darkened evenly.",
+     "cause": "Overload, blocked cooling, or too many starts.",
+     "grows": "A common rule of thumb: ten degrees more halves the life of the insulation.",
+     "found": "Temperature sensors and insulation tests. Vibration says little.",
+     "sig": {
+      "tones": [
+       [
+        4.124,
+        0.15
+       ]
+      ],
+      "marks": [
+       [
+        4.124,
+        "2× supply",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "id": "ground",
+     "name": "Short to the core",
+     "group": "stator",
+     "part": "stator",
+     "what": "The coil has burnt through to the steel in one slot.",
+     "cause": "Moisture, dirt or worn slot insulation.",
+     "grows": "Damages the core sheets, which then heat up on their own.",
+     "found": "An insulation resistance test. The protection trips.",
+     "sig": {
+      "tones": [
+       [
+        4.124,
+        0.9
+       ]
+      ],
+      "marks": [
+       [
+        4.124,
+        "2× supply"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "bar",
+     "name": "Broken rotor bar",
+     "group": "rotor",
+     "part": "rotor",
+     "what": "One or more bars have cracked, and the core around them shows heat colours.",
+     "cause": "Heavy, frequent starts and heat stress.",
+     "grows": "The neighbouring bars carry more current and break next.",
+     "found": "Sidebands around 1× and around the supply line in the current, spaced at twice the slip frequency. You need a long record, because they are very close.",
+     "sig": {
+      "am": [
+       [
+        0.1237,
+        0.75
+       ]
+      ],
+      "tones": [
+       [
+        1,
+        0.7
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×",
+        0
+       ],
+       [
+        0.8763,
+        "−2s"
+       ],
+       [
+        1.1237,
+        "+2s"
+       ]
+      ],
+      "lim": 2.2,
+      "ymax": 5
+     }
+    },
+    {
+     "id": "end-ring",
+     "name": "Cracked end ring",
+     "group": "rotor",
+     "part": "rotor",
+     "what": "A crack through the ring that joins the bars.",
+     "cause": "Expansion at start-up and centrifugal load at high speed.",
+     "grows": "Current must detour, and hot spots form.",
+     "found": "The same sidebands as a broken bar, usually stronger.",
+     "sig": {
+      "am": [
+       [
+        0.1237,
+        0.9
+       ]
+      ],
+      "tones": [
+       [
+        1,
+        0.9
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×",
+        0
+       ],
+       [
+        0.8763,
+        "−2s"
+       ],
+       [
+        1.1237,
+        "+2s"
+       ]
+      ],
+      "lim": 2.2,
+      "ymax": 5
+     }
+    },
+    {
+     "id": "eccentric",
+     "name": "Uneven air gap",
+     "group": "rotor",
+     "part": "rotor",
+     "what": "The rotor sits too low, so the gap is narrow at the bottom.",
+     "cause": "Worn bearings, a distorted housing or poor assembly.",
+     "grows": "The magnet pulls the rotor further off centre until it touches the stator.",
+     "found": "A high peak at twice the supply frequency that vanishes the moment you switch the power off.",
+     "sig": {
+      "tones": [
+       [
+        4.124,
+        1.2
+       ],
+       [
+        1,
+        0.3
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×",
+        0
+       ],
+       [
+        4.124,
+        "2× supply"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "fluting",
+     "name": "Current through the bearing",
+     "group": "mech",
+     "part": "bearings",
+     "what": "Grey stripes across the inner raceway.",
+     "cause": "Shaft voltage from a frequency converter.",
+     "grows": "See Fluting on the bearing page.",
+     "found": "Lines at high frequency spaced at the bearing defect frequency.",
+     "sig": {
+      "tones": [
+       [
+        22,
+        0.5
+       ],
+       [
+        18.4,
+        0.3
+       ],
+       [
+        25.6,
+        0.3
+       ]
+      ],
+      "hiss": {
+       "res": 22,
+       "size": 0.5
+      },
+      "marks": [
+       [
+        22,
+        "ridges"
+       ],
+       [
+        18.4,
+        ""
+       ],
+       [
+        25.6,
+        ""
+       ]
+      ],
+      "lim": 30,
+      "ymax": 30
+     }
+    },
+    {
+     "id": "fan",
+     "name": "Broken cooling fan",
+     "group": "mech",
+     "part": "fan",
+     "what": "One or two blades are missing.",
+     "cause": "Brittle plastic, a blow or ice.",
+     "grows": "The motor runs hotter, so the winding ages faster.",
+     "found": "1× grows on the fan side, and temperature climbs.",
+     "sig": {
+      "tones": [
+       [
+        1,
+        1.1
+       ]
+      ],
+      "marks": [
+       [
+        1,
+        "1×"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "note": "Signals are simulated from these recipes. Frequencies are multiples of shaft speed."
+}

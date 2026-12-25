@@ -35,3 +35,5 @@ These lines appear around the mesh frequency, not alone at low frequency.
 2. Compare against a healthy record of the **same** gearbox at the same load. Absolute rules are weak here.
 3. Use several channels. Sensors at different places on the ring see each planet at a different time.
 4. Use nonlinear features such as [entropy](#features-entropy) when single lines cannot be trusted.
+
+> **See it in 3D.** [Take this component apart](#anatomy-planetary) and look at each fault up close.

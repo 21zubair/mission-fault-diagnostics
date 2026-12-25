@@ -28,3 +28,5 @@ Doubling the speed gives four times the force. Near a **critical speed**, where 
 ## The orbit
 
 Two displacement probes at right angles draw the path of the shaft centre. A circle means unbalance in a stiff, even bearing. An ellipse means the stiffness differs with direction. A banana or a figure of eight points to misalignment. Several loops point to fractional orders. Orbits are standard for large machines on oil-film bearings.
+
+> **See it in 3D.** [Take this component apart](#anatomy-rotor) and look at each fault up close.

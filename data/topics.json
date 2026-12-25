@@ -2,7 +2,7 @@
  "sections": [
   {
    "id": "world",
-   "title": "Machine atlas",
+   "title": "Atlas",
    "icon": "all",
    "blurb": "Every kind of rotating machine, from a dental drill to a launch rocket.",
    "topics": [
@@ -29,6 +29,62 @@
      "title": "Fault types",
      "words": "spall crack wear pitting unbalance misalignment looseness rub cavitation icing whirl",
      "related": {}
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "title": "3D anatomy",
+   "blurb": "Take components apart in 3D and see every category of fault up close.",
+   "icon": "anatomy",
+   "topics": [
+    {
+     "id": "bearing",
+     "title": "Rolling bearing",
+     "words": "3d anatomy spall fluting brinelling fretting smearing cage iso 15243",
+     "related": {
+      "machine": "bearing"
+     }
+    },
+    {
+     "id": "gears",
+     "title": "Gear pair",
+     "words": "3d anatomy pitting scuffing micropitting tooth crack iso 10825",
+     "related": {
+      "machine": "gearbox"
+     }
+    },
+    {
+     "id": "planetary",
+     "title": "Planetary gearbox",
+     "words": "3d anatomy sun planet ring carrier",
+     "related": {
+      "machine": "planetary"
+     }
+    },
+    {
+     "id": "rotor",
+     "title": "Shaft and coupling",
+     "words": "3d anatomy unbalance misalignment looseness rub crack",
+     "related": {
+      "machine": "rotor"
+     }
+    },
+    {
+     "id": "blade",
+     "title": "Turbine blades",
+     "words": "3d anatomy coating creep fod erosion hot corrosion",
+     "related": {
+      "machine": "aero-engine"
+     }
+    },
+    {
+     "id": "motor",
+     "title": "Induction motor",
+     "words": "3d anatomy stator winding rotor bar slip eccentricity",
+     "related": {
+      "machine": "motor"
+     }
     }
    ]
   },
@@ -345,6 +401,26 @@
        "paderborn",
        "uored",
        "hust-hanoi"
+      ]
+     }
+    },
+    {
+     "id": "metrics",
+     "title": "Metrics",
+     "words": "accuracy precision recall f1 auc roc confusion matrix mcc kappa rmse",
+     "related": {
+      "topics": [
+       "evaluation"
+      ]
+     }
+    },
+    {
+     "id": "results",
+     "title": "Result figures",
+     "words": "training curve t-sne pca comparison time frequency spectrogram figures paper",
+     "related": {
+      "topics": [
+       "evaluation"
       ]
      }
     }

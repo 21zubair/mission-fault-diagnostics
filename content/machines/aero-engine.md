@@ -32,3 +32,5 @@ Pressures, temperatures, fuel flow and speeds are enough to estimate how efficie
 ## Special demands
 
 Safety rules ask for explanations, few false alarms and proof on rare events. A classifier with 99 percent accuracy in the laboratory is not an answer to an airline. Read [honest evaluation](#learning-evaluation) before you promise numbers.
+
+> **See it in 3D.** [Take this component apart](#anatomy-blade) and look at each fault up close.

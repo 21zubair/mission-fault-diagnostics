@@ -1,7 +1,7 @@
 /* Signal processing labs: winding FFT, sampling, envelope, time-frequency, order tracking, wavelet, VMD. */
 (function () {
   'use strict';
-  const D = DSP, { build, plot, color, define, short } = Lab, TAU = D.TAU, LINE = '#3f5c8f', HOT = '#ff4d40';
+  const D = DSP, { build, plot, heat, color, define, short } = Lab, TAU = D.TAU, LINE = '#3f5c8f', HOT = '#ff4d40';
   const maxAbs = x => { let m = 1e-9; for (const v of x) if (Math.abs(v) > m) m = Math.abs(v); return m; };
 
   define('winding', host => {
@@ -36,11 +36,6 @@
 
   /* ---------- run-up shared by two labs ---------- */
   function runup(noise) { const fs = 2048, N = 16384, r = D.rng(8), x = new Float64Array(N), th = new Float64Array(N), sp = new Float64Array(N); let a = 0; for (let i = 0; i < N; i++) { const t = i / N, f = 8 + 34 * (.5 - .5 * Math.cos(Math.PI * Math.min(1, t * 1.15))); sp[i] = f; a += f / fs; th[i] = a; const c = 3.58 * a; x[i] = .7 * Math.sin(TAU * a) + .35 * Math.sin(2 * TAU * a + 1) + .8 * Math.cos(TAU * c) + .5 * Math.cos(2 * TAU * c) + .3 * Math.cos(3 * TAU * c) + .4 * Math.sin(TAU * 310 * i / fs) + noise * r.n(); } return { fs, N, x, th, sp }; }
-  function heat(g, box, cols, ymax, dy) { // one hue: page background to blue to ink
-    const parse = s => (s.match(/[\d.]+/g) || [0, 0, 0]).slice(0, 3).map(Number), A = parse(color('bg')), B = parse(color('c1')), C = parse(color('ink')), rows = Math.min(cols[0].length, Math.floor(ymax / dy)), im = new ImageData(cols.length, rows); let mx = 0; cols.forEach(c => { for (let i = 2; i < rows; i++) if (c[i] > mx) mx = c[i]; });
-    cols.forEach((c, i) => { for (let j = 0; j < rows; j++) { let v = Math.max(0, 1 + Math.log10(c[j] / mx + 1e-6) / 1.7), k = 4 * ((rows - 1 - j) * cols.length + i); const u = v < .6 ? v / .6 : 1, w = v < .6 ? 0 : (v - .6) / .4; for (let z = 0; z < 3; z++) im.data[k + z] = (A[z] + (B[z] - A[z]) * u) * (1 - w) + C[z] * w; im.data[k + 3] = 255; } });
-    const o = document.createElement('canvas'); o.width = cols.length; o.height = rows; o.getContext('2d').putImageData(im, 0, 0); g.imageSmoothingEnabled = true; g.drawImage(o, box.x0, box.y0, box.w, box.h);
-  }
   function tf(host, mode) {
     const L = build(host, { id: mode, animate: false, controls: [mode === 'orders' ? { id: 'view', type: 'seg', label: 'Read the signal', value: 'time', options: [['time', 'At equal times'], ['angle', 'At equal shaft angles']] } : { id: 'win', label: 'Window length', min: 6, max: 11, step: 1, value: 9, fmt: v => 2 ** v + ' samples' }, { id: 'noise', label: 'Noise', min: 0, max: 2, step: .1, value: .4, fmt: v => v.toFixed(1) }] });
     const p = L.canvas(mode === 'orders' ? 580 : 540, 'Time-frequency picture of a machine speeding up'); L.layout(null, p); let R, key;
