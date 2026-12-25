@@ -1,0 +1,4233 @@
+{
+ "groups": [
+  {
+   "id": "air",
+   "name": "In the air",
+   "text": "From a drone in your hand to a heavy flying wing. Weight is limited, so parts are light, fast and highly loaded."
+  },
+  {
+   "id": "space",
+   "name": "In space and on the way",
+   "text": "Extreme speed for a few minutes, or slow turning for years without a mechanic."
+  },
+  {
+   "id": "sea",
+   "name": "At sea and under water",
+   "text": "Slow, heavy shafts, salt water, and noise that must stay low."
+  },
+  {
+   "id": "land",
+   "name": "On land",
+   "text": "Wheels, engines and cutters that work in dirt, shock and changing load."
+  },
+  {
+   "id": "energy",
+   "name": "Energy",
+   "text": "Large rotors that run for months. One day of standstill costs a fortune."
+  },
+  {
+   "id": "industry",
+   "name": "Industry",
+   "text": "The machines behind every product: pumps, fans, motors, mills and robots."
+  },
+  {
+   "id": "home",
+   "name": "Home and health",
+   "text": "Small machines close to people, where quiet and safe matters most."
+  }
+ ],
+ "machines": [
+  {
+   "id": "quad",
+   "name": "Small quadcopter drone",
+   "group": "air",
+   "kg": 0.9,
+   "mass": "0.25 to 5 kg",
+   "rpm": 8000,
+   "intro": "Four small motors, each with a two-blade propeller, keep it in the air. There is no gearbox and no spare: one lost propeller usually means a crash.",
+   "hard": "The flight controller fights the fault. It speeds up the other motors, so the damage hides in the control signals. Wind and manoeuvres look like faults too.",
+   "learn": [
+    "machines-rotor",
+    "signals-time-frequency",
+    "learning-transfer"
+   ],
+   "datasets": [
+    "padre",
+    "crazypad"
+   ],
+   "find": [
+    "UAV",
+    "drone",
+    "quadrotor"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 2,
+     "rpm": 8000,
+     "at": [
+      66,
+      54
+     ],
+     "fault": "blade",
+     "fails": "Chipped edge, bent tip or a crack at the root after a hard landing.",
+     "found": "Once-per-turn vibration grows in the accelerometer and gyroscope that the drone already carries. The four sides differ."
+    },
+    {
+     "id": "motor",
+     "name": "Brushless motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 14,
+     "rpm": 8000,
+     "at": [
+      182,
+      108
+     ],
+     "fault": "electric",
+     "fails": "Demagnetised magnets, a shorted winding or sand in the air gap.",
+     "found": "Current and speed command drift apart from the other three motors at the same thrust."
+    },
+    {
+     "id": "bearing",
+     "name": "Motor bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 7,
+     "rpm": 8000,
+     "at": [
+      182,
+      98
+     ],
+     "fault": "lube",
+     "fails": "Tiny bearings lose their grease and collect dust.",
+     "found": "A rising hiss at high frequency, best heard with a microphone on the bench."
+    }
+   ]
+  },
+  {
+   "id": "uav",
+   "name": "Fixed-wing surveillance drone",
+   "group": "air",
+   "kg": 1200,
+   "mass": "100 kg to 5 t",
+   "rpm": 1900,
+   "intro": "A long, thin wing and a propeller at the tail let it circle for a day or more. The engine runs alone, far from any workshop.",
+   "hard": "It flies long missions with nobody on board who could hear or smell a problem. Only a few channels are sent down by radio.",
+   "learn": [
+    "machines-gear",
+    "signals-order-tracking",
+    "learning-foundation-models"
+   ],
+   "datasets": [
+    "padre"
+   ],
+   "find": [
+    "UAV",
+    "unmanned"
+   ],
+   "parts": [
+    {
+     "id": "engine",
+     "name": "Piston or turboprop engine",
+     "icon": "piston",
+     "type": "piston",
+     "n": 4,
+     "rpm": 5500,
+     "at": [
+      176,
+      80
+     ],
+     "fault": "wear",
+     "fails": "Worn valves, weak injection or a tired turbocharger.",
+     "found": "Fuel flow, exhaust temperature and half-order vibration from uneven cylinders."
+    },
+    {
+     "id": "gearbox",
+     "name": "Reduction gearbox",
+     "icon": "gear",
+     "type": "gear",
+     "n": 23,
+     "rpm": 5500,
+     "at": [
+      193,
+      80
+     ],
+     "fault": "pitting",
+     "fails": "Tooth pitting under the pulsing torque of the engine.",
+     "found": "Sidebands around the mesh frequency and metal in the oil filter."
+    },
+    {
+     "id": "prop",
+     "name": "Pusher propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 1900,
+     "at": [
+      203,
+      72
+     ],
+     "fault": "blade",
+     "fails": "Stones thrown up by the wheels hit the blades from behind.",
+     "found": "Once-per-turn vibration; the wake of the body adds a strong blade-pass tone even when healthy."
+    },
+    {
+     "id": "servo",
+     "name": "Control surface actuator",
+     "icon": "screw",
+     "type": "gear",
+     "n": 19,
+     "rpm": 120,
+     "at": [
+      123,
+      78
+     ],
+     "fault": "wear",
+     "fails": "Backlash and jamming in a small gear and screw drive.",
+     "found": "Compare commanded and measured position; look at motor current near zero load."
+    }
+   ]
+  },
+  {
+   "id": "evtol",
+   "name": "Electric air taxi",
+   "group": "air",
+   "kg": 2600,
+   "mass": "1 to 3 t",
+   "rpm": 1400,
+   "intro": "Many lift rotors for take-off and a push propeller for cruise. Several motors share the work, so one may fail, as long as the system knows it at once.",
+   "hard": "The type is young, so there is almost no fault history. Models must learn from simulation, test rigs and drones.",
+   "learn": [
+    "learning-transfer",
+    "learning-evaluation",
+    "signals-time-frequency"
+   ],
+   "datasets": [
+    "padre",
+    "novic"
+   ],
+   "find": [
+    "UAV",
+    "motor"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Lift rotor",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 1400,
+     "at": [
+      56,
+      40
+     ],
+     "fault": "blade",
+     "fails": "Edge erosion, delamination of the composite blade.",
+     "found": "Once-per-turn vibration during the short hover phases. In cruise the rotor may stand still."
+    },
+    {
+     "id": "bearing",
+     "name": "Lift motor bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 9,
+     "rpm": 1400,
+     "at": [
+      188,
+      54
+     ],
+     "fault": "electric",
+     "fails": "Fast switching of the inverter drives small currents through the bearing and burns tiny craters into the race.",
+     "found": "High-frequency vibration plus shaft voltage; the race shows a washboard pattern."
+    },
+    {
+     "id": "motor",
+     "name": "Cruise motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 20,
+     "rpm": 2200,
+     "at": [
+      203,
+      72
+     ],
+     "fault": "electric",
+     "fails": "Winding insulation ages with every hot take-off.",
+     "found": "Phase currents lose their balance; temperature rises faster than the model predicts."
+    },
+    {
+     "id": "push",
+     "name": "Push propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 4,
+     "rpm": 2200,
+     "at": [
+      215,
+      64
+     ],
+     "fault": "unbalance",
+     "fails": "Ice or insects on the blades.",
+     "found": "A clean once-per-turn peak that disappears after cleaning."
+    }
+   ]
+  },
+  {
+   "id": "heli",
+   "name": "Helicopter",
+   "group": "air",
+   "kg": 6000,
+   "mass": "1 to 50 t",
+   "rpm": 260,
+   "intro": "One main rotor carries everything. Its gearbox reduces the turbine speed in several stages, and there is no second one. That is why helicopters were early users of onboard vibration monitoring.",
+   "hard": "The planetary stage hides a crack behind strong healthy tones, and the housing is thin and full of gears. A rim crack in a planet can grow quickly.",
+   "learn": [
+    "machines-planetary",
+    "signals-order-tracking",
+    "learning-evaluation"
+   ],
+   "datasets": [
+    "hums2023",
+    "dirg"
+   ],
+   "find": [
+    "helicopter",
+    "planet"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Main rotor",
+     "icon": "prop",
+     "type": "blade",
+     "n": 4,
+     "rpm": 260,
+     "at": [
+      60,
+      32
+     ],
+     "fault": "unbalance",
+     "fails": "Blades out of track or balance, worn dampers and hinges.",
+     "found": "Once-per-turn vibration in the cabin; blade height measured with a camera or strobe."
+    },
+    {
+     "id": "gearbox",
+     "name": "Main gearbox",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 27,
+     "rpm": 1500,
+     "at": [
+      114,
+      58
+     ],
+     "fault": "crack",
+     "fails": "Fatigue crack in the thin rim of a planet gear, or in a bevel gear.",
+     "found": "Averages locked to one gear, sidebands, and magnetic chip detectors in the oil."
+    },
+    {
+     "id": "engine",
+     "name": "Turboshaft engine",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 30,
+     "rpm": 20000,
+     "at": [
+      142,
+      60
+     ],
+     "fault": "blade",
+     "fails": "Sand erodes compressor blades; hot sections creep.",
+     "found": "Power margin check: temperature at a given torque."
+    },
+    {
+     "id": "shaft",
+     "name": "Tail drive shaft",
+     "icon": "coupling",
+     "type": "couple",
+     "n": 1,
+     "rpm": 4100,
+     "at": [
+      185,
+      69
+     ],
+     "fault": "misalign",
+     "fails": "Worn couplings and hanger bearings on the long shaft.",
+     "found": "2× vibration and heat at the hanger bearings."
+    },
+    {
+     "id": "tail",
+     "name": "Tail rotor",
+     "icon": "prop",
+     "type": "blade",
+     "n": 2,
+     "rpm": 1500,
+     "at": [
+      222,
+      66
+     ],
+     "fault": "blade",
+     "fails": "Strike damage and worn pitch links.",
+     "found": "Vibration at the tail boom at tail-rotor speed."
+    }
+   ]
+  },
+  {
+   "id": "turboprop",
+   "name": "Turboprop transport",
+   "group": "air",
+   "kg": 22000,
+   "mass": "10 to 70 t",
+   "rpm": 1000,
+   "intro": "A gas turbine turns a large propeller through a reduction gearbox. Efficient on short routes, with rough runways and many starts.",
+   "hard": "Two propellers at nearly the same speed beat against each other, so the cabin noise swells and fades even when all is well.",
+   "learn": [
+    "machines-gear",
+    "machines-planetary",
+    "signals-order-tracking"
+   ],
+   "datasets": [
+    "snu-planetary",
+    "bjut-wt"
+   ],
+   "find": [
+    "gearbox",
+    "propeller"
+   ],
+   "parts": [
+    {
+     "id": "prop",
+     "name": "Propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 6,
+     "rpm": 1000,
+     "at": [
+      58,
+      46
+     ],
+     "fault": "unbalance",
+     "fails": "Nicks, lost balance weights and worn pitch bearings.",
+     "found": "1× vibration at the gearbox; blade-pass tone at six times shaft speed."
+    },
+    {
+     "id": "gearbox",
+     "name": "Reduction gearbox",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 29,
+     "rpm": 15000,
+     "at": [
+      182,
+      72
+     ],
+     "fault": "pitting",
+     "fails": "High torque and thin oil films lead to scuffing and pitting.",
+     "found": "Mesh sidebands, oil debris count and torque measurement."
+    },
+    {
+     "id": "engine",
+     "name": "Gas turbine core",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 40,
+     "rpm": 30000,
+     "at": [
+      182,
+      88
+     ],
+     "fault": "blade",
+     "fails": "Creep and erosion of the turbine blades.",
+     "found": "Exhaust temperature at a given power, trended flight by flight."
+    }
+   ]
+  },
+  {
+   "id": "airliner",
+   "name": "Airliner with turbofan engines",
+   "group": "air",
+   "kg": 75000,
+   "mass": "40 to 570 t",
+   "rpm": 4000,
+   "intro": "A big fan makes most of the thrust; the core inside turns two or three times as fast. Data flows to the ground on every flight.",
+   "hard": "Engines are so reliable that real faults are rare. Models learn from simulation or from healthy data only.",
+   "learn": [
+    "machines-aero-engine",
+    "features-statistical",
+    "learning-federated"
+   ],
+   "datasets": [
+    "hit-intershaft",
+    "cmapss",
+    "ncmapss"
+   ],
+   "find": [
+    "aero-engine",
+    "turbofan",
+    "aircraft"
+   ],
+   "parts": [
+    {
+     "id": "fan",
+     "name": "Fan",
+     "icon": "fan",
+     "type": "blade",
+     "n": 22,
+     "rpm": 4000,
+     "at": [
+      93,
+      96
+     ],
+     "fault": "blade",
+     "fails": "Bird strike bends a blade; ice builds up unevenly.",
+     "found": "A step in N1 vibration that a trim balance can or cannot remove."
+    },
+    {
+     "id": "comp",
+     "name": "High-pressure compressor",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 38,
+     "rpm": 14000,
+     "at": [
+      110,
+      98
+     ],
+     "fault": "icing",
+     "fails": "Dirt on the blades lowers efficiency; tip clearance grows.",
+     "found": "Exhaust temperature margin improves after an engine wash if dirt was the cause."
+    },
+    {
+     "id": "turb",
+     "name": "Turbine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 60,
+     "rpm": 14000,
+     "at": [
+      140,
+      98
+     ],
+     "fault": "crack",
+     "fails": "Thermal fatigue cracks and burned tips.",
+     "found": "Borescope pictures, gas-path trends and debris in the exhaust."
+    },
+    {
+     "id": "bearing",
+     "name": "Main shaft bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 15,
+     "rpm": 14000,
+     "at": [
+      130,
+      112
+     ],
+     "fault": "spall",
+     "fails": "Spalls and cage damage at very high speed.",
+     "found": "Metal chips in the oil first, vibration later. Sensors sit far away on the casing."
+    },
+    {
+     "id": "agb",
+     "name": "Accessory gearbox",
+     "icon": "gear",
+     "type": "gear",
+     "n": 31,
+     "rpm": 9000,
+     "at": [
+      116,
+      121
+     ],
+     "fault": "wear",
+     "fails": "Drives pumps and generators through many small gears.",
+     "found": "Order spectrum tied to N2; each shaft has its own order."
+    }
+   ]
+  },
+  {
+   "id": "fighter",
+   "name": "Fighter jet",
+   "group": "air",
+   "kg": 18000,
+   "mass": "10 to 35 t",
+   "rpm": 10000,
+   "intro": "Its engines go from idle to full power many times in one flight. Every such cycle eats life from the discs and blades.",
+   "hard": "Speed and load never stay constant. A plain spectrum smears completely, and high g-loads bend shafts and casings.",
+   "learn": [
+    "machines-aero-engine",
+    "signals-order-tracking",
+    "signals-time-frequency"
+   ],
+   "datasets": [
+    "hit-intershaft",
+    "dirg",
+    "ncmapss"
+   ],
+   "find": [
+    "aero-engine"
+   ],
+   "parts": [
+    {
+     "id": "fan",
+     "name": "Fan stages",
+     "icon": "fan",
+     "type": "blade",
+     "n": 26,
+     "rpm": 10000,
+     "at": [
+      122,
+      80
+     ],
+     "fault": "blade",
+     "fails": "Small stones and ice nick the edges.",
+     "found": "Blade tip timing: optical probes measure when each blade passes."
+    },
+    {
+     "id": "comp",
+     "name": "Compressor",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 50,
+     "rpm": 14000,
+     "at": [
+      146,
+      80
+     ],
+     "fault": "whirl",
+     "fails": "Stall and surge during fast throttle changes.",
+     "found": "Pressure waves that turn slower than the rotor, about half its speed."
+    },
+    {
+     "id": "turb",
+     "name": "Turbine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 64,
+     "rpm": 14000,
+     "at": [
+      176,
+      80
+     ],
+     "fault": "crack",
+     "fails": "Low-cycle fatigue in discs and blades.",
+     "found": "Counting cycles and comparing measured with modelled temperature."
+    },
+    {
+     "id": "bearing",
+     "name": "Inter-shaft bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 15,
+     "rpm": 4000,
+     "at": [
+      155,
+      94
+     ],
+     "fault": "spall",
+     "fails": "Sits between two turning shafts and sees their speed difference.",
+     "found": "Weak impacts on the casing at multiples of N2 − N1."
+    },
+    {
+     "id": "nozzle",
+     "name": "Variable nozzle",
+     "icon": "screw",
+     "type": "gear",
+     "n": 21,
+     "rpm": 300,
+     "at": [
+      198,
+      86
+     ],
+     "fault": "wear",
+     "fails": "Heat and vibration wear the actuators and links.",
+     "found": "Position error between left and right actuators."
+    }
+   ]
+  },
+  {
+   "id": "wing",
+   "name": "Heavy stealth flying wing",
+   "group": "air",
+   "kg": 150000,
+   "mass": "up to about 170 t",
+   "rpm": 8000,
+   "intro": "No tail and no visible engines: the turbofans sit deep inside the wing, and air reaches them through curved ducts. The aircraft in the drawing is generic.",
+   "hard": "Buried engines are hard to reach, so opening a panel is expensive. Diagnosis must be right before anyone touches the skin. The curved duct also feeds the fan uneven air.",
+   "learn": [
+    "machines-aero-engine",
+    "learning-evaluation",
+    "features-multiscale"
+   ],
+   "datasets": [
+    "hit-intershaft",
+    "ncmapss",
+    "care"
+   ],
+   "find": [
+    "aero-engine"
+   ],
+   "parts": [
+    {
+     "id": "fan",
+     "name": "Fan behind a curved duct",
+     "icon": "fan",
+     "type": "blade",
+     "n": 24,
+     "rpm": 8000,
+     "at": [
+      84,
+      74
+     ],
+     "fault": "whirl",
+     "fails": "Uneven inflow shakes every blade once per turn and shortens its life.",
+     "found": "Blade-order vibration; compare the engines with each other at the same power."
+    },
+    {
+     "id": "bearing",
+     "name": "Main bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 16,
+     "rpm": 8000,
+     "at": [
+      156,
+      96
+     ],
+     "fault": "spall",
+     "fails": "Race spalls and skidding at low load.",
+     "found": "Oil debris, then envelope analysis on the casing."
+    },
+    {
+     "id": "agb",
+     "name": "Accessory drive",
+     "icon": "gear",
+     "type": "gear",
+     "n": 33,
+     "rpm": 7000,
+     "at": [
+      120,
+      73
+     ],
+     "fault": "crack",
+     "fails": "Long shafts carry power from the engines to generators and pumps.",
+     "found": "Mesh sidebands; temperature of the gearbox oil."
+    },
+    {
+     "id": "pump",
+     "name": "Hydraulic pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 9,
+     "rpm": 5500,
+     "at": [
+      120,
+      92
+     ],
+     "fault": "cavitation",
+     "fails": "Without a tail, control surfaces move constantly and the pumps work hard.",
+     "found": "Pressure ripple at nine times shaft speed becomes uneven; case-drain flow grows."
+    }
+   ]
+  },
+  {
+   "id": "rocket",
+   "name": "Launch rocket",
+   "group": "space",
+   "kg": 550000,
+   "mass": "10 to 3,000 t",
+   "rpm": 30000,
+   "intro": "Most of its mass is propellant. Turbopumps smaller than a car push tonnes of it per minute into the chamber, with a power density no other machine reaches.",
+   "hard": "A burn lasts minutes and a failure milliseconds. The monitor must stop the engine before the fault spreads, with no false stop on a good day.",
+   "learn": [
+    "signals-order-tracking",
+    "learning-evaluation",
+    "signals-time-frequency"
+   ],
+   "datasets": [
+    "dirg"
+   ],
+   "find": [
+    "turbopump",
+    "rocket"
+   ],
+   "parts": [
+    {
+     "id": "inducer",
+     "name": "Inducer",
+     "icon": "prop",
+     "type": "impeller",
+     "n": 3,
+     "rpm": 30000,
+     "at": [
+      150,
+      66
+     ],
+     "fault": "cavitation",
+     "fails": "Bubbles form at the first blades. The cavity can rotate faster than the shaft.",
+     "found": "A line slightly above shaft speed in the pressure signal."
+    },
+    {
+     "id": "impeller",
+     "name": "Pump impeller",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 8,
+     "rpm": 30000,
+     "at": [
+      150,
+      100
+     ],
+     "fault": "crack",
+     "fails": "Pressure pulses crack the blades and shroud.",
+     "found": "Blade-pass pressure ripple and its harmonics."
+    },
+    {
+     "id": "turbine",
+     "name": "Turbine wheel",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 70,
+     "rpm": 30000,
+     "at": [
+      200,
+      92
+     ],
+     "fault": "blade",
+     "fails": "The start shock from cold to very hot gas cracks blades.",
+     "found": "Speed and temperature against the start-up model."
+    },
+    {
+     "id": "bearing",
+     "name": "Cryogenic bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 11,
+     "rpm": 30000,
+     "at": [
+      181,
+      60
+     ],
+     "fault": "wear",
+     "fails": "Runs in liquid propellant without oil. Dry friction wears cage and balls.",
+     "found": "Cage frequency and ball pass lines from accelerometers on the pump housing."
+    },
+    {
+     "id": "seal",
+     "name": "Shaft seal",
+     "icon": "seal",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 30000,
+     "at": [
+      178,
+      82
+     ],
+     "fault": "rub",
+     "fails": "Keeps fuel and oxidiser apart. A rub makes heat where it must not.",
+     "found": "Purge pressure, temperature and subsynchronous vibration."
+    }
+   ]
+  },
+  {
+   "id": "turbopump",
+   "name": "Rocket turbopump in detail",
+   "group": "space",
+   "kg": 300,
+   "mass": "50 to 700 kg",
+   "rpm": 30000,
+   "intro": "Inducer, impeller, bearings, seal and turbine sit on one short shaft. One end is colder than liquid nitrogen, the other glows.",
+   "hard": "It often runs above one or two critical speeds, and flow forces can push the rotor into self-excited whirl.",
+   "learn": [
+    "machines-rotor",
+    "signals-decomposition",
+    "signals-order-tracking"
+   ],
+   "datasets": [
+    "dirg"
+   ],
+   "find": [
+    "turbopump"
+   ],
+   "parts": [
+    {
+     "id": "inducer",
+     "name": "Inducer",
+     "icon": "prop",
+     "type": "impeller",
+     "n": 3,
+     "rpm": 30000,
+     "at": [
+      48,
+      64
+     ],
+     "fault": "cavitation",
+     "fails": "Rotating cavitation loads the blades unevenly.",
+     "found": "High-speed pressure sensors around the inlet."
+    },
+    {
+     "id": "impeller",
+     "name": "Impeller",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 6,
+     "rpm": 30000,
+     "at": [
+      84,
+      56
+     ],
+     "fault": "crack",
+     "fails": "Fatigue from pressure pulses.",
+     "found": "Blade-pass amplitude and phase between sensors."
+    },
+    {
+     "id": "bearing",
+     "name": "Bearing pair",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 10,
+     "rpm": 30000,
+     "at": [
+      112,
+      57
+     ],
+     "fault": "wear",
+     "fails": "Little lubrication, high side load.",
+     "found": "Envelope analysis after the speed change has been removed."
+    },
+    {
+     "id": "seal",
+     "name": "Seals",
+     "icon": "seal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 30000,
+     "at": [
+      133,
+      80
+     ],
+     "fault": "whirl",
+     "fails": "Fluid in narrow gaps drives the shaft round at part of its speed.",
+     "found": "A line near half speed that suddenly grows."
+    },
+    {
+     "id": "turbine",
+     "name": "Turbine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 60,
+     "rpm": 30000,
+     "at": [
+      178,
+      60
+     ],
+     "fault": "blade",
+     "fails": "Blade cracks from heat and vibration.",
+     "found": "Blade-pass lines and inspection after each test."
+    }
+   ]
+  },
+  {
+   "id": "satellite",
+   "name": "Satellite with reaction wheels",
+   "group": "space",
+   "kg": 1500,
+   "mass": "1 kg to 10 t",
+   "rpm": 4000,
+   "intro": "It turns itself by spinning small wheels up and down. The wheels run for years in vacuum, without service.",
+   "hard": "Nobody can repair it and the radio link is thin. Often only speed, current and temperature are known, once per second or less.",
+   "learn": [
+    "features-statistical",
+    "features-entropy",
+    "signals-order-tracking"
+   ],
+   "datasets": [
+    "reaction-wheel",
+    "uconn-gear"
+   ],
+   "find": [
+    "reaction wheel",
+    "satellite",
+    "spacecraft"
+   ],
+   "parts": [
+    {
+     "id": "wheel",
+     "name": "Reaction wheel",
+     "icon": "wheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 4000,
+     "at": [
+      108,
+      60
+     ],
+     "fault": "unbalance",
+     "fails": "Tiny unbalance shakes the camera and blurs pictures.",
+     "found": "Image blur and accelerometers at wheel speed."
+    },
+    {
+     "id": "bearing",
+     "name": "Wheel bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 8,
+     "rpm": 4000,
+     "at": [
+      108,
+      87
+     ],
+     "fault": "lube",
+     "fails": "The oil film breaks down or creeps away; friction rises and jumps.",
+     "found": "Motor current needed at constant speed; temperature; how long the wheel coasts."
+    },
+    {
+     "id": "gyro",
+     "name": "Control moment gyro",
+     "icon": "flywheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 6000,
+     "at": [
+      134,
+      60
+     ],
+     "fault": "lube",
+     "fails": "A fast wheel on a tilting frame. Both have bearings that age.",
+     "found": "Gimbal torque and wheel current."
+    },
+    {
+     "id": "sadm",
+     "name": "Solar array drive",
+     "icon": "worm",
+     "type": "gear",
+     "n": 25,
+     "rpm": 0.0007,
+     "at": [
+      84,
+      69
+     ],
+     "fault": "wear",
+     "fails": "Turns once per orbit or day. The lubricant is squeezed out at slow speed.",
+     "found": "Motor steps lost, current peaks at the same angle."
+    }
+   ]
+  },
+  {
+   "id": "ship",
+   "name": "Container ship",
+   "group": "sea",
+   "kg": 150000000,
+   "mass": "up to 240,000 t loaded",
+   "rpm": 90,
+   "intro": "A diesel engine as tall as a house turns the propeller directly, without a gearbox, at about ninety turns per minute.",
+   "hard": "Everything is slow: a fault may show itself once per second. Long records are needed, and waves change the load all the time.",
+   "learn": [
+    "machines-rotor",
+    "signals-envelope",
+    "learning-machine-learning"
+   ],
+   "datasets": [
+    "marine-engine",
+    "marine-thermal",
+    "just-slewing"
+   ],
+   "find": [
+    "marine",
+    "ship"
+   ],
+   "parts": [
+    {
+     "id": "engine",
+     "name": "Two-stroke diesel engine",
+     "icon": "crank",
+     "type": "piston",
+     "n": 8,
+     "rpm": 90,
+     "at": [
+      62,
+      106
+     ],
+     "fault": "wear",
+     "fails": "Worn liners and rings, leaking exhaust valves, bad injection.",
+     "found": "Cylinder pressure curves, exhaust temperature per cylinder, crank speed ripple."
+    },
+    {
+     "id": "shaft",
+     "name": "Propeller shaft",
+     "icon": "shaft",
+     "type": "couple",
+     "n": 1,
+     "rpm": 90,
+     "at": [
+      40,
+      114
+     ],
+     "fault": "misalign",
+     "fails": "The hull bends with cargo and waves, so alignment changes.",
+     "found": "Shaft strain and bearing temperature."
+    },
+    {
+     "id": "bearing",
+     "name": "Stern tube bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 90,
+     "at": [
+      32,
+      116
+     ],
+     "fault": "lube",
+     "fails": "Loses its oil or water film at slow turning.",
+     "found": "Temperature, wear-down gauge, acoustic emission."
+    },
+    {
+     "id": "prop",
+     "name": "Propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 5,
+     "rpm": 90,
+     "at": [
+      18,
+      106
+     ],
+     "fault": "cavitation",
+     "fails": "Vapour bubbles collapse and eat the bronze.",
+     "found": "Broadband underwater noise that swells at blade rate."
+    },
+    {
+     "id": "gen",
+     "name": "Generator set",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 900,
+     "at": [
+      98,
+      109
+     ],
+     "fault": "electric",
+     "fails": "Makes the ship's electricity, day and night.",
+     "found": "Vibration and current on each set, compared with its twins."
+    }
+   ]
+  },
+  {
+   "id": "submarine",
+   "name": "Submarine",
+   "group": "sea",
+   "kg": 7000000,
+   "mass": "1,000 to 48,000 t",
+   "rpm": 120,
+   "intro": "It must be quiet, so every rotating machine sits on soft mounts. Listening to its own machines is part of daily life on board. The drawing is generic.",
+   "hard": "Vibration is both a fault sign and a noise problem. Soft mounts hide the signal from hull sensors, and spare parts are limited to what is on board.",
+   "learn": [
+    "signals-envelope",
+    "machines-gear",
+    "learning-federated"
+   ],
+   "datasets": [
+    "nln-emp",
+    "mcc5-gearbox"
+   ],
+   "find": [
+    "pump",
+    "marine"
+   ],
+   "parts": [
+    {
+     "id": "prop",
+     "name": "Propeller or pump-jet",
+     "icon": "prop",
+     "type": "blade",
+     "n": 7,
+     "rpm": 120,
+     "at": [
+      14,
+      70
+     ],
+     "fault": "cavitation",
+     "fails": "Damage or fouling makes a blade sing or cavitate early.",
+     "found": "Hydrophones: tones at blade rate and broadband noise."
+    },
+    {
+     "id": "turbine",
+     "name": "Steam turbine or drive",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 50,
+     "rpm": 5000,
+     "at": [
+      122,
+      78
+     ],
+     "fault": "unbalance",
+     "fails": "Deposits or a lost blade piece upset the balance.",
+     "found": "1× vibration measured by proximity probes at the bearings."
+    },
+    {
+     "id": "gear",
+     "name": "Reduction gear",
+     "icon": "gear",
+     "type": "gear",
+     "n": 29,
+     "rpm": 5000,
+     "at": [
+      96,
+      84
+     ],
+     "fault": "pitting",
+     "fails": "Tooth wear raises the mesh tone, the loudest tone of all.",
+     "found": "Mesh tone against its healthy level."
+    },
+    {
+     "id": "motor",
+     "name": "Electric motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 8,
+     "rpm": 1500,
+     "at": [
+      74,
+      84
+     ],
+     "fault": "electric",
+     "fails": "Loose windings and eccentric rotors hum.",
+     "found": "Current spectrum and sound at twice the supply frequency."
+    },
+    {
+     "id": "pump",
+     "name": "Cooling pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 7,
+     "rpm": 1500,
+     "at": [
+      150,
+      84
+     ],
+     "fault": "cavitation",
+     "fails": "Worn impeller, blocked inlet.",
+     "found": "Vane-pass tone and noise floor."
+    }
+   ]
+  },
+  {
+   "id": "auv",
+   "name": "Underwater research drone",
+   "group": "sea",
+   "kg": 240,
+   "mass": "20 kg to 10 t",
+   "rpm": 600,
+   "intro": "It maps the sea floor alone for hours or weeks. A small motor turns a ducted propeller through a seal that must hold against deep-sea pressure.",
+   "hard": "Energy is scarce, so sensors and computers must be frugal. Fishing line and weed cause sudden faults that look like motor trouble.",
+   "learn": [
+    "learning-foundation-models",
+    "features-statistical",
+    "learning-transfer"
+   ],
+   "datasets": [
+    "crazypad",
+    "kimm"
+   ],
+   "find": [
+    "UAV",
+    "motor"
+   ],
+   "parts": [
+    {
+     "id": "prop",
+     "name": "Ducted propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 600,
+     "at": [
+      30,
+      70
+     ],
+     "fault": "blade",
+     "fails": "Weed, line or a stone in the duct.",
+     "found": "Current rises while speed over ground drops."
+    },
+    {
+     "id": "motor",
+     "name": "Drive motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 10,
+     "rpm": 2400,
+     "at": [
+      111,
+      82
+     ],
+     "fault": "electric",
+     "fails": "Water in the windings.",
+     "found": "Insulation resistance and unbalanced currents."
+    },
+    {
+     "id": "seal",
+     "name": "Shaft seal",
+     "icon": "seal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 600,
+     "at": [
+      68,
+      78
+     ],
+     "fault": "wear",
+     "fails": "Sand wears the lip.",
+     "found": "Leak sensor, or loss of oil from the pressure chamber."
+    },
+    {
+     "id": "gearbox",
+     "name": "Gear stage",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 24,
+     "rpm": 2400,
+     "at": [
+      86,
+      82
+     ],
+     "fault": "wear",
+     "fails": "Backlash grows with every reverse thrust.",
+     "found": "Mesh sidebands and noise on the drone's own hydrophone."
+    }
+   ]
+  },
+  {
+   "id": "rig",
+   "name": "Offshore drilling rig",
+   "group": "sea",
+   "kg": 30000000,
+   "mass": "10,000 to 60,000 t",
+   "rpm": 120,
+   "intro": "A motor at the top turns a steel string several kilometres long. The cutting tool at the end is out of sight and out of reach.",
+   "hard": "The string twists like a spring. The tool may stop and then spin at twice the speed: stick-slip. Data from the bottom arrives by slow pressure pulses.",
+   "learn": [
+    "signals-order-tracking",
+    "machines-gear",
+    "signals-time-frequency"
+   ],
+   "datasets": [
+    "just-slewing",
+    "mcc5-gearbox"
+   ],
+   "find": [
+    "gearbox",
+    "pump"
+   ],
+   "parts": [
+    {
+     "id": "topdrive",
+     "name": "Top drive",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 8,
+     "rpm": 1200,
+     "at": [
+      120,
+      40
+     ],
+     "fault": "wear",
+     "fails": "Gear and bearing wear from shock loads.",
+     "found": "Torque ripple and gearbox vibration."
+    },
+    {
+     "id": "string",
+     "name": "Drill string",
+     "icon": "shaft",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 120,
+     "at": [
+      120,
+      112
+     ],
+     "fault": "whirl",
+     "fails": "Whirl, stick-slip and fatigue cracks at the joints.",
+     "found": "Surface torque swings with a period of several seconds."
+    },
+    {
+     "id": "bearing",
+     "name": "Rotary support bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 24,
+     "rpm": 120,
+     "at": [
+      120,
+      78
+     ],
+     "fault": "spall",
+     "fails": "A large slow bearing under a heavy axial load.",
+     "found": "Low-speed envelope analysis, grease samples."
+    },
+    {
+     "id": "pump",
+     "name": "Mud pump",
+     "icon": "piston",
+     "type": "piston",
+     "n": 3,
+     "rpm": 110,
+     "at": [
+      98,
+      84
+     ],
+     "fault": "wear",
+     "fails": "Abrasive fluid cuts valves and seats.",
+     "found": "Pressure ripple loses its regular three-stroke pattern."
+    }
+   ]
+  },
+  {
+   "id": "train",
+   "name": "High-speed train",
+   "group": "land",
+   "kg": 450000,
+   "mass": "400 to 900 t per train",
+   "rpm": 1700,
+   "intro": "At 300 km/h a wheel turns about 29 times per second. Motors, gears and axle bearings hang in the bogie, right above the rail.",
+   "hard": "The rail itself shakes the bearing. Joints, switches and corrugation create impacts that are not faults of the train.",
+   "learn": [
+    "signals-envelope",
+    "machines-bearing",
+    "learning-transfer"
+   ],
+   "datasets": [
+    "bjtu-bogie",
+    "upm-2023",
+    "upm-2020"
+   ],
+   "find": [
+    "bogie",
+    "rail"
+   ],
+   "parts": [
+    {
+     "id": "wheel",
+     "name": "Wheel",
+     "icon": "wheelset",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 1700,
+     "at": [
+      74,
+      128
+     ],
+     "fault": "pitting",
+     "fails": "Flat spots after emergency braking, wheels no longer round.",
+     "found": "One hard knock per wheel turn on the axle box."
+    },
+    {
+     "id": "axlebox",
+     "name": "Axle-box bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 17,
+     "rpm": 1700,
+     "at": [
+      114,
+      118
+     ],
+     "fault": "spall",
+     "fails": "A hot axle box can stop a line, or worse.",
+     "found": "Temperature is late; envelope analysis is early. Trackside microphones listen as trains pass."
+    },
+    {
+     "id": "gearbox",
+     "name": "Traction gearbox",
+     "icon": "gear",
+     "type": "gear",
+     "n": 29,
+     "rpm": 4500,
+     "at": [
+      94,
+      120
+     ],
+     "fault": "crack",
+     "fails": "Shock from the track reaches the teeth.",
+     "found": "Order spectrum with speed from the wheel sensor."
+    },
+    {
+     "id": "motor",
+     "name": "Traction motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 4500,
+     "at": [
+      94,
+      108
+     ],
+     "fault": "electric",
+     "fails": "Inverter currents damage bearings; rotor bars crack.",
+     "found": "Motor current signature."
+    }
+   ]
+  },
+  {
+   "id": "ev",
+   "name": "Electric car",
+   "group": "land",
+   "kg": 1900,
+   "mass": "1 to 3 t",
+   "rpm": 10000,
+   "intro": "One motor, one reduction gear, two bearings on each shaft. Few parts, but very fast and very quiet, so passengers hear faults earlier than sensors do.",
+   "hard": "Without engine noise a gear whine that was always there becomes a complaint. Mass production allows only very cheap sensors.",
+   "learn": [
+    "machines-gear",
+    "learning-federated",
+    "signals-order-tracking"
+   ],
+   "datasets": [
+    "mcc5-motor",
+    "novic",
+    "lenze-mb"
+   ],
+   "find": [
+    "motor",
+    "PMSM"
+   ],
+   "parts": [
+    {
+     "id": "motor",
+     "name": "Traction motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 8,
+     "rpm": 10000,
+     "at": [
+      188,
+      86
+     ],
+     "fault": "electric",
+     "fails": "Demagnetised magnets, winding faults, eccentric rotor.",
+     "found": "Phase currents and torque ripple from the inverter, no extra sensor needed."
+    },
+    {
+     "id": "bearing",
+     "name": "Motor bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 9,
+     "rpm": 10000,
+     "at": [
+      200,
+      92
+     ],
+     "fault": "electric",
+     "fails": "Current passes through the bearing and burns grooves.",
+     "found": "High-frequency vibration; a grey, washboard-like race."
+    },
+    {
+     "id": "gearbox",
+     "name": "Reduction gear",
+     "icon": "gear",
+     "type": "gear",
+     "n": 25,
+     "rpm": 10000,
+     "at": [
+      168,
+      92
+     ],
+     "fault": "wear",
+     "fails": "Micro-pitting changes the whine.",
+     "found": "Mesh order in cabin sound during a coast-down."
+    },
+    {
+     "id": "hub",
+     "name": "Wheel bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 13,
+     "rpm": 800,
+     "at": [
+      56,
+      114
+     ],
+     "fault": "spall",
+     "fails": "Kerbs and potholes dent the races.",
+     "found": "Rumble that changes in curves, and wheel-speed sensor jitter."
+    }
+   ]
+  },
+  {
+   "id": "piston",
+   "name": "Piston engine",
+   "group": "land",
+   "kg": 180,
+   "mass": "20 kg to 2,300 t",
+   "rpm": 2500,
+   "intro": "It is a rotating machine fed by explosions. A four-stroke cylinder fires every second turn, so its rhythm lives at half orders.",
+   "hard": "Strong healthy impacts from combustion and valves bury the small ones from bearings. Angle, not time, is the right axis.",
+   "learn": [
+    "signals-order-tracking",
+    "signals-time-frequency",
+    "machines-rotor"
+   ],
+   "datasets": [
+    "marine-engine",
+    "marine-thermal"
+   ],
+   "find": [
+    "diesel",
+    "marine"
+   ],
+   "parts": [
+    {
+     "id": "piston",
+     "name": "Piston and rings",
+     "icon": "piston",
+     "type": "piston",
+     "n": 3,
+     "rpm": 2500,
+     "at": [
+      82,
+      52
+     ],
+     "fault": "wear",
+     "fails": "Worn rings leak gas and burn oil.",
+     "found": "Compression at cranking speed, read from the starter current."
+    },
+    {
+     "id": "valve",
+     "name": "Valves and camshaft",
+     "icon": "cam",
+     "type": "piston",
+     "n": 3,
+     "rpm": 1250,
+     "at": [
+      120,
+      24
+     ],
+     "fault": "loose",
+     "fails": "Too much clearance, a burned seat, a broken spring.",
+     "found": "A click at a fixed crank angle."
+    },
+    {
+     "id": "crank",
+     "name": "Crankshaft",
+     "icon": "crank",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 2500,
+     "at": [
+      120,
+      108
+     ],
+     "fault": "crack",
+     "fails": "Fatigue cracks at the fillets; torsional vibration.",
+     "found": "Speed ripple measured at both ends of the shaft."
+    },
+    {
+     "id": "bearing",
+     "name": "Main bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 2500,
+     "at": [
+      139,
+      108
+     ],
+     "fault": "lube",
+     "fails": "Dirty oil scratches the shell until the film breaks.",
+     "found": "Oil pressure, lead and copper in the oil, a deep knock."
+    },
+    {
+     "id": "belt",
+     "name": "Accessory belt",
+     "icon": "belt",
+     "type": "couple",
+     "n": 1,
+     "rpm": 2500,
+     "at": [
+      44,
+      96
+     ],
+     "fault": "wear",
+     "fails": "Cracked or slipping belt.",
+     "found": "Belt frequency and its harmonics below shaft speed."
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "name": "Turbocharger",
+   "group": "land",
+   "kg": 8,
+   "mass": "2 kg to 10 t",
+   "rpm": 120000,
+   "intro": "Exhaust gas spins a wheel not much bigger than a coin at up to a few thousand turns per second. The compressor on the same shaft feeds air to the engine.",
+   "hard": "Floating bearings make the shaft whirl at part of its speed even when healthy. You must know which whirl is normal.",
+   "learn": [
+    "machines-rotor",
+    "signals-time-frequency",
+    "machines-gear"
+   ],
+   "datasets": [
+    "marine-engine"
+   ],
+   "find": [
+    "turbocharger",
+    "engine"
+   ],
+   "parts": [
+    {
+     "id": "compwheel",
+     "name": "Compressor wheel",
+     "icon": "impeller",
+     "type": "blade",
+     "n": 12,
+     "rpm": 120000,
+     "at": [
+      66,
+      80
+     ],
+     "fault": "blade",
+     "fails": "Dust erodes the edges; a loose clip breaks a blade.",
+     "found": "Blade-pass whistle in the intake."
+    },
+    {
+     "id": "turbwheel",
+     "name": "Turbine wheel",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 10,
+     "rpm": 120000,
+     "at": [
+      174,
+      80
+     ],
+     "fault": "crack",
+     "fails": "Overspeed and heat.",
+     "found": "Speed sensor on the blades, exhaust temperature."
+    },
+    {
+     "id": "bearing",
+     "name": "Floating bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 120000,
+     "at": [
+      111,
+      80
+     ],
+     "fault": "whirl",
+     "fails": "Dirty or late oil after a cold start.",
+     "found": "Subsynchronous whirl lines grow or jump."
+    },
+    {
+     "id": "oil",
+     "name": "Oil supply",
+     "icon": "seal",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 120000,
+     "at": [
+      120,
+      50
+     ],
+     "fault": "lube",
+     "fails": "A blocked pipe starves both bearings.",
+     "found": "Blue smoke, oil pressure, coast-down time."
+    }
+   ]
+  },
+  {
+   "id": "harvester",
+   "name": "Combine harvester",
+   "group": "land",
+   "kg": 15000,
+   "mass": "10 to 20 t",
+   "rpm": 1000,
+   "intro": "More than a hundred bearings, belts and chains work for a few weeks per year, day and night, in dust.",
+   "hard": "Every shaft runs at its own speed and straw changes the load each second. Farmers need one clear message, not a spectrum.",
+   "learn": [
+    "signals-order-tracking",
+    "learning-machine-learning",
+    "machines-bearing"
+   ],
+   "datasets": [
+    "uc204",
+    "mcc5-gearbox"
+   ],
+   "find": [
+    "gearbox",
+    "bearing"
+   ],
+   "parts": [
+    {
+     "id": "reel",
+     "name": "Reel",
+     "icon": "chain",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 30,
+     "at": [
+      38,
+      86
+     ],
+     "fault": "loose",
+     "fails": "Bent tines and chain wear.",
+     "found": "A slow beat in the drive torque."
+    },
+    {
+     "id": "thresher",
+     "name": "Threshing drum",
+     "icon": "fan",
+     "type": "blade",
+     "n": 8,
+     "rpm": 900,
+     "at": [
+      145,
+      87
+     ],
+     "fault": "unbalance",
+     "fails": "A stone breaks a bar.",
+     "found": "1× vibration rises at once."
+    },
+    {
+     "id": "fan",
+     "name": "Cleaning fan",
+     "icon": "fan",
+     "type": "blade",
+     "n": 6,
+     "rpm": 1000,
+     "at": [
+      172,
+      87
+     ],
+     "fault": "unbalance",
+     "fails": "Chaff sticks to the blades.",
+     "found": "1× peak that changes over the day."
+    },
+    {
+     "id": "belt",
+     "name": "Belt drive",
+     "icon": "belt",
+     "type": "couple",
+     "n": 1,
+     "rpm": 700,
+     "at": [
+      116,
+      88
+     ],
+     "fault": "wear",
+     "fails": "Slip and cracks.",
+     "found": "Speed ratio between two shafts drifts."
+    },
+    {
+     "id": "axle",
+     "name": "Wheel bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 19,
+     "rpm": 40,
+     "at": [
+      108,
+      118
+     ],
+     "fault": "lube",
+     "fails": "Mud passes the seal.",
+     "found": "Hub temperature against the other side."
+    }
+   ]
+  },
+  {
+   "id": "tbm",
+   "name": "Tunnel boring machine",
+   "group": "land",
+   "kg": 1000000,
+   "mass": "500 to 4,500 t",
+   "rpm": 3,
+   "intro": "A steel wheel as wide as a house grinds rock at a few turns per minute. Its main bearing can be many metres across and cannot be replaced easily under ground.",
+   "hard": "One turn takes 20 seconds, so a bearing impact may come once in seconds. Rock noise is far louder than any fault.",
+   "learn": [
+    "machines-bearing",
+    "signals-envelope",
+    "features-entropy"
+   ],
+   "datasets": [
+    "just-slewing",
+    "cumtb-pitch"
+   ],
+   "find": [
+    "slewing",
+    "pitch"
+   ],
+   "parts": [
+    {
+     "id": "cutter",
+     "name": "Cutting discs",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 20,
+     "rpm": 40,
+     "at": [
+      56,
+      40
+     ],
+     "fault": "wear",
+     "fails": "Disc cutters wear flat or stop turning.",
+     "found": "Torque pattern once per head turn; wear probes."
+    },
+    {
+     "id": "bearing",
+     "name": "Main bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 40,
+     "rpm": 3,
+     "at": [
+      92,
+      80
+     ],
+     "fault": "spall",
+     "fails": "The most critical part of the machine.",
+     "found": "Oil debris, endoscope, very low speed vibration and acoustic emission."
+    },
+    {
+     "id": "gear",
+     "name": "Drive pinions",
+     "icon": "gear",
+     "type": "gear",
+     "n": 19,
+     "rpm": 40,
+     "at": [
+      128,
+      53
+     ],
+     "fault": "crack",
+     "fails": "Many motors share one ring gear, and never equally.",
+     "found": "Compare motor currents; sidebands per pinion."
+    },
+    {
+     "id": "screw",
+     "name": "Screw conveyor",
+     "icon": "screw",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 12,
+     "at": [
+      190,
+      98
+     ],
+     "fault": "wear",
+     "fails": "Abrasive soil thins the flights.",
+     "found": "Torque for the same flow of soil."
+    }
+   ]
+  },
+  {
+   "id": "wind",
+   "name": "Wind turbine",
+   "group": "energy",
+   "kg": 400000,
+   "mass": "100 to 2,500 t",
+   "rpm": 14,
+   "intro": "The rotor turns 10 to 20 times per minute; the generator behind the gearbox about a hundred times faster.",
+   "hard": "Wind never holds still, turbines stand far from any road or out at sea, and most of the data is ten-minute averages.",
+   "learn": [
+    "machines-wind-turbine",
+    "machines-planetary",
+    "learning-federated"
+   ],
+   "datasets": [
+    "care",
+    "wt-hss",
+    "bjut-wt"
+   ],
+   "find": [
+    "wind-turbine",
+    "wind"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Rotor blades",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 14,
+     "at": [
+      84,
+      40
+     ],
+     "fault": "blade",
+     "fails": "Leading-edge erosion, lightning, ice, pitch error.",
+     "found": "1P vibration in the tower, power curve, drone pictures."
+    },
+    {
+     "id": "bearing",
+     "name": "Main bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 25,
+     "rpm": 14,
+     "at": [
+      116,
+      58
+     ],
+     "fault": "spall",
+     "fails": "Carries the rotor; slips under changing load.",
+     "found": "Temperature trend, long vibration records."
+    },
+    {
+     "id": "gearbox",
+     "name": "Gearbox",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 25,
+     "rpm": 400,
+     "at": [
+      134,
+      59
+     ],
+     "fault": "pitting",
+     "fails": "White etching cracks in bearings, tooth damage.",
+     "found": "Order-tracked envelope spectra, oil particles."
+    },
+    {
+     "id": "gen",
+     "name": "Generator",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 1500,
+     "at": [
+      149,
+      59
+     ],
+     "fault": "electric",
+     "fails": "Bearing currents, loose slip rings.",
+     "found": "Vibration and phase currents."
+    },
+    {
+     "id": "yaw",
+     "name": "Yaw drive",
+     "icon": "gear",
+     "type": "gear",
+     "n": 15,
+     "rpm": 0.1,
+     "at": [
+      120,
+      70
+     ],
+     "fault": "wear",
+     "fails": "Turns the nacelle into the wind; small teeth, big shocks.",
+     "found": "Motor current during each move."
+    }
+   ]
+  },
+  {
+   "id": "hydro",
+   "name": "Hydropower turbine",
+   "group": "energy",
+   "kg": 900000,
+   "mass": "50 to 3,000 t",
+   "rpm": 150,
+   "intro": "Water spins a runner on a vertical shaft. The whole weight hangs on one thrust bearing.",
+   "hard": "Forces come mostly from the water. Away from its best load, a rope-shaped vortex under the runner shakes the whole unit.",
+   "learn": [
+    "machines-rotor",
+    "signals-decomposition",
+    "signals-time-frequency"
+   ],
+   "datasets": [
+    "mafaulda",
+    "nln-emp"
+   ],
+   "find": [
+    "pump",
+    "rotor"
+   ],
+   "parts": [
+    {
+     "id": "runner",
+     "name": "Runner",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 13,
+     "rpm": 150,
+     "at": [
+      182,
+      114
+     ],
+     "fault": "cavitation",
+     "fails": "Cavitation eats holes; cracks start at the blade root.",
+     "found": "Acoustic emission and blade-pass pressure."
+    },
+    {
+     "id": "thrust",
+     "name": "Thrust bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 150,
+     "at": [
+      182,
+      64
+     ],
+     "fault": "lube",
+     "fails": "Oil film breaks at start and stop.",
+     "found": "Pad temperatures and oil film thickness."
+    },
+    {
+     "id": "guide",
+     "name": "Guide bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 150,
+     "at": [
+      182,
+      84
+     ],
+     "fault": "whirl",
+     "fails": "Worn pads let the shaft wander.",
+     "found": "Shaft orbit from two probes."
+    },
+    {
+     "id": "gen",
+     "name": "Generator",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 40,
+     "rpm": 150,
+     "at": [
+      182,
+      40
+     ],
+     "fault": "electric",
+     "fails": "Rotor out of round, loose stator core.",
+     "found": "Air-gap sensors draw the shape of the rotor."
+    }
+   ]
+  },
+  {
+   "id": "steam",
+   "name": "Steam turbine and generator",
+   "group": "energy",
+   "kg": 800000,
+   "mass": "100 to 3,000 t",
+   "rpm": 3000,
+   "intro": "Several turbines and a generator share one line, up to 70 metres long, at exactly grid speed. All bearings are oil films.",
+   "hard": "Bearings sink and rotors bend with heat, so vibration changes for hours after a start. The last blades move near the speed of sound.",
+   "learn": [
+    "machines-rotor",
+    "signals-order-tracking",
+    "features-statistical"
+   ],
+   "datasets": [
+    "mafaulda",
+    "hdu-pt500"
+   ],
+   "find": [
+    "rotor",
+    "turbine"
+   ],
+   "parts": [
+    {
+     "id": "hp",
+     "name": "High-pressure rotor",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 60,
+     "rpm": 3000,
+     "at": [
+      42,
+      72
+     ],
+     "fault": "rub",
+     "fails": "Heat bows the rotor until it touches the seals.",
+     "found": "1× vector slowly turns in phase; the spiral pattern in a polar plot."
+    },
+    {
+     "id": "lp",
+     "name": "Low-pressure blades",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 80,
+     "rpm": 3000,
+     "at": [
+      104,
+      56
+     ],
+     "fault": "crack",
+     "fails": "Water droplets and vibration crack the longest blades.",
+     "found": "Blade tip timing."
+    },
+    {
+     "id": "journal",
+     "name": "Journal bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 3000,
+     "at": [
+      69,
+      86
+     ],
+     "fault": "whirl",
+     "fails": "Oil whirl and oil whip.",
+     "found": "A line at about 0.45×, seen by proximity probes."
+    },
+    {
+     "id": "coupling",
+     "name": "Coupling",
+     "icon": "coupling",
+     "type": "couple",
+     "n": 1,
+     "rpm": 3000,
+     "at": [
+      144,
+      72
+     ],
+     "fault": "misalign",
+     "fails": "Foundations settle over the years.",
+     "found": "2× vibration and a banana-shaped orbit."
+    },
+    {
+     "id": "gen",
+     "name": "Generator rotor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 2,
+     "rpm": 3000,
+     "at": [
+      188,
+      86
+     ],
+     "fault": "electric",
+     "fails": "A shorted turn heats one side and bends the rotor.",
+     "found": "Vibration that follows the excitation current."
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "name": "Gas turbine",
+   "group": "energy",
+   "kg": 300000,
+   "mass": "1 to 500 t",
+   "rpm": 3000,
+   "intro": "The ground-based cousin of the jet engine. It starts within minutes to balance wind and sun, and pays with thermal fatigue.",
+   "hard": "More starts mean more fatigue, and every start passes the critical speeds. Combustion adds its own strong tones.",
+   "learn": [
+    "machines-aero-engine",
+    "machines-rotor",
+    "learning-deep-learning"
+   ],
+   "datasets": [
+    "ncmapss",
+    "hit-intershaft"
+   ],
+   "find": [
+    "aero-engine",
+    "gas"
+   ],
+   "parts": [
+    {
+     "id": "comp",
+     "name": "Compressor",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 40,
+     "rpm": 3000,
+     "at": [
+      56,
+      70
+     ],
+     "fault": "icing",
+     "fails": "Dirt lowers efficiency.",
+     "found": "Pressure ratio before and after washing."
+    },
+    {
+     "id": "comb",
+     "name": "Combustor",
+     "icon": "blisk",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 3000,
+     "at": [
+      108,
+      50
+     ],
+     "fault": "loose",
+     "fails": "Flame pulsation shakes the liners.",
+     "found": "Dynamic pressure at 100 to 200 Hz and exhaust temperature spread."
+    },
+    {
+     "id": "turb",
+     "name": "Turbine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 70,
+     "rpm": 3000,
+     "at": [
+      150,
+      66
+     ],
+     "fault": "blade",
+     "fails": "Creep and coating loss.",
+     "found": "Exhaust temperature at a given power."
+    },
+    {
+     "id": "journal",
+     "name": "Bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 3000,
+     "at": [
+      20,
+      84
+     ],
+     "fault": "whirl",
+     "fails": "Tilting pads wear or stick.",
+     "found": "Shaft orbit and pad temperature."
+    },
+    {
+     "id": "gen",
+     "name": "Generator",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 2,
+     "rpm": 3000,
+     "at": [
+      210,
+      84
+     ],
+     "fault": "electric",
+     "fails": "Winding and core faults.",
+     "found": "Partial discharge and vibration."
+    }
+   ]
+  },
+  {
+   "id": "nuclear",
+   "name": "Reactor coolant pump",
+   "group": "energy",
+   "kg": 100000,
+   "mass": "about 100 t",
+   "rpm": 1500,
+   "intro": "It pushes tonnes of hot water per second through the reactor. A flywheel keeps it turning for a while if power is lost.",
+   "hard": "The pump cannot be opened while the plant runs. Any alarm must be explained to operators and to the safety authority.",
+   "learn": [
+    "machines-rotor",
+    "learning-evaluation",
+    "signals-envelope"
+   ],
+   "datasets": [
+    "nln-emp",
+    "mimii"
+   ],
+   "find": [
+    "pump"
+   ],
+   "parts": [
+    {
+     "id": "impeller",
+     "name": "Impeller",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 7,
+     "rpm": 1500,
+     "at": [
+      195,
+      118
+     ],
+     "fault": "cavitation",
+     "fails": "Erosion and cracks from pressure pulses.",
+     "found": "Vane-pass vibration and pressure noise."
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft",
+     "icon": "shaft",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 1500,
+     "at": [
+      195,
+      104
+     ],
+     "fault": "crack",
+     "fails": "Thermal shock from cold seal water can start a crack.",
+     "found": "1× and 2× vectors change in phase over weeks."
+    },
+    {
+     "id": "seal",
+     "name": "Shaft seals",
+     "icon": "seal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 1500,
+     "at": [
+      195,
+      86
+     ],
+     "fault": "wear",
+     "fails": "Three seals in a row keep the water in.",
+     "found": "Leak-off flow and temperature of each stage."
+    },
+    {
+     "id": "bearing",
+     "name": "Thrust bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 1500,
+     "at": [
+      195,
+      69
+     ],
+     "fault": "lube",
+     "fails": "Loss of oil film.",
+     "found": "Pad temperature."
+    },
+    {
+     "id": "flywheel",
+     "name": "Flywheel",
+     "icon": "flywheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 1500,
+     "at": [
+      168,
+      60
+     ],
+     "fault": "crack",
+     "fails": "Rare but dangerous.",
+     "found": "Ultrasonic inspection at every outage."
+    }
+   ]
+  },
+  {
+   "id": "pump",
+   "name": "Centrifugal pump",
+   "group": "industry",
+   "kg": 200,
+   "mass": "1 kg to 100 t",
+   "rpm": 2950,
+   "intro": "After the electric motor, the most common machine on earth. An impeller throws liquid outwards, and the housing turns speed into pressure.",
+   "hard": "Half of all pump troubles come from the pipe and the liquid, not from the pump. Check the operating point first.",
+   "learn": [
+    "signals-envelope",
+    "machines-rotor",
+    "learning-machine-learning"
+   ],
+   "datasets": [
+    "nln-emp",
+    "vbl-va001",
+    "mimii"
+   ],
+   "find": [
+    "pump"
+   ],
+   "parts": [
+    {
+     "id": "impeller",
+     "name": "Impeller",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 7,
+     "rpm": 2950,
+     "at": [
+      78,
+      84
+     ],
+     "fault": "cavitation",
+     "fails": "Too little inlet pressure lets the liquid boil in the eye.",
+     "found": "It sounds like gravel: broadband noise, weak vane-pass tone."
+    },
+    {
+     "id": "seal",
+     "name": "Mechanical seal",
+     "icon": "seal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 2950,
+     "at": [
+      123,
+      84
+     ],
+     "fault": "wear",
+     "fails": "Dry running for seconds is enough.",
+     "found": "Leakage, temperature, acoustic emission."
+    },
+    {
+     "id": "bearing",
+     "name": "Bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 9,
+     "rpm": 2950,
+     "at": [
+      133,
+      84
+     ],
+     "fault": "spall",
+     "fails": "Wrong alignment overloads it.",
+     "found": "Envelope spectrum."
+    },
+    {
+     "id": "coupling",
+     "name": "Coupling",
+     "icon": "coupling",
+     "type": "couple",
+     "n": 1,
+     "rpm": 2950,
+     "at": [
+      152,
+      72
+     ],
+     "fault": "misalign",
+     "fails": "Moved during the last repair, or by pipe forces.",
+     "found": "2× and axial vibration."
+    },
+    {
+     "id": "motor",
+     "name": "Motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 2,
+     "rpm": 2950,
+     "at": [
+      194,
+      84
+     ],
+     "fault": "electric",
+     "fails": "Overheated windings.",
+     "found": "Current signature."
+    }
+   ]
+  },
+  {
+   "id": "compressor",
+   "name": "Screw compressor",
+   "group": "industry",
+   "kg": 1500,
+   "mass": "50 kg to 50 t",
+   "rpm": 3000,
+   "intro": "Two twisted rotors trap air and squeeze it along their length. The gap between them is thinner than a hair.",
+   "hard": "Pressure pulses at lobe-pass frequency dominate everything. A bearing fault hides far below them.",
+   "learn": [
+    "signals-envelope",
+    "machines-gear",
+    "signals-decomposition"
+   ],
+   "datasets": [
+    "paderborn",
+    "uoemd"
+   ],
+   "find": [
+    "bearing",
+    "motor"
+   ],
+   "parts": [
+    {
+     "id": "male",
+     "name": "Male rotor",
+     "icon": "screw",
+     "type": "blade",
+     "n": 4,
+     "rpm": 3000,
+     "at": [
+      63,
+      66
+     ],
+     "fault": "rub",
+     "fails": "Heat closes the gap and the rotors touch.",
+     "found": "Many harmonics of lobe-pass appear at once."
+    },
+    {
+     "id": "bearing",
+     "name": "Rotor bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 12,
+     "rpm": 3000,
+     "at": [
+      63,
+      84
+     ],
+     "fault": "spall",
+     "fails": "Axial gas force and poor oil.",
+     "found": "Envelope analysis between the pulse harmonics."
+    },
+    {
+     "id": "gear",
+     "name": "Speed-up gear",
+     "icon": "gear",
+     "type": "gear",
+     "n": 27,
+     "rpm": 3000,
+     "at": [
+      164,
+      90
+     ],
+     "fault": "pitting",
+     "fails": "Constant load on a few teeth.",
+     "found": "Mesh sidebands, oil analysis."
+    },
+    {
+     "id": "valve",
+     "name": "Inlet valve",
+     "icon": "cam",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 3000,
+     "at": [
+      87,
+      26
+     ],
+     "fault": "loose",
+     "fails": "Sticks or leaks.",
+     "found": "Current and pressure over one load cycle."
+    }
+   ]
+  },
+  {
+   "id": "blower",
+   "name": "Industrial fan",
+   "group": "industry",
+   "kg": 600,
+   "mass": "5 kg to 50 t",
+   "rpm": 1200,
+   "intro": "Fans move air in every plant, mine and hospital. They run for years and are noticed only when they shake.",
+   "hard": "Dust builds up and breaks off, so unbalance comes and goes. Do not balance a dirty fan.",
+   "learn": [
+    "machines-rotor",
+    "signals-fourier",
+    "features-statistical"
+   ],
+   "datasets": [
+    "mafaulda",
+    "mimii"
+   ],
+   "find": [
+    "rotor",
+    "unbalance"
+   ],
+   "parts": [
+    {
+     "id": "wheel",
+     "name": "Fan wheel",
+     "icon": "fan",
+     "type": "blade",
+     "n": 16,
+     "rpm": 1200,
+     "at": [
+      100,
+      48
+     ],
+     "fault": "unbalance",
+     "fails": "Dust, erosion, a lost weight.",
+     "found": "Pure 1×, larger in the horizontal direction."
+    },
+    {
+     "id": "bearing",
+     "name": "Shaft bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 14,
+     "rpm": 1200,
+     "at": [
+      100,
+      80
+     ],
+     "fault": "loose",
+     "fails": "Loose on the shaft or in the housing.",
+     "found": "Many harmonics of 1×."
+    },
+    {
+     "id": "belt",
+     "name": "V-belt",
+     "icon": "belt",
+     "type": "couple",
+     "n": 1,
+     "rpm": 1800,
+     "at": [
+      154,
+      92
+     ],
+     "fault": "wear",
+     "fails": "Worn grooves, wrong tension.",
+     "found": "Belt frequency and twice that."
+    },
+    {
+     "id": "motor",
+     "name": "Motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 1480,
+     "at": [
+      206,
+      111
+     ],
+     "fault": "electric",
+     "fails": "Blocked cooling.",
+     "found": "Temperature and current."
+    }
+   ]
+  },
+  {
+   "id": "motor",
+   "name": "Induction motor",
+   "group": "industry",
+   "kg": 150,
+   "mass": "1 kg to 100 t",
+   "rpm": 1480,
+   "intro": "It turns almost half of the world's electricity into motion. Simple and tough, yet its bearings fail first in many plants.",
+   "hard": "The motor is its own sensor: rotor and bearing faults modulate the current. The changes are tiny next to the supply frequency.",
+   "learn": [
+    "machines-bearing",
+    "signals-envelope",
+    "learning-deep-learning"
+   ],
+   "datasets": [
+    "paderborn",
+    "cwru",
+    "mcc5-motor"
+   ],
+   "find": [
+    "motor"
+   ],
+   "parts": [
+    {
+     "id": "stator",
+     "name": "Stator winding",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 1480,
+     "at": [
+      116,
+      36
+     ],
+     "fault": "electric",
+     "fails": "Insulation ages and turns short-circuit.",
+     "found": "Unbalanced currents and vibration at twice the supply frequency."
+    },
+    {
+     "id": "rotor",
+     "name": "Rotor cage",
+     "icon": "cage",
+     "type": "motor",
+     "n": 4,
+     "rpm": 1480,
+     "at": [
+      116,
+      56
+     ],
+     "fault": "crack",
+     "fails": "Bars crack after many starts.",
+     "found": "Sidebands around the supply frequency at twice the slip."
+    },
+    {
+     "id": "bearing",
+     "name": "Bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 9,
+     "rpm": 1480,
+     "at": [
+      116,
+      78
+     ],
+     "fault": "spall",
+     "fails": "The most frequent mechanical fault.",
+     "found": "Envelope analysis; also in the current."
+    },
+    {
+     "id": "fan",
+     "name": "Cooling fan",
+     "icon": "fan",
+     "type": "blade",
+     "n": 7,
+     "rpm": 1480,
+     "at": [
+      43,
+      60
+     ],
+     "fault": "blade",
+     "fails": "A broken blade or blocked grid.",
+     "found": "1× vibration and rising temperature."
+    }
+   ]
+  },
+  {
+   "id": "cnc",
+   "name": "Machine tool",
+   "group": "industry",
+   "kg": 8000,
+   "mass": "0.5 to 100 t",
+   "rpm": 12000,
+   "intro": "A spindle holds a tool that cuts metal to a hundredth of a millimetre. Any vibration is copied into the surface of the part.",
+   "hard": "Cutting itself is a storm of impacts at tooth-pass frequency. Judge the spindle in a short, fixed test run without cutting.",
+   "learn": [
+    "signals-order-tracking",
+    "signals-time-frequency",
+    "learning-machine-learning"
+   ],
+   "datasets": [
+    "dirg",
+    "novic"
+   ],
+   "find": [
+    "spindle",
+    "tool"
+   ],
+   "parts": [
+    {
+     "id": "spindle",
+     "name": "Spindle",
+     "icon": "spindle",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 12000,
+     "at": [
+      103,
+      44
+     ],
+     "fault": "unbalance",
+     "fails": "Worn tool clamping, crash damage.",
+     "found": "1× at several fixed speeds."
+    },
+    {
+     "id": "bearing",
+     "name": "Spindle bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 17,
+     "rpm": 12000,
+     "at": [
+      103,
+      56
+     ],
+     "fault": "spall",
+     "fails": "Preload is lost after a crash.",
+     "found": "Envelope spectrum and temperature in the test run."
+    },
+    {
+     "id": "tool",
+     "name": "Cutting tool",
+     "icon": "seal",
+     "type": "blade",
+     "n": 4,
+     "rpm": 12000,
+     "at": [
+      103,
+      100
+     ],
+     "fault": "wear",
+     "fails": "Edges wear and chip.",
+     "found": "Force and power per tooth; chatter at a frequency between tooth-pass lines."
+    },
+    {
+     "id": "screw",
+     "name": "Ball screw",
+     "icon": "screw",
+     "type": "bearing",
+     "n": 18,
+     "rpm": 1500,
+     "at": [
+      146,
+      130
+     ],
+     "fault": "wear",
+     "fails": "Backlash after years of short moves.",
+     "found": "Motor torque along the axis, position error on reversal."
+    }
+   ]
+  },
+  {
+   "id": "robot",
+   "name": "Industrial robot",
+   "group": "industry",
+   "kg": 500,
+   "mass": "5 kg to 2 t",
+   "rpm": 2000,
+   "intro": "Six joints, each with a motor and a very compact reducer. A robot repeats the same path millions of times.",
+   "hard": "Joints never turn a full circle at constant speed. Order analysis has to use the angle from the encoder, and compare the same moves.",
+   "learn": [
+    "signals-order-tracking",
+    "machines-gear",
+    "learning-transfer"
+   ],
+   "datasets": [
+    "moira",
+    "lenze-mb"
+   ],
+   "find": [
+    "motor",
+    "gear"
+   ],
+   "parts": [
+    {
+     "id": "reducer",
+     "name": "Joint reducer",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 30,
+     "rpm": 2000,
+     "at": [
+      118,
+      46
+     ],
+     "fault": "wear",
+     "fails": "Thin, flexible gears fatigue; backlash grows.",
+     "found": "Motor current and position error along a fixed path."
+    },
+    {
+     "id": "motor",
+     "name": "Servo motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 10,
+     "rpm": 2000,
+     "at": [
+      66,
+      100
+     ],
+     "fault": "electric",
+     "fails": "Brake drag, encoder faults.",
+     "found": "Torque needed to hold the same pose."
+    },
+    {
+     "id": "base",
+     "name": "Base bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 30,
+     "rpm": 20,
+     "at": [
+      88,
+      112
+     ],
+     "fault": "spall",
+     "fails": "Carries the whole arm and its swing.",
+     "found": "Slow test move, high-frequency vibration."
+    },
+    {
+     "id": "wrist",
+     "name": "Wrist gears",
+     "icon": "bevel",
+     "type": "gear",
+     "n": 17,
+     "rpm": 300,
+     "at": [
+      186,
+      62
+     ],
+     "fault": "wear",
+     "fails": "Small gears, fast reversals.",
+     "found": "Repeat accuracy measured with a camera."
+    }
+   ]
+  },
+  {
+   "id": "conveyor",
+   "name": "Belt conveyor",
+   "group": "industry",
+   "kg": 5000,
+   "mass": "100 kg to thousands of t",
+   "rpm": 100,
+   "intro": "Rollers by the thousand carry coal, parcels or baggage. Each roller is cheap; one that stops can start a fire.",
+   "hard": "Too many bearings for one sensor each. Microphones on a moving trolley, thermal cameras or fibre cables watch them all.",
+   "learn": [
+    "machines-bearing",
+    "learning-foundation-models",
+    "features-entropy"
+   ],
+   "datasets": [
+    "subf-2",
+    "fstf"
+   ],
+   "find": [
+    "sound",
+    "acoustic"
+   ],
+   "parts": [
+    {
+     "id": "pulley",
+     "name": "Drive pulley",
+     "icon": "wheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 100,
+     "at": [
+      34,
+      98
+     ],
+     "fault": "wear",
+     "fails": "Worn lining lets the belt slip.",
+     "found": "Speed of belt against pulley."
+    },
+    {
+     "id": "idler",
+     "name": "Idler roller",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 8,
+     "rpm": 400,
+     "at": [
+      100,
+      106
+     ],
+     "fault": "lube",
+     "fails": "Dust and water stop the roller.",
+     "found": "Squeal, heat."
+    },
+    {
+     "id": "belt",
+     "name": "Belt",
+     "icon": "belt",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 20,
+     "at": [
+      130,
+      88
+     ],
+     "fault": "crack",
+     "fails": "Splices open, edges tear.",
+     "found": "Camera, X-ray, one event per belt turn."
+    },
+    {
+     "id": "drive",
+     "name": "Gear motor",
+     "icon": "gear",
+     "type": "gear",
+     "n": 21,
+     "rpm": 1450,
+     "at": [
+      25,
+      134
+     ],
+     "fault": "pitting",
+     "fails": "Many starts under full load.",
+     "found": "Current and mesh sidebands."
+    }
+   ]
+  },
+  {
+   "id": "paper",
+   "name": "Paper machine",
+   "group": "industry",
+   "kg": 3000000,
+   "mass": "up to several thousand t",
+   "rpm": 400,
+   "intro": "A hundred rollers must turn at exactly matching speed while a wet sheet runs through at up to 2,000 metres per minute.",
+   "hard": "Many equal rollers with almost equal speeds make lines that nearly coincide. Only a long record separates them.",
+   "learn": [
+    "signals-fourier",
+    "signals-order-tracking",
+    "learning-evaluation"
+   ],
+   "datasets": [
+    "sca",
+    "paderborn"
+   ],
+   "find": [
+    "bearing"
+   ],
+   "parts": [
+    {
+     "id": "press",
+     "name": "Press roll",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 22,
+     "rpm": 300,
+     "at": [
+      48,
+      58
+     ],
+     "fault": "spall",
+     "fails": "Heavy load on a bearing with a turning outer ring.",
+     "found": "BPFO and BPFI swap roles when the outer ring turns."
+    },
+    {
+     "id": "dryer",
+     "name": "Drying cylinder",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 24,
+     "rpm": 300,
+     "at": [
+      104,
+      60
+     ],
+     "fault": "lube",
+     "fails": "Steam-heated bearing, thin oil.",
+     "found": "Low-speed envelope analysis."
+    },
+    {
+     "id": "felt",
+     "name": "Felt",
+     "icon": "belt",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 60,
+     "at": [
+      128,
+      82
+     ],
+     "fault": "wear",
+     "fails": "Marks in the felt print into the paper.",
+     "found": "Paper thickness variation at felt frequency."
+    },
+    {
+     "id": "reel",
+     "name": "Reel",
+     "icon": "flywheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 150,
+     "at": [
+      204,
+      94
+     ],
+     "fault": "unbalance",
+     "fails": "Grows from thin to several tonnes within an hour.",
+     "found": "Speed falls as it grows, so use orders."
+    }
+   ]
+  },
+  {
+   "id": "mill",
+   "name": "Ball mill",
+   "group": "industry",
+   "kg": 300000,
+   "mass": "1 to 1,500 t",
+   "rpm": 15,
+   "intro": "A drum full of steel balls crushes ore. Its girth gear is one of the largest gears ever made.",
+   "hard": "Thousands of falling balls drown every other sound. The useful signal is hidden under a waterfall of impacts.",
+   "learn": [
+    "machines-gear",
+    "signals-decomposition",
+    "features-entropy"
+   ],
+   "datasets": [
+    "phm09",
+    "mcc5-gearbox"
+   ],
+   "find": [
+    "gear"
+   ],
+   "parts": [
+    {
+     "id": "girth",
+     "name": "Girth gear",
+     "icon": "gear",
+     "type": "gear",
+     "n": 30,
+     "rpm": 15,
+     "at": [
+      172,
+      40
+     ],
+     "fault": "pitting",
+     "fails": "Poor spray lubrication, misaligned halves.",
+     "found": "Infrared picture of the tooth: heat shows uneven contact."
+    },
+    {
+     "id": "pinion",
+     "name": "Pinion",
+     "icon": "gear",
+     "type": "gear",
+     "n": 23,
+     "rpm": 190,
+     "at": [
+      172,
+      134
+     ],
+     "fault": "crack",
+     "fails": "Takes the full torque on few teeth.",
+     "found": "Averages locked to the pinion."
+    },
+    {
+     "id": "trunnion",
+     "name": "Trunnion bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 15,
+     "at": [
+      50,
+      74
+     ],
+     "fault": "lube",
+     "fails": "Loses its film at start.",
+     "found": "Oil pressure and temperature."
+    },
+    {
+     "id": "drum",
+     "name": "Drum and balls",
+     "icon": "fan",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 15,
+     "at": [
+      124,
+      96
+     ],
+     "fault": "wear",
+     "fails": "Liners wear thin.",
+     "found": "Sound level tells how full the mill is."
+    }
+   ]
+  },
+  {
+   "id": "kiln",
+   "name": "Cement kiln",
+   "group": "industry",
+   "kg": 800000,
+   "mass": "500 to 3,000 t",
+   "rpm": 3,
+   "intro": "A steel tube up to 100 metres long, red hot inside, rolls slowly on a few rollers and never stops for months.",
+   "hard": "Heat bends the tube, so the load wanders between rollers with every turn. One turn takes 20 seconds or more.",
+   "learn": [
+    "machines-bearing",
+    "features-statistical",
+    "signals-order-tracking"
+   ],
+   "datasets": [
+    "just-slewing",
+    "cumtb-pitch"
+   ],
+   "find": [
+    "slewing"
+   ],
+   "parts": [
+    {
+     "id": "ring",
+     "name": "Riding ring",
+     "icon": "roller",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 3,
+     "at": [
+      49,
+      70
+     ],
+     "fault": "crack",
+     "fails": "Bending once per turn.",
+     "found": "Shell deflection measured by laser."
+    },
+    {
+     "id": "roller",
+     "name": "Support roller",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 24,
+     "rpm": 12,
+     "at": [
+      49,
+      106
+     ],
+     "fault": "lube",
+     "fails": "Uneven load runs a bearing hot.",
+     "found": "Temperature of each roller, force per turn."
+    },
+    {
+     "id": "gear",
+     "name": "Kiln gear",
+     "icon": "gear",
+     "type": "gear",
+     "n": 26,
+     "rpm": 3,
+     "at": [
+      100,
+      80
+     ],
+     "fault": "misalign",
+     "fails": "The hot shell pushes the gear out of line.",
+     "found": "Vibration at the pinion, contact temperature."
+    },
+    {
+     "id": "drive",
+     "name": "Main drive",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 21,
+     "rpm": 900,
+     "at": [
+      126,
+      131
+     ],
+     "fault": "pitting",
+     "fails": "Constant heavy torque.",
+     "found": "Oil particles and mesh sidebands."
+    }
+   ]
+  },
+  {
+   "id": "elevator",
+   "name": "Lift",
+   "group": "industry",
+   "kg": 2000,
+   "mass": "1 to 10 t",
+   "rpm": 60,
+   "intro": "A counterweight balances the cabin, so the motor only moves the difference. People judge it by comfort and by trust.",
+   "hard": "Trips are short and never reach steady state. Compare the same floor-to-floor trip every night, empty.",
+   "learn": [
+    "signals-order-tracking",
+    "features-statistical",
+    "learning-transfer"
+   ],
+   "datasets": [
+    "kaist-speed",
+    "laspi"
+   ],
+   "find": [
+    "motor"
+   ],
+   "parts": [
+    {
+     "id": "sheave",
+     "name": "Traction sheave",
+     "icon": "wheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 60,
+     "at": [
+      116,
+      14
+     ],
+     "fault": "wear",
+     "fails": "Worn grooves let the ropes slip.",
+     "found": "Slip between motor angle and cabin position."
+    },
+    {
+     "id": "bearing",
+     "name": "Machine bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 16,
+     "rpm": 60,
+     "at": [
+      116,
+      24
+     ],
+     "fault": "spall",
+     "fails": "Slow and heavily loaded.",
+     "found": "Envelope over the full trip, in angle."
+    },
+    {
+     "id": "motor",
+     "name": "Motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 24,
+     "rpm": 60,
+     "at": [
+      155,
+      24
+     ],
+     "fault": "electric",
+     "fails": "Position sensor drift causes jerk.",
+     "found": "Current ripple and cabin acceleration."
+    },
+    {
+     "id": "brake",
+     "name": "Brake",
+     "icon": "brake",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 60,
+     "at": [
+      99,
+      24
+     ],
+     "fault": "wear",
+     "fails": "The most important safety part.",
+     "found": "Stopping distance and time to open."
+    },
+    {
+     "id": "guide",
+     "name": "Guide rails",
+     "icon": "cam",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 60,
+     "at": [
+      70,
+      100
+     ],
+     "fault": "loose",
+     "fails": "Loose joints between rail pieces.",
+     "found": "Side shocks at fixed heights."
+    }
+   ]
+  },
+  {
+   "id": "washer",
+   "name": "Washing machine",
+   "group": "home",
+   "kg": 70,
+   "mass": "60 to 90 kg",
+   "rpm": 1200,
+   "intro": "It has every problem of a big rotor in small size: a changing unbalance, soft mounts, a belt and a critical speed to pass.",
+   "hard": "The load is different in every wash. The controller tumbles the clothes until the unbalance is small enough to spin.",
+   "learn": [
+    "machines-rotor",
+    "signals-fourier",
+    "features-statistical"
+   ],
+   "datasets": [
+    "isac",
+    "mafaulda"
+   ],
+   "find": [
+    "unbalance",
+    "rotor"
+   ],
+   "parts": [
+    {
+     "id": "drum",
+     "name": "Drum",
+     "icon": "fan",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 1200,
+     "at": [
+      120,
+      70
+     ],
+     "fault": "unbalance",
+     "fails": "Clothes gather on one side.",
+     "found": "Speed ripple of the motor, no extra sensor."
+    },
+    {
+     "id": "bearing",
+     "name": "Drum bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 8,
+     "rpm": 1200,
+     "at": [
+      120,
+      88
+     ],
+     "fault": "wear",
+     "fails": "Water passes the worn seal and rusts the bearing.",
+     "found": "A roar during spinning that grows over months."
+    },
+    {
+     "id": "motor",
+     "name": "Motor and pump",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 8,
+     "rpm": 9000,
+     "at": [
+      158,
+      134
+     ],
+     "fault": "electric",
+     "fails": "Worn brushes, coins in the pump.",
+     "found": "Current."
+    },
+    {
+     "id": "spring",
+     "name": "Springs and dampers",
+     "icon": "cam",
+     "type": "couple",
+     "n": 1,
+     "rpm": 1200,
+     "at": [
+      73,
+      56
+     ],
+     "fault": "loose",
+     "fails": "Tired dampers let the tub hit the case.",
+     "found": "Knocks while passing the critical speed."
+    }
+   ]
+  },
+  {
+   "id": "hdd",
+   "name": "Hard disk",
+   "group": "home",
+   "kg": 0.6,
+   "mass": "50 g to 0.7 kg",
+   "rpm": 7200,
+   "intro": "Disks turn on a fluid bearing while a head flies a few nanometres above them. In data centres they live in shelves by the dozen.",
+   "hard": "Neighbouring disks shake each other. Failure is predicted from counters and speeds of access, rarely from vibration.",
+   "learn": [
+    "learning-machine-learning",
+    "learning-evaluation",
+    "machines-rotor"
+   ],
+   "datasets": [
+    "care"
+   ],
+   "find": [
+    "bearing"
+   ],
+   "parts": [
+    {
+     "id": "disk",
+     "name": "Disks",
+     "icon": "flywheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 7200,
+     "at": [
+      112,
+      40
+     ],
+     "fault": "unbalance",
+     "fails": "A shock moves the stack off centre.",
+     "found": "Track-following error at 120 Hz."
+    },
+    {
+     "id": "bearing",
+     "name": "Fluid bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 1,
+     "rpm": 7200,
+     "at": [
+      112,
+      74
+     ],
+     "fault": "lube",
+     "fails": "Oil evaporates slowly.",
+     "found": "Spin-up time and motor current."
+    },
+    {
+     "id": "arm",
+     "name": "Head arm",
+     "icon": "cam",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 1200,
+     "at": [
+      150,
+      96
+     ],
+     "fault": "rub",
+     "fails": "The head touches the disk: a crash.",
+     "found": "Reallocated sectors, acoustic clicks."
+    }
+   ]
+  },
+  {
+   "id": "ct",
+   "name": "CT scanner",
+   "group": "home",
+   "kg": 2000,
+   "mass": "1 to 3 t",
+   "rpm": 180,
+   "intro": "A ring of about a tonne, with X-ray tube and detector, races around the patient two to four times per second.",
+   "hard": "Hospitals need days of warning, not minutes. Each scanner has its own habits, and patient data must not leave the building.",
+   "learn": [
+    "learning-federated",
+    "machines-bearing",
+    "signals-envelope"
+   ],
+   "datasets": [
+    "just-slewing",
+    "kaist-rtf"
+   ],
+   "find": [
+    "bearing"
+   ],
+   "parts": [
+    {
+     "id": "gantry",
+     "name": "Rotating ring",
+     "icon": "flywheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 180,
+     "at": [
+      108,
+      20
+     ],
+     "fault": "unbalance",
+     "fails": "Must be balanced to a few grams per metre.",
+     "found": "1× in the encoder signal and ring artefacts in the picture."
+    },
+    {
+     "id": "bearing",
+     "name": "Gantry bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 40,
+     "rpm": 180,
+     "at": [
+      64,
+      60
+     ],
+     "fault": "wear",
+     "fails": "Large, slim and hard to replace.",
+     "found": "Noise level, envelope at low speed."
+    },
+    {
+     "id": "tube",
+     "name": "X-ray tube bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 8,
+     "rpm": 9000,
+     "at": [
+      172,
+      28
+     ],
+     "fault": "lube",
+     "fails": "Runs hot in vacuum, coated with metal instead of oil.",
+     "found": "Rotor run-down time, current, sound."
+    },
+    {
+     "id": "slip",
+     "name": "Slip ring",
+     "icon": "cage",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 180,
+     "at": [
+      166,
+      96
+     ],
+     "fault": "wear",
+     "fails": "Brush dust causes sparks.",
+     "found": "Data errors and arcing counts."
+    },
+    {
+     "id": "cool",
+     "name": "Cooling fan",
+     "icon": "fan",
+     "type": "blade",
+     "n": 7,
+     "rpm": 2400,
+     "at": [
+      38,
+      126
+     ],
+     "fault": "icing",
+     "fails": "Dust.",
+     "found": "Temperature against room temperature."
+    }
+   ]
+  },
+  {
+   "id": "centrifuge",
+   "name": "Laboratory centrifuge",
+   "group": "home",
+   "kg": 100,
+   "mass": "2 to 500 kg",
+   "rpm": 15000,
+   "intro": "It presses blood samples with thousands of times their weight. The rotor stores the energy of a moving car.",
+   "hard": "A sample tube forgotten on one side creates a dangerous force. The machine must decide within the first second.",
+   "learn": [
+    "machines-rotor",
+    "signals-order-tracking",
+    "features-statistical"
+   ],
+   "datasets": [
+    "novic",
+    "kaist-speed"
+   ],
+   "find": [
+    "unbalance",
+    "motor"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Rotor",
+     "icon": "flywheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 15000,
+     "at": [
+      120,
+      70
+     ],
+     "fault": "unbalance",
+     "fails": "Unequal tubes; corrosion cracks in old rotors.",
+     "found": "1× during run-up, before full speed."
+    },
+    {
+     "id": "bearing",
+     "name": "Spindle bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 7,
+     "rpm": 15000,
+     "at": [
+      120,
+      96
+     ],
+     "fault": "spall",
+     "fails": "Crossing the critical speed at every start.",
+     "found": "Envelope analysis; coast-down time."
+    },
+    {
+     "id": "motor",
+     "name": "Drive",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 15000,
+     "at": [
+      120,
+      122
+     ],
+     "fault": "electric",
+     "fails": "Heat.",
+     "found": "Current for the same programme."
+    },
+    {
+     "id": "mount",
+     "name": "Rubber mounts",
+     "icon": "cam",
+     "type": "couple",
+     "n": 1,
+     "rpm": 15000,
+     "at": [
+      79,
+      133
+     ],
+     "fault": "loose",
+     "fails": "Rubber hardens with age.",
+     "found": "The critical speed moves upwards."
+    }
+   ]
+  },
+  {
+   "id": "dental",
+   "name": "Dental turbine",
+   "group": "home",
+   "kg": 0.05,
+   "mass": "about 50 g",
+   "rpm": 350000,
+   "intro": "Compressed air spins a wheel smaller than a fingernail at more than 300,000 turns per minute. It is one of the fastest machines you will ever meet.",
+   "hard": "No sensor fits inside and it is sterilised with steam after each patient. A microphone is the natural choice.",
+   "learn": [
+    "signals-fourier",
+    "signals-time-frequency",
+    "machines-bearing"
+   ],
+   "datasets": [
+    "subf-2",
+    "guet"
+   ],
+   "find": [
+    "sound",
+    "bearing"
+   ],
+   "parts": [
+    {
+     "id": "turbine",
+     "name": "Air turbine",
+     "icon": "impeller",
+     "type": "blade",
+     "n": 8,
+     "rpm": 350000,
+     "at": [
+      180,
+      84
+     ],
+     "fault": "wear",
+     "fails": "Worn blades lose power.",
+     "found": "Pitch of the whistle at fixed air pressure."
+    },
+    {
+     "id": "bearing",
+     "name": "Ceramic bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 7,
+     "rpm": 350000,
+     "at": [
+      171,
+      96
+     ],
+     "fault": "lube",
+     "fails": "Steam cleaning washes out the oil.",
+     "found": "The tone becomes rough and unsteady."
+    },
+    {
+     "id": "bur",
+     "name": "Drill",
+     "icon": "seal",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 350000,
+     "at": [
+      205,
+      128
+     ],
+     "fault": "unbalance",
+     "fails": "A bent drill.",
+     "found": "Feels and sounds harsh at once."
+    }
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "ball",
+   "name": "Ball bearing",
+   "does": "Carries radial and some axial load with little friction.",
+   "faults": [
+    "spall",
+    "lube",
+    "electric"
+   ],
+   "sign": "BPFO, BPFI, 2×BSF in the envelope spectrum",
+   "topic": "machines-bearing"
+  },
+  {
+   "id": "roller",
+   "name": "Roller bearing",
+   "does": "Line contact for heavy radial load.",
+   "faults": [
+    "spall",
+    "lube",
+    "wear"
+   ],
+   "sign": "As ball bearings; more sensitive to misalignment",
+   "topic": "machines-bearing"
+  },
+  {
+   "id": "journal",
+   "name": "Journal bearing",
+   "does": "The shaft floats on a film of oil.",
+   "faults": [
+    "whirl",
+    "lube",
+    "wear"
+   ],
+   "sign": "Shaft orbit; oil whirl at about 0.45×",
+   "topic": "machines-rotor"
+  },
+  {
+   "id": "magnetic",
+   "name": "Magnetic bearing",
+   "does": "Magnets hold the shaft without contact.",
+   "faults": [
+    "rub",
+    "electric"
+   ],
+   "sign": "Coil currents already contain the vibration",
+   "topic": "machines-rotor"
+  },
+  {
+   "id": "cage",
+   "name": "Cage",
+   "does": "Keeps rolling elements apart.",
+   "faults": [
+    "wear",
+    "lube"
+   ],
+   "sign": "FTF, below half shaft speed",
+   "topic": "machines-bearing"
+  },
+  {
+   "id": "gear",
+   "name": "Spur or helical gear",
+   "does": "Changes speed and torque between parallel shafts.",
+   "faults": [
+    "crack",
+    "pitting",
+    "wear"
+   ],
+   "sign": "Mesh frequency with sidebands at shaft speed",
+   "topic": "machines-gear"
+  },
+  {
+   "id": "planetary",
+   "name": "Planetary gear set",
+   "does": "Large ratio in a small space.",
+   "faults": [
+    "crack",
+    "pitting"
+   ],
+   "sign": "Sidebands at sun, planet and ring fault rates",
+   "topic": "machines-planetary"
+  },
+  {
+   "id": "bevel",
+   "name": "Bevel gear",
+   "does": "Turns power around a corner.",
+   "faults": [
+    "pitting",
+    "misalign"
+   ],
+   "sign": "Mesh tone and strong axial vibration",
+   "topic": "machines-gear"
+  },
+  {
+   "id": "worm",
+   "name": "Worm gear",
+   "does": "Very high ratio, often self-locking.",
+   "faults": [
+    "wear",
+    "lube"
+   ],
+   "sign": "Friction noise and heat instead of clear mesh tones",
+   "topic": "machines-gear"
+  },
+  {
+   "id": "shaft",
+   "name": "Shaft",
+   "does": "Carries torque between parts.",
+   "faults": [
+    "crack",
+    "misalign",
+    "unbalance"
+   ],
+   "sign": "1×, and growing 2× for a crack",
+   "topic": "machines-rotor"
+  },
+  {
+   "id": "coupling",
+   "name": "Coupling",
+   "does": "Joins two shafts and forgives small errors.",
+   "faults": [
+    "misalign",
+    "wear",
+    "loose"
+   ],
+   "sign": "2×, axial vibration",
+   "topic": "machines-rotor"
+  },
+  {
+   "id": "flywheel",
+   "name": "Flywheel",
+   "does": "Stores energy and smooths speed.",
+   "faults": [
+    "unbalance",
+    "crack"
+   ],
+   "sign": "1×",
+   "topic": "machines-rotor"
+  },
+  {
+   "id": "crank",
+   "name": "Crankshaft and piston",
+   "does": "Turns pushing into rotation.",
+   "faults": [
+    "wear",
+    "crack"
+   ],
+   "sign": "Half orders for a weak cylinder",
+   "topic": "signals-order-tracking"
+  },
+  {
+   "id": "cam",
+   "name": "Cam",
+   "does": "Turns rotation into a timed lift.",
+   "faults": [
+    "wear",
+    "loose"
+   ],
+   "sign": "Impact at a fixed angle",
+   "topic": "signals-order-tracking"
+  },
+  {
+   "id": "prop",
+   "name": "Propeller",
+   "does": "Pushes air or water backwards.",
+   "faults": [
+    "blade",
+    "unbalance",
+    "cavitation"
+   ],
+   "sign": "1× and blade-pass frequency",
+   "topic": "machines-rotor"
+  },
+  {
+   "id": "fan",
+   "name": "Fan",
+   "does": "Moves air at low pressure.",
+   "faults": [
+    "unbalance",
+    "blade"
+   ],
+   "sign": "1×, blade-pass",
+   "topic": "machines-rotor"
+  },
+  {
+   "id": "impeller",
+   "name": "Impeller",
+   "does": "Throws liquid or gas outwards.",
+   "faults": [
+    "cavitation",
+    "wear"
+   ],
+   "sign": "Vane-pass; broadband noise for cavitation",
+   "topic": "machines-rotor"
+  },
+  {
+   "id": "blisk",
+   "name": "Compressor stage",
+   "does": "Squeezes gas step by step.",
+   "faults": [
+    "blade",
+    "icing",
+    "whirl"
+   ],
+   "sign": "Blade-pass; rotating stall near half speed",
+   "topic": "machines-aero-engine"
+  },
+  {
+   "id": "turbine",
+   "name": "Turbine wheel",
+   "does": "Takes power out of hot gas or steam.",
+   "faults": [
+    "blade",
+    "crack"
+   ],
+   "sign": "Blade-pass, gas temperature",
+   "topic": "machines-aero-engine"
+  },
+  {
+   "id": "wheel",
+   "name": "Reaction wheel",
+   "does": "Turns a satellite by changing its own speed.",
+   "faults": [
+    "lube",
+    "unbalance"
+   ],
+   "sign": "Friction torque and motor current",
+   "topic": "machines-rotor"
+  },
+  {
+   "id": "emotor",
+   "name": "Electric motor",
+   "does": "A turning magnetic field pulls the rotor along.",
+   "faults": [
+    "electric",
+    "unbalance"
+   ],
+   "sign": "Twice supply frequency; slip sidebands in current",
+   "topic": "learning-deep-learning"
+  },
+  {
+   "id": "spindle",
+   "name": "Spindle",
+   "does": "Holds and turns a tool very precisely.",
+   "faults": [
+    "spall",
+    "unbalance"
+   ],
+   "sign": "1× and bearing lines in a test run",
+   "topic": "signals-envelope"
+  },
+  {
+   "id": "screw",
+   "name": "Ball screw",
+   "does": "Turns rotation into precise travel.",
+   "faults": [
+    "wear",
+    "lube"
+   ],
+   "sign": "Torque along the travel",
+   "topic": "signals-order-tracking"
+  },
+  {
+   "id": "belt",
+   "name": "Belt drive",
+   "does": "Quiet, cheap, forgiving.",
+   "faults": [
+    "wear",
+    "misalign"
+   ],
+   "sign": "Belt frequency, lower than both shafts",
+   "topic": "signals-fourier"
+  },
+  {
+   "id": "chain",
+   "name": "Chain drive",
+   "does": "No slip, but noisy.",
+   "faults": [
+    "wear",
+    "loose"
+   ],
+   "sign": "Tooth engagement frequency",
+   "topic": "signals-fourier"
+  },
+  {
+   "id": "brake",
+   "name": "Disc brake or clutch",
+   "does": "Turns motion into heat, or connects two shafts.",
+   "faults": [
+    "wear",
+    "loose"
+   ],
+   "sign": "Squeal, judder at 1×",
+   "topic": "signals-time-frequency"
+  },
+  {
+   "id": "seal",
+   "name": "Seal",
+   "does": "Keeps oil in and dirt out.",
+   "faults": [
+    "wear",
+    "rub"
+   ],
+   "sign": "Leakage, temperature",
+   "topic": "features-statistical"
+  },
+  {
+   "id": "wheelset",
+   "name": "Railway wheelset",
+   "does": "Two wheels on one stiff axle.",
+   "faults": [
+    "pitting",
+    "spall"
+   ],
+   "sign": "One impact per wheel turn",
+   "topic": "signals-envelope"
+  }
+ ],
+ "faults": [
+  {
+   "id": "spall",
+   "name": "Spall",
+   "what": "A flake breaks out of a rolling surface after long fatigue.",
+   "time": "Short, repeated impacts",
+   "spec": "Fault frequency and harmonics in the envelope",
+   "topic": "machines-bearing",
+   "like": "Gear knock, loose parts"
+  },
+  {
+   "id": "crack",
+   "name": "Crack",
+   "what": "Grows from a small notch with every load cycle.",
+   "time": "A brief bend once per turn",
+   "spec": "Wide, low sidebands; 2× for a shaft",
+   "topic": "machines-gear",
+   "like": "Misalignment"
+  },
+  {
+   "id": "wear",
+   "name": "Wear",
+   "what": "Material rubs away evenly.",
+   "time": "Shape changes slowly",
+   "spec": "Mesh or blade harmonics grow",
+   "topic": "features-statistical",
+   "like": "Load change"
+  },
+  {
+   "id": "pitting",
+   "name": "Pitting",
+   "what": "Many small holes in teeth or races.",
+   "time": "Rougher signal",
+   "spec": "Raised noise floor, mesh sidebands",
+   "topic": "machines-gear",
+   "like": "Dirty oil"
+  },
+  {
+   "id": "unbalance",
+   "name": "Unbalance",
+   "what": "The heavy spot is not on the axis.",
+   "time": "A clean sine",
+   "spec": "1×, grows with speed squared",
+   "topic": "machines-rotor",
+   "like": "Bent shaft"
+  },
+  {
+   "id": "misalign",
+   "name": "Misalignment",
+   "what": "Two shafts do not share one line.",
+   "time": "Two bumps per turn",
+   "spec": "2×, strong axial vibration",
+   "topic": "machines-rotor",
+   "like": "Cracked shaft"
+  },
+  {
+   "id": "loose",
+   "name": "Looseness",
+   "what": "A bolt, foot or fit has play.",
+   "time": "Clipped, unsteady",
+   "spec": "Many harmonics, half orders",
+   "topic": "machines-rotor",
+   "like": "Rub"
+  },
+  {
+   "id": "rub",
+   "name": "Rub",
+   "what": "A turning part touches a still one.",
+   "time": "One side of the orbit is cut",
+   "spec": "Fractional orders ½×, ⅓×",
+   "topic": "machines-rotor",
+   "like": "Looseness"
+  },
+  {
+   "id": "cavitation",
+   "name": "Cavitation",
+   "what": "Vapour bubbles form and collapse.",
+   "time": "Crackling, like gravel",
+   "spec": "Broadband noise at high frequency",
+   "topic": "signals-envelope",
+   "like": "Bearing damage"
+  },
+  {
+   "id": "blade",
+   "name": "Blade damage",
+   "what": "A chipped, bent or lost blade.",
+   "time": "Uneven blade pulses",
+   "spec": "1× and sidebands around blade-pass",
+   "topic": "machines-rotor",
+   "like": "Dirt on one blade"
+  },
+  {
+   "id": "electric",
+   "name": "Electrical fault",
+   "what": "Shorted turns, broken bars, currents in bearings.",
+   "time": "Beating",
+   "spec": "Twice supply frequency, slip sidebands",
+   "topic": "learning-deep-learning",
+   "like": "Unbalance at 2-pole speed"
+  },
+  {
+   "id": "lube",
+   "name": "Lost lubrication",
+   "what": "The film between surfaces breaks.",
+   "time": "Random hiss that grows",
+   "spec": "Raised level at several kHz, no clear lines",
+   "topic": "features-entropy",
+   "like": "Early spall"
+  },
+  {
+   "id": "icing",
+   "name": "Ice or dirt",
+   "what": "Build-up changes shape and weight.",
+   "time": "Comes and goes",
+   "spec": "1× that changes from day to day",
+   "topic": "features-statistical",
+   "like": "Lost balance weight"
+  },
+  {
+   "id": "whirl",
+   "name": "Whirl and stall",
+   "what": "Fluid drives the shaft or a flow cell around.",
+   "time": "Slow loop on top of the turn",
+   "spec": "Line below shaft speed, about 0.4 to 0.5×",
+   "topic": "signals-time-frequency",
+   "like": "Looseness"
+  }
+ ],
+ "note": "Speeds and masses are typical orders of magnitude for teaching, not data of one product."
+}

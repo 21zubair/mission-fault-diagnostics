@@ -1166,6 +1166,290 @@
    "summary": "Introduces FedAvg: train locally, average the weights.",
    "start": false,
    "added": "2026-12-25"
+  },
+  {
+   "id": "uav-sead-2026",
+   "title": "UAV-SEAD: State Estimation Anomaly Dataset for UAVs",
+   "authors": "",
+   "year": 2026,
+   "venue": "arXiv 2602.13900",
+   "url": "https://arxiv.org/abs/2602.13900",
+   "kind": "dataset",
+   "topics": [
+    "data",
+    "evaluation"
+   ],
+   "machines": [
+    "uav"
+   ],
+   "summary": "A new drone dataset and a useful table comparing earlier public ones.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "uav-fusion-2026",
+   "title": "A Dual-Modality Fusion Framework with Adaptive Weighting for Intelligent Fault Diagnosis of UAVs",
+   "authors": "",
+   "year": 2026,
+   "venue": "Actuators 15(10), 501",
+   "url": "https://www.mdpi.com/2076-0825/15/10/501",
+   "kind": "method",
+   "topics": [
+    "fusion",
+    "deep"
+   ],
+   "machines": [
+    "uav"
+   ],
+   "summary": "Combines two views of drone vibration, tested on PADRE and on a second multirotor set.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "padre-2024",
+   "title": "PADRE: Repository for research on fault detection and isolation of unmanned aerial vehicle propellers",
+   "authors": "R. Puchalski et al.",
+   "year": 2024,
+   "venue": "Journal of Intelligent & Robotic Systems",
+   "url": "https://doi.org/10.1007/s10846-024-02101-7",
+   "kind": "dataset",
+   "topics": [
+    "data"
+   ],
+   "machines": [
+    "uav"
+   ],
+   "summary": "Describes the PADRE drone propeller data and how the damage classes are coded.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "uav-dl-2024",
+   "title": "UAV propeller fault diagnosis using deep learning of non-traditional features",
+   "authors": "",
+   "year": 2024,
+   "venue": "Scientific Reports",
+   "url": "https://www.nature.com/articles/s41598-024-69462-9.pdf",
+   "kind": "method",
+   "topics": [
+    "deep",
+    "entropy"
+   ],
+   "machines": [
+    "uav"
+   ],
+   "summary": "Feeds complexity and energy measures from PADRE flights to a network.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "sat-uav-review-2024",
+   "title": "Fault Diagnosis and Prognosis of Satellites and Unmanned Aerial Vehicles: A Review",
+   "authors": "",
+   "year": 2024,
+   "venue": "Review article",
+   "url": "https://www.researchgate.net/publication/385017737_Fault_Diagnosis_and_Prognosis_of_Satellites_and_Unmanned_Aerial_Vehicles_A_Review",
+   "kind": "review",
+   "topics": [
+    "prognostics"
+   ],
+   "machines": [
+    "space",
+    "uav"
+   ],
+   "summary": "Which parts of satellites and drones fail and which methods are used. Attitude hardware such as reaction wheels stands out.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "rw-entropy-2026",
+   "title": "Telemetry-driven fault diagnosis and degradation assessment of Klüber-lubricated spacecraft reaction wheel bearings using machine learning and entropy-based health indicators",
+   "authors": "",
+   "year": 2026,
+   "venue": "Advances in Space Research",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S027311772601094X",
+   "kind": "method",
+   "topics": [
+    "entropy",
+    "ml",
+    "prognostics"
+   ],
+   "machines": [
+    "space"
+   ],
+   "summary": "Tracks a reaction wheel bearing from speed, current and torque, with entropy as a health indicator.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "rw-lube-2023",
+   "title": "Fault Diagnosis of Lubrication Decay in Reaction Wheels Using Temperature Estimation and Forecasting via Enhanced Adaptive Particle Filter",
+   "authors": "",
+   "year": 2023,
+   "venue": "Sensors",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9919697/",
+   "kind": "method",
+   "topics": [
+    "prognostics",
+    "physics"
+   ],
+   "machines": [
+    "space"
+   ],
+   "summary": "Follows the loss of lubricant with a temperature model and a particle filter.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hums-insights-2024",
+   "title": "Fatigue crack detection in planetary gears: Insights from the HUMS2023 data challenge",
+   "authors": "",
+   "year": 2024,
+   "venue": "Mechanical Systems and Signal Processing",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S0888327024001900",
+   "kind": "method",
+   "topics": [
+    "signal",
+    "evaluation"
+   ],
+   "machines": [
+    "helicopter",
+    "planetary"
+   ],
+   "summary": "What worked, and how early, on a real helicopter planet gear crack.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hums-rul-2024",
+   "title": "Anomaly Detection and Remaining Useful Life Estimation for the Health and Usage Monitoring Systems 2023 Data Challenge",
+   "authors": "",
+   "year": 2024,
+   "venue": "Sensors 24(13), 4258",
+   "url": "https://doi.org/10.3390/s24134258",
+   "kind": "dataset",
+   "topics": [
+    "data",
+    "prognostics"
+   ],
+   "machines": [
+    "helicopter",
+    "planetary"
+   ],
+   "summary": "Documents the public version of the helicopter gearbox data and adds a life estimate.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hums-cepstrum-2024",
+   "title": "Helicopter Planet Gear Rim Crack Diagnosis and Trending Using Cepstrum Editing Enhanced with Deconvolution",
+   "authors": "",
+   "year": 2024,
+   "venue": "Sensors",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11055071/",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "helicopter",
+    "planetary"
+   ],
+   "summary": "Removes the regular gear tones first, then sharpens the impacts that remain.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "turbopump-review-2025",
+   "title": "Review and prospect of turbopump vibration of liquid rocket engines",
+   "authors": "",
+   "year": 2025,
+   "venue": "Journal of Propulsion Technology 46(4) (in Chinese)",
+   "url": "https://www.spacejournal.cn/tjjs/en/article/pdf/preview/d1d6add6-35d8-46b3-94e4-43a95ddf8d7c.pdf",
+   "kind": "review",
+   "topics": [
+    "signal",
+    "physics"
+   ],
+   "machines": [
+    "space"
+   ],
+   "summary": "Joins fluid, structure, rotor and heat effects in rocket turbopumps and names open questions for reusable engines.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "turbopump-cyclo-2025",
+   "title": "Generalized cyclostationary diagnostic method for vibration signals of liquid rocket engine turbopumps",
+   "authors": "",
+   "year": 2025,
+   "venue": "Journal of Vibration Engineering 38(6), 1145-1153 (in Chinese)",
+   "url": "https://pubs.cstam.org.cn/article/doi/10.16385/j.cnki.issn.1004-4523.2025.06.003?viewType=HTML",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "space"
+   ],
+   "summary": "Extends cyclic analysis to strongly changing speed; tested on a cryogenic bearing and on pump cavitation.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "marine-data-2026",
+   "title": "Marine Engine Fault Dataset: Open-Access Data under Controlled Conditions",
+   "authors": "",
+   "year": 2026,
+   "venue": "arXiv 2607.19444",
+   "url": "https://arxiv.org/abs/2607.19444",
+   "kind": "dataset",
+   "topics": [
+    "data"
+   ],
+   "machines": [
+    "ship"
+   ],
+   "summary": "Open data from a marine diesel test bed with several faults.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "marine-survey-2024",
+   "title": "A Survey on Data-Driven Fault Diagnostic Techniques for Marine Diesel Engines",
+   "authors": "",
+   "year": 2024,
+   "venue": "arXiv 2404.10363",
+   "url": "https://arxiv.org/abs/2404.10363",
+   "kind": "review",
+   "topics": [
+    "ml",
+    "deep"
+   ],
+   "machines": [
+    "ship"
+   ],
+   "summary": "Sorts the methods used on ship engines by signal and by fault.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "marine-ml-2023",
+   "title": "Ship Diesel Engine Fault Diagnosis Using Data Science and Machine Learning",
+   "authors": "",
+   "year": 2023,
+   "venue": "Electronics 12(18), 3860",
+   "url": "https://doi.org/10.3390/electronics12183860",
+   "kind": "method",
+   "topics": [
+    "ml"
+   ],
+   "machines": [
+    "ship"
+   ],
+   "summary": "Vibration and noise features from six cylinders of a real ship engine.",
+   "start": false,
+   "added": "2026-12-25"
   }
  ]
 }

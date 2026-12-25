@@ -1,16 +1,17 @@
 # Mission Fault Diagnostics
 
-An open learning platform for fault diagnosis of rotating machines: bearings, gearboxes, wind turbines and aircraft engines. Animated machines, working signal-processing labs, a catalogue of 107 public datasets and a growing paper library.
+An open learning platform for fault diagnosis of rotating machines: from palm-size drones to launch rockets, submarines and wind turbines. An animated atlas of 42 machines, working signal-processing labs, a catalogue of 113 public datasets and a growing paper library.
 
 **Open the site:** https://21zubair.github.io/mission-fault-diagnostics/
 
-![Start page with an animated bearing](docs/home.jpg)
+![Start page with machines in space, air, land and sea](docs/home.jpg)
 
 ## What is inside
 
 | Section | Folder | Pages |
 |---|---|---|
-| Machines | `content/machines/` | bearings, gears, planetary gearboxes, wind turbines, aircraft engines, rotors |
+| Machine atlas | `content/world/`, `data/machines.json` | 42 machines in 7 groups, 30 components and 14 fault types, all with animated drawings; damage a part, see its spectrum and hear it |
+| Mechanisms | `content/machines/` | bearings, gears, planetary gearboxes, wind turbines, aircraft engines, rotors |
 | Signal processing | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, mode decomposition |
 | Features | `content/features/` | statistical features, entropy step by step, multiscale and multivariate |
 | Learning | `content/learning/` | machine learning, deep learning, transfer, federated, foundation models, honest evaluation |
@@ -29,6 +30,14 @@ Link papers, do not upload publisher PDFs. The folder `private/` is ignored by G
 ## Change a page
 
 Edit the Markdown file in `content/`. Formulas use `$...$` and `$$...$$`. A line `[lab:bearing]` places a lab. To add a page, create the file and list it in `data/topics.json`.
+
+## Add a machine
+
+1. Draw it in `assets/js/art.js` (a 240 × 160 box; wrap each part in `q('part-id', ...)`).
+2. Describe it in `data/machines.json` with the same part ids and the position `at` of each part.
+3. Run `python tools/validate.py`.
+
+Colours live at the top of `assets/css/site.css`, one tint per section.
 
 ## Run it on your computer
 

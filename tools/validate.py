@@ -35,6 +35,18 @@ for s in topics["sections"]:
             for l in re.findall(r"^\[lab:([\w-]+)", text, re.M):
                 need(l in labs, f"{page.name}: unknown lab {l}")
 
+fleet = read("data/machines.json")
+art = (root / "assets/js/art.js").read_text(encoding="utf-8")
+faults = {f["id"] for f in fleet["faults"]}
+for m in fleet["machines"]:
+    need(re.search(rf"^    {m['id']}: \(\)", art, re.M), f"machine {m['id']}: no drawing in art.js")
+    for d in m["datasets"]:
+        need(d in ids, f"machine {m['id']}: unknown dataset {d}")
+    for r in m["learn"]:
+        need(r in routes, f"machine {m['id']}: unknown page {r}")
+    for p in m["parts"]:
+        need(p["fault"] in faults, f"machine {m['id']}: unknown fault {p['fault']}")
+
 if "--links" in sys.argv:
     for x in papers["papers"] + data["datasets"]:
         try:
@@ -44,5 +56,5 @@ if "--links" in sys.argv:
             if getattr(e, "code", 0) in (404, 410) or not hasattr(e, "code"):  # 403 usually means "no robots", not a dead link
                 print("CHECK LINK", x["id"], x["url"], e)
 
-print("\n".join(errors) or f"OK: {len(papers['papers'])} papers, {len(data['datasets'])} datasets, {len(routes)} pages")
+print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(data['datasets'])} datasets, {len(routes)} pages")
 sys.exit(bool(errors))

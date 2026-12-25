@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mission Fault Diagnostics</title>
-<meta name="claude:search" content="An open learning platform for fault diagnosis of rotating machines. Animated bearings, gearboxes, wind turbines and aero-engines show how faults create signals; labs cover envelope analysis, entropy features, machine learning and deep learning. Includes a searchable catalogue of public datasets and a growing research paper library.">
+<meta name="claude:search" content="An open learning platform for fault diagnosis of rotating machines, in bright soft colours. An animated atlas of 42 machines, from drones and jets to rockets, submarines, trains and turbines, lets you damage a part, see its signal and hear it. Labs cover envelope analysis, entropy and machine learning, with a searchable list of public datasets and papers.">
 <meta name="description" content="Learn fault diagnosis of rotating machines from A to Z: animated machines, signal processing labs, public datasets and recent research.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a31a6'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3Ccircle cx='23' cy='9' r='3.4' fill='%23ff6a3d'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23cfe8ff'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%234b6493' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%234b6493' stroke-width='2.4'/%3E%3Ccircle cx='23' cy='9' r='3.4' fill='%23ff4d40'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/art.css">
 </head>
 <body>
 <a class="skip" href="#home" id="skip">Skip to content</a>
 <header class="top">
-  <a class="brand" href="#home">Mission Fault Diagnostics</a>
+  <a class="brand" href="#home" id="brand"><span>Mission Fault<br>Diagnostics</span></a>
   <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Sections"></nav>
-  <form class="find" role="search" id="find"><label class="sr" for="q">Search topics, datasets and papers</label><input id="q" type="search" placeholder="Search everything" autocomplete="off"></form>
+  <form class="find" role="search" id="find"><label class="sr" for="q">Search topics, datasets and papers</label><input id="q" type="search" placeholder="Search" autocomplete="off"></form>
 </header>
 <div id="results" class="results" hidden></div>
 <main id="view" tabindex="-1"><p class="wait">Loading the page…</p></main>
@@ -28,11 +29,13 @@
 <script src="assets/vendor/marked.min.js"></script>
 <script src="assets/js/dsp.js"></script>
 <script src="assets/js/lab.js"></script>
+<script src="assets/js/art.js"></script>
 <script src="assets/js/labs/machines.js"></script>
 <script src="assets/js/labs/signals.js"></script>
 <script src="assets/js/labs/features.js"></script>
 <script src="assets/js/labs/learning.js"></script>
 <script src="assets/js/labs/datasets.js"></script>
+<script src="assets/js/labs/fleet.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

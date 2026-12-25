@@ -1,0 +1,23 @@
+/* Animated drawings. Speeds can be scaled with --k (bigger = slower). */
+.art{display:block;overflow:hidden;stroke:#4b6493;stroke-width:1.6px;stroke-linejoin:round}
+.sp{animation:sp calc(var(--d,2s)*var(--k,1)) linear infinite}.rv{animation-direction:reverse}
+.fl{animation:fl calc(var(--d,1s)*var(--k,1)) linear infinite}
+.tw{animation:tw calc(var(--d,1s)*var(--k,1)) steps(4) infinite}
+.ud{animation:ud calc(var(--d,1s)*var(--k,1)) ease-in-out infinite alternate}.pst{animation-duration:calc(var(--d,1s)*var(--k,1)*.5);--u:16px}
+.up{animation:up var(--d,3s) linear infinite}.bb{animation:bb var(--d,5s) ease-in-out infinite alternate}
+.fk{animation:fk var(--d,.5s) ease-in-out infinite alternate}.dr{animation:dr var(--d,5s) linear infinite}
+.dl{animation:dl calc(var(--d,1s)*var(--k,1)) linear infinite;--x:-18px}.dl2{animation:dl calc(var(--d,1s)*var(--k,1)) linear infinite;--x:14px}
+.cv{animation:cv calc(var(--d,6s)*var(--k,1)) linear infinite}.sw{animation:sw var(--d) ease-in-out infinite alternate;transform-origin:88px 112px}.sw2{animation:sw2 var(--d) ease-in-out infinite alternate;transform-origin:118px 46px}
+.jm{animation:jm calc(var(--d)*var(--k,1)) ease-in infinite}.lift{animation:lift var(--d) ease-in-out infinite alternate}.rv2{animation-direction:alternate-reverse}
+.sk{animation:sk 2.6s steps(6) infinite alternate}.sh{animation:sh var(--d,.4s) linear infinite}.hop{animation:hop var(--d) ease-in infinite}.pop{animation:pop var(--d) ease-out infinite}.wh{animation:wh var(--d) linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}@keyframes fl{0%{transform:scaleY(1)}50%{transform:scaleY(-1)}100%{transform:scaleY(1)}}
+@keyframes tw{0%{transform:translate(-1.5px,-1.5px)}100%{transform:translate(1.5px,1.5px)}}@keyframes ud{from{transform:translateY(0)}to{transform:translateY(var(--u,4px))}}
+@keyframes up{0%{transform:translateY(12px);opacity:0}20%{opacity:1}100%{transform:translateY(-44px);opacity:0}}@keyframes bb{from{transform:translateY(-2px)}to{transform:translateY(3px)}}
+@keyframes fk{from{opacity:1}to{opacity:.35}}@keyframes dr{to{transform:translateX(24px)}}@keyframes dl{to{transform:translateX(var(--x))}}
+@keyframes cv{from{transform:translateX(20px)}to{transform:translateX(204px)}}@keyframes sw{from{transform:rotate(-7deg)}to{transform:rotate(9deg)}}@keyframes sw2{from{transform:rotate(-8deg)}to{transform:rotate(13deg)}}
+@keyframes jm{0%{transform:none}45%{transform:translate(12px,-48px)}100%{transform:none}}@keyframes lift{from{transform:translateY(24px)}to{transform:translateY(-14px)}}
+@keyframes sk{from{transform:rotate(-14deg)}to{transform:rotate(8deg)}}@keyframes sh{0%{transform:translate(0,0)}25%{transform:translate(1.6px,-1.2px)}50%{transform:translate(-1.2px,1.6px)}75%{transform:translate(1.4px,1px)}}
+@keyframes hop{0%{transform:translateX(-34px)}45%{transform:translateX(-3px)}52%{transform:translate(0,7px)}60%{transform:translate(4px,-2px)}100%{transform:translateX(36px)}}@keyframes pop{0%{transform:none;opacity:1}100%{opacity:0;transform:translateY(-8px)}}
+@keyframes wh{0%{transform:translate(12px,0)}25%{transform:translate(0,12px)}50%{transform:translate(-12px,0)}75%{transform:translate(0,-12px)}100%{transform:translate(12px,0)}}
+.still .sp,.still .fl,.still .tw,.still .ud,.still .up,.still .bb,.still .fk,.still .dr,.still .dl,.still .dl2,.still .cv,.still .jm,.still .lift,.still .sk,.still .sw,.still .sw2,.still .sh,.still .hop,.still .pop,.still .wh{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.art *{animation:none!important}}

@@ -96,5 +96,5 @@
   }
   const legend = (g, items, x, y) => { g.font = '14px Barlow, sans-serif'; g.textAlign = 'left'; items.forEach(([n, c]) => { g.fillStyle = c; g.beginPath(); g.arc(x + 5, y - 4.5, 5, 0, 7); g.fill(); g.fillStyle = color('ink'); g.fillText(n, x + 15, y); x += g.measureText(n).width + 34; }); };
 
-  window.Lab = { define: (id, fn) => defs[id] = fn, build, color, plot, bars, legend, el, short, still, mount(rootEl) { rootEl.querySelectorAll('[data-lab]').forEach(h => { const f = defs[h.dataset.lab]; if (f) try { f(h, h.dataset); } catch (e) { console.error(h.dataset.lab, e); h.textContent = 'This lab could not start. Reload the page to try again.'; } }); kick(); } };
+  window.Lab = { reset: () => { cache = {}; }, define: (id, fn) => defs[id] = fn, build, color, plot, bars, legend, el, short, still, mount(rootEl) { rootEl.querySelectorAll('[data-lab]').forEach(h => { const f = defs[h.dataset.lab]; if (f) try { f(h, h.dataset); } catch (e) { console.error(h.dataset.lab, e); h.textContent = 'This lab could not start. Reload the page to try again.'; } }); kick(); } };
 })();

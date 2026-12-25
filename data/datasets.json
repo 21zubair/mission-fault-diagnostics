@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "count": 107,
+ "count": 113,
  "credit": "Facts for entries marked \"bauler\" come from awesome-bearing-dataset and BearingDatasets by Victor Bauler (MIT licence). Notes are our own.",
  "datasets": [
   {
@@ -3474,6 +3474,208 @@
    ],
    "url": "https://doi.org/10.5281/zenodo.3384388",
    "full": "MIMII"
+  },
+  {
+   "yearApprox": false,
+   "task": "diagnosis",
+   "faults": "seeded",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": "https://ieeexplore.ieee.org/document/10156238/",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "Twenty indoor flights of a small quadcopter with chipped or bent propellers, recorded by four accelerometers and four gyroscopes. The usual starting point for drone faults.",
+   "star": true,
+   "src": "added",
+   "checked": true,
+   "id": "padre",
+   "name": "PADRE drone propellers",
+   "inst": "Poznan University of Technology",
+   "country": "Poland",
+   "year": 2023,
+   "machines": [
+    "uav",
+    "rotor"
+   ],
+   "signals": [
+    "vibration",
+    "gyroscope"
+   ],
+   "url": "https://github.com/AeroLabPUT/UAV_measurement_data",
+   "full": "PADRE drone propellers"
+  },
+  {
+   "yearApprox": true,
+   "task": "diagnosis",
+   "faults": "seeded",
+   "fs": null,
+   "licence": "MIT",
+   "licClass": "open",
+   "paper": null,
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "More than 200 autonomous flights of a palm-size drone with structural damage, mainly to the propellers.",
+   "star": false,
+   "src": "added",
+   "checked": true,
+   "id": "crazypad",
+   "name": "CrazyPAD nano drone",
+   "inst": "AerialRoboticsUUST",
+   "country": "Vietnam",
+   "year": 2024,
+   "machines": [
+    "uav",
+    "rotor"
+   ],
+   "signals": [
+    "flight log",
+    "vibration",
+    "gyroscope"
+   ],
+   "url": "https://github.com/AerialRoboticsUUST/CrazyPAD",
+   "full": "CrazyPAD nano drone"
+  },
+  {
+   "yearApprox": false,
+   "task": "diagnosis and prognostics",
+   "faults": "natural",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": "https://doi.org/10.3390/s24134258",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "A real crack grows through a planet gear of a full-size helicopter gearbox. Started from a machined notch, then left to grow. Rare and demanding.",
+   "star": true,
+   "src": "added",
+   "checked": true,
+   "id": "hums2023",
+   "name": "HUMS2023 helicopter gearbox",
+   "inst": "Defence Science and Technology Group",
+   "country": "Australia",
+   "year": 2023,
+   "machines": [
+    "helicopter",
+    "planetary",
+    "gearbox"
+   ],
+   "signals": [
+    "vibration"
+   ],
+   "url": "https://www.dst.defence.gov.au/our-technologies/helicopter-main-rotor-gearbox-planet-gear-fatigue-crack-propagation-test",
+   "full": "HUMS2023 helicopter gearbox"
+  },
+  {
+   "yearApprox": true,
+   "task": "diagnosis",
+   "faults": "simulated",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": null,
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "Simulated torque signals of satellite reaction wheels with several fault classes. IEEE DataPort may ask you to sign in.",
+   "star": false,
+   "src": "added",
+   "checked": false,
+   "id": "reaction-wheel",
+   "name": "Satellite reaction wheel (simulated)",
+   "inst": "IEEE DataPort record",
+   "country": "not stated",
+   "year": 2022,
+   "machines": [
+    "space",
+    "motor"
+   ],
+   "signals": [
+    "torque"
+   ],
+   "url": "https://dx.doi.org/10.21227/jr1c-bm66",
+   "full": "Satellite reaction wheel (simulated)"
+  },
+  {
+   "yearApprox": false,
+   "task": "diagnosis",
+   "faults": "seeded",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": "https://arxiv.org/abs/2607.19444",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "A turbocharged three-cylinder marine diesel on a test bed, healthy and with several faults. The paper gives the download link.",
+   "star": true,
+   "src": "added",
+   "checked": true,
+   "id": "marine-engine",
+   "name": "Marine Engine Fault Dataset",
+   "inst": "See the data paper",
+   "country": "not stated",
+   "year": 2026,
+   "machines": [
+    "ship"
+   ],
+   "signals": [
+    "engine sensors"
+   ],
+   "url": "https://arxiv.org/abs/2607.19444",
+   "full": "Marine Engine Fault Dataset"
+  },
+  {
+   "yearApprox": false,
+   "task": "diagnosis",
+   "faults": "mixed",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": "https://www.nature.com/articles/s41597-026-07924-7",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "Thermal and performance data of marine diesel engines from simulation and from a ship in service. No vibration.",
+   "star": false,
+   "src": "added",
+   "checked": true,
+   "id": "marine-thermal",
+   "name": "Marine diesel thermal faults",
+   "inst": "See the data paper",
+   "country": "not stated",
+   "year": 2026,
+   "machines": [
+    "ship"
+   ],
+   "signals": [
+    "temperature",
+    "pressure",
+    "performance data"
+   ],
+   "url": "https://www.nature.com/articles/s41597-026-07924-7",
+   "full": "Marine diesel thermal faults"
   }
  ]
 }

@@ -1,9 +1,41 @@
 {
  "sections": [
   {
+   "id": "world",
+   "title": "Machine atlas",
+   "icon": "all",
+   "blurb": "Every kind of rotating machine, from a dental drill to a launch rocket.",
+   "topics": [
+    {
+     "id": "all",
+     "title": "All machines",
+     "words": "drone aircraft ship train turbine pump industry atlas",
+     "related": {}
+    },
+    {
+     "id": "size",
+     "title": "Size and speed",
+     "words": "mass rpm small large tip speed",
+     "related": {}
+    },
+    {
+     "id": "parts",
+     "title": "Parts and components",
+     "words": "bearing gear shaft propeller impeller motor coupling",
+     "related": {}
+    },
+    {
+     "id": "faults",
+     "title": "Fault types",
+     "words": "spall crack wear pitting unbalance misalignment looseness rub cavitation icing whirl",
+     "related": {}
+    }
+   ]
+  },
+  {
    "id": "machines",
-   "title": "Machines",
-   "blurb": "How each machine works, what breaks, and which frequencies the fault creates.",
+   "title": "Mechanisms",
+   "blurb": "How bearings, gears, turbines and rotors work, and which frequencies their faults create.",
    "topics": [
     {
      "id": "bearing",
@@ -81,11 +113,12 @@
       "machine": "rotor"
      }
     }
-   ]
+   ],
+   "icon": "gear"
   },
   {
    "id": "signals",
-   "title": "Signal processing",
+   "title": "Signals",
    "blurb": "Tools that turn a noisy trace into evidence you can point to.",
    "topics": [
     {
@@ -174,7 +207,8 @@
       ]
      }
     }
-   ]
+   ],
+   "icon": "fourier"
   },
   {
    "id": "features",
@@ -222,7 +256,8 @@
       ]
      }
     }
-   ]
+   ],
+   "icon": "statistical"
   },
   {
    "id": "learning",
@@ -313,7 +348,8 @@
       ]
      }
     }
-   ]
+   ],
+   "icon": "deep-learning"
   },
   {
    "id": "datasets",
@@ -338,7 +374,8 @@
      "words": "different sampling rates sensors units resample harmonise window",
      "related": {}
     }
-   ]
+   ],
+   "icon": "catalogue"
   },
   {
    "id": "research",
@@ -369,7 +406,8 @@
      "words": "upload article contribute",
      "related": {}
     }
-   ]
+   ],
+   "icon": "library"
   }
  ]
 }
