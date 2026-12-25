@@ -175,7 +175,7 @@
     const m = L.canvas(w => Math.max(250, Math.min(420, w * .74)), 'Cutaway of a twin-shaft turbofan'), p = L.canvas(400, 'Frequencies of a dual-rotor engine'); L.layout(m, p); pick(L, m, AE, 'engine'); let a1 = 0, a2 = 0;
     const flow = Array.from({ length: 90 }, (_, i) => ({ s: noise(i + 1) + .5, r: noise(i * 3 + 7) + .5, by: i % 3 }));
     L.draw = (t, dt) => {
-      const v = L.v, g = L.begin(m), W = g.w, H = g.h, x = a => a * W, cy = H * .48, R = H * .36, hot = id => v.part === id; a1 += dt * v.n1 / 1500; a2 += dt * v.n2 / 1500; g.strokeStyle = LINE; g.lineWidth = 1.6;
+      const v = L.v, g = L.begin(m), W = g.w, H = g.h, x = a => a * W, cy = H * .455, R = H * .35, hot = id => v.part === id; a1 += dt * v.n1 / 1500; a2 += dt * v.n2 / 1500; g.strokeStyle = LINE; g.lineWidth = 1.6;
       const core = u => u < .2 ? .52 : u < .47 ? .52 - (u - .2) * .75 : u < .6 ? .34 : .34 + (u - .6) * .85, hubr = u => u < .2 ? .16 : u < .47 ? .16 + (u - .2) * .3 : u < .6 ? .22 : .22 - (u - .6) * .1;
       const curve = (f, s) => { g.beginPath(); for (let u = .2; u <= .84; u += .02) g.lineTo(x(u), cy + s * R * f(u)); g.stroke(); };
       for (const s of [-1, 1]) { g.beginPath(); g.moveTo(x(.06), cy + s * R * 1.05); g.quadraticCurveTo(x(.04), cy + s * R * 1.14, x(.1), cy + s * R * 1.19); g.quadraticCurveTo(x(.4), cy + s * R * 1.28, x(.72), cy + s * R * .98); g.lineTo(x(.72), cy + s * R * .93); g.quadraticCurveTo(x(.4), cy + s * R * 1.1, x(.06), cy + s * R * 1.05); g.fillStyle = '#ffffff22'; g.fill(); g.stroke(); curve(core, s); }
