@@ -1,0 +1,1171 @@
+{
+ "updated": "2026-12-25",
+ "topics": {
+  "signal": "Signal processing",
+  "entropy": "Entropy features",
+  "ml": "Machine learning",
+  "deep": "Deep learning",
+  "transfer": "Transfer and generalisation",
+  "foundation": "Foundation models",
+  "llm": "Language models and agents",
+  "federated": "Federated learning",
+  "physics": "Physics and prior knowledge",
+  "twin": "Digital twins",
+  "xai": "Explainability",
+  "generative": "Generative models",
+  "fusion": "Sensor fusion",
+  "prognostics": "Prognostics",
+  "evaluation": "Honest evaluation",
+  "data": "Datasets"
+ },
+ "papers": [
+  {
+   "id": "physfd-2026",
+   "title": "PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models",
+   "authors": "",
+   "year": 2026,
+   "venue": "arXiv 2612.24409",
+   "url": "https://arxiv.org/abs/2612.24409",
+   "kind": "method",
+   "topics": [
+    "foundation",
+    "physics"
+   ],
+   "machines": [
+    "bearing",
+    "gearbox"
+   ],
+   "summary": "Trains a foundation model on fault signals generated from physics, to get around the shortage of labelled machine data.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tfc-mmfd-2026",
+   "title": "A Time-Frequency-Condition Multimodal Fusion Foundation Model for Universal Rotating-Machinery Fault Diagnosis under Multi-Element Heterogeneous Scenarios",
+   "authors": "",
+   "year": 2026,
+   "venue": "arXiv 2611.15051",
+   "url": "https://arxiv.org/abs/2611.15051",
+   "kind": "method",
+   "topics": [
+    "foundation",
+    "fusion",
+    "llm"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Turns time, frequency and operating-condition information into tokens for a language-model backbone. Tested over ten public bearing datasets.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tsfm-load-2026",
+   "title": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
+   "authors": "",
+   "year": 2026,
+   "venue": "arXiv 2611.39203",
+   "url": "https://arxiv.org/abs/2611.39203",
+   "kind": "benchmark",
+   "topics": [
+    "foundation",
+    "evaluation"
+   ],
+   "machines": [
+    "motor"
+   ],
+   "summary": "Asks whether general time-series models survive a load change when the split is free of leakage. Uses motor current.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "unifault-2025",
+   "title": "UniFault: A Fault Diagnosis Foundation Model from Bearing Data",
+   "authors": "",
+   "year": 2025,
+   "venue": "arXiv 2504.01373",
+   "url": "https://arxiv.org/abs/2504.01373",
+   "kind": "method",
+   "topics": [
+    "foundation"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Pretrains one model on pooled bearing datasets, then adapts it to a new machine with few labels.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "phm-gpt-2026",
+   "title": "PHM-GPT: A large language model for prognostics and health management",
+   "authors": "",
+   "year": 2026,
+   "venue": "Engineering 63, 156-172",
+   "url": "https://scholar.google.com/scholar?q=%22PHM-GPT%22+prognostics+and+health+management",
+   "kind": "method",
+   "topics": [
+    "llm"
+   ],
+   "machines": [],
+   "summary": "A language model specialised for maintenance and health management questions.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "llm-explain-2026",
+   "title": "Large language models for explainable fault diagnosis of machines",
+   "authors": "",
+   "year": 2026,
+   "venue": "Engineering Applications of Artificial Intelligence 163",
+   "url": "https://doi.org/10.1016/j.engappai.2025.113131",
+   "kind": "method",
+   "topics": [
+    "llm",
+    "xai"
+   ],
+   "machines": [],
+   "summary": "Encodes time series for a language model and tunes it with instructions so the diagnosis comes with an explanation.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "llm-agents-2026",
+   "title": "Bearing Fault Diagnosis with Tool-Augmented LLM Agents: A Rule-Verified Multi-Agent System for Collaborative Manufacturing",
+   "authors": "",
+   "year": 2026,
+   "venue": "Information 17(12), 1197",
+   "url": "https://www.mdpi.com/2078-2489/17/12/1197",
+   "kind": "method",
+   "topics": [
+    "llm",
+    "evaluation"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Fixed frequency rules check whatever the agents claim. A useful, critical look at what language models really add over classical diagnosis.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "esg-agent-2026",
+   "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
+   "authors": "",
+   "year": 2026,
+   "venue": "arXiv 2612.13230",
+   "url": "https://arxiv.org/abs/2612.13230",
+   "kind": "method",
+   "topics": [
+    "llm"
+   ],
+   "machines": [
+    "planetary",
+    "gearbox"
+   ],
+   "summary": "An agent that collects and tracks spectral evidence before naming a planetary gear fault.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "agentic4pdm-2026",
+   "title": "Agentic4PDM: Host-Governed Evidence Admissibility for Industrial Fault Diagnosis",
+   "authors": "",
+   "year": 2026,
+   "venue": "arXiv 2610.17786",
+   "url": "https://arxiv.org/abs/2610.17786",
+   "kind": "method",
+   "topics": [
+    "llm"
+   ],
+   "machines": [],
+   "summary": "Sets rules for which evidence an industrial diagnosis agent may use.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "diagllm-2025",
+   "title": "DiagLLM: multimodal reasoning with large language model for explainable bearing fault diagnosis",
+   "authors": "",
+   "year": 2025,
+   "venue": "Journal article",
+   "url": "https://www.semanticscholar.org/paper/56974fd4f43aab51fc5cf16ce4f245de9eda2826",
+   "kind": "method",
+   "topics": [
+    "llm",
+    "xai",
+    "fusion"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Uses a multimodal language model to transfer between bearing datasets when labels are scarce.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "aerogpt-2025",
+   "title": "AeroGPT: Leveraging Large-Scale Audio Model for Aero-Engine Bearing Fault Diagnosis",
+   "authors": "",
+   "year": 2025,
+   "venue": "arXiv 2506.16225",
+   "url": "https://arxiv.org/abs/2506.16225",
+   "kind": "method",
+   "topics": [
+    "llm",
+    "foundation"
+   ],
+   "machines": [
+    "aero-engine",
+    "bearing"
+   ],
+   "summary": "Treats vibration as sound and adapts a large audio model to aero-engine bearings, including the HIT inter-shaft data.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "leakage-2026",
+   "title": "Towards a more realistic evaluation of machine learning models for bearing fault diagnosis",
+   "authors": "J. P. Vieira, V. A. Bauler, R. K. Rosa, D. Silva",
+   "year": 2026,
+   "venue": "Mechanical Systems and Signal Processing",
+   "url": "https://doi.org/10.1016/j.ymssp.2026.114640",
+   "kind": "benchmark",
+   "topics": [
+    "evaluation"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Shows that splitting by segment or by condition inflates accuracy, and argues for splits where no physical bearing is shared. Read this before designing any experiment.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "unida-2026",
+   "title": "Universal domain adaptation with adaptive dual-confidence bounds for rotating machinery fault diagnosis",
+   "authors": "",
+   "year": 2026,
+   "venue": "Mechanical Systems and Signal Processing 258, 114723",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S0888327026004516",
+   "kind": "method",
+   "topics": [
+    "transfer"
+   ],
+   "machines": [],
+   "summary": "Domain adaptation when the new machine may show fault types the training data never had.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "osdg-2026",
+   "title": "Prototype-driven open-set domain generalization for rotating machinery fault diagnosis via multiview adversarial purification",
+   "authors": "",
+   "year": 2026,
+   "venue": "Knowledge-Based Systems 348",
+   "url": "https://doi.org/10.1016/j.knosys.2026.116372",
+   "kind": "method",
+   "topics": [
+    "transfer"
+   ],
+   "machines": [],
+   "summary": "Generalises to unseen conditions and also flags samples that belong to no known class.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dgm-review-2026",
+   "title": "A Review of Fault Diagnosis Technology for Rotating Machinery Based on Deep Generative Models",
+   "authors": "",
+   "year": 2026,
+   "venue": "Sensors 26(21), 6883",
+   "url": "https://doi.org/10.3390/s26216883",
+   "kind": "review",
+   "topics": [
+    "generative",
+    "deep"
+   ],
+   "machines": [],
+   "summary": "Surveys GANs, VAEs and diffusion models for data generation, adaptation and fusion.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "xai-review-2026",
+   "title": "Explainable Artificial Intelligence in Rotating Machinery Fault Diagnosis: A Comprehensive Review and Emerging Trends",
+   "authors": "",
+   "year": 2026,
+   "venue": "Sensors 26(17), 5379",
+   "url": "https://doi.org/10.3390/s26175379",
+   "kind": "review",
+   "topics": [
+    "xai"
+   ],
+   "machines": [],
+   "summary": "A systematic review of how diagnosis models are explained and where those explanations fall short.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "prior-review-2026",
+   "title": "Review of fault diagnosis for rotating machinery: Prior knowledge integration in data-driven methods benefits model interpretability and generalizability",
+   "authors": "Jiaming Li et al.",
+   "year": 2026,
+   "venue": "Mechanical Systems and Signal Processing 242, 113623",
+   "url": "https://doi.org/10.1016/j.ymssp.2025.113623",
+   "kind": "review",
+   "topics": [
+    "physics",
+    "xai"
+   ],
+   "machines": [],
+   "summary": "Groups the field into fault mechanisms, signal processing and machine learning, and shows how knowledge of the first two helps the third.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "aero-review-2026",
+   "title": "Progress in Aero-Engine Fault Signal Recognition and Intelligent Diagnosis",
+   "authors": "",
+   "year": 2026,
+   "venue": "Machines 14, 118",
+   "url": "https://www.researchgate.net/publication/399919928_Progress_in_Aero-Engine_Fault_Signal_Recognition_and_Intelligent_Diagnosis",
+   "kind": "review",
+   "topics": [
+    "signal",
+    "deep"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "summary": "Follows aero-engine diagnosis from classical signal methods to learning models, by failure type.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dt-review-2026",
+   "title": "Digital twins assisted for fault diagnosis of rotating machinery: a review",
+   "authors": "J. Wei, L. Wu et al.",
+   "year": 2026,
+   "venue": "Measurement 257, 118843",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S026322412502202X",
+   "kind": "review",
+   "topics": [
+    "twin"
+   ],
+   "machines": [],
+   "summary": "How twins are built, what data they produce and where they have been used on rotating machines.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "sinc-bapsi-2026",
+   "title": "Sinc-BAPSI: A Fault Diagnosis Network with Band-Aligned Interaction Across Measurement Points for Aero-Engine Inter-Shaft Bearings Under Unseen Operating Conditions",
+   "authors": "",
+   "year": 2026,
+   "venue": "Sensors 26(22), 7296",
+   "url": "https://www.mdpi.com/1424-8220/26/22/7296",
+   "kind": "method",
+   "topics": [
+    "deep",
+    "transfer",
+    "fusion"
+   ],
+   "machines": [
+    "aero-engine",
+    "bearing"
+   ],
+   "summary": "Learns filter banks and combines casing sensors, tested on speed pairs kept out of training.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hit-pipeline-2026",
+   "title": "End-to-End Deep Learning Pipeline for Multi-Sensor Aircraft Engine Vibration Fault Diagnosis",
+   "authors": "",
+   "year": 2026,
+   "venue": "Aerospace 13(7), 591",
+   "url": "https://www.mdpi.com/2226-4310/13/7/591",
+   "kind": "benchmark",
+   "topics": [
+    "deep",
+    "fusion"
+   ],
+   "machines": [
+    "aero-engine",
+    "bearing"
+   ],
+   "summary": "A protocol-first baseline on the HIT inter-shaft dataset. Good to reproduce before proposing something new.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hit-transformer-2026",
+   "title": "A fault diagnosis method for aero-engine inter-shaft bearings based on 1DCNN-Transformer-BiGRU",
+   "authors": "",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "url": "https://www.nature.com/articles/s41598-026-61710-4",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "aero-engine",
+    "bearing"
+   ],
+   "summary": "Combines convolution, attention and recurrent layers on the HIT data.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "snu-2026",
+   "title": "A planetary gearbox dataset for fault diagnosis across multiple operating conditions, fault types, and severity levels",
+   "authors": "Yoo, Kim, Ha, Youn",
+   "year": 2026,
+   "venue": "Scientific Data",
+   "url": "https://www.nature.com/articles/s41597-026-09117-8",
+   "kind": "dataset",
+   "topics": [
+    "data"
+   ],
+   "machines": [
+    "planetary",
+    "gearbox"
+   ],
+   "summary": "Data paper for the SNU planetary set. Also compares earlier public planetary datasets.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fedanchor-2026",
+   "title": "FedAnchor: Anchored and Adaptive Federated Learning for Fault Diagnosis in Resource-Constrained Industrial IoT",
+   "authors": "",
+   "year": 2026,
+   "venue": "Machines 14(7), 809",
+   "url": "https://doi.org/10.3390/machines14070809",
+   "kind": "method",
+   "topics": [
+    "federated"
+   ],
+   "machines": [],
+   "summary": "Federated training when clients differ in memory, participation and data distribution.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "ssl-fl-2026",
+   "title": "Data-driven predictive maintenance of induction motors using self-supervised and federated learning on noisy current and vibration signals",
+   "authors": "",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "url": "https://www.nature.com/articles/s41598-026-46550-6",
+   "kind": "method",
+   "topics": [
+    "federated",
+    "foundation"
+   ],
+   "machines": [
+    "motor"
+   ],
+   "summary": "Learns from unlabelled signals first, then shares model updates between sites.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fm-fl-2026",
+   "title": "Foundation model-based federated learning for machine fault diagnosis",
+   "authors": "",
+   "year": 2026,
+   "venue": "Journal article",
+   "url": "https://www.researchgate.net/publication/400919880_Foundation_model-based_federated_learning_for_machine_fault_diagnosis",
+   "kind": "method",
+   "topics": [
+    "federated",
+    "foundation"
+   ],
+   "machines": [],
+   "summary": "Uses pseudo features from a foundation model to pull local and global models together on non-IID data.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "vsm-entropy-2026",
+   "title": "Variable-Step Multiscale Generalized Gaussian Distribution Generalized Rényi Fuzzy Dispersion Transfer Entropy for Bearing Fault Diagnosis",
+   "authors": "",
+   "year": 2026,
+   "venue": "Entropy 28(11), 1250",
+   "url": "https://www.mdpi.com/1099-4300/28/11/1250",
+   "kind": "method",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "A recent dispersion-entropy variant compared with six others on CWRU, HUST and Ottawa.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "svsmfde-2026",
+   "title": "A rolling bearing fault diagnosis method based on stacking variable step-size multiscale fuzzy dispersion entropy and MDSCNN-Transformer",
+   "authors": "",
+   "year": 2026,
+   "venue": "Journal of Mechanical Science and Technology 40, 3347-3365",
+   "url": "https://doi.org/10.1007/s12206-026-0413-8",
+   "kind": "method",
+   "topics": [
+    "entropy",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Feeds multiscale fuzzy dispersion entropy to a convolution and attention network.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "entropy-mode-2026",
+   "title": "Rolling Bearing Fault Diagnosis Using Entropy-Guided Mode Selection and Weighted Multi-domain Features",
+   "authors": "",
+   "year": 2026,
+   "venue": "Iranian J. of Science and Technology, Trans. of Mechanical Engineering",
+   "url": "https://doi.org/10.1007/s40997-026-01083-1",
+   "kind": "method",
+   "topics": [
+    "entropy",
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Lets permutation entropy and mutual information choose how many modes a decomposition should have.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "ae-gear-2026",
+   "title": "Multi-scale entropy analysis of acoustic emission for gearbox fault severity classification",
+   "authors": "",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "url": "https://www.nature.com/articles/s41598-026-37858-4",
+   "kind": "method",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "summary": "Sixteen entropy features from acoustic emission, aimed at how bad a gear fault is.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "eepdan-2026",
+   "title": "Entropy-Embedded Partial Domain Adaption Network for Digital Twin-Enhanced Rolling Bearing Fault Diagnosis",
+   "authors": "Xinyue Wang, Teng Wang, Yongchao Zhang, Qing Ni, Yongbo Li",
+   "year": 2026,
+   "venue": "IEEE journal",
+   "url": "https://pure.nwpu.edu.cn/en/publications/entropy-embedded-partial-domain-adaption-network-for-digital-twin/",
+   "kind": "method",
+   "topics": [
+    "entropy",
+    "transfer",
+    "twin"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Simulated data from a twin supports a real bearing, with entropy guiding the adaptation. From the NPU group.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "chain-2026",
+   "title": "A Multi-level Information Integration Framework for Physically Verifiable Fault Diagnosis of Rotating Machinery",
+   "authors": "Y. Chen, J. Liu, Y. Li et al.",
+   "year": 2026,
+   "venue": "arXiv 2607.22797",
+   "url": "https://arxiv.org/abs/2607.22797",
+   "kind": "method",
+   "topics": [
+    "physics",
+    "llm"
+   ],
+   "machines": [],
+   "summary": "Integrates information at several levels so that a diagnosis can be checked against physics.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "extrica-2026",
+   "title": "A framework for automated vibration-based fault diagnostics of rotating machinery using supervised machine learning algorithms",
+   "authors": "",
+   "year": 2026,
+   "venue": "Journal of Vibroengineering",
+   "url": "https://doi.org/10.21595/jve.2026.25912",
+   "kind": "method",
+   "topics": [
+    "ml"
+   ],
+   "machines": [],
+   "summary": "A clear classical pipeline from raw vibration to features to supervised classifiers.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fde-2025",
+   "title": "Fuzzy diversity entropy as a nonlinear measure for the intelligent fault diagnosis of rotating machinery",
+   "authors": "Zehang Jiao, Khandaker Noman, Qingbo He, Zichen Deng, Yongbo Li, K. Eliker",
+   "year": 2025,
+   "venue": "Advanced Engineering Informatics",
+   "url": "https://pure.nwpu.edu.cn/en/publications/fuzzy-diversity-entropy-as-a-nonlinear-measure-for-the-intelligen/",
+   "kind": "method",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Softens the pattern boundaries of diversity entropy with fuzzy membership. From the NPU group.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dg-survey-2025",
+   "title": "Domain generalization for rotating machinery fault diagnosis: A survey",
+   "authors": "",
+   "year": 2025,
+   "venue": "Advanced Engineering Informatics 64, 103063",
+   "url": "https://scholar.google.com/scholar?q=%22Domain+generalization+for+rotating+machinery+fault+diagnosis%3A+A+survey%22",
+   "kind": "review",
+   "topics": [
+    "transfer"
+   ],
+   "machines": [],
+   "summary": "Organises methods that must work on an operating condition never seen in training.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "imperfect-2025",
+   "title": "Review of intelligent fault diagnosis for rotating machinery under imperfect data conditions",
+   "authors": "",
+   "year": 2025,
+   "venue": "Expert Systems with Applications",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S095741742501348X",
+   "kind": "review",
+   "topics": [
+    "data",
+    "deep"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "summary": "Covers scarce, imbalanced, noisy and unlabelled data, and releases the UM gearbox dataset.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dt-rul-2025",
+   "title": "Digital twin-inspired methods for rotating machinery intelligent fault diagnosis and remaining useful life prediction: A state-of-the-art review and future challenges",
+   "authors": "",
+   "year": 2025,
+   "venue": "Mechanical Systems and Signal Processing 232, 112770",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S0888327025004716",
+   "kind": "review",
+   "topics": [
+    "twin",
+    "prognostics"
+   ],
+   "machines": [],
+   "summary": "Twins for both diagnosis and life prediction, with the open problems listed.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "ercmvmde-2025",
+   "title": "Fault Diagnosis of Wind Turbine Gearbox Based on Improved Multivariate Variational Mode Decomposition and Ensemble Refined Composite Multivariate Multiscale Dispersion Entropy",
+   "authors": "",
+   "year": 2025,
+   "venue": "Entropy 27(2), 192",
+   "url": "https://doi.org/10.3390/e27020192",
+   "kind": "method",
+   "topics": [
+    "entropy",
+    "signal",
+    "fusion"
+   ],
+   "machines": [
+    "wind-turbine",
+    "gearbox"
+   ],
+   "summary": "Decomposes several channels together, then measures multivariate dispersion entropy.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "ceemdan-2026",
+   "title": "CEEMDAN-Based Multiscale CNN for Wind Turbine Gearbox Fault Detection",
+   "authors": "",
+   "year": 2026,
+   "venue": "arXiv 2601.06217",
+   "url": "https://arxiv.org/abs/2601.06217",
+   "kind": "method",
+   "topics": [
+    "signal",
+    "deep"
+   ],
+   "machines": [
+    "wind-turbine",
+    "gearbox"
+   ],
+   "summary": "Decomposition followed by a multiscale network on the NREL gearbox data.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "xgb-wt-2025",
+   "title": "Fault Diagnosis of Wind Turbine Drivetrains Using XGBoost-Assisted Discriminative Frequency Band Identification and a CNN-Transformer Network",
+   "authors": "",
+   "year": 2025,
+   "venue": "Applied Sciences 15(23), 12726",
+   "url": "https://doi.org/10.3390/app152312726",
+   "kind": "method",
+   "topics": [
+    "ml",
+    "deep"
+   ],
+   "machines": [
+    "wind-turbine",
+    "planetary"
+   ],
+   "summary": "Boosted trees choose the useful bands before a network sees the signal.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "care-2024",
+   "title": "CARE to Compare: A real-world dataset for anomaly detection in wind turbine data",
+   "authors": "C. Gück, C. M. A. Roelofs, S. Faulstich",
+   "year": 2024,
+   "venue": "Data 9(12), 138",
+   "url": "https://doi.org/10.3390/data9120138",
+   "kind": "dataset",
+   "topics": [
+    "data",
+    "evaluation"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "summary": "Data and a scoring rule that rewards early, reliable alarms rather than plain accuracy.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mcc5-2024",
+   "title": "Multi-mode fault diagnosis datasets of gearbox under variable working conditions",
+   "authors": "",
+   "year": 2024,
+   "venue": "Data in Brief",
+   "url": "https://doi.org/10.1016/j.dib.2024.110453",
+   "kind": "dataset",
+   "topics": [
+    "data"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "summary": "Data paper for the MCC5-THU gearbox with time-varying speed and load.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hit-2023",
+   "title": "Inter-shaft Bearing Fault Diagnosis Based on Aero-engine System: A Benchmarking Dataset Study",
+   "authors": "L. Hou, H. Yi, Y. Jin, M. Gui, L. Sui, J. Zhang, Y. Chen",
+   "year": 2023,
+   "venue": "Journal of Dynamics, Monitoring and Diagnostics 2(4), 228-242",
+   "url": "https://doi.org/10.37965/jdmd.2023.314",
+   "kind": "dataset",
+   "topics": [
+    "data",
+    "deep"
+   ],
+   "machines": [
+    "aero-engine",
+    "bearing"
+   ],
+   "summary": "Introduces the dual-rotor aero-engine bearing data.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "ncmapss-2021",
+   "title": "Aircraft Engine Run-to-Failure Dataset under Real Flight Conditions for Prognostics and Diagnostics",
+   "authors": "M. Arias Chao, C. Kulkarni, K. Goebel, O. Fink",
+   "year": 2021,
+   "venue": "Data 6(1), 5",
+   "url": "https://doi.org/10.3390/data6010005",
+   "kind": "dataset",
+   "topics": [
+    "data",
+    "prognostics"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "summary": "Describes N-CMAPSS and how its degradation is simulated.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dg-bench-2024",
+   "title": "Domain generalization for cross-domain fault diagnosis: An application-oriented perspective and a benchmark study",
+   "authors": "C. Zhao et al.",
+   "year": 2024,
+   "venue": "Reliability Engineering & System Safety 245, 109964",
+   "url": "https://doi.org/10.1016/j.ress.2024.109964",
+   "kind": "benchmark",
+   "topics": [
+    "transfer"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Compares generalisation methods under one protocol. Reference paper for HUSTbearing.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dl-bench-2020",
+   "title": "Deep Learning Algorithms for Rotating Machinery Intelligent Diagnosis: An Open Source Benchmark Study",
+   "authors": "Z. Zhao, T. Li, J. Wu, C. Sun, S. Wang, R. Yan, X. Chen",
+   "year": 2020,
+   "venue": "ISA Transactions; arXiv 2003.03315",
+   "url": "https://arxiv.org/abs/2003.03315",
+   "kind": "benchmark",
+   "topics": [
+    "deep",
+    "evaluation"
+   ],
+   "machines": [
+    "bearing",
+    "gearbox"
+   ],
+   "summary": "Runs common networks over seven public datasets and publishes the code.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "smith-2015",
+   "title": "Rolling element bearing diagnostics using the Case Western Reserve University data: A benchmark study",
+   "authors": "W. A. Smith, R. B. Randall",
+   "year": 2015,
+   "venue": "Mechanical Systems and Signal Processing 64-65, 100-131",
+   "url": "https://doi.org/10.1016/j.ymssp.2015.04.021",
+   "kind": "benchmark",
+   "topics": [
+    "signal",
+    "evaluation"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Goes record by record through CWRU and says which ones really show the fault. Essential before using CWRU.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "randall-2011",
+   "title": "Rolling element bearing diagnostics: A tutorial",
+   "authors": "R. B. Randall, J. Antoni",
+   "year": 2011,
+   "venue": "Mechanical Systems and Signal Processing 25(2), 485-520",
+   "url": "https://doi.org/10.1016/j.ymssp.2010.07.017",
+   "kind": "foundation",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "The clearest explanation of why envelope analysis works.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "kurtogram-2007",
+   "title": "Fast computation of the kurtogram for the detection of transient faults",
+   "authors": "J. Antoni",
+   "year": 2007,
+   "venue": "Mechanical Systems and Signal Processing 21(1), 108-124",
+   "url": "https://doi.org/10.1016/j.ymssp.2005.12.002",
+   "kind": "foundation",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Finds the frequency band where impacts stand out, automatically.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "feng-2012",
+   "title": "Vibration signal models for fault diagnosis of planetary gearboxes",
+   "authors": "Z. Feng, M. J. Zuo",
+   "year": 2012,
+   "venue": "Journal of Sound and Vibration 331, 4919-4939",
+   "url": "https://doi.org/10.1016/j.jsv.2012.05.039",
+   "kind": "foundation",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "planetary",
+    "gearbox"
+   ],
+   "summary": "Derives where planetary gear faults appear in the spectrum.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "emd-1998",
+   "title": "The empirical mode decomposition and the Hilbert spectrum for nonlinear and non-stationary time series analysis",
+   "authors": "N. E. Huang et al.",
+   "year": 1998,
+   "venue": "Proceedings of the Royal Society A 454, 903-995",
+   "url": "https://doi.org/10.1098/rspa.1998.0193",
+   "kind": "foundation",
+   "topics": [
+    "signal"
+   ],
+   "machines": [],
+   "summary": "The original data-driven decomposition.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "vmd-2014",
+   "title": "Variational Mode Decomposition",
+   "authors": "K. Dragomiretskiy, D. Zosso",
+   "year": 2014,
+   "venue": "IEEE Transactions on Signal Processing 62(3), 531-544",
+   "url": "https://doi.org/10.1109/TSP.2013.2288675",
+   "kind": "foundation",
+   "topics": [
+    "signal"
+   ],
+   "machines": [],
+   "summary": "Splits a signal into narrow bands by solving an optimisation problem.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "pe-2002",
+   "title": "Permutation Entropy: A Natural Complexity Measure for Time Series",
+   "authors": "C. Bandt, B. Pompe",
+   "year": 2002,
+   "venue": "Physical Review Letters 88, 174102",
+   "url": "https://doi.org/10.1103/PhysRevLett.88.174102",
+   "kind": "foundation",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Counts orderings of neighbouring samples.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "sampen-2000",
+   "title": "Physiological time-series analysis using approximate entropy and sample entropy",
+   "authors": "J. S. Richman, J. R. Moorman",
+   "year": 2000,
+   "venue": "American Journal of Physiology: Heart 278(6), H2039-H2049",
+   "url": "https://doi.org/10.1152/ajpheart.2000.278.6.H2039",
+   "kind": "foundation",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Removes the self-matching bias of approximate entropy.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fuzzyen-2007",
+   "title": "Characterization of Surface EMG Signal Based on Fuzzy Entropy",
+   "authors": "W. Chen, Z. Wang, H. Xie, W. Yu",
+   "year": 2007,
+   "venue": "IEEE Trans. Neural Systems and Rehabilitation Engineering 15(2), 266-272",
+   "url": "https://doi.org/10.1109/TNSRE.2007.897025",
+   "kind": "foundation",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Replaces the hard matching threshold by a smooth one.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mse-2002",
+   "title": "Multiscale Entropy Analysis of Complex Physiologic Time Series",
+   "authors": "M. Costa, A. L. Goldberger, C.-K. Peng",
+   "year": 2002,
+   "venue": "Physical Review Letters 89, 068102",
+   "url": "https://doi.org/10.1103/PhysRevLett.89.068102",
+   "kind": "foundation",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Measures entropy after averaging the signal at growing scales.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "de-2016",
+   "title": "Dispersion Entropy: A Measure for Time-Series Analysis",
+   "authors": "M. Rostaghi, H. Azami",
+   "year": 2016,
+   "venue": "IEEE Signal Processing Letters 23(5), 610-614",
+   "url": "https://doi.org/10.1109/LSP.2016.2542881",
+   "kind": "foundation",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Maps amplitudes to classes and counts the patterns they form. Fast, and it keeps amplitude information.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mde-2021",
+   "title": "Multiscale Diversity Entropy: A Novel Dynamical Measure for Fault Diagnosis of Rotating Machinery",
+   "authors": "Xianzhi Wang, Shubin Si, Yongbo Li",
+   "year": 2021,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "url": "https://pure.nwpu.edu.cn/en/publications/multiscale-diversity-entropy-a-novel-dynamical-measure-for-fault-/",
+   "kind": "method",
+   "topics": [
+    "entropy",
+    "ml"
+   ],
+   "machines": [],
+   "summary": "Diversity entropy over several scales with an extreme learning machine. From the NPU group.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "entropy-review-2018",
+   "title": "The Entropy Algorithm and Its Variants in the Fault Diagnosis of Rotating Machinery: A Review",
+   "authors": "Yongbo Li, Xihui Liang, Shubin Si et al.",
+   "year": 2018,
+   "venue": "IEEE Access",
+   "url": "https://www.researchgate.net/publication/328842861_The_Entropy_Algorithm_and_Its_Variants_in_the_Fault_Diagnosis_of_Rotating_Machinery_A_Review",
+   "kind": "review",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "The map of entropy methods for machines. Start here for entropy features.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "lei-2020",
+   "title": "Applications of machine learning to machine fault diagnosis: A review and roadmap",
+   "authors": "Y. Lei, B. Yang, X. Jiang, F. Jia, N. Li, A. K. Nandi",
+   "year": 2020,
+   "venue": "Mechanical Systems and Signal Processing 138, 106587",
+   "url": "https://doi.org/10.1016/j.ymssp.2019.106587",
+   "kind": "review",
+   "topics": [
+    "ml",
+    "deep",
+    "transfer"
+   ],
+   "machines": [],
+   "summary": "Past, present and future of learning-based diagnosis in one place.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "lei-2018",
+   "title": "Machinery health prognostics: A systematic review from data acquisition to RUL prediction",
+   "authors": "Y. Lei, N. Li, L. Guo, N. Li, T. Yan, J. Lin",
+   "year": 2018,
+   "venue": "Mechanical Systems and Signal Processing 104, 799-834",
+   "url": "https://doi.org/10.1016/j.ymssp.2017.11.016",
+   "kind": "review",
+   "topics": [
+    "prognostics"
+   ],
+   "machines": [],
+   "summary": "The standard introduction to health indicators and remaining useful life.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "wdcnn-2017",
+   "title": "A New Deep Learning Model for Fault Diagnosis with Good Anti-Noise and Domain Adaptation Ability on Raw Vibration Signals",
+   "authors": "W. Zhang, G. Peng, C. Li, Y. Chen, Z. Zhang",
+   "year": 2017,
+   "venue": "Sensors 17(2), 425",
+   "url": "https://doi.org/10.3390/s17020425",
+   "kind": "foundation",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "WDCNN: a wide first kernel acts like a learned filter. Still the baseline to beat.",
+   "start": true,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "shao-2019",
+   "title": "Highly Accurate Machine Fault Diagnosis Using Deep Transfer Learning",
+   "authors": "S. Shao, S. McAleer, R. Yan, P. Baldi",
+   "year": 2019,
+   "venue": "IEEE Transactions on Industrial Informatics 15(4), 2446-2455",
+   "url": "https://doi.org/10.1109/TII.2018.2864759",
+   "kind": "foundation",
+   "topics": [
+    "transfer",
+    "deep",
+    "data"
+   ],
+   "machines": [
+    "gearbox",
+    "bearing"
+   ],
+   "summary": "Reuses an image network on time-frequency pictures. Source of the SEU gearbox data.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fedavg-2017",
+   "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+   "authors": "B. McMahan, E. Moore, D. Ramage, S. Hampson, B. Agüera y Arcas",
+   "year": 2017,
+   "venue": "AISTATS; arXiv 1602.05629",
+   "url": "https://arxiv.org/abs/1602.05629",
+   "kind": "foundation",
+   "topics": [
+    "federated"
+   ],
+   "machines": [],
+   "summary": "Introduces FedAvg: train locally, average the weights.",
+   "start": false,
+   "added": "2026-12-25"
+  }
+ ]
+}

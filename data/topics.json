@@ -1,0 +1,375 @@
+{
+ "sections": [
+  {
+   "id": "machines",
+   "title": "Machines",
+   "blurb": "How each machine works, what breaks, and which frequencies the fault creates.",
+   "topics": [
+    {
+     "id": "bearing",
+     "title": "Rolling bearings",
+     "words": "ball roller race cage BPFO BPFI BSF FTF spall fault frequency",
+     "related": {
+      "machine": "bearing",
+      "datasets": [
+       "cwru",
+       "paderborn",
+       "uored"
+      ]
+     }
+    },
+    {
+     "id": "gear",
+     "title": "Gear pairs",
+     "words": "tooth crack pitting wear mesh frequency sidebands parallel gearbox",
+     "related": {
+      "machine": "gearbox",
+      "datasets": [
+       "uconn-gear",
+       "mcc5-gearbox",
+       "phm09"
+      ]
+     }
+    },
+    {
+     "id": "planetary",
+     "title": "Planetary gearboxes",
+     "words": "sun planet ring carrier epicyclic",
+     "related": {
+      "machine": "planetary",
+      "datasets": [
+       "bjut-wt",
+       "snu-planetary"
+      ]
+     }
+    },
+    {
+     "id": "wind-turbine",
+     "title": "Wind turbines",
+     "words": "drivetrain SCADA generator main bearing yaw pitch",
+     "related": {
+      "machine": "wind-turbine",
+      "datasets": [
+       "care",
+       "wt-hss",
+       "nrel-grc"
+      ]
+     }
+    },
+    {
+     "id": "aero-engine",
+     "title": "Aircraft engines",
+     "words": "turbofan inter-shaft bearing compressor turbine gas path N1 N2",
+     "related": {
+      "machine": "aero-engine",
+      "datasets": [
+       "hit-intershaft",
+       "ncmapss"
+      ]
+     }
+    },
+    {
+     "id": "rotor",
+     "title": "Shafts and rotors",
+     "words": "unbalance misalignment looseness rub orbit order",
+     "related": {
+      "datasets": [
+       "mafaulda",
+       "kaist-load",
+       "uoemd"
+      ],
+      "machine": "rotor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "signals",
+   "title": "Signal processing",
+   "blurb": "Tools that turn a noisy trace into evidence you can point to.",
+   "topics": [
+    {
+     "id": "fourier",
+     "title": "Fourier and sampling",
+     "words": "FFT spectrum aliasing resolution window",
+     "related": {
+      "topics": [
+       "signal"
+      ],
+      "datasets": [
+       "mfpt",
+       "cwru"
+      ]
+     }
+    },
+    {
+     "id": "envelope",
+     "title": "Envelope analysis",
+     "words": "demodulation Hilbert bandpass kurtogram resonance",
+     "related": {
+      "topics": [
+       "signal"
+      ],
+      "datasets": [
+       "mfpt",
+       "cwru",
+       "wt-hss"
+      ]
+     }
+    },
+    {
+     "id": "time-frequency",
+     "title": "Time-frequency maps",
+     "words": "STFT spectrogram run-up non-stationary",
+     "related": {
+      "topics": [
+       "signal"
+      ],
+      "datasets": [
+       "sqv",
+       "ottawa-2018"
+      ]
+     }
+    },
+    {
+     "id": "order-tracking",
+     "title": "Order tracking",
+     "words": "angular resampling variable speed tacholess synchronous average",
+     "related": {
+      "topics": [
+       "signal"
+      ],
+      "datasets": [
+       "ottawa-2018",
+       "mcc5-gearbox",
+       "bjut-wt"
+      ]
+     }
+    },
+    {
+     "id": "wavelet",
+     "title": "Wavelets",
+     "words": "CWT DWT Morlet scalogram",
+     "related": {
+      "topics": [
+       "signal"
+      ],
+      "datasets": [
+       "mfpt",
+       "uconn-gear"
+      ]
+     }
+    },
+    {
+     "id": "decomposition",
+     "title": "Mode decomposition",
+     "words": "EMD EEMD CEEMDAN VMD",
+     "related": {
+      "topics": [
+       "signal"
+      ],
+      "datasets": [
+       "bjut-wt",
+       "cwru"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "features",
+   "title": "Features",
+   "blurb": "Numbers that describe the state of a machine, from RMS to entropy.",
+   "topics": [
+    {
+     "id": "statistical",
+     "title": "Time and frequency features",
+     "words": "RMS kurtosis crest factor health indicator",
+     "related": {
+      "topics": [
+       "ml",
+       "prognostics"
+      ],
+      "datasets": [
+       "wt-hss",
+       "ims",
+       "xjtu-sy"
+      ]
+     }
+    },
+    {
+     "id": "entropy",
+     "title": "Entropy, step by step",
+     "words": "Shannon permutation sample approximate fuzzy dispersion entropy",
+     "related": {
+      "topics": [
+       "entropy"
+      ]
+     }
+    },
+    {
+     "id": "multiscale",
+     "title": "Multiscale, hierarchical, multivariate",
+     "words": "coarse graining Haar tree multichannel entropy",
+     "related": {
+      "topics": [
+       "entropy"
+      ],
+      "datasets": [
+       "kaist-load",
+       "bjut-wt",
+       "seu"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "learning",
+   "title": "Learning",
+   "blurb": "From nearest neighbours to foundation models, and how to test them honestly.",
+   "topics": [
+    {
+     "id": "machine-learning",
+     "title": "Machine learning",
+     "words": "SVM random forest kNN XGBoost feature selection",
+     "related": {
+      "topics": [
+       "ml"
+      ],
+      "datasets": [
+       "uconn-gear",
+       "paderborn"
+      ]
+     }
+    },
+    {
+     "id": "deep-learning",
+     "title": "Deep learning",
+     "words": "CNN transformer LSTM autoencoder WDCNN attention",
+     "related": {
+      "topics": [
+       "deep"
+      ],
+      "datasets": [
+       "paderborn",
+       "hustbearing",
+       "seu"
+      ]
+     }
+    },
+    {
+     "id": "transfer",
+     "title": "Transfer and generalisation",
+     "words": "domain adaptation generalization zero-shot few-shot open set",
+     "related": {
+      "topics": [
+       "transfer"
+      ],
+      "datasets": [
+       "hustbearing",
+       "paderborn",
+       "mcc5-gearbox"
+      ]
+     }
+    },
+    {
+     "id": "federated",
+     "title": "Federated learning",
+     "words": "FedAvg privacy non-IID clients",
+     "related": {
+      "topics": [
+       "federated"
+      ],
+      "datasets": [
+       "kelmarsh",
+       "care"
+      ]
+     }
+    },
+    {
+     "id": "foundation-models",
+     "title": "Foundation models and language models",
+     "words": "pretraining LLM agent masked",
+     "related": {
+      "topics": [
+       "foundation",
+       "llm"
+      ]
+     }
+    },
+    {
+     "id": "evaluation",
+     "title": "Honest evaluation",
+     "words": "data leakage split cross-validation metrics significance",
+     "related": {
+      "topics": [
+       "evaluation"
+      ],
+      "datasets": [
+       "paderborn",
+       "uored",
+       "hust-hanoi"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "datasets",
+   "title": "Datasets",
+   "blurb": "Public data from around the world.",
+   "topics": [
+    {
+     "id": "catalogue",
+     "title": "Dataset catalogue",
+     "words": "download public data list",
+     "related": {}
+    },
+    {
+     "id": "choose",
+     "title": "Which one should I use?",
+     "words": "recommend choose benchmark",
+     "related": {}
+    },
+    {
+     "id": "heterogeneous",
+     "title": "Heterogeneous data",
+     "words": "different sampling rates sensors units resample harmonise window",
+     "related": {}
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": "Research",
+   "blurb": "Papers, frontiers and a reading order.",
+   "topics": [
+    {
+     "id": "library",
+     "title": "Paper library",
+     "words": "articles journals recent",
+     "related": {}
+    },
+    {
+     "id": "frontiers",
+     "title": "State of the art",
+     "words": "trends open problems 2026",
+     "related": {}
+    },
+    {
+     "id": "start",
+     "title": "Where to start reading",
+     "words": "classic tutorial review reading list",
+     "related": {}
+    },
+    {
+     "id": "add",
+     "title": "Add a paper",
+     "words": "upload article contribute",
+     "related": {}
+    }
+   ]
+  }
+ ]
+}

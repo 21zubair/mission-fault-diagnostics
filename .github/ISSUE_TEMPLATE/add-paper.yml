@@ -1,0 +1,19 @@
+name: Add a paper
+description: Put a research paper into the library
+title: "Add paper: "
+body:
+  - type: input
+    id: doi
+    attributes: { label: DOI or link, placeholder: "10.1016/j.ymssp.2026.114640 or an arXiv link" }
+    validations: { required: true }
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      description: "One or more of: signal, entropy, ml, deep, transfer, foundation, llm, federated, physics, twin, xai, generative, fusion, prognostics, evaluation, data"
+  - type: input
+    id: kind
+    attributes: { label: Type, description: "method, review, benchmark, dataset or foundation" }
+  - type: textarea
+    id: summary
+    attributes: { label: What it shows, description: "One or two sentences in your own words. Do not paste the abstract." }

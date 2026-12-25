@@ -1,0 +1,17 @@
+# Once a month, and whenever you press "Run workflow": fill in missing authors and look for dead links.
+name: Maintain the library
+on: { workflow_dispatch: {}, schedule: [{ cron: "17 3 2 * *" }] }
+permissions: { contents: write, pages: write }
+concurrency: papers
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/add_paper.py --fill-missing
+      - run: python3 tools/validate.py --links
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet data/papers.json || { git add data/papers.json && git commit -m "Fill in missing authors" && git push && gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; }

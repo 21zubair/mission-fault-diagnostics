@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Check data files and pages. Run before you push: python tools/validate.py [--links]"""
+import json, re, sys, urllib.request
+from pathlib import Path
+
+root = Path(__file__).resolve().parent.parent
+read = lambda p: json.loads((root / p).read_text(encoding="utf-8"))
+errors, topics, papers, data = [], read("data/topics.json"), read("data/papers.json"), read("data/datasets.json")
+need = lambda c, m: None if c else errors.append(m)
+
+for kind, items in (("paper", papers["papers"]), ("dataset", data["datasets"])):
+    seen = set()
+    for x in items:
+        need(x["id"] not in seen, f"{kind} id used twice: {x['id']}")
+        seen.add(x["id"])
+        need(x["url"].startswith("https://"), f"{kind} {x['id']}: link must start with https://")
+        need(1900 < x["year"] < 2100, f"{kind} {x['id']}: year {x['year']}")
+for p in papers["papers"]:
+    need(p["title"], f"paper {p['id']}: no title")
+    for t in p["topics"]:
+        need(t in papers["topics"], f"paper {p['id']}: unknown topic {t}")
+ids = {d["id"] for d in data["datasets"]}
+labs = set(re.findall(r"define\('([\w-]+)'", "".join(f.read_text(encoding="utf-8") for f in (root / "assets/js/labs").glob("*.js")))) | {"spectrogram", "orders"}
+routes = {f"{s['id']}-{t['id']}" for s in topics["sections"] for t in s["topics"]}
+for s in topics["sections"]:
+    for t in s["topics"]:
+        page = root / "content" / s["id"] / (t["id"] + ".md")
+        need(page.exists(), f"missing page {page}")
+        for d in t["related"].get("datasets", []):
+            need(d in ids, f"{t['id']}: unknown dataset {d}")
+        if page.exists():
+            text = page.read_text(encoding="utf-8")
+            for r in re.findall(r"\]\(#([\w-]+)\)", text):
+                need(r in routes, f"{page.name}: broken link #{r}")
+            for l in re.findall(r"^\[lab:([\w-]+)", text, re.M):
+                need(l in labs, f"{page.name}: unknown lab {l}")
+
+if "--links" in sys.argv:
+    for x in papers["papers"] + data["datasets"]:
+        try:
+            req = urllib.request.Request(x["url"], headers={"User-Agent": "Mozilla/5.0 (link check)"})
+            urllib.request.urlopen(req, timeout=30).close()
+        except Exception as e:
+            if getattr(e, "code", 0) in (404, 410) or not hasattr(e, "code"):  # 403 usually means "no robots", not a dead link
+                print("CHECK LINK", x["id"], x["url"], e)
+
+print("\n".join(errors) or f"OK: {len(papers['papers'])} papers, {len(data['datasets'])} datasets, {len(routes)} pages")
+sys.exit(bool(errors))
