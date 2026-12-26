@@ -389,6 +389,12 @@
      "related": {}
     },
     {
+     "id": "latest",
+     "title": "New papers",
+     "words": "latest newest daily automatic update recent articles",
+     "related": {}
+    },
+    {
      "id": "frontiers",
      "title": "State of the art",
      "words": "trends open problems 2026",

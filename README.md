@@ -16,9 +16,13 @@ An open learning platform for fault diagnosis of rotating machines: from palm-si
 | Features | `content/features/` | statistical features, entropy step by step, multiscale and multivariate |
 | Learning | `content/learning/` | machine learning, deep learning, transfer, federated, foundation models, honest evaluation |
 | Datasets | `content/datasets/`, `data/datasets.json` | catalogue, how to choose, heterogeneous data |
-| Research | `content/research/`, `data/papers.json` | library, state of the art, reading order |
+| Research | `content/research/`, `data/papers.json`, `data/latest.json` | library, new papers every day, state of the art, reading order |
 
 The labs compute real algorithms on simulated signals in your browser. There is no server, no tracking and nothing to install.
+
+## New papers, every day
+
+The workflow **Find new papers** runs every morning. It asks Crossref and arXiv for papers on fault diagnosis of rotating machines and lists them on the page [New papers](https://21zubair.github.io/mission-fault-diagnostics/#research-latest). These entries are found by a program and not checked by a person; the library itself changes only when you add a paper. The search words are at the top of `tools/find_papers.py`.
 
 ## Add a paper
 

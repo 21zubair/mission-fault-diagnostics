@@ -2,7 +2,9 @@
 import json, sys, tempfile, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+import datetime
 import add_paper as ap
+import find_papers as fp
 
 CROSSREF = {"message": {"title": ["A <i>Test</i>  Paper"], "author": [{"given": "Zubair", "family": "Ahmed"}, {"given": "Yong-Bo", "family": "Li"}],
             "container-title": ["Some Journal"], "volume": "12", "issue": "3", "page": "1-9", "published": {"date-parts": [[2026, 5]]}}}
@@ -37,3 +39,27 @@ class T(unittest.TestCase):
     def test_unknown_topic(self):
         with self.assertRaises(SystemExit):
             ap.add("10.1000/abc.1", ["nonsense"], "method", "")
+
+
+class Finder(unittest.TestCase):
+    def test_relevant(self):
+        for t in ["Generalizing Bearing Fault Diagnosis to Physically Unseen Bearings", "Concept drift in gearbox condition monitoring", "Remaining useful life prediction of aero-engines", "Building a benchmark for rotating machinery fault diagnosis"]:
+            self.assertTrue(fp.relevant(t), t)
+        for t in ["Bearing capacity of piles near a fault", "Normal fault growth in a rift basin", "Software fault prediction", "Corrigendum to: Bearing fault diagnosis", "Inverter fault diagnosis in motor drives", "Bearing design with low friction"]:
+            self.assertFalse(fp.relevant(t), t)
+
+        self.assertTrue(fp.relevant("Fault Diagnosis Under Unknown Operating Conditions", "preprint"))
+        self.assertFalse(fp.relevant("Fault Diagnosis Under Unknown Operating Conditions", "journal"))
+
+    def test_label(self):
+        x = fp.label("Multiscale dispersion entropy for planetary gearbox fault diagnosis: a review")
+        self.assertEqual((x["kind"], x["topics"], x["machines"]), ("review", ["entropy"], ["gearbox", "planetary"]))
+
+    def test_merge(self):
+        day = datetime.date(2026, 12, 26)
+        new = lambda n, date="2026-12-20": dict(title=f"Bearing fault diagnosis {n}", url=f"https://doi.org/10.1/{n}", date=date)
+        once, fresh = fp.merge([], [new(1), new(1), new(2), new(3, "2026-01-01")], [new(2)], day)
+        self.assertEqual([p["title"][-1] for p in once], ["1"], "no duplicates, nothing from the library, nothing old")
+        again, fresh = fp.merge(once, [new(1)], [], day)
+        self.assertEqual((again, fresh), (once, []), "a second run changes nothing")
+        self.assertEqual(fp.merge(once, [], [new(1)], day)[0], [], "a paper that moved to the library leaves the list")
