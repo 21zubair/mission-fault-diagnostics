@@ -2,23 +2,58 @@ import { Viewer, MODELS } from './viewer.js';
 import { setup } from '../3d/hands.js';
 const $ = i => document.getElementById(i), el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const n in a) n === 'on' ? Object.entries(a.on).forEach(([v, f]) => e.addEventListener(v, f)) : n === 'text' ? e.textContent = a[n] : e.setAttribute(n, a[n]); e.append(...k.filter(Boolean)); return e; };
 const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); }), clamp = (v, a, b) => Math.min(b, Math.max(a, v));
-let D, A, F, T, S, P, K, G, cur, view, rows = [];
+let D, A, F, T, S, P, K, G, Z, cur, comp = null, from = null, view, rows = [], kind = '';
 const nice = v => v >= 1 ? v.toLocaleString('en') : v, https = u => /^https:\/\//.test(u) ? u : '#';
+const usedBy = id => Object.entries(Z.use).filter(([, c]) => c === id).map(([k]) => k.split(':')), inside = i => i && i.kind === 'part' && !comp && Z.use[cur.id + ':' + i.id], comps = id => Z.components.find(c => c.id === id);
 const frame = n => F[cur.id + ':' + n] || F[n] || '';
 
 const start = async () => {
-  try { [D, A, F, T, S, P, K, G] = await Promise.all([get('../data/machines.json'), get('anatomy.json'), get('frame.json'), get('../data/topics.json'), get('../data/datasets.json'), get('../data/papers.json'), get('../data/cases.json'), get('../data/history.json')]); } catch (e) { $('name').textContent = 'The hangar did not open'; $('facts').textContent = 'Check the connection and reload the page.'; return; }
-  try { view = new Viewer($('stage'), { wheel: true, top: 92, bottom: 84, labels: innerWidth > 900 ? 'all' : '', name: i => i.kind === 'part' ? cur.parts.find(p => p.id === i.id).name : i.id, on: mark, pick: i => { if (i) rows.find(r => r.key === i.key)?.b.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } }); }
+  try { [D, A, F, T, S, P, K, G, Z] = await Promise.all([get('../data/machines.json'), get('anatomy.json'), get('frame.json'), get('../data/topics.json'), get('../data/datasets.json'), get('../data/papers.json'), get('../data/cases.json'), get('../data/history.json'), get('../data/components.json')]); } catch (e) { $('name').textContent = 'The hangar did not open'; $('facts').textContent = 'Check the connection and reload the page.'; return; }
+  try { view = new Viewer($('stage'), { wheel: true, top: 92, bottom: 84, labels: innerWidth > 900 ? 'all' : '', fly: true, name: i => (comp ? comp.pieces.find(p => p.id === i.id) : i.kind === 'part' && cur.parts.find(p => p.id === i.id))?.name || i.id, spotName: id => comp?.faults.find(f => f.id === id)?.name, spot, on: mark, pick }); }
   catch (e) { $('name').textContent = '3D is not available'; $('facts').textContent = 'This browser has 3D graphics switched off. Try Chrome or Edge.'; }
-  $('names').append(...D.groups.map(g => el('section', { 'data-g': g.id }, el('h3', { text: g.name }), ...D.machines.filter(m => m.group === g.id).map(m => { const w = el('span', { class: 'wf', 'aria-hidden': 'true' }); w.style.setProperty('--t', `url(${new URL(`thumbs/${m.id}.webp`, location.href)})`); const a = el('a', { href: '#' + m.id }, w, m.name); a.dataset.t = (m.name + ' ' + m.parts.map(p => p.name).join(' ') + ' ' + A[m.id].examples).toLowerCase(); return a; }))));
+  const link = (h, t, n, x) => { const w = el('span', { class: 'wf', 'aria-hidden': 'true' }); w.style.setProperty('--t', `url(${new URL(`thumbs/${t}.webp`, location.href)})`); const a = el('a', { href: '#' + h }, w, n); a.dataset.t = (n + ' ' + x).toLowerCase(); return a; };
+  $('names').append(el('section', { 'data-g': 'comp' }, el('h3', { text: 'Components, close up' }), ...Z.components.map(c => link('part-' + c.id, 'part-' + c.id, c.name, c.pieces.map(p => p.name).join(' ') + ' ' + c.faults.map(f => f.name).join(' ')))), ...D.groups.map(g => el('section', { 'data-g': g.id }, el('h3', { text: g.name }), ...D.machines.filter(m => m.group === g.id).map(m => link(m.id, m.id, m.name, m.parts.map(p => p.name).join(' ') + ' ' + A[m.id].examples)))));
   $('q').oninput = () => { const w = $('q').value.toLowerCase().split(/\s+/).filter(Boolean); document.querySelectorAll('#names section').forEach(s => { let n = 0; s.querySelectorAll('a').forEach(a => { a.hidden = !w.every(x => a.dataset.t.includes(x)); n += !a.hidden; }); s.hidden = !n; }); };
   $('q').onkeydown = e => { if (e.key === 'Enter') document.querySelector('#names section:not([hidden]) a:not([hidden])')?.click(); };
-  addEventListener('hashchange', open); open(); if (view) { mode(Viewer.kept() || 'xray'); $('spin').setAttribute('aria-pressed', view.spin); }
+  addEventListener('hashchange', open); open(); if (view) { draw(); $('spin').setAttribute('aria-pressed', view.spin); }
 };
 function open() {
-  const id = location.hash.slice(1); cur = D.machines.find(m => m.id === id && MODELS[id]) || D.machines.find(m => m.id === 'airliner'); document.title = cur.name + ' | Machine hangar';
-  document.querySelectorAll('#names a').forEach(a => { a.toggleAttribute('aria-current', a.hash === '#' + cur.id); if (a.hash === '#' + cur.id) a.scrollIntoView({ block: 'nearest', inline: 'center' }); });
-  $('name').textContent = cur.name; $('facts').textContent = `Mass ${cur.mass}, main rotor or shaft about ${nice(cur.rpm)} rpm`; view?.load(cur.id); split(false); info(); $('info').scrollTop = 0;
+  const q = location.hash.slice(1).split('-'), isPart = q[0] === 'part' && comps(q[1]), id = isPart ? q[2] : q[0], here = isPart ? 'part-' + q[1] : null;
+  cur = D.machines.find(m => m.id === id && MODELS[id]) || (isPart ? null : D.machines.find(m => m.id === 'airliner')); comp = isPart || null; from = comp && cur ? [cur.id, q[3]] : null; kind = ''; const key = comp ? here : cur.id;
+  document.title = (comp || cur).name + ' | Machine hangar';
+  document.querySelectorAll('#names a').forEach(a => { a.toggleAttribute('aria-current', a.hash === '#' + key); if (a.hash === '#' + key) a.scrollIntoView({ block: 'nearest', inline: 'center' }); });
+  $('name').textContent = (comp || cur).name; $('facts').textContent = comp ? `${comp.pieces.length} pieces, ${comp.faults.length} places where it fails` : `Mass ${cur.mass}, main rotor or shaft about ${nice(cur.rpm)} rpm`;
+  if (view) draw(); if (view && (view.id !== key || !view.m)) view.load(key); else view?.goTo(null); split(false); comp ? infoPart() : info(); $('info').scrollTop = 0; $('names2').setAttribute('aria-pressed', !!view?.labels);
+  if (!comp && q[1] && view) { const i = view.find('part' + q[1]); if (i) { view.chosen = null; view.choose(i); } } stage();
+}
+/* what the chosen thing offers, shown on the stage */
+function stage() {
+  const i = view?.chosen, c = inside(i), f = comp && view?.spotOn, L = comp?.faults || [], n = f ? L.findIndex(x => x.id === f.id) : -1;
+  document.querySelector('main').classList.toggle('pin', !!i); $('go').replaceChildren(...[
+    c && el('a', { class: 'btn main', href: `#part-${c}-${cur.id}-${i.id}`, text: 'Look inside: ' + comps(c).name.toLowerCase() }),
+    comp && el('button', { class: 'btn', type: 'button', text: f ? 'Next fault' : 'Show the faults one by one', on: { click: () => spot(L[(n + 1) % L.length].id) } }),
+    i && el('button', { class: 'btn', type: 'button', text: comp ? 'Show the whole component' : 'Show the whole machine', on: { click: () => { view.chosen = view.hover = null; view.goTo(null); mark(null); stage(); } } }),
+    !i && from && el('a', { class: 'btn', href: `#${from[0]}${from[1] ? '-' + from[1] : ''}`, text: 'Back to the ' + cur.name.toLowerCase() })].filter(Boolean));
+}
+function pick(i) { if (!i) mark(null); else rows.find(r => r.key === i.key)?.b.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); if (!comp) { const h = `#${cur.id}${i && i.kind === 'part' ? '-' + i.id : ''}`; try { if (location.hash && location.hash !== h) history.replaceState(null, '', h); } catch (e) { } } rows.filter(r => r.f).forEach(r => r.b.classList.remove('on')); stage(); }
+function spot(id) {
+  if (!id) { view.chosen = view.hover = null; view.goTo(null); mark(null); stage(); return; } const f = comp.faults.find(x => x.id === id); if (kind && f.kind !== kind) filter(''); view.spot(id); mark(view.chosen); rows.forEach(r => { if (r.f) r.b.classList.toggle('on', r.f === id); }); rows.find(r => r.f === id)?.b.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); stage();
+}
+function filter(k) { kind = k; if (view?.near) { view.chosen = view.hover = null; view.goTo(null); rows.forEach(r => r.b.classList.remove('on')); stage(); } document.querySelectorAll('#kinds button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k)); $('kindtext').textContent = k ? Z.kinds[k].text : 'Choose a kind to see only those places.'; for (const f of comp.faults) { const off = !!k && f.kind !== k; rows.find(r => r.f === f.id).b.hidden = off; const s = view?.spotList.find(s => s.id === f.id); if (s) s.off = off; } view?.markSpots(); }
+function infoPart() {
+  const c = comp, box = $('info'), piece = id => c.pieces.find(p => p.id === id).name, U = usedBy(c.id); rows = []; const [s, ...t] = c.route.split('-'), topic = T.sections.find(x => x.id === s).topics.find(x => x.id === t.join('-')).title;
+  const own = from?.[1] && cur.parts.find(p => p.id === from[1]);
+  const row = (o, ...k) => { const b = el('button', { type: 'button', class: 'row ' + o.c, on: o.on }, ...k); rows.push({ key: o.key, f: o.f, b }); return b; };
+  box.replaceChildren(...[
+    from && el('a', { class: 'btn', href: `#${from[0]}${from[1] ? '-' + from[1] : ''}`, text: 'Back to the ' + cur.name.toLowerCase() }), el('p', { class: 'lead', text: c.text }),
+    own && el('p', {}, el('b', { text: `In the ${cur.name.toLowerCase()} (${own.name.toLowerCase()}, ${nice(own.rpm)} rpm): ` }), own.fails + ' ', el('b', { text: 'Found by: ' }), own.found),
+    el('h3', { text: 'Where it fails, and how' }), el('p', { text: 'The numbers are the red marks on the model. Click one to fly there.' }),
+    el('div', { id: 'kinds', role: 'group', 'aria-label': 'Kinds of faults' }, ...['', ...new Set(c.faults.map(f => f.kind))].map(k => el('button', { type: 'button', 'data-k': k, 'aria-pressed': !k, text: k ? Z.kinds[k].name : 'All kinds', on: { click: () => filter(k) } }))), el('p', { id: 'kindtext', text: 'Choose a kind to see only those places.' }),
+    ...c.faults.map((f, n) => row({ c: 'fault', key: '', f: f.id, on: { click: () => view ? spot(view.spotOn?.id === f.id ? null : f.id) : rows.find(r => r.f === f.id).b.classList.toggle('on') } }, el('b', {}, el('span', { class: 'no', text: n + 1 }), el('span', { class: 'nm', text: f.name }), el('i', { text: Z.kinds[f.kind].name })), f.first && el('span', { class: 'first', text: 'Usually among the first' }), el('span', { class: 'more' }, el('em', { text: 'Where: ' }), piece(f.piece), el('br'), el('em', { class: 'f', text: 'Damage: ' }), f.what, el('br'), el('em', { text: 'Why: ' }), f.why, el('br'), el('em', { text: 'How you find it: ' }), f.see, el('br'), el('em', { text: 'Kind of fault: ' }), `${Z.kinds[f.kind].name}. ${Z.kinds[f.kind].text}`))),
+    el('h3', { text: 'The pieces' }), ...c.pieces.map(p => { const k = 'part' + p.id, F = c.faults.filter(f => f.piece === p.id).map(f => f.name.toLowerCase()); return row({ c: 'part', key: k, on: { pointerenter: e => { if (e.pointerType === 'mouse' && !view?.spotOn) view?.mark(view.find(k)); }, pointerleave: () => view?.mark(null), click: () => { if (!view) return; if (view.spotOn) view.chosen = null; view.choose(view.find(k)); } } }, el('b', {}, p.name), el('span', { text: p.text }), el('span', { class: 'more' }, ...(p.made ? [el('em', { text: 'Made of: ' }), p.made + '.', el('br')] : []), el('em', { class: 'f', text: 'Can suffer: ' }), F.length ? F.join(', ') + '.' : 'rarely the first to fail.')); }),
+    el('h3', { text: 'Go deeper' }), el('ul', {}, el('li', {}, el('a', { href: '../#' + c.route, text: 'Lesson: ' + topic })), c.anatomy && el('li', {}, el('a', { href: '../#' + c.anatomy, text: 'See real damage shapes and their signals in 3D' }))),
+    U.length && el('h3', { text: 'Machines that use it' }), U.length && el('ul', {}, ...U.map(([m, p]) => { const M = D.machines.find(x => x.id === m); return el('li', {}, el('a', { href: `#${m}-${p}`, text: M.name }), el('span', { text: ', ' + M.parts.find(x => x.id === p).name.toLowerCase() })); })),
+    el('p', { text: Z.note })].filter(Boolean));
 }
 function info() {
   const a = A[cur.id], items = view ? view.items() : [], L = D.machines, i = L.indexOf(cur), box = $('info'); rows = [];
@@ -28,7 +63,7 @@ function info() {
   const ext = (u, t, s) => el('li', {}, el('a', { href: https(u), rel: 'noopener', text: t }), s && el('br'), s && el('span', { text: s }));
   box.replaceChildren(...[
     el('p', { class: 'lead', text: cur.intro }), G[cur.id] && el('h3', { text: 'Where it comes from' }), G[cur.id] && el('p', { text: G[cur.id][1] }), el('h3', { text: 'How it is built' }), el('p', { text: a.how }), el('p', {}, el('b', { text: 'Seen as: ' }), a.examples + '.'),
-    el('h3', { text: 'What turns, and how it fails' }), ...cur.parts.map(p => row('part' + p.id, 'part', p.name, `${nice(p.rpm)} rpm`, '', el('span', { class: 'more' }, el('em', { class: 'f', text: 'Fails: ' }), p.fails, el('br'), el('em', { text: 'Found by: ' }), p.found))),
+    el('h3', { text: 'What turns, and how it fails' }), ...cur.parts.map(p => row('part' + p.id, 'part', p.name, `${nice(p.rpm)} rpm`, '', el('span', { class: 'more' }, el('em', { class: 'f', text: 'Fails: ' }), p.fails, el('br'), el('em', { text: 'Found by: ' }), p.found, ...(Z.use[cur.id + ':' + p.id] ? [el('br'), el('em', { text: 'Places to watch: ' }), comps(Z.use[cur.id + ':' + p.id]).faults.filter(f => f.first).map(f => f.name.toLowerCase()).join(', ') + '.'] : [])))),
     items.length && el('h3', { text: 'Body and frame' }), ...items.filter(x => x.kind !== 'part').map(x => row(x.key, '', x.id, '', frame(x.id))),
     ...K.cases.filter(c => c.machines.includes(cur.id)).sort((a, b) => b.year - a.year).flatMap((c, i) => [!i && el('h3', { text: 'When it really failed' }), el('details', { class: 'real' }, el('summary', {}, c.title, el('span', { text: `${c.place}, ${c.year}` })), ...[['What happened', c.what], ['Cause', c.cause], ['Signs before', c.signs], ['Afterwards', c.after]].map(([a, b]) => el('p', {}, el('b', { text: a + ': ' }), b)), el('ul', {}, ...c.sources.map(x => ext(x.url, x.title))))]),
     el('h3', { text: 'What makes diagnosis hard here' }), el('p', { text: cur.hard }),
@@ -39,12 +74,16 @@ function info() {
     el('p', { text: 'The model is a concept drawing made for teaching. It shows where things are, not the exact shape of a product.' }),
     el('div', { class: 'step' }, el('a', { class: 'btn', href: '#' + L[(i + L.length - 1) % L.length].id, text: 'Previous' }), el('a', { class: 'btn', href: '#' + L[(i + 1) % L.length].id, text: 'Next machine' }))].filter(Boolean));
 }
-function mark(i) { rows.forEach(r => r.b.classList.toggle('on', !!i && r.key === i.key)); }
+function mark(i) { rows.forEach(r => { if (!r.f) r.b.classList.toggle('on', !!i && r.key === i.key && !view?.spotOn); }); }
 function split(v) { view?.setOpen(v); $('split').setAttribute('aria-pressed', v); $('split').textContent = v ? 'Put together' : 'Take apart'; }
-function mode(v) { view.setMode(v); try { localStorage.setItem('mfd-draw', v); } catch (e) { } document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-checked', b.dataset.mode === v)); }
+/* the drawing last chosen; without a choice, X-ray for machines and blueprint for close-ups */
+const draw = () => show(Viewer.kept() || (comp ? 'blue' : 'xray'));
+function mode(v) { try { localStorage.setItem('mfd-draw', v); } catch (e) { } show(v); }
+function show(v) { if (view.mode !== v) view.setMode(v); document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-checked', b.dataset.mode === v)); }
 document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => view && mode(b.dataset.mode));
 $('split').onclick = () => split(!view.openTo); $('spin').onclick = () => { view.spin = !view.spin; $('spin').setAttribute('aria-pressed', view.spin); view.kick(); };
-$('names2').onclick = () => { view.setLabels(view.labels ? '' : 'all'); $('names2').setAttribute('aria-pressed', !!view.labels); }; $('reset').onclick = () => { view.reset(); view.chosen = view.hover = null; view.paint(); mark(null); split(false); };
+$('names2').onclick = () => { view.setLabels(view.labels ? '' : 'all'); $('names2').setAttribute('aria-pressed', !!view.labels); }; $('reset').onclick = () => { view.chosen = view.hover = null; view.reset(); view.paint(); mark(null); split(false); stage(); };
+addEventListener('keydown', e => { if (e.key === 'Escape' && view?.chosen) { view.chosen = view.hover = null; view.goTo(null); mark(null); stage(); } });
 
 /* ---------- hands ---------- */
 const X = v => clamp((v - .12) / .76, 0, 1), Y = v => clamp((v - .1) / .7, 0, 1); let last = 0;
@@ -52,7 +91,7 @@ const say = (t, bad) => { $('note').hidden = !t; $('note').textContent = t; };
 const hands = setup({ video: $('video'), feed: $('feed'), say, idle: () => { view.busy = false; },
   show(s) { const b = $('start'); b.hidden = s === 'on'; b.disabled = s === 'ask' || s === 'load'; b.textContent = { ask: 'Choose Allow for the camera', load: 'Loading, about 20 MB' }[s] || 'Use my hands'; $('seen').hidden = s !== 'on'; if (s === 'on') { view.spin = false; $('spin').setAttribute('aria-pressed', false); } },
   on: { rotate(dx, dy) { view.turn(dx * 6.5, dy * 5); view.v = [dx * 40, dy * 30]; }, zoom: f => view.zoom(f), roll: a => { if (Math.abs(a) < .5) view.turn(0, 0, -a); }, open: split,
-    aim(x, y) { const c = $('cursor'); if (x === null) { if (!c.hidden) { c.hidden = true; if (view.hover) { view.chosen = view.hover; view.hover = null; view.paint(); mark(view.chosen); } } return; } x = X(x); y = Y(y); c.hidden = false; c.style.left = x * 100 + '%'; c.style.top = y * 100 + '%'; if (performance.now() - last > 45) { last = performance.now(); view.mark(view.at(x, y)); } },
+    aim(x, y) { const c = $('cursor'); if (x === null) { if (!c.hidden) { c.hidden = true; if (view.hover) { const i = view.hover; view.hover = null; if (i !== view.chosen) view.choose(i); mark(view.chosen); } } return; } x = X(x); y = Y(y); c.hidden = false; c.style.left = x * 100 + '%'; c.style.top = y * 100 + '%'; if (performance.now() - last > 45) { last = performance.now(); view.mark(view.at(x, y)); } },
     mode(t) { if ($('mode').textContent !== t) $('mode').textContent = t; view.busy = t === 'Turning' || t === 'Zooming' || t === 'Pointing'; } } });
 $('start').onclick = () => { say('Pinch to turn, both hands to zoom, point to name a part, open hand to take apart. The video stays on this device.'); hands.start(); }; $('stop').onclick = () => { hands.stop(); say(''); };
 start(); self.hangar = { get view() { return view; }, get id() { return cur?.id; }, hands };

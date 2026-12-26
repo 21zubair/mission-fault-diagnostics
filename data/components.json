@@ -1,0 +1,3579 @@
+{
+ "note": "Teaching texts from general engineering knowledge. \"Usually first\" is a rule of thumb, not a statistic. For a real machine the manual and the maintenance history count.",
+ "kinds": {
+  "fatigue": {
+   "name": "Fatigue",
+   "text": "Many load cycles, each one harmless, start a crack that grows until something breaks."
+  },
+  "wear": {
+   "name": "Wear",
+   "text": "Surfaces rub and lose material, slowly and steadily."
+  },
+  "corrosion": {
+   "name": "Corrosion",
+   "text": "Water, salt, air or tiny movements attack the surface."
+  },
+  "electric": {
+   "name": "Electrical",
+   "text": "Current, voltage or electronics do the damage."
+  },
+  "overload": {
+   "name": "Overload",
+   "text": "One event was too much: a blow, a jam or too high a speed."
+  },
+  "heat": {
+   "name": "Heat",
+   "text": "Temperature softens, stretches, cracks or ages the part."
+  },
+  "flow": {
+   "name": "Flow",
+   "text": "Liquid or gas shakes, blocks or erodes the part."
+  },
+  "assembly": {
+   "name": "Assembly and balance",
+   "text": "The parts are fine, but position, fit, tension or balance is not."
+  },
+  "lube": {
+   "name": "Lubrication",
+   "text": "The oil or grease film is missing, dirty or too thin."
+  }
+ },
+ "components": [
+  {
+   "id": "ball",
+   "name": "Ball bearing",
+   "text": "Balls roll between two grooved rings. The contact is a tiny ellipse that carries the whole load.",
+   "route": "machines-bearing",
+   "pieces": [
+    {
+     "id": "outer",
+     "name": "Outer ring",
+     "text": "Sits still in the housing. The load always presses on the same zone, so that zone tires first.",
+     "made": "Hardened bearing steel"
+    },
+    {
+     "id": "inner",
+     "name": "Inner ring",
+     "text": "Turns with the shaft. Every point of its groove passes through the load once per turn.",
+     "made": "Hardened bearing steel"
+    },
+    {
+     "id": "balls",
+     "name": "Balls",
+     "text": "Roll and spin at once. They carry the load from ring to ring.",
+     "made": "Bearing steel or silicon nitride"
+    },
+    {
+     "id": "cage",
+     "name": "Cage",
+     "text": "Keeps the balls apart. It turns at about 0.4 times shaft speed.",
+     "made": "Steel, brass or plastic"
+    },
+    {
+     "id": "seal",
+     "name": "Seal",
+     "text": "Keeps grease in and dirt out.",
+     "made": "Rubber on a steel plate"
+    }
+   ],
+   "faults": [
+    {
+     "id": "spall",
+     "piece": "outer",
+     "name": "Spall on the outer ring",
+     "kind": "fatigue",
+     "first": true,
+     "what": "A flake breaks out of the groove in the load zone.",
+     "why": "Millions of load cycles, sooner with overload or a thin oil film.",
+     "see": "Impacts at BPFO in the envelope spectrum."
+    },
+    {
+     "id": "spallin",
+     "piece": "inner",
+     "name": "Spall on the inner ring",
+     "kind": "fatigue",
+     "first": false,
+     "what": "The same crater, but it turns with the shaft.",
+     "why": "A fit that is too tight adds stress to the ring.",
+     "see": "BPFI with sidebands at shaft speed, because the crater passes the load zone once per turn."
+    },
+    {
+     "id": "ballspall",
+     "piece": "balls",
+     "name": "Damaged ball",
+     "kind": "fatigue",
+     "first": false,
+     "what": "One ball has a crater and strikes both rings.",
+     "why": "Material defects, or dents from dirt.",
+     "see": "Twice the ball spin frequency, with sidebands at cage speed. It comes and goes."
+    },
+    {
+     "id": "cagecrack",
+     "piece": "cage",
+     "name": "Broken cage",
+     "kind": "lube",
+     "first": false,
+     "what": "A bar between two pockets tears.",
+     "why": "Dry running, strong vibration or shocks. Balls then push the cage.",
+     "see": "Lines at cage frequency, unsteady sound. Failure can follow within minutes."
+    },
+    {
+     "id": "flute",
+     "piece": "outer",
+     "name": "Electrical fluting",
+     "kind": "electric",
+     "first": false,
+     "what": "Evenly spaced grey stripes across the groove.",
+     "why": "Current from an inverter jumps through the oil film.",
+     "see": "A dense row of lines at high frequency. Remedy: insulated bearing or shaft grounding."
+    },
+    {
+     "id": "lube",
+     "piece": "seal",
+     "name": "Lost or dirty grease",
+     "kind": "lube",
+     "first": true,
+     "what": "The film breaks and metal touches metal.",
+     "why": "Old grease, a worn seal, water, or too much grease.",
+     "see": "Rising noise floor above some kHz, then higher temperature."
+    },
+    {
+     "id": "creep",
+     "piece": "outer",
+     "name": "Ring creeps in its seat",
+     "kind": "assembly",
+     "first": false,
+     "what": "The ring turns slowly in the housing and polishes it.",
+     "why": "Fit too loose.",
+     "see": "Shiny or rusty seat, many multiples of shaft speed."
+    }
+   ],
+   "anatomy": "anatomy-bearing"
+  },
+  {
+   "id": "roller",
+   "name": "Roller bearing",
+   "text": "Rollers touch along a line, so they carry far more load than balls of the same size.",
+   "route": "machines-bearing",
+   "pieces": [
+    {
+     "id": "outer",
+     "name": "Outer ring",
+     "text": "Raceway for the rollers, fixed in the housing.",
+     "made": "Hardened bearing steel"
+    },
+    {
+     "id": "inner",
+     "name": "Inner ring",
+     "text": "Turns with the shaft. Two ribs guide the rollers.",
+     "made": "Hardened bearing steel"
+    },
+    {
+     "id": "rollers",
+     "name": "Rollers",
+     "text": "Carry the load along their length. Their ends are slightly curved to avoid sharp edges of stress.",
+     "made": "Hardened bearing steel"
+    },
+    {
+     "id": "cage",
+     "name": "Cage",
+     "text": "Guides the rollers and keeps them parallel to the shaft.",
+     "made": "Brass or steel"
+    }
+   ],
+   "faults": [
+    {
+     "id": "spall",
+     "piece": "outer",
+     "name": "Spall in the load zone",
+     "kind": "fatigue",
+     "first": true,
+     "what": "A crater across part of the raceway.",
+     "why": "Rolling fatigue, sooner with dirt or overload.",
+     "see": "Impacts at BPFO."
+    },
+    {
+     "id": "spallin",
+     "piece": "inner",
+     "name": "Spall on the inner ring",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Crater that turns with the shaft.",
+     "why": "Fatigue, tight fit.",
+     "see": "BPFI with sidebands at shaft speed."
+    },
+    {
+     "id": "edge",
+     "piece": "outer",
+     "name": "Edge loading",
+     "kind": "assembly",
+     "first": false,
+     "what": "Damage only at one end of the raceway.",
+     "why": "Shaft and housing are not in line, or the shaft bends.",
+     "see": "A narrow bright track on one side when the bearing is opened."
+    },
+    {
+     "id": "smear",
+     "piece": "rollers",
+     "name": "Smearing",
+     "kind": "lube",
+     "first": false,
+     "what": "Material is torn off and welded on elsewhere.",
+     "why": "Rollers slide instead of rolling: too little load, sudden speed changes. Known from wind turbine gearboxes.",
+     "see": "High-frequency bursts after load changes, matt patches."
+    },
+    {
+     "id": "wec",
+     "piece": "inner",
+     "name": "White etching cracks",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A net of cracks grows below the surface, long before the calculated life.",
+     "why": "Still debated: sliding, water, current and hydrogen are discussed.",
+     "see": "Often sudden: axial cracks through the ring. Common topic in wind turbine gearboxes."
+    },
+    {
+     "id": "rib",
+     "piece": "inner",
+     "name": "Rib wear",
+     "kind": "wear",
+     "first": false,
+     "what": "The guiding rib is scored by the roller ends.",
+     "why": "High axial force or a thin film.",
+     "see": "Heat, metal particles in the oil."
+    },
+    {
+     "id": "cagewear",
+     "piece": "cage",
+     "name": "Cage wear",
+     "kind": "wear",
+     "first": false,
+     "what": "Pockets get larger and the rollers tilt.",
+     "why": "Poor lubrication, vibration.",
+     "see": "Brass particles in the oil, lines at cage frequency."
+    },
+    {
+     "id": "brinell",
+     "piece": "outer",
+     "name": "Marks at standstill",
+     "kind": "corrosion",
+     "first": false,
+     "what": "A row of dull marks at roller spacing (false brinelling).",
+     "why": "The machine stands still and is shaken, for example during transport.",
+     "see": "Noise from the first start on, evenly spaced marks."
+    }
+   ],
+   "anatomy": "anatomy-bearing"
+  },
+  {
+   "id": "journal",
+   "name": "Journal bearing",
+   "text": "The shaft floats on an oil film a few hundredths of a millimetre thick. In normal running nothing touches.",
+   "route": "machines-rotor",
+   "pieces": [
+    {
+     "id": "housing",
+     "name": "Housing",
+     "text": "Two halves hold the shell.",
+     "made": "Cast iron or steel"
+    },
+    {
+     "id": "shell",
+     "name": "Bearing shell",
+     "text": "Lined with a soft white metal that forgives small particles.",
+     "made": "Steel with a layer of white metal (Babbitt)"
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft",
+     "text": "Climbs onto the oil wedge that it pulls along.",
+     "made": "Steel"
+    },
+    {
+     "id": "film",
+     "name": "Oil film",
+     "text": "Its pressure carries the shaft. The drawing shows the pressure as a hill.",
+     "made": "Oil"
+    },
+    {
+     "id": "feed",
+     "name": "Oil feed",
+     "text": "Brings cool oil into the gap."
+    }
+   ],
+   "faults": [
+    {
+     "id": "wipe",
+     "piece": "shell",
+     "name": "Wiped white metal",
+     "kind": "lube",
+     "first": true,
+     "what": "The soft layer melts and smears in the direction of rotation.",
+     "why": "The film fails: start and stop, overload or lost oil supply.",
+     "see": "Metal temperature jumps, the shaft sinks (seen by proximity probes)."
+    },
+    {
+     "id": "babbitt",
+     "piece": "shell",
+     "name": "Fatigue of the white metal",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Cracks like dried mud, then pieces fall out.",
+     "why": "Changing load over many cycles.",
+     "see": "Metal in the oil, slow change of the shaft position."
+    },
+    {
+     "id": "score",
+     "piece": "shaft",
+     "name": "Scored shaft",
+     "kind": "wear",
+     "first": false,
+     "what": "Grooves around the shaft.",
+     "why": "Hard particles stuck in the soft shell.",
+     "see": "Grooves are visible; the film gets thinner."
+    },
+    {
+     "id": "whirl",
+     "piece": "film",
+     "name": "Oil whirl and whip",
+     "kind": "flow",
+     "first": false,
+     "what": "The oil pushes the shaft around in circles.",
+     "why": "Low load, too much clearance.",
+     "see": "A line at 0.40 to 0.48 times shaft speed. Whip: the line locks onto a natural frequency."
+    },
+    {
+     "id": "starve",
+     "piece": "feed",
+     "name": "Oil starvation",
+     "kind": "lube",
+     "first": true,
+     "what": "Too little or too hot oil reaches the gap.",
+     "why": "Blocked filter, pump fault, leak.",
+     "see": "Oil pressure falls, temperature rises within seconds to minutes."
+    },
+    {
+     "id": "pits",
+     "piece": "shell",
+     "name": "Electrical pits",
+     "kind": "electric",
+     "first": false,
+     "what": "Fine frosted craters.",
+     "why": "Static or stray current from turbine or generator.",
+     "see": "Dull surface, shaft voltage can be measured."
+    },
+    {
+     "id": "misalign",
+     "piece": "shell",
+     "name": "Loaded at one edge",
+     "kind": "assembly",
+     "first": false,
+     "what": "Wear and heat only at one end.",
+     "why": "Housing or shaft is tilted.",
+     "see": "Two temperature sensors in the same bearing differ."
+    }
+   ]
+  },
+  {
+   "id": "magnetic",
+   "name": "Active magnetic bearing",
+   "text": "Electromagnets hold the shaft in the air. Sensors measure its position many thousand times per second.",
+   "route": "machines-rotor",
+   "pieces": [
+    {
+     "id": "stator",
+     "name": "Stator poles",
+     "text": "Guide the magnetic field towards the shaft.",
+     "made": "Laminated steel"
+    },
+    {
+     "id": "coils",
+     "name": "Coils",
+     "text": "Their current sets the pulling force.",
+     "made": "Copper"
+    },
+    {
+     "id": "rotor",
+     "name": "Laminated sleeve",
+     "text": "Gives the shaft a surface that the magnets can pull.",
+     "made": "Thin steel sheets"
+    },
+    {
+     "id": "sensor",
+     "name": "Position sensors",
+     "text": "Tell the controller where the shaft is."
+    },
+    {
+     "id": "touch",
+     "name": "Touchdown bearing",
+     "text": "Catches the shaft when the power fails. In normal running it does not touch.",
+     "made": "Ball bearing with a gap"
+    }
+   ],
+   "faults": [
+    {
+     "id": "winding",
+     "piece": "coils",
+     "name": "Shorted or broken coil",
+     "kind": "electric",
+     "first": true,
+     "what": "One direction loses its force.",
+     "why": "Heat, moisture, vibration of the wires.",
+     "see": "Coil current and position no longer fit together."
+    },
+    {
+     "id": "sensorfault",
+     "piece": "sensor",
+     "name": "Sensor error",
+     "kind": "electric",
+     "first": true,
+     "what": "The controller sees a wrong position and pushes the wrong way.",
+     "why": "Drift, cable fault, dirt.",
+     "see": "Sensors that disagree, higher control effort."
+    },
+    {
+     "id": "drop",
+     "piece": "touch",
+     "name": "Worn touchdown bearing",
+     "kind": "overload",
+     "first": false,
+     "what": "Balls and rings are damaged by a falling, turning shaft.",
+     "why": "Power loss or overload; each drop costs life.",
+     "see": "Count the drops; larger free movement at standstill."
+    },
+    {
+     "id": "lamination",
+     "piece": "rotor",
+     "name": "Loose lamination sleeve",
+     "kind": "assembly",
+     "first": false,
+     "what": "The sleeve moves on the shaft at high speed.",
+     "why": "Centrifugal force opens the fit.",
+     "see": "Unbalance that changes with speed."
+    },
+    {
+     "id": "amp",
+     "piece": "stator",
+     "name": "Amplifier or controller fault",
+     "kind": "electric",
+     "first": false,
+     "what": "Force is late or too small.",
+     "why": "Electronics age and overheat.",
+     "see": "New lines in current and position, less stable at some speeds."
+    },
+    {
+     "id": "unb",
+     "piece": "rotor",
+     "name": "Unbalance",
+     "kind": "assembly",
+     "first": false,
+     "what": "The shaft wants to turn about another axis.",
+     "why": "Deposits, loss of material.",
+     "see": "Line at 1× in the currents. The bearing itself is the sensor."
+    }
+   ]
+  },
+  {
+   "id": "gear",
+   "name": "Gear pair",
+   "text": "Teeth roll and slide over each other. Near the middle line they roll, at root and tip they slide.",
+   "route": "machines-gear",
+   "pieces": [
+    {
+     "id": "pinion",
+     "name": "Pinion",
+     "text": "The small wheel. Its teeth meet more often than those of the large wheel, so they usually wear first.",
+     "made": "Case-hardened steel"
+    },
+    {
+     "id": "wheel",
+     "name": "Wheel",
+     "text": "The large gear, often lighter in the middle.",
+     "made": "Case-hardened or through-hardened steel"
+    },
+    {
+     "id": "shafts",
+     "name": "Shafts",
+     "text": "Bend a little under the tooth force. This moves the contact towards one side.",
+     "made": "Steel"
+    },
+    {
+     "id": "key",
+     "name": "Key",
+     "text": "Passes the torque from shaft to wheel.",
+     "made": "Steel"
+    },
+    {
+     "id": "bearings",
+     "name": "Bearings",
+     "text": "Hold the shafts parallel.",
+     "made": "Rolling bearings"
+    }
+   ],
+   "faults": [
+    {
+     "id": "pitting",
+     "piece": "pinion",
+     "name": "Pitting near the middle line",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Small craters on the flank, mostly just below the pitch line.",
+     "why": "Contact fatigue under high load.",
+     "see": "Gear mesh sidebands at pinion speed grow; particles in the oil."
+    },
+    {
+     "id": "micropit",
+     "piece": "wheel",
+     "name": "Micropitting",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A grey, matt band.",
+     "why": "Rough surface and a thin film.",
+     "see": "Hard to hear. Seen at inspection; mesh vibration rises slowly."
+    },
+    {
+     "id": "scuff",
+     "piece": "pinion",
+     "name": "Scuffing",
+     "kind": "lube",
+     "first": false,
+     "what": "Torn streaks from root to tip.",
+     "why": "The oil film breaks at the tip, where sliding is fastest.",
+     "see": "Sudden rise of mesh vibration and temperature, often early in life."
+    },
+    {
+     "id": "toothcrack",
+     "piece": "pinion",
+     "name": "Crack at the tooth root",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Starts in the rounded corner at the tooth root, on the pulled side.",
+     "why": "Bending in every mesh; overload or a grinding notch starts it.",
+     "see": "One short bump per turn in the averaged signal. Many sidebands at shaft speed."
+    },
+    {
+     "id": "wear",
+     "piece": "wheel",
+     "name": "Abrasive wear",
+     "kind": "wear",
+     "first": false,
+     "what": "The flank loses its shape; the tooth gets thin.",
+     "why": "Sand or metal particles in the oil.",
+     "see": "Higher harmonics of the mesh frequency, more play."
+    },
+    {
+     "id": "align",
+     "piece": "wheel",
+     "name": "Contact on one end",
+     "kind": "assembly",
+     "first": false,
+     "what": "Only the end of the tooth carries load.",
+     "why": "Shafts not parallel.",
+     "see": "2× mesh frequency grows; a shiny band at one end."
+    },
+    {
+     "id": "fret",
+     "piece": "key",
+     "name": "Worn key seat",
+     "kind": "wear",
+     "first": false,
+     "what": "Red-brown powder, then play.",
+     "why": "Torque changes direction, loose fit.",
+     "see": "Knocks when the load reverses."
+    },
+    {
+     "id": "brg",
+     "piece": "bearings",
+     "name": "Bearing damage",
+     "kind": "fatigue",
+     "first": false,
+     "what": "See the rolling bearings.",
+     "why": "Particles from the gears travel through them.",
+     "see": "Bearing frequencies, often hidden under the gear lines."
+    }
+   ],
+   "anatomy": "anatomy-gears"
+  },
+  {
+   "id": "planetary",
+   "name": "Planetary gear set",
+   "text": "The sun drives three or more planets, which roll inside a fixed ring and pull the carrier along.",
+   "route": "machines-planetary",
+   "pieces": [
+    {
+     "id": "sun",
+     "name": "Sun",
+     "text": "Meets all planets, so each tooth is loaded several times per turn.",
+     "made": "Case-hardened steel"
+    },
+    {
+     "id": "planets",
+     "name": "Planets",
+     "text": "Each tooth bends in both directions, once at the sun and once at the ring.",
+     "made": "Case-hardened steel"
+    },
+    {
+     "id": "ring",
+     "name": "Ring",
+     "text": "Fixed to the housing, teeth inside.",
+     "made": "Heat-treated steel"
+    },
+    {
+     "id": "pbearing",
+     "name": "Planet bearings",
+     "text": "Sit inside the planets and move around with them.",
+     "made": "Roller bearings on pins"
+    },
+    {
+     "id": "carrier",
+     "name": "Carrier",
+     "text": "Holds the planet pins and drives the output shaft.",
+     "made": "Cast or forged steel"
+    }
+   ],
+   "faults": [
+    {
+     "id": "pbrg",
+     "piece": "pbearing",
+     "name": "Planet bearing damage",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Spall on the pin or inner raceway in the loaded zone.",
+     "why": "High load, little space, hard to lubricate.",
+     "see": "Weak, since the signal must pass two gear meshes and the planet moves. Envelope and planet averaging help."
+    },
+    {
+     "id": "sunpit",
+     "piece": "sun",
+     "name": "Pitting on the sun",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Craters on the sun flank.",
+     "why": "Most load cycles of all wheels.",
+     "see": "Sidebands at sun speed and at three times (sun − carrier) speed."
+    },
+    {
+     "id": "planetcrack",
+     "piece": "planets",
+     "name": "Cracked planet",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A crack at the tooth root or through the thin rim.",
+     "why": "Bending in both directions, thin rim.",
+     "see": "Sidebands at planet speed; particles."
+    },
+    {
+     "id": "ringcrack",
+     "piece": "ring",
+     "name": "Crack in the ring",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A crack at a tooth root of the ring.",
+     "why": "Overload or poor support.",
+     "see": "Planet pass frequency grows."
+    },
+    {
+     "id": "carriercrack",
+     "piece": "carrier",
+     "name": "Cracked carrier plate",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Crack beside a pin.",
+     "why": "Notches, uneven load.",
+     "see": "Mesh sidebands lose their symmetry. Known from a helicopter main gearbox."
+    },
+    {
+     "id": "share",
+     "piece": "planets",
+     "name": "Unequal load sharing",
+     "kind": "assembly",
+     "first": false,
+     "what": "One planet carries more than its part.",
+     "why": "Tolerances of pins and teeth.",
+     "see": "Strong lines at carrier speed."
+    },
+    {
+     "id": "debris",
+     "piece": "ring",
+     "name": "Metal in the lower teeth",
+     "kind": "wear",
+     "first": false,
+     "what": "Particles collect at the bottom and are pressed into the teeth.",
+     "why": "Another part is failing.",
+     "see": "Oil debris sensor, dents."
+    }
+   ],
+   "anatomy": "anatomy-planetary"
+  },
+  {
+   "id": "bevel",
+   "name": "Bevel gear",
+   "text": "Two cones roll on each other and turn the power around a corner.",
+   "route": "machines-gear",
+   "pieces": [
+    {
+     "id": "drive",
+     "name": "Driving wheel",
+     "text": "Its teeth get smaller towards the cone tip.",
+     "made": "Case-hardened steel"
+    },
+    {
+     "id": "driven",
+     "name": "Driven wheel",
+     "text": "Turns the power by 90 degrees.",
+     "made": "Case-hardened steel"
+    },
+    {
+     "id": "shafts",
+     "name": "Shafts",
+     "text": "Their axes must meet in one point.",
+     "made": "Steel"
+    },
+    {
+     "id": "bearings",
+     "name": "Bearings",
+     "text": "Take the axial forces that push both wheels apart.",
+     "made": "Usually tapered roller bearings"
+    },
+    {
+     "id": "shims",
+     "name": "Shims",
+     "text": "Thin rings that set the position of the wheels.",
+     "made": "Steel foil"
+    }
+   ],
+   "faults": [
+    {
+     "id": "contact",
+     "piece": "drive",
+     "name": "Contact in the wrong place",
+     "kind": "assembly",
+     "first": true,
+     "what": "The load sits at the thin or the thick end of the tooth.",
+     "why": "Wrong shims, or the housing bends.",
+     "see": "Paint on the teeth shows the contact patch."
+    },
+    {
+     "id": "pitting",
+     "piece": "drive",
+     "name": "Pitting",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Craters in the middle of the patch.",
+     "why": "High contact stress.",
+     "see": "Mesh sidebands."
+    },
+    {
+     "id": "toothbreak",
+     "piece": "driven",
+     "name": "Broken tooth corner",
+     "kind": "overload",
+     "first": false,
+     "what": "The outer corner breaks off.",
+     "why": "Load at the edge of the tooth.",
+     "see": "One strong knock per turn."
+    },
+    {
+     "id": "scuff",
+     "piece": "driven",
+     "name": "Scuffing",
+     "kind": "lube",
+     "first": false,
+     "what": "Torn flanks.",
+     "why": "Spiral and offset gears slide a lot and need special oil.",
+     "see": "Heat, sudden noise."
+    },
+    {
+     "id": "preload",
+     "piece": "bearings",
+     "name": "Lost bearing preload",
+     "kind": "wear",
+     "first": false,
+     "what": "The wheels move away from each other.",
+     "why": "Bearing wear.",
+     "see": "Play, changing contact patch."
+    },
+    {
+     "id": "shim",
+     "piece": "shims",
+     "name": "Wrong or crushed shims",
+     "kind": "assembly",
+     "first": false,
+     "what": "The position of the cone tips is wrong.",
+     "why": "Assembly error, loose bolts.",
+     "see": "2× mesh frequency, whine."
+    }
+   ]
+  },
+  {
+   "id": "worm",
+   "name": "Worm gear",
+   "text": "A screw turns a wheel. Large ratio in one step, but the teeth slide instead of rolling.",
+   "route": "machines-gear",
+   "pieces": [
+    {
+     "id": "worm",
+     "name": "Worm",
+     "text": "Hard and polished. Its thread wipes over the wheel teeth.",
+     "made": "Hardened steel"
+    },
+    {
+     "id": "wheel",
+     "name": "Worm wheel",
+     "text": "Soft on purpose: it wears instead of the worm.",
+     "made": "Bronze"
+    },
+    {
+     "id": "hub",
+     "name": "Hub",
+     "text": "Carries the bronze rim.",
+     "made": "Cast iron or steel"
+    },
+    {
+     "id": "bearings",
+     "name": "Worm bearings",
+     "text": "Take a large axial force.",
+     "made": "Angular contact or tapered bearings"
+    },
+    {
+     "id": "oil",
+     "name": "Oil bath",
+     "text": "Must cool as well as lubricate.",
+     "made": "Synthetic oil"
+    }
+   ],
+   "faults": [
+    {
+     "id": "bronze",
+     "piece": "wheel",
+     "name": "Wear of the bronze teeth",
+     "kind": "wear",
+     "first": true,
+     "what": "Teeth get thin and pointed.",
+     "why": "Sliding all the time; faster with wrong oil.",
+     "see": "Bronze in the oil, growing play."
+    },
+    {
+     "id": "scuff",
+     "piece": "worm",
+     "name": "Rough worm thread",
+     "kind": "lube",
+     "first": false,
+     "what": "Scratches on the thread act like a file.",
+     "why": "Particles or a broken film.",
+     "see": "Fast bronze wear, heat."
+    },
+    {
+     "id": "heat",
+     "piece": "oil",
+     "name": "Overheating",
+     "kind": "heat",
+     "first": true,
+     "what": "The oil gets thin and ages.",
+     "why": "Low efficiency: part of the power becomes heat.",
+     "see": "Temperature is the best single signal here."
+    },
+    {
+     "id": "pitting",
+     "piece": "wheel",
+     "name": "Pitting of the bronze",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Craters on the wheel teeth.",
+     "why": "High contact stress.",
+     "see": "Visible at inspection; vibration shows little."
+    },
+    {
+     "id": "thrust",
+     "piece": "bearings",
+     "name": "Worn thrust bearing",
+     "kind": "fatigue",
+     "first": false,
+     "what": "The worm moves along its axis.",
+     "why": "High axial force.",
+     "see": "Axial play, position error of the drive."
+    },
+    {
+     "id": "rimbolt",
+     "piece": "hub",
+     "name": "Loose rim",
+     "kind": "assembly",
+     "first": false,
+     "what": "The bronze rim moves on the hub.",
+     "why": "Different thermal expansion, shocks.",
+     "see": "Knocks when the direction changes."
+    }
+   ]
+  },
+  {
+   "id": "shaft",
+   "name": "Shaft",
+   "text": "Carries torque and bending. It almost always breaks where its shape changes.",
+   "route": "machines-rotor",
+   "pieces": [
+    {
+     "id": "body",
+     "name": "Shaft body",
+     "text": "Bending turns with every rotation, so each fibre is pulled and pressed once per turn.",
+     "made": "Heat-treated steel"
+    },
+    {
+     "id": "shoulder",
+     "name": "Shoulder radius",
+     "text": "The rounded step between two diameters. Stress is highest here."
+    },
+    {
+     "id": "keyway",
+     "name": "Keyway",
+     "text": "A slot for the key. Its sharp corners raise the stress."
+    },
+    {
+     "id": "seats",
+     "name": "Bearing seats",
+     "text": "Ground surfaces that hold the bearings."
+    },
+    {
+     "id": "fit",
+     "name": "Pressed-on part",
+     "text": "A disc or wheel held by a tight fit."
+    }
+   ],
+   "faults": [
+    {
+     "id": "crack",
+     "piece": "shoulder",
+     "name": "Fatigue crack at the shoulder",
+     "kind": "fatigue",
+     "first": true,
+     "what": "A crack grows from the radius and leaves beach marks.",
+     "why": "Bending in every turn plus a small radius.",
+     "see": "1× and 2× change slowly; at half the critical speed 2× peaks."
+    },
+    {
+     "id": "key",
+     "piece": "keyway",
+     "name": "Crack from the keyway",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Starts in the corner of the slot and runs at 45 degrees.",
+     "why": "Torque peaks.",
+     "see": "Changes in 1× phase, torsion."
+    },
+    {
+     "id": "fretting",
+     "piece": "fit",
+     "name": "Fretting under the fit",
+     "kind": "corrosion",
+     "first": false,
+     "what": "Red-brown powder; a hidden crack starts below it.",
+     "why": "Tiny movements at the edge of the tight fit.",
+     "see": "Ultrasonic test; unseen from outside."
+    },
+    {
+     "id": "bend",
+     "piece": "body",
+     "name": "Bent shaft",
+     "kind": "assembly",
+     "first": false,
+     "what": "The middle is not on the axis.",
+     "why": "Heat on one side, long standstill, blow.",
+     "see": "High 1×, axial vibration with 180 degrees between the ends."
+    },
+    {
+     "id": "seat",
+     "piece": "seats",
+     "name": "Worn bearing seat",
+     "kind": "wear",
+     "first": false,
+     "what": "The bearing ring turns on the shaft.",
+     "why": "Loose fit.",
+     "see": "Many multiples of 1×."
+    },
+    {
+     "id": "corr",
+     "piece": "body",
+     "name": "Corrosion pits",
+     "kind": "corrosion",
+     "first": false,
+     "what": "Small pits that become starting points for cracks.",
+     "why": "Water, salt.",
+     "see": "Inspection."
+    },
+    {
+     "id": "unb",
+     "piece": "fit",
+     "name": "Unbalance",
+     "kind": "assembly",
+     "first": true,
+     "what": "More mass on one side.",
+     "why": "Tolerances, deposits, lost material.",
+     "see": "Line at 1×, growing with the square of the speed."
+    },
+    {
+     "id": "torsion",
+     "piece": "body",
+     "name": "Torsional overload",
+     "kind": "overload",
+     "first": false,
+     "what": "Twisted or sheared end.",
+     "why": "Blocked machine, grid fault.",
+     "see": "Break without beach marks."
+    }
+   ],
+   "anatomy": "anatomy-rotor"
+  },
+  {
+   "id": "coupling",
+   "name": "Coupling",
+   "text": "Joins two shafts and forgives small errors of position. The soft star in the middle also damps shocks.",
+   "route": "machines-rotor",
+   "pieces": [
+    {
+     "id": "hubs",
+     "name": "Hubs with claws",
+     "text": "Grip into each other, with the star between them.",
+     "made": "Cast iron, steel or aluminium"
+    },
+    {
+     "id": "spider",
+     "name": "Elastic star",
+     "text": "Carries the torque in compression.",
+     "made": "Polyurethane"
+    },
+    {
+     "id": "screws",
+     "name": "Set screws",
+     "text": "Hold the hubs on the shafts.",
+     "made": "Steel"
+    },
+    {
+     "id": "shafts",
+     "name": "Shaft ends",
+     "text": "They should lie on one line."
+    }
+   ],
+   "faults": [
+    {
+     "id": "rubber",
+     "piece": "spider",
+     "name": "Worn or torn star",
+     "kind": "wear",
+     "first": true,
+     "what": "Arms become thin, crack or melt.",
+     "why": "Misalignment, heat, chemicals.",
+     "see": "Powder below the coupling, more play, 3× for three claws."
+    },
+    {
+     "id": "parallel",
+     "piece": "shafts",
+     "name": "Parallel offset",
+     "kind": "assembly",
+     "first": true,
+     "what": "Both shafts are parallel but not on one line.",
+     "why": "Poor set-up, thermal growth, soft foot.",
+     "see": "2× radial, often larger than 1×."
+    },
+    {
+     "id": "angular",
+     "piece": "shafts",
+     "name": "Angular error",
+     "kind": "assembly",
+     "first": false,
+     "what": "The shafts meet at an angle.",
+     "why": "As above.",
+     "see": "1× and 2× axial, 180 degrees across the coupling."
+    },
+    {
+     "id": "jaw",
+     "piece": "hubs",
+     "name": "Broken claw",
+     "kind": "overload",
+     "first": false,
+     "what": "A claw shears off.",
+     "why": "Blocked machine, metal contact after the star is gone.",
+     "see": "Loud knock, loss of drive."
+    },
+    {
+     "id": "screw",
+     "piece": "screws",
+     "name": "Loose screw",
+     "kind": "assembly",
+     "first": false,
+     "what": "The hub moves on the shaft.",
+     "why": "Vibration, no thread lock.",
+     "see": "Unsteady 1×, scratched shaft."
+    },
+    {
+     "id": "bore",
+     "piece": "hubs",
+     "name": "Worn bore",
+     "kind": "wear",
+     "first": false,
+     "what": "The hub rocks on the shaft.",
+     "why": "Loose fit, torque changes.",
+     "see": "Red-brown powder."
+    }
+   ],
+   "anatomy": "anatomy-rotor"
+  },
+  {
+   "id": "flywheel",
+   "name": "Flywheel",
+   "text": "A heavy rim stores energy and smooths the speed.",
+   "route": "machines-rotor",
+   "pieces": [
+    {
+     "id": "rim",
+     "name": "Rim",
+     "text": "Most of the mass sits far from the axis. It pulls itself apart at high speed.",
+     "made": "Steel, or carbon fibre in fast ones"
+    },
+    {
+     "id": "web",
+     "name": "Web",
+     "text": "Joins rim and hub. Holes save weight.",
+     "made": "Steel"
+    },
+    {
+     "id": "hub",
+     "name": "Hub",
+     "text": "Sits on the shaft.",
+     "made": "Steel"
+    },
+    {
+     "id": "bolts",
+     "name": "Bolts",
+     "text": "Carry torque by friction between the faces.",
+     "made": "High-strength steel"
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft",
+     "text": "Carries the weight.",
+     "made": "Steel"
+    },
+    {
+     "id": "bearings",
+     "name": "Bearings",
+     "text": "Turn all the time.",
+     "made": "Rolling bearings"
+    }
+   ],
+   "faults": [
+    {
+     "id": "hole",
+     "piece": "web",
+     "name": "Crack at a hole",
+     "kind": "fatigue",
+     "first": true,
+     "what": "A crack starts at the edge of a hole, where stress is about three times higher.",
+     "why": "Starts and stops.",
+     "see": "Unbalance that drifts from start to start; ultrasonic test."
+    },
+    {
+     "id": "bore",
+     "piece": "hub",
+     "name": "Crack at the bore",
+     "kind": "fatigue",
+     "first": false,
+     "what": "In a solid disc the stress is highest at the bore.",
+     "why": "Speed cycles.",
+     "see": "Inspection only. Vibration comes late."
+    },
+    {
+     "id": "unb",
+     "piece": "rim",
+     "name": "Unbalance",
+     "kind": "assembly",
+     "first": true,
+     "what": "A small mass at a large radius.",
+     "why": "Deposits, missing balance weight.",
+     "see": "1× line."
+    },
+    {
+     "id": "loose",
+     "piece": "bolts",
+     "name": "Loose bolts",
+     "kind": "assembly",
+     "first": false,
+     "what": "The disc slips.",
+     "why": "Lost preload.",
+     "see": "1× changes with load, noise at start."
+    },
+    {
+     "id": "burst",
+     "piece": "rim",
+     "name": "Burst",
+     "kind": "overload",
+     "first": false,
+     "what": "The rim breaks into large pieces.",
+     "why": "Overspeed or a grown crack.",
+     "see": "No warning from vibration is guaranteed. Speed limits and inspections protect people."
+    },
+    {
+     "id": "brg",
+     "piece": "bearings",
+     "name": "Bearing damage",
+     "kind": "fatigue",
+     "first": false,
+     "what": "As in rolling bearings.",
+     "why": "Weight and unbalance.",
+     "see": "Bearing frequencies."
+    }
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "Crank drive with piston",
+   "text": "Gas pushes the piston, the rod turns the crank. Every part sees a hammer blow once per cycle.",
+   "route": "signals-order-tracking",
+   "pieces": [
+    {
+     "id": "crank",
+     "name": "Crankshaft",
+     "text": "Turns pushing into rotation.",
+     "made": "Forged steel or nodular iron"
+    },
+    {
+     "id": "main",
+     "name": "Main bearings",
+     "text": "Hold the crankshaft on an oil film.",
+     "made": "Thin multilayer shells"
+    },
+    {
+     "id": "rod",
+     "name": "Connecting rod",
+     "text": "Pressed by gas, pulled by the mass of the piston.",
+     "made": "Forged steel"
+    },
+    {
+     "id": "piston",
+     "name": "Piston",
+     "text": "Carries gas pressure and heat.",
+     "made": "Aluminium or steel"
+    },
+    {
+     "id": "rings",
+     "name": "Piston rings",
+     "text": "Seal the gas and scrape off oil.",
+     "made": "Cast iron or steel, coated"
+    },
+    {
+     "id": "pin",
+     "name": "Piston pin",
+     "text": "Joint between rod and piston.",
+     "made": "Hardened steel"
+    },
+    {
+     "id": "liner",
+     "name": "Cylinder liner",
+     "text": "Fine crossed scratches hold the oil.",
+     "made": "Cast iron"
+    }
+   ],
+   "faults": [
+    {
+     "id": "ringwear",
+     "piece": "rings",
+     "name": "Worn or stuck rings",
+     "kind": "wear",
+     "first": true,
+     "what": "Gas blows past, oil is burnt.",
+     "why": "Normal wear, carbon in the groove.",
+     "see": "Lower compression, pressure in the crankcase, blue smoke."
+    },
+    {
+     "id": "bigend",
+     "piece": "rod",
+     "name": "Big-end bearing failure",
+     "kind": "lube",
+     "first": true,
+     "what": "The shell wipes; metal hits metal.",
+     "why": "Low oil pressure, dirt.",
+     "see": "Knock at crank speed that changes with load."
+    },
+    {
+     "id": "mainbrg",
+     "piece": "main",
+     "name": "Main bearing wear",
+     "kind": "lube",
+     "first": false,
+     "what": "The copper layer becomes visible.",
+     "why": "Dirt, oil thinned by fuel.",
+     "see": "Low oil pressure when warm, dull knock."
+    },
+    {
+     "id": "fillet",
+     "piece": "crank",
+     "name": "Crack at the crank pin",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Starts in the rounded corner beside the pin.",
+     "why": "Bending and twisting, torsional vibration.",
+     "see": "Changed speed pattern within one turn; magnetic inspection."
+    },
+    {
+     "id": "scuff",
+     "piece": "liner",
+     "name": "Scuffed liner",
+     "kind": "lube",
+     "first": false,
+     "what": "Vertical streaks.",
+     "why": "Broken film, overheating.",
+     "see": "Blow-by, friction, metal in the oil."
+    },
+    {
+     "id": "slap",
+     "piece": "piston",
+     "name": "Piston slap",
+     "kind": "wear",
+     "first": false,
+     "what": "The piston hits the wall when the side force changes.",
+     "why": "Too much clearance.",
+     "see": "Impacts near top dead centre, louder when cold."
+    },
+    {
+     "id": "burn",
+     "piece": "piston",
+     "name": "Burnt piston crown",
+     "kind": "heat",
+     "first": false,
+     "what": "A hole or melted edge.",
+     "why": "Knocking combustion, wrong injection.",
+     "see": "One cylinder drops out: 0.5× in a four-stroke engine."
+    },
+    {
+     "id": "rodbreak",
+     "piece": "rod",
+     "name": "Broken rod",
+     "kind": "overload",
+     "first": false,
+     "what": "The rod breaks and may go through the housing.",
+     "why": "Seized bearing, overspeed, loose bolt.",
+     "see": "Usually after an ignored knock."
+    }
+   ]
+  },
+  {
+   "id": "valve",
+   "name": "Camshaft and valve",
+   "text": "The cam pushes the valve open, the spring closes it. Hundreds of times per minute.",
+   "route": "signals-order-tracking",
+   "pieces": [
+    {
+     "id": "cam",
+     "name": "Cam",
+     "text": "Its shape decides how the valve moves.",
+     "made": "Hardened steel or cast iron"
+    },
+    {
+     "id": "tappet",
+     "name": "Tappet",
+     "text": "Slides between cam and valve.",
+     "made": "Hardened steel"
+    },
+    {
+     "id": "spring",
+     "name": "Spring",
+     "text": "Closes the valve and keeps everything in contact.",
+     "made": "Spring steel"
+    },
+    {
+     "id": "stem",
+     "name": "Valve stem",
+     "text": "Guides the valve.",
+     "made": "Heat-resistant steel"
+    },
+    {
+     "id": "head",
+     "name": "Valve head",
+     "text": "The exhaust valve glows at full load.",
+     "made": "Heat-resistant steel"
+    },
+    {
+     "id": "seat",
+     "name": "Valve seat",
+     "text": "Seals the gas and leads heat away.",
+     "made": "Hard alloy"
+    },
+    {
+     "id": "guide",
+     "name": "Valve guide",
+     "text": "Keeps the stem straight.",
+     "made": "Bronze or cast iron"
+    }
+   ],
+   "faults": [
+    {
+     "id": "burn",
+     "piece": "head",
+     "name": "Burnt valve",
+     "kind": "heat",
+     "first": true,
+     "what": "Hot gas cuts a groove through the edge.",
+     "why": "The valve does not close fully.",
+     "see": "Compression loss in one cylinder, hissing in the exhaust."
+    },
+    {
+     "id": "seatwear",
+     "piece": "seat",
+     "name": "Seat wear",
+     "kind": "wear",
+     "first": false,
+     "what": "The valve sinks into the seat.",
+     "why": "Impacts, hard deposits.",
+     "see": "Clearance gets smaller."
+    },
+    {
+     "id": "camwear",
+     "piece": "cam",
+     "name": "Worn cam nose",
+     "kind": "wear",
+     "first": false,
+     "what": "The highest point loses height.",
+     "why": "High contact stress, thin film.",
+     "see": "Less lift, weaker cylinder, ticking."
+    },
+    {
+     "id": "springbreak",
+     "piece": "spring",
+     "name": "Broken spring",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A coil breaks.",
+     "why": "Fatigue from pits or scratches; spring vibration at high speed.",
+     "see": "Clatter, valve bounce."
+    },
+    {
+     "id": "clearance",
+     "piece": "tappet",
+     "name": "Wrong clearance",
+     "kind": "assembly",
+     "first": true,
+     "what": "Too large: it ticks. Too small: the valve stays open.",
+     "why": "Wear, wrong setting.",
+     "see": "Impacts at half of crank speed in a four-stroke engine."
+    },
+    {
+     "id": "stemwear",
+     "piece": "guide",
+     "name": "Worn guide",
+     "kind": "wear",
+     "first": false,
+     "what": "The valve tilts and leaks oil.",
+     "why": "Side force, little oil.",
+     "see": "Oil smoke after a start."
+    },
+    {
+     "id": "stembreak",
+     "piece": "stem",
+     "name": "Broken stem",
+     "kind": "fatigue",
+     "first": false,
+     "what": "The head falls into the cylinder.",
+     "why": "Bending from a crooked seat.",
+     "see": "Sudden and expensive."
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Propeller or rotor",
+   "text": "Each blade is a turning wing. The root carries the pull of the whole blade.",
+   "route": "machines-rotor",
+   "pieces": [
+    {
+     "id": "blade",
+     "name": "Blade",
+     "text": "Makes thrust. Its angle changes from root to tip.",
+     "made": "Aluminium, carbon fibre, wood or bronze"
+    },
+    {
+     "id": "edge",
+     "name": "Leading edge",
+     "text": "Meets sand, rain and ice first.",
+     "made": "Often protected with metal"
+    },
+    {
+     "id": "tip",
+     "name": "Tip",
+     "text": "Fastest point; on fast propellers close to the speed of sound."
+    },
+    {
+     "id": "root",
+     "name": "Root",
+     "text": "Highest bending and pulling force."
+    },
+    {
+     "id": "hub",
+     "name": "Hub",
+     "text": "Holds the blades and often turns them to the right angle.",
+     "made": "Steel or aluminium"
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft and bolts",
+     "text": "Bring the torque.",
+     "made": "Steel"
+    }
+   ],
+   "faults": [
+    {
+     "id": "nick",
+     "piece": "edge",
+     "name": "Nicks and erosion",
+     "kind": "wear",
+     "first": true,
+     "what": "Small notches from stones and sand.",
+     "why": "Take-off from rough ground, rain, ice.",
+     "see": "Seen and felt by hand. A notch can start a crack."
+    },
+    {
+     "id": "rootcrack",
+     "piece": "root",
+     "name": "Crack at the root",
+     "kind": "fatigue",
+     "first": true,
+     "what": "The most dangerous place on a propeller.",
+     "why": "Bending in every turn, notches, corrosion pits.",
+     "see": "Inspection with dye or ultrasound. Vibration comes late."
+    },
+    {
+     "id": "tipdamage",
+     "piece": "tip",
+     "name": "Damaged tip",
+     "kind": "overload",
+     "first": false,
+     "what": "Bent or broken tip.",
+     "why": "Contact with ground or object.",
+     "see": "1× jumps. On a drone the four motors differ."
+    },
+    {
+     "id": "unb",
+     "piece": "hub",
+     "name": "Unbalance",
+     "kind": "assembly",
+     "first": true,
+     "what": "Mass or lift differs between blades.",
+     "why": "Repair, ice, water inside a blade.",
+     "see": "1× in the plane of the propeller."
+    },
+    {
+     "id": "pitchfault",
+     "piece": "root",
+     "name": "Wrong blade angle",
+     "kind": "assembly",
+     "first": false,
+     "what": "One blade pulls more than the others.",
+     "why": "Worn pitch mechanism.",
+     "see": "1× along the shaft (aerodynamic unbalance)."
+    },
+    {
+     "id": "cav",
+     "piece": "blade",
+     "name": "Cavitation",
+     "kind": "flow",
+     "first": false,
+     "what": "In water: steam bubbles collapse and eat the metal.",
+     "why": "Too fast, too little depth, uneven inflow.",
+     "see": "Broad noise modulated at blade frequency."
+    },
+    {
+     "id": "bolt",
+     "piece": "shaft",
+     "name": "Loose bolts",
+     "kind": "assembly",
+     "first": false,
+     "what": "The hub moves on its flange.",
+     "why": "Wrong torque, wood that shrinks.",
+     "see": "Unsteady 1×, marks at the flange."
+    }
+   ]
+  },
+  {
+   "id": "windblade",
+   "name": "Wind turbine blade",
+   "text": "Two glued shells around a strong spar. Up to more than 100 metres long and bent millions of times.",
+   "route": "machines-wind-turbine",
+   "pieces": [
+    {
+     "id": "shell",
+     "name": "Shells",
+     "text": "Give the shape. Foam or balsa between thin skins.",
+     "made": "Glass fibre and resin"
+    },
+    {
+     "id": "spar",
+     "name": "Spar",
+     "text": "The beam inside that carries the bending.",
+     "made": "Glass or carbon fibre"
+    },
+    {
+     "id": "nose",
+     "name": "Leading edge",
+     "text": "Hits rain at the speed of a fast train or more.",
+     "made": "Coating or tape"
+    },
+    {
+     "id": "tail",
+     "name": "Trailing edge",
+     "text": "Long thin glue line.",
+     "made": "Adhesive"
+    },
+    {
+     "id": "root",
+     "name": "Root",
+     "text": "A round ring with many bolts.",
+     "made": "Thick laminate, steel bolts"
+    },
+    {
+     "id": "light",
+     "name": "Lightning cable",
+     "text": "Leads the current from the tip to the ground.",
+     "made": "Copper or aluminium"
+    },
+    {
+     "id": "tip",
+     "name": "Tip",
+     "text": "Fastest point, with a metal receptor for lightning."
+    }
+   ],
+   "faults": [
+    {
+     "id": "erosion",
+     "piece": "nose",
+     "name": "Leading edge erosion",
+     "kind": "wear",
+     "first": true,
+     "what": "The coating gets pits, then the laminate opens.",
+     "why": "Rain, hail and sand at high speed, mostly in the outer third.",
+     "see": "Less power, more noise, photos from drones."
+    },
+    {
+     "id": "lightning",
+     "piece": "tip",
+     "name": "Lightning damage",
+     "kind": "electric",
+     "first": true,
+     "what": "Burnt laminate or an opened tip.",
+     "why": "A strike beside the receptor, or a broken cable.",
+     "see": "Lightning counter, inspection after storms."
+    },
+    {
+     "id": "trailing",
+     "piece": "tail",
+     "name": "Opened trailing edge",
+     "kind": "fatigue",
+     "first": false,
+     "what": "The glue line splits near the widest part.",
+     "why": "Shells breathe under load.",
+     "see": "Whistling, visible gap, change of blade frequency."
+    },
+    {
+     "id": "delam",
+     "piece": "spar",
+     "name": "Delamination",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Layers separate inside the spar.",
+     "why": "Folds or dry spots from manufacture.",
+     "see": "Ultrasound, acoustic emission, thermal camera."
+    },
+    {
+     "id": "bond",
+     "piece": "spar",
+     "name": "Broken bond line",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Spar and shell come apart.",
+     "why": "Missing glue, fatigue.",
+     "see": "Lower stiffness; inspection from inside."
+    },
+    {
+     "id": "shellcrack",
+     "piece": "shell",
+     "name": "Cracks in the shell",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Cracks across the blade near the largest chord.",
+     "why": "Buckling and gravity loads.",
+     "see": "Photos, strain sensors."
+    },
+    {
+     "id": "bolts",
+     "piece": "root",
+     "name": "Loose or broken root bolts",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Bolts lose preload and break one after the other.",
+     "why": "Changing load, corrosion.",
+     "see": "Check of preload; one blade behaves differently."
+    },
+    {
+     "id": "ice",
+     "piece": "nose",
+     "name": "Ice",
+     "kind": "flow",
+     "first": false,
+     "what": "Ice adds mass and spoils the shape.",
+     "why": "Cold and moist weather.",
+     "see": "1× of the rotor grows, power falls below the curve."
+    }
+   ],
+   "anatomy": "anatomy-blade"
+  },
+  {
+   "id": "fan",
+   "name": "Fan",
+   "text": "Wide blades move much air at low pressure. In a large jet engine the fan makes most of the thrust.",
+   "route": "machines-rotor",
+   "pieces": [
+    {
+     "id": "blades",
+     "name": "Blades",
+     "text": "Turning wings.",
+     "made": "Titanium, composite or steel"
+    },
+    {
+     "id": "edge",
+     "name": "Leading edge",
+     "text": "First contact with birds, stones and rain.",
+     "made": "Often titanium or steel cover"
+    },
+    {
+     "id": "roots",
+     "name": "Blade roots",
+     "text": "Slide into slots of the disc and hold by shape.",
+     "made": "Coated against wear"
+    },
+    {
+     "id": "disc",
+     "name": "Disc",
+     "text": "Carries the pull of all blades.",
+     "made": "Titanium or steel"
+    },
+    {
+     "id": "spinner",
+     "name": "Spinner",
+     "text": "Guides the air and throws off ice."
+    },
+    {
+     "id": "case",
+     "name": "Case",
+     "text": "Must catch a lost blade.",
+     "made": "Metal with fibre belt"
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft",
+     "text": "Brings the power.",
+     "made": "Steel"
+    }
+   ],
+   "faults": [
+    {
+     "id": "fod",
+     "piece": "edge",
+     "name": "Impact damage",
+     "kind": "overload",
+     "first": true,
+     "what": "Notch or bent edge.",
+     "why": "Birds, stones, tools.",
+     "see": "1× changes suddenly; inspection by eye or camera."
+    },
+    {
+     "id": "dirt",
+     "piece": "blades",
+     "name": "Dirt on the blades",
+     "kind": "flow",
+     "first": true,
+     "what": "Uneven layers in industrial fans.",
+     "why": "Dust, grease, moisture.",
+     "see": "1× grows over weeks and drops when a piece falls off."
+    },
+    {
+     "id": "bladecrack",
+     "piece": "blades",
+     "name": "Blade crack",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Starts at a notch or near the root.",
+     "why": "Vibration in a natural mode.",
+     "see": "Blade tip timing, dye test."
+    },
+    {
+     "id": "rootwear",
+     "piece": "roots",
+     "name": "Fretting at the root",
+     "kind": "wear",
+     "first": false,
+     "what": "Coating is lost, then cracks start in the contact.",
+     "why": "Small sliding movements at each start and stop.",
+     "see": "Inspection of removed blades."
+    },
+    {
+     "id": "flutter",
+     "piece": "blades",
+     "name": "Flutter",
+     "kind": "flow",
+     "first": false,
+     "what": "Blades vibrate by themselves in the flow.",
+     "why": "Operation near the limit of the map.",
+     "see": "Lines that are not multiples of shaft speed."
+    },
+    {
+     "id": "rub",
+     "piece": "case",
+     "name": "Rubbing at the case",
+     "kind": "assembly",
+     "first": false,
+     "what": "The tip touches the case.",
+     "why": "Bent shaft, thermal bow, worn bearing.",
+     "see": "Multiples and fractions of 1×, sparks, noise."
+    },
+    {
+     "id": "ice",
+     "piece": "spinner",
+     "name": "Ice",
+     "kind": "flow",
+     "first": false,
+     "what": "Ice builds up and breaks away unevenly.",
+     "why": "Freezing fog.",
+     "see": "Slow growth and sudden steps of 1×."
+    }
+   ],
+   "anatomy": "anatomy-blade"
+  },
+  {
+   "id": "impeller",
+   "name": "Impeller",
+   "text": "Throws liquid or gas outwards. The case turns the speed into pressure.",
+   "route": "machines-rotor",
+   "pieces": [
+    {
+     "id": "vanes",
+     "name": "Vanes",
+     "text": "Push the liquid. Pressure is lowest at their inner end.",
+     "made": "Cast iron, bronze or stainless steel"
+    },
+    {
+     "id": "back",
+     "name": "Back plate",
+     "text": "Carries the vanes."
+    },
+    {
+     "id": "eye",
+     "name": "Inlet eye",
+     "text": "Here the liquid enters."
+    },
+    {
+     "id": "ring",
+     "name": "Wear ring",
+     "text": "A narrow gap that keeps pressure from flowing back. Made to be replaced.",
+     "made": "Bronze or stainless steel"
+    },
+    {
+     "id": "volute",
+     "name": "Volute",
+     "text": "The growing channel that collects the liquid.",
+     "made": "Cast"
+    },
+    {
+     "id": "tongue",
+     "name": "Tongue",
+     "text": "The edge where the channel begins. Each vane passes it."
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft and nut",
+     "text": "Hold the impeller.",
+     "made": "Stainless steel"
+    }
+   ],
+   "faults": [
+    {
+     "id": "cav",
+     "piece": "vanes",
+     "name": "Cavitation",
+     "kind": "flow",
+     "first": true,
+     "what": "Bubbles collapse at the inlet and leave a sponge-like surface.",
+     "why": "Too little pressure at the inlet, too much flow, warm liquid.",
+     "see": "Crackling like gravel, broad noise at high frequency."
+    },
+    {
+     "id": "ringwear",
+     "piece": "ring",
+     "name": "Worn ring",
+     "kind": "wear",
+     "first": true,
+     "what": "The gap grows and liquid flows back.",
+     "why": "Sand, contact with the shaft bent.",
+     "see": "Lower pressure and efficiency at the same power."
+    },
+    {
+     "id": "erosion",
+     "piece": "vanes",
+     "name": "Erosion at the outer ends",
+     "kind": "wear",
+     "first": false,
+     "what": "Vanes become thin and sharp.",
+     "why": "Sand or ash in the liquid.",
+     "see": "Falling pressure, metal loss."
+    },
+    {
+     "id": "clog",
+     "piece": "eye",
+     "name": "Blocked channel",
+     "kind": "flow",
+     "first": false,
+     "what": "One channel is closed.",
+     "why": "Fibres, plastic, loose parts.",
+     "see": "1× from hydraulic unbalance, less flow."
+    },
+    {
+     "id": "vanecrack",
+     "piece": "vanes",
+     "name": "Vane crack",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Crack where vane and plate meet.",
+     "why": "Pressure pulse at every pass of the tongue.",
+     "see": "Vane pass frequency changes; dye test."
+    },
+    {
+     "id": "tonguefault",
+     "piece": "tongue",
+     "name": "Strong pulse at the tongue",
+     "kind": "flow",
+     "first": false,
+     "what": "The gap between vane and tongue is too small or eroded.",
+     "why": "Wrong impeller size, operation far from the best point.",
+     "see": "High line at vanes × shaft speed."
+    },
+    {
+     "id": "unb",
+     "piece": "back",
+     "name": "Unbalance",
+     "kind": "assembly",
+     "first": false,
+     "what": "Uneven wear or a casting pore.",
+     "why": "Erosion.",
+     "see": "1×."
+    },
+    {
+     "id": "nut",
+     "piece": "shaft",
+     "name": "Loose impeller nut",
+     "kind": "assembly",
+     "first": false,
+     "what": "The impeller moves along the shaft.",
+     "why": "Reverse rotation, wrong torque.",
+     "see": "Knocks, then contact with the case."
+    }
+   ]
+  },
+  {
+   "id": "blisk",
+   "name": "Axial compressor",
+   "text": "Rows of turning blades and fixed vanes squeeze the air step by step.",
+   "route": "machines-aero-engine",
+   "pieces": [
+    {
+     "id": "blades",
+     "name": "Rotor blades",
+     "text": "Add energy to the air.",
+     "made": "Titanium in front, nickel alloy behind"
+    },
+    {
+     "id": "vanes",
+     "name": "Stator vanes",
+     "text": "Straighten the flow between the rows."
+    },
+    {
+     "id": "roots",
+     "name": "Blade roots",
+     "text": "Hold the blades in the drum."
+    },
+    {
+     "id": "drum",
+     "name": "Drum",
+     "text": "Joins the discs.",
+     "made": "Titanium or nickel alloy"
+    },
+    {
+     "id": "case",
+     "name": "Case",
+     "text": "Tip gap of a few tenths of a millimetre.",
+     "made": "With a soft layer that may be rubbed"
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft",
+     "text": "Driven by the turbine."
+    }
+   ],
+   "faults": [
+    {
+     "id": "fouling",
+     "piece": "blades",
+     "name": "Dirt on the blades",
+     "kind": "flow",
+     "first": true,
+     "what": "A thin film of dust, oil and salt.",
+     "why": "Air that passes the filter.",
+     "see": "Slow loss of pressure and efficiency; washing brings most of it back."
+    },
+    {
+     "id": "fod",
+     "piece": "blades",
+     "name": "Impact damage",
+     "kind": "overload",
+     "first": true,
+     "what": "Notches in the first rows.",
+     "why": "Stones, ice, screws.",
+     "see": "Borescope inspection."
+    },
+    {
+     "id": "hcf",
+     "piece": "blades",
+     "name": "High-cycle fatigue",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A crack grows within hours once the blade resonates.",
+     "why": "Resonance with the vanes in front.",
+     "see": "Blade tip timing; the Campbell diagram shows dangerous speeds."
+    },
+    {
+     "id": "stall",
+     "piece": "vanes",
+     "name": "Rotating stall",
+     "kind": "flow",
+     "first": false,
+     "what": "Areas of stopped flow travel around.",
+     "why": "Too little flow for the speed.",
+     "see": "Lines at about 0.3 to 0.7 of shaft speed in pressure."
+    },
+    {
+     "id": "surge",
+     "piece": "vanes",
+     "name": "Surge",
+     "kind": "flow",
+     "first": false,
+     "what": "The flow turns back with a bang.",
+     "why": "Dirt, wrong vane angle, fast throttle.",
+     "see": "Pressure drops several times per second; the machine must be unloaded at once."
+    },
+    {
+     "id": "tiprub",
+     "piece": "case",
+     "name": "Tip rub",
+     "kind": "assembly",
+     "first": false,
+     "what": "Blades cut into the case.",
+     "why": "Hard landing, thermal bow.",
+     "see": "Larger gap afterwards: permanent loss of efficiency."
+    },
+    {
+     "id": "dovetail",
+     "piece": "roots",
+     "name": "Fretting at the root",
+     "kind": "wear",
+     "first": false,
+     "what": "Coating wear and small cracks.",
+     "why": "Micro-movement.",
+     "see": "Inspection of removed blades."
+    }
+   ],
+   "anatomy": "anatomy-blade"
+  },
+  {
+   "id": "turbine",
+   "name": "Turbine wheel",
+   "text": "Hot gas pushes the blades. They glow, and at the same time each one pulls with the force of several tonnes in a large engine.",
+   "route": "machines-aero-engine",
+   "pieces": [
+    {
+     "id": "blades",
+     "name": "Blades",
+     "text": "Hollow and cooled in the hottest stages.",
+     "made": "Nickel alloy, often a single crystal, with ceramic coating"
+    },
+    {
+     "id": "roots",
+     "name": "Fir-tree roots",
+     "text": "Several teeth share the pull."
+    },
+    {
+     "id": "disc",
+     "name": "Disc",
+     "text": "If it breaks, no case can hold it. It is replaced after a fixed number of flights.",
+     "made": "Forged nickel alloy or steel"
+    },
+    {
+     "id": "shroud",
+     "name": "Tip shroud",
+     "text": "Closes the gap and damps vibration."
+    },
+    {
+     "id": "nozzle",
+     "name": "Nozzle vanes",
+     "text": "Turn the gas onto the blades. They see the highest temperature.",
+     "made": "Nickel or cobalt alloy"
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft and bolts",
+     "text": "Carries the power forward."
+    }
+   ],
+   "faults": [
+    {
+     "id": "creep",
+     "piece": "blades",
+     "name": "Creep",
+     "kind": "heat",
+     "first": true,
+     "what": "The blade gets longer very slowly under heat and pull.",
+     "why": "Hours at high temperature. As a rule of thumb, some 10 to 15 °C more halves the life.",
+     "see": "Smaller tip gap, then rubbing; measured at overhaul."
+    },
+    {
+     "id": "tmf",
+     "piece": "blades",
+     "name": "Thermal fatigue cracks",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Fine cracks at the edges and cooling holes.",
+     "why": "Heating and cooling at each start and stop.",
+     "see": "Borescope."
+    },
+    {
+     "id": "coating",
+     "piece": "blades",
+     "name": "Lost coating",
+     "kind": "heat",
+     "first": false,
+     "what": "The ceramic layer flakes off and the metal burns.",
+     "why": "Heat cycles, sand that melts.",
+     "see": "Pyrometer and borescope; exhaust temperature rises."
+    },
+    {
+     "id": "firtree",
+     "piece": "roots",
+     "name": "Crack in the fir tree",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Starts in the highest loaded tooth.",
+     "why": "Pull plus vibration.",
+     "see": "Eddy current test of removed parts."
+    },
+    {
+     "id": "bore",
+     "piece": "disc",
+     "name": "Crack at the disc bore",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Grows a little with every flight.",
+     "why": "Low-cycle fatigue, defects in the metal.",
+     "see": "Counting of flights and ultrasonic test. Never wait for vibration."
+    },
+    {
+     "id": "burn",
+     "piece": "nozzle",
+     "name": "Burnt vane",
+     "kind": "heat",
+     "first": false,
+     "what": "A hole or missing edge.",
+     "why": "Uneven flame from one fuel nozzle.",
+     "see": "One thermocouple in the ring reads differently."
+    },
+    {
+     "id": "shroudwear",
+     "piece": "shroud",
+     "name": "Worn shroud contact",
+     "kind": "wear",
+     "first": false,
+     "what": "Neighbours no longer support each other.",
+     "why": "Small relative movement.",
+     "see": "Blades vibrate more; later cracks."
+    },
+    {
+     "id": "bladeloss",
+     "piece": "blades",
+     "name": "Blade loss",
+     "kind": "overload",
+     "first": false,
+     "what": "One blade breaks and hits the others.",
+     "why": "End of any crack above.",
+     "see": "1× jumps within one turn; immediate shutdown."
+    }
+   ],
+   "anatomy": "anatomy-blade"
+  },
+  {
+   "id": "wheel",
+   "name": "Reaction wheel",
+   "text": "An electric motor speeds a wheel up or down, and the satellite turns the other way.",
+   "route": "multi-space",
+   "pieces": [
+    {
+     "id": "rim",
+     "name": "Rim",
+     "text": "Stores the angular momentum.",
+     "made": "Steel or bronze"
+    },
+    {
+     "id": "web",
+     "name": "Web and hub",
+     "text": "Light spokes.",
+     "made": "Aluminium"
+    },
+    {
+     "id": "bearings",
+     "name": "Bearing pair",
+     "text": "The only parts that touch. A few drops of oil must last for years.",
+     "made": "Precision ball bearings"
+    },
+    {
+     "id": "motor",
+     "name": "Motor",
+     "text": "Brushless."
+    },
+    {
+     "id": "housing",
+     "name": "Housing",
+     "text": "Closed, with low pressure or gas inside."
+    },
+    {
+     "id": "electronics",
+     "name": "Electronics",
+     "text": "Controls speed and measures current."
+    },
+    {
+     "id": "shaft",
+     "name": "Fixed shaft",
+     "text": "Holds the bearings."
+    }
+   ],
+   "faults": [
+    {
+     "id": "lube",
+     "piece": "bearings",
+     "name": "Lubricant loss",
+     "kind": "lube",
+     "first": true,
+     "what": "Friction rises and becomes unsteady.",
+     "why": "Oil evaporates or moves away; long running near zero speed.",
+     "see": "Motor current at constant speed grows; more heat."
+    },
+    {
+     "id": "cage",
+     "piece": "bearings",
+     "name": "Cage instability",
+     "kind": "lube",
+     "first": true,
+     "what": "The cage flutters with a squeal.",
+     "why": "Too little or uneven oil.",
+     "see": "Sudden friction steps and extra jitter in the telemetry."
+    },
+    {
+     "id": "drag",
+     "piece": "bearings",
+     "name": "Damaged raceway",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Craters or surface distress.",
+     "why": "Particles, launch vibration.",
+     "see": "Lines at bearing frequencies, if the sampling is fast enough. Often it is not."
+    },
+    {
+     "id": "unb",
+     "piece": "rim",
+     "name": "Unbalance",
+     "kind": "assembly",
+     "first": false,
+     "what": "Shakes the satellite and blurs pictures.",
+     "why": "Manufacturing limits.",
+     "see": "Line at wheel speed in the pointing error."
+    },
+    {
+     "id": "motorfault",
+     "piece": "motor",
+     "name": "Winding or sensor fault",
+     "kind": "electric",
+     "first": false,
+     "what": "Weak or jerky torque.",
+     "why": "Heat, radiation.",
+     "see": "Speed does not follow the command."
+    },
+    {
+     "id": "leak",
+     "piece": "housing",
+     "name": "Leak",
+     "kind": "corrosion",
+     "first": false,
+     "what": "Pressure inside is lost and oil evaporates faster.",
+     "why": "Seal ages.",
+     "see": "Slow change of friction over months."
+    },
+    {
+     "id": "elec",
+     "piece": "electronics",
+     "name": "Electronics fault",
+     "kind": "electric",
+     "first": false,
+     "what": "The wheel stops or runs away.",
+     "why": "Radiation, ageing.",
+     "see": "Sudden, no mechanical warning."
+    }
+   ]
+  },
+  {
+   "id": "emotor",
+   "name": "Electric motor",
+   "text": "A turning magnetic field pulls the rotor along. Between them is an air gap thinner than a coin.",
+   "route": "learning-deep-learning",
+   "pieces": [
+    {
+     "id": "housing",
+     "name": "Housing",
+     "text": "Fins lead the heat away.",
+     "made": "Cast iron or aluminium"
+    },
+    {
+     "id": "stator",
+     "name": "Stator core",
+     "text": "Hundreds of thin sheets.",
+     "made": "Electrical steel"
+    },
+    {
+     "id": "winding",
+     "name": "Winding",
+     "text": "Copper wires make the turning field. The ends stick out on both sides.",
+     "made": "Copper with varnish"
+    },
+    {
+     "id": "rotor",
+     "name": "Rotor core",
+     "text": "Turns slightly slower than the field.",
+     "made": "Electrical steel"
+    },
+    {
+     "id": "bars",
+     "name": "Bars and end rings",
+     "text": "The cage in which current flows.",
+     "made": "Aluminium or copper"
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft",
+     "text": "Hands over the torque.",
+     "made": "Steel"
+    },
+    {
+     "id": "bearings",
+     "name": "Bearings",
+     "text": "The most frequent cause of motor failures in many surveys.",
+     "made": "Ball or roller bearings"
+    },
+    {
+     "id": "fan",
+     "name": "Fan",
+     "text": "Blows air over the fins.",
+     "made": "Plastic or steel"
+    }
+   ],
+   "faults": [
+    {
+     "id": "brg",
+     "piece": "bearings",
+     "name": "Bearing damage",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Spall, wear or old grease.",
+     "why": "Load, misalignment, poor lubrication.",
+     "see": "Envelope lines BPFO and BPFI."
+    },
+    {
+     "id": "current",
+     "piece": "bearings",
+     "name": "Bearing currents",
+     "kind": "electric",
+     "first": false,
+     "what": "Grey stripes in the raceway.",
+     "why": "Fast switching of an inverter.",
+     "see": "High-frequency lines; shaft voltage."
+    },
+    {
+     "id": "insulation",
+     "piece": "winding",
+     "name": "Short between turns",
+     "kind": "electric",
+     "first": true,
+     "what": "A few turns are shorted and get very hot.",
+     "why": "Heat, voltage peaks, moisture.",
+     "see": "Unequal phase currents, hot spot, 2× mains frequency."
+    },
+    {
+     "id": "ground",
+     "piece": "stator",
+     "name": "Short to the core",
+     "kind": "electric",
+     "first": false,
+     "what": "The insulation in the slot breaks through.",
+     "why": "Ageing, vibration.",
+     "see": "Insulation test; the protection trips."
+    },
+    {
+     "id": "bar",
+     "piece": "bars",
+     "name": "Broken rotor bar",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A bar cracks where it joins the ring.",
+     "why": "Heavy or frequent starts.",
+     "see": "Sidebands at (1 ± 2s)·f beside the mains line in the current, where s is slip."
+    },
+    {
+     "id": "endring",
+     "piece": "bars",
+     "name": "Cracked end ring",
+     "kind": "fatigue",
+     "first": false,
+     "what": "The ring breaks between two bars.",
+     "why": "Heat and centrifugal force.",
+     "see": "As for a broken bar."
+    },
+    {
+     "id": "ecc",
+     "piece": "rotor",
+     "name": "Uneven air gap",
+     "kind": "assembly",
+     "first": false,
+     "what": "The rotor is not centred.",
+     "why": "Worn bearing, bent shaft, wrong assembly.",
+     "see": "Lines around the slot frequency, 2× mains frequency."
+    },
+    {
+     "id": "cooling",
+     "piece": "fan",
+     "name": "Blocked cooling",
+     "kind": "heat",
+     "first": true,
+     "what": "The motor overheats.",
+     "why": "Dust, broken fan.",
+     "see": "Temperature. As a rule of thumb, 10 °C more halves the life of the insulation."
+    },
+    {
+     "id": "foot",
+     "piece": "housing",
+     "name": "Soft foot",
+     "kind": "assembly",
+     "first": false,
+     "what": "One foot does not touch the ground and the housing twists.",
+     "why": "Uneven base.",
+     "see": "2× mains frequency changes when one bolt is loosened."
+    }
+   ],
+   "anatomy": "anatomy-motor"
+  },
+  {
+   "id": "spindle",
+   "name": "Machine tool spindle",
+   "text": "Holds the cutting tool and turns it with an error of a few thousandths of a millimetre.",
+   "route": "signals-envelope",
+   "pieces": [
+    {
+     "id": "shaft",
+     "name": "Spindle shaft",
+     "text": "Hollow, with a cone in front.",
+     "made": "Hardened steel"
+    },
+    {
+     "id": "front",
+     "name": "Front bearings",
+     "text": "Three in a set, pressed against each other so that nothing can move.",
+     "made": "Angular contact bearings, often with ceramic balls"
+    },
+    {
+     "id": "rear",
+     "name": "Rear bearing",
+     "text": "Lets the shaft grow when it gets warm."
+    },
+    {
+     "id": "motor",
+     "name": "Built-in motor",
+     "text": "No belt, but its heat goes into the shaft."
+    },
+    {
+     "id": "clamp",
+     "name": "Clamping rod and springs",
+     "text": "Pull the tool holder into the cone with several kilonewtons or more.",
+     "made": "Disc springs"
+    },
+    {
+     "id": "holder",
+     "name": "Tool holder",
+     "text": "Fits into the cone."
+    },
+    {
+     "id": "housing",
+     "name": "Housing",
+     "text": "Often cooled with water."
+    }
+   ],
+   "faults": [
+    {
+     "id": "frontbrg",
+     "piece": "front",
+     "name": "Front bearing damage",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Spall or wear in the first bearing.",
+     "why": "Crash, long heavy cuts, coolant inside.",
+     "see": "Envelope lines; run the spindle without cutting for a clean test."
+    },
+    {
+     "id": "preload",
+     "piece": "front",
+     "name": "Lost preload",
+     "kind": "wear",
+     "first": false,
+     "what": "The shaft can move a little.",
+     "why": "Wear.",
+     "see": "Lower stiffness, chatter marks, changed natural frequency."
+    },
+    {
+     "id": "crash",
+     "piece": "shaft",
+     "name": "Crash damage",
+     "kind": "overload",
+     "first": true,
+     "what": "Dents in the raceways after a collision.",
+     "why": "Programming error.",
+     "see": "Higher vibration from one day to the next."
+    },
+    {
+     "id": "taper",
+     "piece": "holder",
+     "name": "Worn or dirty cone",
+     "kind": "wear",
+     "first": false,
+     "what": "The tool runs out of true.",
+     "why": "Chips, small movements.",
+     "see": "1×, shorter tool life."
+    },
+    {
+     "id": "drawbar",
+     "piece": "clamp",
+     "name": "Weak clamping springs",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A spring disc breaks and the pull falls.",
+     "why": "Many tool changes.",
+     "see": "Measure the pulling force."
+    },
+    {
+     "id": "thermal",
+     "piece": "motor",
+     "name": "Heat growth",
+     "kind": "heat",
+     "first": false,
+     "what": "The shaft gets longer and the workpiece is wrong.",
+     "why": "High speed, cooling fault.",
+     "see": "Temperature and position drift."
+    },
+    {
+     "id": "unb",
+     "piece": "holder",
+     "name": "Tool unbalance",
+     "kind": "assembly",
+     "first": false,
+     "what": "At 20 000 rpm a gram matters.",
+     "why": "Unbalanced holder.",
+     "see": "1×, growing with the square of the speed."
+    },
+    {
+     "id": "coolant",
+     "piece": "front",
+     "name": "Coolant in the bearing",
+     "kind": "corrosion",
+     "first": false,
+     "what": "Washes out the grease.",
+     "why": "Worn seal, missing sealing air.",
+     "see": "Rising noise floor."
+    }
+   ]
+  },
+  {
+   "id": "screw",
+   "name": "Ball screw",
+   "text": "Balls run between screw and nut, so turning becomes a precise straight movement with little friction.",
+   "route": "signals-order-tracking",
+   "pieces": [
+    {
+     "id": "screw",
+     "name": "Screw",
+     "text": "The groove is a raceway wound around a shaft.",
+     "made": "Hardened steel"
+    },
+    {
+     "id": "nut",
+     "name": "Nut",
+     "text": "Moves along. Two halves or larger balls press against each other to remove play.",
+     "made": "Hardened steel"
+    },
+    {
+     "id": "balls",
+     "name": "Balls",
+     "text": "Roll through the thread and come back through the tube.",
+     "made": "Bearing steel"
+    },
+    {
+     "id": "return",
+     "name": "Return tube",
+     "text": "Brings the balls back to the start.",
+     "made": "Steel or plastic"
+    },
+    {
+     "id": "support",
+     "name": "Support bearings",
+     "text": "Take the push and pull.",
+     "made": "Angular contact bearings"
+    },
+    {
+     "id": "wiper",
+     "name": "Wipers",
+     "text": "Keep chips out.",
+     "made": "Plastic or felt"
+    }
+   ],
+   "faults": [
+    {
+     "id": "ballspall",
+     "piece": "screw",
+     "name": "Spall in the groove",
+     "kind": "fatigue",
+     "first": true,
+     "what": "A crater where the machine works most.",
+     "why": "Short strokes on the same place.",
+     "see": "Impacts at ball pass frequency, always at the same position."
+    },
+    {
+     "id": "preloadloss",
+     "piece": "nut",
+     "name": "Lost preload",
+     "kind": "wear",
+     "first": true,
+     "what": "Play when the direction changes.",
+     "why": "Wear of balls and groove.",
+     "see": "Position error at reversal; motor current falls."
+    },
+    {
+     "id": "starve",
+     "piece": "balls",
+     "name": "Poor lubrication",
+     "kind": "lube",
+     "first": false,
+     "what": "Friction and heat.",
+     "why": "Blocked grease line.",
+     "see": "Motor current rises."
+    },
+    {
+     "id": "dirt",
+     "piece": "wiper",
+     "name": "Chips inside",
+     "kind": "wear",
+     "first": false,
+     "what": "Dents in balls and groove.",
+     "why": "Worn wiper.",
+     "see": "Rough running, noise."
+    },
+    {
+     "id": "jam",
+     "piece": "return",
+     "name": "Blocked return",
+     "kind": "overload",
+     "first": false,
+     "what": "Balls jam and the tube breaks.",
+     "why": "High speed, crash.",
+     "see": "Current peaks, stop."
+    },
+    {
+     "id": "support",
+     "piece": "support",
+     "name": "Support bearing damage",
+     "kind": "fatigue",
+     "first": false,
+     "what": "The whole screw can move.",
+     "why": "Overload, crash.",
+     "see": "Axial play, bearing frequencies."
+    },
+    {
+     "id": "bend",
+     "piece": "screw",
+     "name": "Bent or whirling screw",
+     "kind": "assembly",
+     "first": false,
+     "what": "The screw swings like a skipping rope.",
+     "why": "Long screw near its critical speed.",
+     "see": "1× that depends on the nut position."
+    }
+   ]
+  },
+  {
+   "id": "belt",
+   "name": "V-belt drive",
+   "text": "The belt wedges itself into the grooves. Friction carries the torque.",
+   "route": "signals-fourier",
+   "pieces": [
+    {
+     "id": "belt",
+     "name": "Belt",
+     "text": "Sits on its sides, not on the bottom of the groove.",
+     "made": "Rubber with fabric"
+    },
+    {
+     "id": "cords",
+     "name": "Cords",
+     "text": "Carry the pull inside the belt.",
+     "made": "Polyester or aramid"
+    },
+    {
+     "id": "driver",
+     "name": "Small pulley",
+     "text": "The belt bends most here.",
+     "made": "Cast iron or steel"
+    },
+    {
+     "id": "driven",
+     "name": "Large pulley",
+     "text": "Turns slower with more torque."
+    },
+    {
+     "id": "idler",
+     "name": "Tension pulley",
+     "text": "Keeps the belt tight."
+    },
+    {
+     "id": "shafts",
+     "name": "Shafts",
+     "text": "Feel the belt tension as side load."
+    }
+   ],
+   "faults": [
+    {
+     "id": "cracks",
+     "piece": "belt",
+     "name": "Cracked belt",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Cracks across the inner side.",
+     "why": "Heat, age, small pulleys.",
+     "see": "Lines at belt frequency and its multiples, below shaft speed."
+    },
+    {
+     "id": "tension",
+     "piece": "belt",
+     "name": "Wrong tension",
+     "kind": "assembly",
+     "first": true,
+     "what": "Too loose: it slips. Too tight: bearings suffer.",
+     "why": "Belts stretch after the first hours.",
+     "see": "Strobe light, belt frequency meter."
+    },
+    {
+     "id": "slip",
+     "piece": "driver",
+     "name": "Slip",
+     "kind": "wear",
+     "first": false,
+     "what": "Squeal, heat, hardened sides.",
+     "why": "Oil, too little tension.",
+     "see": "Speed ratio changes: measure both speeds."
+    },
+    {
+     "id": "misalign",
+     "piece": "driven",
+     "name": "Pulleys out of line",
+     "kind": "assembly",
+     "first": false,
+     "what": "The belt wears on one side.",
+     "why": "Poor set-up.",
+     "see": "Axial vibration at 1×."
+    },
+    {
+     "id": "cordbreak",
+     "piece": "cords",
+     "name": "Broken cord",
+     "kind": "overload",
+     "first": false,
+     "what": "The belt gets longer and one side bulges.",
+     "why": "Forced over the pulley at assembly.",
+     "see": "One bump per belt turn."
+    },
+    {
+     "id": "groovewear",
+     "piece": "driver",
+     "name": "Worn grooves",
+     "kind": "wear",
+     "first": false,
+     "what": "The belt sinks and touches the bottom.",
+     "why": "Dust, slip.",
+     "see": "Profile gauge."
+    },
+    {
+     "id": "idlerbrg",
+     "piece": "idler",
+     "name": "Idler bearing damage",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Small bearing at high speed.",
+     "why": "Dust, too much tension.",
+     "see": "Squeal, bearing frequencies."
+    }
+   ]
+  },
+  {
+   "id": "chain",
+   "name": "Chain drive",
+   "text": "Rollers fall into the teeth one after the other. No slip, but a small jerk with every tooth.",
+   "route": "signals-fourier",
+   "pieces": [
+    {
+     "id": "plates",
+     "name": "Plates",
+     "text": "Carry the pull.",
+     "made": "Heat-treated steel"
+    },
+    {
+     "id": "pins",
+     "name": "Pins",
+     "text": "Turn a little in their bushes at each sprocket.",
+     "made": "Hardened steel"
+    },
+    {
+     "id": "rollers",
+     "name": "Rollers",
+     "text": "Turn on the bushes and protect the teeth.",
+     "made": "Hardened steel"
+    },
+    {
+     "id": "sprockets",
+     "name": "Sprockets",
+     "text": "Tooth wheels.",
+     "made": "Steel"
+    },
+    {
+     "id": "guide",
+     "name": "Guide",
+     "text": "Stops the loose side from swinging.",
+     "made": "Plastic"
+    },
+    {
+     "id": "shafts",
+     "name": "Shafts",
+     "text": "Carry the sprockets."
+    }
+   ],
+   "faults": [
+    {
+     "id": "stretch",
+     "piece": "pins",
+     "name": "Longer chain",
+     "kind": "wear",
+     "first": true,
+     "what": "Pins and bushes wear, so every link gets longer.",
+     "why": "Little oil, dirt.",
+     "see": "Measure the length of many links. Replace at about 2 to 3 %."
+    },
+    {
+     "id": "dry",
+     "piece": "pins",
+     "name": "Dry joints",
+     "kind": "lube",
+     "first": true,
+     "what": "Red-brown powder from the joints.",
+     "why": "Oil does not reach the inside.",
+     "see": "Squeak, heat, stiff links."
+    },
+    {
+     "id": "hook",
+     "piece": "sprockets",
+     "name": "Hooked teeth",
+     "kind": "wear",
+     "first": false,
+     "what": "Teeth look like shark fins.",
+     "why": "Running with a worn chain.",
+     "see": "Visible; the chain jumps."
+    },
+    {
+     "id": "plate",
+     "piece": "plates",
+     "name": "Plate fatigue",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A crack starts at the pin hole.",
+     "why": "Changing load.",
+     "see": "Breaks without a sound before."
+    },
+    {
+     "id": "rollerbreak",
+     "piece": "rollers",
+     "name": "Broken roller",
+     "kind": "overload",
+     "first": false,
+     "what": "A roller splits.",
+     "why": "High speed, shock.",
+     "see": "One impact per chain turn."
+    },
+    {
+     "id": "slack",
+     "piece": "guide",
+     "name": "Loose side swings",
+     "kind": "assembly",
+     "first": false,
+     "what": "The chain beats against the guide.",
+     "why": "Too much slack.",
+     "see": "Low-frequency knocks."
+    },
+    {
+     "id": "align",
+     "piece": "sprockets",
+     "name": "Sprockets out of line",
+     "kind": "assembly",
+     "first": false,
+     "what": "Inner plates polish the teeth sides.",
+     "why": "Poor set-up.",
+     "see": "Bright marks on one side."
+    }
+   ]
+  },
+  {
+   "id": "brake",
+   "name": "Disc brake",
+   "text": "Two pads press on a turning disc and make heat out of motion.",
+   "route": "signals-time-frequency",
+   "pieces": [
+    {
+     "id": "disc",
+     "name": "Disc",
+     "text": "Air flows through channels between two plates.",
+     "made": "Cast iron or steel"
+    },
+    {
+     "id": "pads",
+     "name": "Pads",
+     "text": "Give the friction and wear away on purpose.",
+     "made": "Mixture of fibres, metal and resin"
+    },
+    {
+     "id": "plates",
+     "name": "Back plates",
+     "text": "Hold the pads.",
+     "made": "Steel"
+    },
+    {
+     "id": "caliper",
+     "name": "Caliper",
+     "text": "Holds both pads.",
+     "made": "Cast iron or aluminium"
+    },
+    {
+     "id": "piston",
+     "name": "Piston and seal",
+     "text": "Oil pressure pushes the pad. The seal pulls the piston back.",
+     "made": "Steel, rubber"
+    },
+    {
+     "id": "slide",
+     "name": "Guide pins",
+     "text": "Let the caliper centre itself.",
+     "made": "Steel"
+    },
+    {
+     "id": "hub",
+     "name": "Hub",
+     "text": "Joins disc and wheel or shaft."
+    }
+   ],
+   "faults": [
+    {
+     "id": "padwear",
+     "piece": "pads",
+     "name": "Worn pads",
+     "kind": "wear",
+     "first": true,
+     "what": "Friction material is used up.",
+     "why": "Normal use.",
+     "see": "Wear sensor, longer piston stroke."
+    },
+    {
+     "id": "stick",
+     "piece": "piston",
+     "name": "Stuck piston",
+     "kind": "corrosion",
+     "first": false,
+     "what": "The brake does not release and runs hot.",
+     "why": "Rust, dirt behind the boot.",
+     "see": "One brake is warmer; higher drive power."
+    },
+    {
+     "id": "slidefault",
+     "piece": "slide",
+     "name": "Stuck guide pins",
+     "kind": "corrosion",
+     "first": false,
+     "what": "Only one pad works.",
+     "why": "No grease, corrosion.",
+     "see": "Pads wear unequally."
+    },
+    {
+     "id": "hotspots",
+     "piece": "disc",
+     "name": "Hot spots",
+     "kind": "heat",
+     "first": false,
+     "what": "Blue spots in a regular pattern.",
+     "why": "High power over a short time.",
+     "see": "Judder at a multiple of wheel speed."
+    },
+    {
+     "id": "heatcrack",
+     "piece": "disc",
+     "name": "Heat cracks",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Fine radial cracks that may reach the edge.",
+     "why": "Heating and cooling.",
+     "see": "Inspection with a length limit."
+    },
+    {
+     "id": "runout",
+     "piece": "disc",
+     "name": "Uneven thickness",
+     "kind": "wear",
+     "first": true,
+     "what": "The pressure pulses.",
+     "why": "Pads touch lightly while the brake is off.",
+     "see": "Judder at 1× and 2× of wheel speed."
+    },
+    {
+     "id": "glaze",
+     "piece": "pads",
+     "name": "Glazed pads",
+     "kind": "heat",
+     "first": false,
+     "what": "A hard, smooth layer with less friction.",
+     "why": "Too much heat.",
+     "see": "Longer stopping distance, squeal."
+    },
+    {
+     "id": "leak",
+     "piece": "piston",
+     "name": "Oil leak",
+     "kind": "wear",
+     "first": false,
+     "what": "Pressure falls, oil on the pads.",
+     "why": "Old seal.",
+     "see": "Oil level, uneven braking."
+    }
+   ]
+  },
+  {
+   "id": "seal",
+   "name": "Mechanical seal",
+   "text": "Two very flat rings slide on a film thinner than a thousandth of a millimetre and keep the liquid in.",
+   "route": "features-statistical",
+   "pieces": [
+    {
+     "id": "rotating",
+     "name": "Turning ring",
+     "text": "Turns with the shaft.",
+     "made": "Often carbon or silicon carbide"
+    },
+    {
+     "id": "stationary",
+     "name": "Fixed ring",
+     "text": "Sits in the cover.",
+     "made": "Often silicon carbide or ceramic"
+    },
+    {
+     "id": "springs",
+     "name": "Springs",
+     "text": "Press the rings together.",
+     "made": "Stainless steel"
+    },
+    {
+     "id": "oring",
+     "name": "O-rings",
+     "text": "Seal the places that do not turn.",
+     "made": "Rubber"
+    },
+    {
+     "id": "gland",
+     "name": "Cover",
+     "text": "Holds the fixed ring and brings flushing liquid."
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft and sleeve",
+     "text": "Carries the turning half."
+    },
+    {
+     "id": "chamber",
+     "name": "Seal chamber",
+     "text": "Filled with the liquid that also cools the seal."
+    }
+   ],
+   "faults": [
+    {
+     "id": "dry",
+     "piece": "stationary",
+     "name": "Dry running",
+     "kind": "heat",
+     "first": true,
+     "what": "The film boils away. Fine heat cracks appear.",
+     "why": "No liquid, blocked flushing, gas in the pump.",
+     "see": "Temperature jump, squeal, leak within minutes."
+    },
+    {
+     "id": "facewear",
+     "piece": "rotating",
+     "name": "Worn face",
+     "kind": "wear",
+     "first": true,
+     "what": "Grooves in the carbon ring.",
+     "why": "Particles, long life.",
+     "see": "Slowly growing leak."
+    },
+    {
+     "id": "chip",
+     "piece": "stationary",
+     "name": "Chipped edge",
+     "kind": "overload",
+     "first": false,
+     "what": "Pieces break from the hard ring.",
+     "why": "Shock, cavitation, rough assembly.",
+     "see": "Leak at once."
+    },
+    {
+     "id": "hang",
+     "piece": "springs",
+     "name": "Ring does not follow",
+     "kind": "corrosion",
+     "first": false,
+     "what": "Deposits block the movement.",
+     "why": "Crystals, rust.",
+     "see": "Leaks after a stop."
+    },
+    {
+     "id": "deposit",
+     "piece": "springs",
+     "name": "Blocked springs",
+     "kind": "corrosion",
+     "first": false,
+     "what": "Springs are filled with solids.",
+     "why": "Dirty liquid.",
+     "see": "Uneven wear track."
+    },
+    {
+     "id": "oringfault",
+     "piece": "oring",
+     "name": "Swollen or hard O-ring",
+     "kind": "heat",
+     "first": false,
+     "what": "Loses its shape.",
+     "why": "Wrong rubber, too hot.",
+     "see": "Leak that depends on temperature."
+    },
+    {
+     "id": "vibr",
+     "piece": "shaft",
+     "name": "Shaft moves too much",
+     "kind": "assembly",
+     "first": false,
+     "what": "The faces open for a moment in each turn.",
+     "why": "Cavitation, bent shaft, worn bearing.",
+     "see": "Look at the pump vibration first: the seal is often the victim."
+    },
+    {
+     "id": "misalign",
+     "piece": "gland",
+     "name": "Tilted cover",
+     "kind": "assembly",
+     "first": false,
+     "what": "The fixed ring is not square to the shaft.",
+     "why": "Uneven bolts.",
+     "see": "Wide wear track, early leak."
+    }
+   ]
+  },
+  {
+   "id": "wheelset",
+   "name": "Railway wheelset",
+   "text": "Two wheels on one stiff axle. A contact the size of a coin carries several tonnes.",
+   "route": "signals-envelope",
+   "pieces": [
+    {
+     "id": "wheels",
+     "name": "Wheels",
+     "text": "The flange on the inside keeps the wheel on the track.",
+     "made": "Forged steel"
+    },
+    {
+     "id": "tread",
+     "name": "Tread",
+     "text": "Slightly conical, so the wheelset steers itself."
+    },
+    {
+     "id": "axle",
+     "name": "Axle",
+     "text": "Bends once per turn over its whole life.",
+     "made": "Forged steel"
+    },
+    {
+     "id": "boxes",
+     "name": "Axle boxes",
+     "text": "Roller bearings outside the wheels."
+    },
+    {
+     "id": "brakes",
+     "name": "Brake discs",
+     "text": "On the axle or in the wheels."
+    },
+    {
+     "id": "rails",
+     "name": "Rails",
+     "text": "The other half of the contact.",
+     "made": "Rail steel"
+    }
+   ],
+   "faults": [
+    {
+     "id": "flat",
+     "piece": "tread",
+     "name": "Wheel flat",
+     "kind": "wear",
+     "first": true,
+     "what": "A flat place that hammers the rail.",
+     "why": "The wheel was locked and slid, for example on wet leaves.",
+     "see": "One hard impact per turn; load sensors in the track."
+    },
+    {
+     "id": "rcf",
+     "piece": "tread",
+     "name": "Rolling fatigue",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Cracks and shells in the tread.",
+     "why": "High contact stress and traction.",
+     "see": "Impacts per turn, inspection, turning on a lathe."
+    },
+    {
+     "id": "polygon",
+     "piece": "wheels",
+     "name": "Wheel out of round",
+     "kind": "wear",
+     "first": false,
+     "what": "The wheel becomes a polygon with many soft corners.",
+     "why": "Resonance between wheel and track.",
+     "see": "A line at wheel speed × number of corners. Known from high-speed trains."
+    },
+    {
+     "id": "flange",
+     "piece": "wheels",
+     "name": "Thin flange",
+     "kind": "wear",
+     "first": false,
+     "what": "The flange is ground down.",
+     "why": "Tight curves, poor lubrication.",
+     "see": "Profile measurement."
+    },
+    {
+     "id": "axlecrack",
+     "piece": "axle",
+     "name": "Axle crack",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Starts beside a pressed seat or at a corrosion pit.",
+     "why": "Bending in every turn.",
+     "see": "Ultrasonic test at fixed intervals. A break would derail the train."
+    },
+    {
+     "id": "axlebox",
+     "piece": "boxes",
+     "name": "Axle box bearing damage",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Spall or old grease.",
+     "why": "Impacts from flats, water.",
+     "see": "Hot-box detectors beside the track, acoustic arrays, envelope."
+    },
+    {
+     "id": "hotbrake",
+     "piece": "brakes",
+     "name": "Dragging brake",
+     "kind": "heat",
+     "first": false,
+     "what": "Glowing disc or wheel.",
+     "why": "The brake does not release.",
+     "see": "Temperature sensors beside the track."
+    }
+   ]
+  }
+ ],
+ "use": {
+  "quad:rotor": "prop",
+  "quad:motor": "emotor",
+  "quad:bearing": "ball",
+  "uav:engine": "crank",
+  "uav:gearbox": "gear",
+  "uav:prop": "prop",
+  "uav:servo": "screw",
+  "evtol:rotor": "prop",
+  "evtol:bearing": "ball",
+  "evtol:motor": "emotor",
+  "evtol:push": "prop",
+  "heli:rotor": "prop",
+  "heli:gearbox": "planetary",
+  "heli:engine": "blisk",
+  "heli:shaft": "coupling",
+  "heli:tail": "prop",
+  "turboprop:prop": "prop",
+  "turboprop:gearbox": "planetary",
+  "turboprop:engine": "turbine",
+  "airliner:fan": "fan",
+  "airliner:comp": "blisk",
+  "airliner:turb": "turbine",
+  "airliner:bearing": "roller",
+  "airliner:agb": "gear",
+  "fighter:fan": "fan",
+  "fighter:comp": "blisk",
+  "fighter:turb": "turbine",
+  "fighter:bearing": "roller",
+  "fighter:nozzle": "screw",
+  "wing:fan": "fan",
+  "wing:bearing": "roller",
+  "wing:agb": "gear",
+  "wing:pump": "impeller",
+  "tiltrotor:rotor": "prop",
+  "tiltrotor:gearbox": "planetary",
+  "tiltrotor:engine": "blisk",
+  "tiltrotor:shaft": "coupling",
+  "cargo:fan": "fan",
+  "cargo:comp": "blisk",
+  "cargo:turb": "turbine",
+  "cargo:bearing": "roller",
+  "bizjet:fan": "fan",
+  "bizjet:comp": "blisk",
+  "bizjet:turb": "turbine",
+  "bizjet:bearing": "roller",
+  "tandem:front": "prop",
+  "tandem:rear": "prop",
+  "tandem:gearbox": "planetary",
+  "tandem:shaft": "coupling",
+  "tandem:engine": "blisk",
+  "airship:engine": "crank",
+  "airship:prop": "prop",
+  "airship:vector": "gear",
+  "airship:blower": "impeller",
+  "amphibian:prop": "prop",
+  "amphibian:gearbox": "planetary",
+  "amphibian:engine": "turbine",
+  "amphibian:scoop": "screw",
+  "trainer:prop": "prop",
+  "trainer:piston": "crank",
+  "trainer:crank": "crank",
+  "trainer:mag": "gear",
+  "awacs:dome": "roller",
+  "awacs:prop": "prop",
+  "awacs:gearbox": "planetary",
+  "awacs:engine": "turbine",
+  "sst:comp": "blisk",
+  "sst:turb": "turbine",
+  "sst:bearing": "roller",
+  "sst:ramp": "screw",
+  "gyro:rotor": "prop",
+  "gyro:bearing": "ball",
+  "gyro:prerot": "gear",
+  "gyro:engine": "crank",
+  "gyro:prop": "prop",
+  "rocket:inducer": "prop",
+  "rocket:impeller": "impeller",
+  "rocket:turbine": "turbine",
+  "rocket:bearing": "ball",
+  "rocket:seal": "seal",
+  "turbopump:inducer": "prop",
+  "turbopump:impeller": "impeller",
+  "turbopump:bearing": "ball",
+  "turbopump:seal": "seal",
+  "turbopump:turbine": "turbine",
+  "satellite:wheel": "wheel",
+  "satellite:bearing": "ball",
+  "satellite:gyro": "flywheel",
+  "satellite:sadm": "worm",
+  "station:cmg": "flywheel",
+  "station:joint": "roller",
+  "station:pump": "impeller",
+  "station:fan": "fan",
+  "station:armjoint": "planetary",
+  "rover:drive": "planetary",
+  "rover:armjoint": "planetary",
+  "ship:engine": "crank",
+  "ship:shaft": "shaft",
+  "ship:bearing": "journal",
+  "ship:prop": "prop",
+  "ship:gen": "emotor",
+  "submarine:prop": "prop",
+  "submarine:turbine": "turbine",
+  "submarine:gear": "gear",
+  "submarine:motor": "emotor",
+  "submarine:pump": "impeller",
+  "auv:prop": "prop",
+  "auv:motor": "emotor",
+  "auv:seal": "seal",
+  "auv:gearbox": "planetary",
+  "rig:topdrive": "emotor",
+  "rig:string": "shaft",
+  "rig:bearing": "roller",
+  "rig:pump": "crank",
+  "carrier:turbine": "turbine",
+  "carrier:gear": "gear",
+  "carrier:shaft": "shaft",
+  "carrier:prop": "prop",
+  "carrier:pump": "impeller",
+  "destroyer:gasturbine": "blisk",
+  "destroyer:gear": "gear",
+  "destroyer:shaft": "shaft",
+  "destroyer:prop": "prop",
+  "destroyer:sonar": "impeller",
+  "cruise:pod": "gear",
+  "cruise:motor": "emotor",
+  "cruise:prop": "prop",
+  "cruise:thruster": "prop",
+  "cruise:gen": "crank",
+  "lng:engine": "crank",
+  "lng:pump": "impeller",
+  "lng:shaft": "shaft",
+  "lng:prop": "prop",
+  "hovercraft:prop": "prop",
+  "hovercraft:liftfan": "impeller",
+  "hovercraft:gearbox": "gear",
+  "hovercraft:engine": "crank",
+  "tug:azimuth": "bevel",
+  "tug:prop": "prop",
+  "tug:engine": "crank",
+  "train:wheel": "wheelset",
+  "train:axlebox": "roller",
+  "train:gearbox": "gear",
+  "train:motor": "emotor",
+  "ev:motor": "emotor",
+  "ev:bearing": "ball",
+  "ev:gearbox": "gear",
+  "ev:hub": "ball",
+  "piston:piston": "crank",
+  "piston:valve": "valve",
+  "piston:crank": "crank",
+  "piston:bearing": "journal",
+  "piston:belt": "belt",
+  "turbo:compwheel": "impeller",
+  "turbo:turbwheel": "turbine",
+  "turbo:bearing": "journal",
+  "harvester:reel": "chain",
+  "harvester:fan": "fan",
+  "harvester:belt": "belt",
+  "harvester:axle": "roller",
+  "tbm:bearing": "roller",
+  "tbm:gear": "gear",
+  "wind:rotor": "windblade",
+  "wind:bearing": "roller",
+  "wind:gearbox": "planetary",
+  "wind:gen": "emotor",
+  "wind:yaw": "gear",
+  "hydro:runner": "impeller",
+  "hydro:thrust": "journal",
+  "hydro:guide": "journal",
+  "hydro:gen": "emotor",
+  "steam:hp": "turbine",
+  "steam:lp": "blisk",
+  "steam:journal": "journal",
+  "steam:coupling": "coupling",
+  "steam:gen": "emotor",
+  "gas:comp": "blisk",
+  "gas:turb": "turbine",
+  "gas:journal": "journal",
+  "gas:gen": "emotor",
+  "nuclear:impeller": "impeller",
+  "nuclear:shaft": "shaft",
+  "nuclear:seal": "seal",
+  "nuclear:bearing": "journal",
+  "nuclear:flywheel": "flywheel",
+  "directdrive:rotor": "windblade",
+  "directdrive:bearing": "roller",
+  "directdrive:gen": "emotor",
+  "directdrive:pitch": "gear",
+  "directdrive:converter": "fan",
+  "directdrive:yaw": "gear",
+  "floating:rotor": "windblade",
+  "floating:bearing": "roller",
+  "floating:gearbox": "planetary",
+  "floating:gen": "emotor",
+  "floating:yaw": "gear",
+  "floating:ballast": "impeller",
+  "vawt:rotor": "windblade",
+  "vawt:bearing": "roller",
+  "vawt:gen": "emotor",
+  "vawt:brake": "brake",
+  "tidal:rotor": "windblade",
+  "tidal:seal": "seal",
+  "tidal:bearing": "roller",
+  "tidal:gearbox": "planetary",
+  "tidal:gen": "emotor",
+  "pump:impeller": "impeller",
+  "pump:seal": "seal",
+  "pump:bearing": "ball",
+  "pump:coupling": "coupling",
+  "pump:motor": "emotor",
+  "compressor:bearing": "roller",
+  "compressor:gear": "gear",
+  "blower:wheel": "fan",
+  "blower:bearing": "roller",
+  "blower:belt": "belt",
+  "blower:motor": "emotor",
+  "motor:stator": "emotor",
+  "motor:rotor": "emotor",
+  "motor:bearing": "ball",
+  "motor:fan": "fan",
+  "cnc:spindle": "spindle",
+  "cnc:bearing": "ball",
+  "cnc:screw": "screw",
+  "robot:reducer": "planetary",
+  "robot:motor": "emotor",
+  "robot:base": "roller",
+  "robot:wrist": "bevel",
+  "conveyor:idler": "ball",
+  "conveyor:belt": "belt",
+  "conveyor:drive": "gear",
+  "paper:felt": "belt",
+  "mill:girth": "gear",
+  "mill:pinion": "gear",
+  "mill:trunnion": "journal",
+  "kiln:gear": "gear",
+  "kiln:drive": "planetary",
+  "elevator:bearing": "roller",
+  "elevator:motor": "emotor",
+  "elevator:brake": "brake",
+  "washer:bearing": "ball",
+  "washer:motor": "emotor",
+  "hdd:bearing": "journal",
+  "ct:bearing": "roller",
+  "ct:tube": "ball",
+  "ct:cool": "fan",
+  "centrifuge:rotor": "flywheel",
+  "centrifuge:bearing": "ball",
+  "centrifuge:motor": "emotor",
+  "dental:bearing": "ball"
+ }
+}

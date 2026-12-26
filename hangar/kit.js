@@ -100,4 +100,5 @@ export class Machine {
   put(kind, id, objs) { const k = kind + id; if (!this.items.has(k)) this.items.set(k, { key: k, kind, id, objs: [] }); const c = this.items.get(k); for (const o of objs.flat(9)) { const h = new THREE.Group(); h.add(o); h.traverse(m => { m.userData.c = c; }); c.objs.push(h); this.root.add(h); } return this; }
   s(name, ...o) { return this.put('structure', name, o); }      // body and frame
   p(id, ...o) { return this.put('part', id, o); }               // a watched part from data/machines.json
+  spot(id, key, p, t) { (this.spots ||= []).push({ id, key: 'part' + key, p, t }); return this; }   // the place of a fault on a component
 }
