@@ -1,0 +1,6 @@
+// Calculates every feature of assets/js/feat.js and assets/js/featx.js for the public MFPT recordings.  Run: node tools/build_features.js
+'use strict';
+const fs = require('fs'), path = require('path'), root = path.join(__dirname, '..'), Feat = require('../assets/js/feat.js'), FeatX = require('../assets/js/featx.js');
+const meta = JSON.parse(fs.readFileSync(path.join(root, 'data/real/mfpt.json'))), IDS = [...Feat.LIST.map(f => f.id), ...FeatX.IDS], W = 4096, out = { source: meta.source, fs: meta.fs, win: W, ids: IDS, records: meta.records.map(r => ({ id: r.id, cls: r.cls, load: r.load })), rows: [] };
+meta.records.forEach((r, k) => { const b = fs.readFileSync(path.join(root, `data/real/mfpt/${r.id}.wav`)), i = new Int16Array(b.buffer.slice(b.byteOffset + 44, b.byteOffset + b.length)), x = Float64Array.from(i, v => v * r.scale); for (let s = 0; s + W <= x.length; s += W / 2) { const c = Feat.context(x.subarray(s, s + W), meta.fs, meta); out.rows.push([k, ...IDS.map(id => { const v = FeatX.one(id, c); if (!Number.isFinite(v)) throw new Error(`${id} in ${r.id}: ${v}`); return +v.toPrecision(4); })]); } });
+fs.writeFileSync(path.join(root, 'data/real/featx.json'), JSON.stringify(out)); console.log(out.rows.length, 'windows,', IDS.length, 'features');

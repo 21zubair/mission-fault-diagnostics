@@ -23,6 +23,7 @@
    "title": "Methods",
    "icon": "fourier",
    "sections": [
+    "flow",
     "signals",
     "features",
     "learning",
@@ -510,6 +511,59 @@
    "icon": "gear"
   },
   {
+   "id": "flow",
+   "title": "From signal to features",
+   "icon": "flow-overview",
+   "blurb": "Watch a real recording being sampled, cleaned, turned into numbers and reduced to the few that matter.",
+   "topics": [
+    {
+     "id": "overview",
+     "title": "The whole way",
+     "words": "pipeline data processing workflow visualization animation overview steps",
+     "related": {}
+    },
+    {
+     "id": "acquire",
+     "title": "Acquisition",
+     "words": "data acquisition sampling rate window length overlap segmentation buffer",
+     "related": {}
+    },
+    {
+     "id": "clean",
+     "title": "Preprocessing",
+     "words": "preprocessing cleaning denoising outlier hampel detrend drift notch hum missing gap normalisation standardisation filter",
+     "related": {
+      "papers": [
+       "randall-2011"
+      ]
+     }
+    },
+    {
+     "id": "extract",
+     "title": "Feature extraction",
+     "words": "feature extraction rms kurtosis crest entropy envelope how calculated visual",
+     "related": {
+      "papers": [
+       "rauber-2015",
+       "lei-2020"
+      ]
+     }
+    },
+    {
+     "id": "select",
+     "title": "Feature selection",
+     "words": "feature selection redundancy correlation fisher score relevance twins mrmr reduction",
+     "related": {
+      "papers": [
+       "mrmr-2005",
+       "relieff-2003",
+       "rauber-2015"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "signals",
    "title": "Signals",
    "blurb": "Tools that turn a noisy trace into evidence you can point to.",
@@ -664,6 +718,32 @@
        "samuel-2005",
        "rauber-2015",
        "lei-2020"
+      ]
+     }
+    },
+    {
+     "id": "atlas",
+     "title": "Feature atlas",
+     "words": "all features catalogue list search formula time frequency wavelet gear indicators FM4 NA4 sparsity Gini Hoyer fractal Lyapunov cyclostationary cepstrum MFCC motor current orbit acoustic emission catch22 tsfresh condition indicators",
+     "related": {
+      "topics": [
+       "features"
+      ],
+      "datasets": [
+       "mfpt"
+      ]
+     }
+    },
+    {
+     "id": "timefreq",
+     "title": "Time-frequency features",
+     "words": "STFT wavelet packet energy Renyi entropy spectral kurtosis kurtogram flux centroid texture GLCM EMD VMD Wigner-Ville Hilbert-Huang instantaneous frequency",
+     "related": {
+      "topics": [
+       "features"
+      ],
+      "datasets": [
+       "mfpt"
       ]
      }
     },

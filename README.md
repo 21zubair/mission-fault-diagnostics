@@ -31,13 +31,14 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | University | `content/university/`, `data/programme.json` | course path in seven levels, resources worldwide with a Chinese part, how to cite |
 | Real failures | `data/cases.json` | accidents and breakdowns with their causes, each with a public source |
 | Machine atlas | `content/world/`, `data/machines.json` | 64 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
-| Machine hangar | `hangar/` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; take apart, names of parts and frame, hand control |
+| Machine hangar | `hangar/`, `data/components.json` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; click a part to fly to it, then look inside one of 28 components with 167 pieces and 203 marked fault places |
 | 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults and their graphs |
 | Types | `content/types/`, `data/types.json` | 33 kinds of bearings, gears, motors and bladed wheels in 3D: use, faults, causes, how fast |
 | 3D models | `3d/` | A bearing, a gear pair, a planetary gearbox and a wind turbine drivetrain to turn and take apart, by hand in front of a camera or with a mouse; sources in `3d/SOURCES.md` |
 | Mechanisms | `content/machines/` | bearings, gears, planetary gearboxes, wind turbines, aircraft engines, rotors |
 | Signals | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, decomposition |
-| Features | `content/features/` | 29 features with formulas on real data, entropy, multiscale and multivariate, engineering, selection |
+| From signal to features | `content/flow/`, `assets/js/labs/flow.js` | a real recording is sampled, cleaned, turned into numbers and reduced to the few that matter |
+| Features | `content/features/`, `data/features.json`, `assets/js/featx.js` | atlas of 185 features with formulas and sources, 113 calculated on real data; time-frequency features, entropy, multiscale, engineering, selection. After a change: `node tools/build_features.js` |
 | Machine learning | `content/learning/` | pattern recognition, deep learning, transfer, federated, honest evaluation, published comparisons |
 | Advanced AI | `content/ai/` | explainable, reinforcement, physics-informed and quantum learning, digital twins, network designs |
 | Graph networks | `content/graphs/` | sensors as a network: messages, five ways to build the graph, kinds of graphs, and a test on real drone flights |

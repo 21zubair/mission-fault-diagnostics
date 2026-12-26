@@ -122,8 +122,36 @@
    "text": "Describe a window with a few honest numbers.",
    "steps": [
     [
+     "flow-overview",
+     "The whole way, from signal to features"
+    ],
+    [
+     "flow-acquire",
+     "Acquisition"
+    ],
+    [
+     "flow-clean",
+     "Preprocessing"
+    ],
+    [
+     "flow-extract",
+     "Feature extraction"
+    ],
+    [
+     "flow-select",
+     "Feature selection"
+    ],
+    [
      "features-statistical",
      "Time and frequency features"
+    ],
+    [
+     "features-timefreq",
+     "Time-frequency features"
+    ],
+    [
+     "features-atlas",
+     "The feature atlas"
     ],
     [
      "features-entropy",

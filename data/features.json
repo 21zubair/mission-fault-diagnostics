@@ -1,0 +1,2108 @@
+{
+"families": [
+[
+"time",
+"Time: size and speed"
+],
+[
+"shape",
+"Shape of the waveform"
+],
+[
+"freq",
+"Frequency"
+],
+[
+"cepstrum",
+"Cepstrum"
+],
+[
+"tf",
+"Time and frequency together"
+],
+[
+"wavelet",
+"Wavelets"
+],
+[
+"cyclo",
+"Envelope and repetition"
+],
+[
+"sparse",
+"Sparsity"
+],
+[
+"entropy",
+"Entropy and complexity"
+],
+[
+"fractal",
+"Fractals, chaos and networks"
+],
+[
+"model",
+"Prediction models"
+],
+[
+"image",
+"Pictures and texture"
+],
+[
+"gear",
+"Gears"
+],
+[
+"current",
+"Motor current and flux"
+],
+[
+"orbit",
+"Shaft movement"
+],
+[
+"speed",
+"Speed and angle"
+],
+[
+"ae",
+"Acoustic emission"
+],
+[
+"process",
+"Temperature, oil and power"
+],
+[
+"learned",
+"Learned features"
+]
+],
+"items": [
+{
+"id": "mav",
+"name": "Mean absolute value",
+"fam": "time",
+"on": "any",
+"tex": "\\frac1N\\sum|x_i|",
+"what": "Average size of the vibration."
+},
+{
+"id": "rms",
+"name": "Root mean square",
+"fam": "time",
+"on": "any",
+"tex": "x_{rms}=\\sqrt{\\frac1N\\sum x_i^2}",
+"what": "Energy. Grows late, when damage is spread out.",
+"ref": "lei-review"
+},
+{
+"id": "peak",
+"name": "Peak",
+"fam": "time",
+"on": "any",
+"tex": "x_p=\\max|x_i|",
+"what": "The hardest single hit. Very sensitive to one disturbance."
+},
+{
+"id": "p2p",
+"name": "Peak to peak",
+"fam": "time",
+"on": "any",
+"tex": "\\max x_i-\\min x_i",
+"what": "Full swing. Used for shaft displacement."
+},
+{
+"id": "sra",
+"name": "Square root amplitude",
+"fam": "time",
+"on": "any",
+"tex": "x_r=\\left(\\frac1N\\sum\\sqrt{|x_i|}\\right)^2",
+"what": "A mean that listens mostly to the quiet parts."
+},
+{
+"id": "skew",
+"name": "Skewness",
+"fam": "shape",
+"on": "any",
+"tex": "\\frac{\\frac1N\\sum(x_i-\\bar x)^3}{\\sigma^3}",
+"what": "Is one side heavier? Changes with rubs and clipped motion."
+},
+{
+"id": "kurt",
+"name": "Kurtosis",
+"fam": "shape",
+"on": "any",
+"tex": "\\frac{\\frac1N\\sum(x_i-\\bar x)^4}{\\sigma^4}",
+"what": "How spiky the signal is. 3 for pure noise, higher with impacts, back towards 3 when damage is everywhere.",
+"ref": "lei-review"
+},
+{
+"id": "crest",
+"name": "Crest factor",
+"fam": "shape",
+"on": "any",
+"tex": "x_p/x_{rms}",
+"what": "Peak against energy. An early sign of impacts.",
+"ref": "lei-review"
+},
+{
+"id": "shape",
+"name": "Shape factor",
+"fam": "shape",
+"on": "any",
+"tex": "x_{rms}/\\overline{|x|}",
+"what": "Form of the waveform, free of scale."
+},
+{
+"id": "impulse",
+"name": "Impulse factor",
+"fam": "shape",
+"on": "any",
+"tex": "x_p/\\overline{|x|}",
+"what": "Like the crest factor, a little more sensitive."
+},
+{
+"id": "clear",
+"name": "Clearance factor",
+"fam": "shape",
+"on": "any",
+"tex": "x_p/x_r",
+"what": "The most sensitive of the peak ratios to early spalls."
+},
+{
+"id": "zcr",
+"name": "Zero crossing rate",
+"fam": "time",
+"on": "any",
+"tex": "\\frac{f_s}{N-1}\\sum[x_ix_{i+1}<0]",
+"what": "A quick measure of the dominant frequency, in crossings per second."
+},
+{
+"id": "mob",
+"name": "Hjorth mobility",
+"fam": "time",
+"on": "any",
+"tex": "M=\\sqrt{\\operatorname{var}(\\dot x)/\\operatorname{var}(x)}",
+"what": "Average speed of change.",
+"ref": "hjorth"
+},
+{
+"id": "comp",
+"name": "Hjorth complexity",
+"fam": "shape",
+"on": "any",
+"tex": "M(\\dot x)/M(x)",
+"what": "How far the signal is from a pure sine, for which it is 1.",
+"ref": "hjorth"
+},
+{
+"id": "fc",
+"name": "Frequency centre",
+"fam": "freq",
+"on": "any",
+"tex": "f_c=\\sum p_kf_k",
+"what": "Centre of mass of the power spectrum. p is power scaled to sum to 1."
+},
+{
+"id": "rmsf",
+"name": "RMS frequency",
+"fam": "freq",
+"on": "any",
+"tex": "\\sqrt{\\sum p_kf_k^2}",
+"what": "Moves up when high frequencies wake up."
+},
+{
+"id": "stdf",
+"name": "Frequency spread",
+"fam": "freq",
+"on": "any",
+"tex": "\\sqrt{\\sum p_k(f_k-f_c)^2}",
+"what": "Width of the spectrum around its centre."
+},
+{
+"id": "sk4",
+"name": "Spectral kurtosis (shape)",
+"fam": "freq",
+"on": "any",
+"tex": "\\frac{\\sum p_k(f_k-f_c)^4}{\\sigma_f^4}",
+"what": "Is the energy in a few lines or everywhere? Not the same as the kurtogram."
+},
+{
+"id": "flat",
+"name": "Spectral flatness",
+"fam": "freq",
+"on": "any",
+"tex": "\\frac{\\exp(\\frac1K\\sum\\ln P_k)}{\\frac1K\\sum P_k}",
+"what": "1 for white noise, near 0 for a few pure tones."
+},
+{
+"id": "low",
+"name": "Share below 1 kHz",
+"fam": "freq",
+"on": "any",
+"tex": "\\sum_{f_k<1\\,kHz}p_k",
+"what": "Shaft, gears and structure."
+},
+{
+"id": "high",
+"name": "Share above 5 kHz",
+"fam": "freq",
+"on": "any",
+"tex": "\\sum_{f_k>5\\,kHz}p_k",
+"what": "Impacts, friction and noise."
+},
+{
+"id": "se",
+"name": "Spectral entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum p_k\\ln p_k}{\\ln K}",
+"what": "Order or disorder in the spectrum."
+},
+{
+"id": "pe",
+"name": "Permutation entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum p_\\pi\\ln p_\\pi}{\\ln m!}",
+"what": "Disorder of the up and down patterns, here m = 4.",
+"ref": "bandt"
+},
+{
+"id": "de",
+"name": "Dispersion entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum p_v\\ln p_v}{\\ln c^m}",
+"what": "Disorder of amplitude patterns, here m = 3 and c = 4.",
+"ref": "rostaghi-de"
+},
+{
+"id": "lzc",
+"name": "Lempel–Ziv complexity",
+"fam": "entropy",
+"on": "any",
+"tex": "\\frac{c(N)\\,\\log_2N}{N}",
+"what": "How many new patterns appear when the signal is read as 0 and 1 (below or above its median).",
+"ref": "lempel"
+},
+{
+"id": "ek",
+"name": "Envelope kurtosis",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\operatorname{kurt}(|x_b+j\\hat x_b|)",
+"what": "Spikiness after filtering to the resonance band.",
+"ref": "randall-tut"
+},
+{
+"id": "bpfo",
+"name": "Envelope line at BPFO",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "|E(f_{BPFO})|/\\bar e",
+"what": "Direct evidence of an outer race fault.",
+"ref": "randall-tut"
+},
+{
+"id": "bpfi",
+"name": "Envelope line at BPFI",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "|E(f_{BPFI})|/\\bar e",
+"what": "Direct evidence of an inner race fault.",
+"ref": "randall-tut"
+},
+{
+"id": "hio",
+"name": "Envelope harmonics of BPFO",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\sum_{h=1}^{3}|E(hf_{BPFO})|/\\bar e",
+"what": "Three harmonics together, harder to fool.",
+"ref": "randall-tut"
+},
+{
+"id": "m6",
+"name": "Sixth moment (hyperflatness)",
+"fam": "shape",
+"on": "any",
+"tex": "\\frac{\\frac1N\\sum(x_i-\\bar x)^6}{\\sigma^6}",
+"what": "Like kurtosis, but large hits count even more. 15 for pure noise. Very unstable in short windows.",
+"ref": "lei-review"
+},
+{
+"id": "lkurt",
+"name": "L-kurtosis",
+"fam": "shape",
+"on": "any",
+"tex": "\\tau_4=\\lambda_4/\\lambda_2",
+"what": "Spikiness from ordered values, without fourth powers. One wild sample cannot spoil it.",
+"ref": "hosking"
+},
+{
+"id": "hent",
+"name": "Amplitude entropy",
+"fam": "shape",
+"on": "any",
+"tex": "-\\frac{\\sum p_j\\ln p_j}{\\ln 64}",
+"what": "Disorder of the amplitude histogram: 64 bars between −6σ and +6σ. Impacts make it narrow with long tails, so it falls."
+},
+{
+"id": "wl",
+"name": "Mean step length",
+"fam": "time",
+"on": "any",
+"tex": "\\frac1{N-1}\\sum|x_{i+1}-x_i|",
+"what": "How much the signal moves per sample. Comes from muscle signals, where the sum is called waveform length.",
+"ref": "hudgins"
+},
+{
+"id": "ssc",
+"name": "Slope sign changes",
+"fam": "time",
+"on": "any",
+"tex": "\\frac{\\#\\{\\text{turning points}\\}}{N-2}",
+"what": "How often the curve turns. A cheap stand-in for the dominant frequency.",
+"ref": "hudgins"
+},
+{
+"id": "wamp",
+"name": "Willison amplitude",
+"fam": "time",
+"on": "any",
+"tex": "\\frac{\\#\\{|x_{i+1}-x_i|>\\sigma\\}}{N-1}",
+"what": "Share of steps larger than one standard deviation."
+},
+{
+"id": "tke",
+"name": "Mean Teager–Kaiser energy",
+"fam": "time",
+"on": "any",
+"tex": "\\overline{x_i^2-x_{i-1}x_{i+1}}",
+"what": "Energy that weighs fast motion more: for a sine it grows with (amplitude × frequency)².",
+"ref": "kaiser"
+},
+{
+"id": "tkk",
+"name": "Kurtosis of the Teager–Kaiser energy",
+"fam": "shape",
+"on": "any",
+"tex": "\\operatorname{kurt}(x_i^2-x_{i-1}x_{i+1})",
+"what": "Spikiness after the energy operator has sharpened the impacts.",
+"ref": "kaiser"
+},
+{
+"id": "ar1",
+"name": "AR coefficient 1",
+"fam": "model",
+"on": "any",
+"tex": "x_i=-\\sum_{k=1}^{8}a_kx_{i-k}+e_i",
+"what": "A small prediction formula is fitted to the signal (Burg, order 8). Its numbers describe the shape of the spectrum."
+},
+{
+"id": "ar2",
+"name": "AR coefficient 2",
+"fam": "model",
+"on": "any",
+"tex": "a_2",
+"what": "Second number of the same formula."
+},
+{
+"id": "ar4",
+"name": "AR coefficient 4",
+"fam": "model",
+"on": "any",
+"tex": "a_4",
+"what": "Fourth number of the same formula."
+},
+{
+"id": "arv",
+"name": "AR prediction error",
+"fam": "model",
+"on": "any",
+"tex": "\\sigma_e^2/\\sigma_x^2",
+"what": "The part that cannot be predicted from the last 8 samples. 1 means white noise."
+},
+{
+"id": "gini",
+"name": "Gini index of the envelope",
+"fam": "sparse",
+"on": "any",
+"tex": "1-2\\sum_{n}\\frac{s_{(n)}}{\\sum s}\\,\\frac{N-n+\\frac12}{N}",
+"what": "Inequality, as with incomes: 0 if every moment has equal energy, near 1 if a few impacts own it all. One single spike moves it less than kurtosis.",
+"ref": "miao-gini"
+},
+{
+"id": "hoyer",
+"name": "Hoyer measure of the envelope",
+"fam": "sparse",
+"on": "any",
+"tex": "\\frac{\\sqrt N-\\sum s/\\sqrt{\\sum s^2}}{\\sqrt N-1}",
+"what": "0 for a flat envelope, 1 if only one sample has energy.",
+"ref": "hurley"
+},
+{
+"id": "smooth",
+"name": "Smoothness index",
+"fam": "sparse",
+"on": "any",
+"tex": "\\frac{\\exp(\\frac1N\\sum\\ln s_i)}{\\frac1N\\sum s_i}",
+"what": "Geometric mean over ordinary mean of the squared envelope. Falls when impacts appear.",
+"ref": "bozchalooi"
+},
+{
+"id": "l2l1",
+"name": "L2/L1 ratio of the envelope",
+"fam": "sparse",
+"on": "any",
+"tex": "\\frac{\\frac1N\\sum s_i^2}{(\\frac1N\\sum s_i)^2}",
+"what": "2 for steady noise, larger with impacts. It is spectral kurtosis of the band plus 2.",
+"ref": "hurley"
+},
+{
+"id": "neg",
+"name": "Negative entropy of the envelope",
+"fam": "sparse",
+"on": "any",
+"tex": "\\left\\langle\\frac{s}{\\bar s}\\ln\\frac{s}{\\bar s}\\right\\rangle",
+"what": "How far the energy flow is from being even. The basis of the infogram.",
+"ref": "antoni-infogram"
+},
+{
+"id": "fmed",
+"name": "Median frequency",
+"fam": "freq",
+"on": "any",
+"tex": "\\sum_{f_k\\le f_m}p_k=0.5",
+"what": "Half of the power lies below it."
+},
+{
+"id": "roll",
+"name": "Spectral roll-off",
+"fam": "freq",
+"on": "any",
+"tex": "\\sum_{f_k\\le f_r}p_k=0.85",
+"what": "85 % of the power lies below it."
+},
+{
+"id": "fpk",
+"name": "Strongest frequency",
+"fam": "freq",
+"on": "any",
+"tex": "\\arg\\max_kp_k",
+"what": "Where the largest line is. It can jump from line to line, so use it with care."
+},
+{
+"id": "scr",
+"name": "Spectral crest factor",
+"fam": "freq",
+"on": "any",
+"tex": "\\max p_k/\\bar p",
+"what": "How far the largest line stands above the average."
+},
+{
+"id": "ssk",
+"name": "Spectral skewness",
+"fam": "freq",
+"on": "any",
+"tex": "\\frac{\\sum p_k(f_k-f_c)^3}{\\sigma_f^3}",
+"what": "Does the spectrum lean to low (positive) or high (negative) frequencies?"
+},
+{
+"id": "sslope",
+"name": "Spectral slope",
+"fam": "freq",
+"on": "any",
+"tex": "\\text{slope of }10\\lg P\\text{ against }f",
+"what": "How fast the spectrum falls, in dB per kHz."
+},
+{
+"id": "bent",
+"name": "Band energy entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum_{b=1}^{16}E_b\\ln E_b}{\\ln16}",
+"what": "The spectrum is cut into 16 bands. Is the energy in one band or in all?"
+},
+{
+"id": "mf1",
+"name": "MFCC 1",
+"fam": "cepstrum",
+"on": "any",
+"tex": "c_k=\\sqrt{\\tfrac2B}\\sum_b\\ln E_b\\cos\\frac{\\pi k(b+\\frac12)}B",
+"what": "Shape of the spectrum as the ear hears it, from speech recognition. Number 1 is the tilt.",
+"ref": "davis-mfcc"
+},
+{
+"id": "mf2",
+"name": "MFCC 2",
+"fam": "cepstrum",
+"on": "any",
+"tex": "c_2",
+"what": "Number 2: is the middle louder than both ends?",
+"ref": "davis-mfcc"
+},
+{
+"id": "mf3",
+"name": "MFCC 3",
+"fam": "cepstrum",
+"on": "any",
+"tex": "c_3",
+"what": "Number 3: finer waves in the spectrum.",
+"ref": "davis-mfcc"
+},
+{
+"id": "cepo",
+"name": "Cepstral peak at 1/BPFO",
+"fam": "cepstrum",
+"on": "bearing",
+"tex": "C(\\tau)=\\mathcal F^{-1}\\{\\ln|X|^2\\},\\ \\tau=1/f_{BPFO}",
+"what": "A whole family of equally spaced lines becomes one peak at the time between two hits.",
+"ref": "randall-cepstrum"
+},
+{
+"id": "cepi",
+"name": "Cepstral peak at 1/BPFI",
+"fam": "cepstrum",
+"on": "bearing",
+"tex": "C(1/f_{BPFI})",
+"what": "The same for hits on the inner race.",
+"ref": "randall-cepstrum"
+},
+{
+"id": "tfren",
+"name": "Rényi entropy of the time–frequency map",
+"fam": "tf",
+"on": "any",
+"tex": "-\\tfrac12\\log_2\\sum_{t,f}P(t,f)^3",
+"what": "How many separate spots of energy the map holds, in bits. Few impacts in one band: low.",
+"ref": "baraniuk-renyi"
+},
+{
+"id": "tfent",
+"name": "Entropy of the time–frequency map",
+"fam": "tf",
+"on": "any",
+"tex": "-\\frac{\\sum P\\ln P}{\\ln(N_tN_f)}",
+"what": "1 if the energy is spread evenly over time and frequency.",
+"ref": "baraniuk-renyi"
+},
+{
+"id": "tfflat",
+"name": "Flatness of the time–frequency map",
+"fam": "tf",
+"on": "any",
+"tex": "\\frac{\\exp\\overline{\\ln P(t,f)}}{\\overline{P(t,f)}}",
+"what": "Flatness of the spectrum, extended to time. Impacts and tones both lower it.",
+"ref": "boashash-tf"
+},
+{
+"id": "tfflux",
+"name": "Spectral flux",
+"fam": "tf",
+"on": "any",
+"tex": "\\overline{\\lVert\\hat S_{t+1}-\\hat S_t\\rVert}",
+"what": "How much the spectrum changes from one moment to the next.",
+"ref": "boashash-tf"
+},
+{
+"id": "tfconc",
+"name": "Energy concentration",
+"fam": "tf",
+"on": "any",
+"tex": "\\frac{(\\sum\\sqrt{P})^2}{N_tN_f}",
+"what": "Small if a few cells of the map hold the energy.",
+"ref": "boashash-tf"
+},
+{
+"id": "tmk",
+"name": "Kurtosis of the power over time",
+"fam": "tf",
+"on": "any",
+"tex": "\\operatorname{kurt}_t\\sum_fP(t,f)",
+"what": "Adds up each column of the map, then asks how spiky the row of sums is."
+},
+{
+"id": "skmax",
+"name": "Largest spectral kurtosis",
+"fam": "tf",
+"on": "bearing",
+"tex": "\\frac{\\langle|X(t,f)|^4\\rangle}{\\langle|X(t,f)|^2\\rangle^2}-2",
+"what": "For each frequency: is the energy steady (0) or does it come in hits (large)? The largest value counts.",
+"ref": "antoni-sk"
+},
+{
+"id": "skf",
+"name": "Frequency of the largest spectral kurtosis",
+"fam": "tf",
+"on": "bearing",
+"tex": "\\arg\\max_fSK(f)",
+"what": "Tells you where to put the filter before the envelope. Good for choosing a band, weak as a class feature.",
+"ref": "antoni-sk"
+},
+{
+"id": "kgmax",
+"name": "Kurtogram maximum",
+"fam": "tf",
+"on": "bearing",
+"tex": "\\max_{f,\\Delta f}SK(f;\\Delta f)",
+"what": "The same, tried with six window lengths, because the best length is not known beforehand.",
+"ref": "antoni-kurtogram"
+},
+{
+"id": "kgf",
+"name": "Frequency of the kurtogram maximum",
+"fam": "tf",
+"on": "bearing",
+"tex": "\\arg\\max_fSK(f;\\Delta f)",
+"what": "Centre of the band with the clearest hits.",
+"ref": "antoni-kurtogram"
+},
+{
+"id": "cstd",
+"name": "Movement of the spectral centre",
+"fam": "tf",
+"on": "any",
+"tex": "\\operatorname{std}_t\\,f_c(t)",
+"what": "How far the centre of the spectrum swings during the window."
+},
+{
+"id": "ifm",
+"name": "Mean instantaneous frequency",
+"fam": "tf",
+"on": "any",
+"tex": "\\frac{\\sum a^2\\,\\dot\\phi/2\\pi}{\\sum a^2}",
+"what": "Speed of the phase of the filtered signal, weighted by its power.",
+"ref": "huang-hht"
+},
+{
+"id": "ifs",
+"name": "Spread of the instantaneous frequency",
+"fam": "tf",
+"on": "any",
+"tex": "\\operatorname{std}_{a^2}(\\dot\\phi/2\\pi)",
+"what": "Narrow ringing at one resonance: small. Mixed noise: large.",
+"ref": "huang-hht"
+},
+{
+"id": "tfsv",
+"name": "Singular value entropy of the map",
+"fam": "tf",
+"on": "any",
+"tex": "-\\frac{\\sum\\hat\\sigma_i\\ln\\hat\\sigma_i}{\\ln n}",
+"what": "How many basic patterns are needed to rebuild the map."
+},
+{
+"id": "glc",
+"name": "Texture contrast of the map",
+"fam": "image",
+"on": "any",
+"tex": "\\sum_{i,j}(i-j)^2G_{ij}",
+"what": "The map is treated as a photo in 8 grey levels. Large if neighbours in time differ a lot.",
+"ref": "haralick"
+},
+{
+"id": "glh",
+"name": "Texture homogeneity of the map",
+"fam": "image",
+"on": "any",
+"tex": "\\sum_{i,j}\\frac{G_{ij}}{1+|i-j|}",
+"what": "Large if neighbours in time look alike.",
+"ref": "haralick"
+},
+{
+"id": "wp1",
+"name": "Wavelet packet energy, band 1",
+"fam": "wavelet",
+"on": "any",
+"tex": "E_1=\\lVert w_1\\rVert^2/\\sum_j\\lVert w_j\\rVert^2",
+"what": "Share of energy in the lowest of 8 bands (0–1.5 kHz here), split with the db4 wavelet.",
+"ref": "yen-wpt"
+},
+{
+"id": "wp2",
+"name": "Wavelet packet energy, band 2",
+"fam": "wavelet",
+"on": "any",
+"tex": "E_2",
+"what": "Share in 1.5–3.1 kHz. Compare it with band 1: a fault moves energy into the band in which the bearing rings.",
+"ref": "yen-wpt"
+},
+{
+"id": "wp3",
+"name": "Wavelet packet energy, band 3",
+"fam": "wavelet",
+"on": "any",
+"tex": "E_3",
+"what": "Share in 3.1–4.6 kHz.",
+"ref": "yen-wpt"
+},
+{
+"id": "wp4",
+"name": "Wavelet packet energy, band 4",
+"fam": "wavelet",
+"on": "any",
+"tex": "E_4",
+"what": "Share in 4.6–6.1 kHz.",
+"ref": "yen-wpt"
+},
+{
+"id": "wp5",
+"name": "Wavelet packet energy, band 5",
+"fam": "wavelet",
+"on": "any",
+"tex": "E_5",
+"what": "Share in 6.1–7.6 kHz.",
+"ref": "yen-wpt"
+},
+{
+"id": "wp6",
+"name": "Wavelet packet energy, band 6",
+"fam": "wavelet",
+"on": "any",
+"tex": "E_6",
+"what": "Share in 7.6–9.2 kHz.",
+"ref": "yen-wpt"
+},
+{
+"id": "wp7",
+"name": "Wavelet packet energy, band 7",
+"fam": "wavelet",
+"on": "any",
+"tex": "E_7",
+"what": "Share in 9.2–10.7 kHz.",
+"ref": "yen-wpt"
+},
+{
+"id": "wp8",
+"name": "Wavelet packet energy, band 8",
+"fam": "wavelet",
+"on": "any",
+"tex": "E_8",
+"what": "Share in 10.7–12.2 kHz.",
+"ref": "yen-wpt"
+},
+{
+"id": "wpent",
+"name": "Wavelet packet energy entropy",
+"fam": "wavelet",
+"on": "any",
+"tex": "-\\frac{\\sum E_j\\ln E_j}{\\ln8}",
+"what": "Is the energy in one wavelet band or in all eight?",
+"ref": "yan-wavelets"
+},
+{
+"id": "wpk",
+"name": "Largest wavelet packet kurtosis",
+"fam": "wavelet",
+"on": "bearing",
+"tex": "\\max_j\\operatorname{kurt}(w_j)",
+"what": "The spikiest of the eight bands.",
+"ref": "yan-wavelets"
+},
+{
+"id": "cyo",
+"name": "Modulation at BPFO over all bands",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\frac1K\\sum_f\\frac{|\\sum_tP(t,f)e^{-j2\\pi f_{BPFO}t}|}{\\sum_tP(t,f)}",
+"what": "Does the power of each frequency go up and down at the outer race rate? The average over all frequencies. No band has to be chosen.",
+"ref": "antoni-csc"
+},
+{
+"id": "cyi",
+"name": "Modulation at BPFI over all bands",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\text{same at }f_{BPFI}",
+"what": "The same for the inner race rate.",
+"ref": "antoni-csc"
+},
+{
+"id": "aco",
+"name": "Repetition at 1/BPFO",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\max_{\\tau\\approx1/f_{BPFO}}R_{ss}(\\tau)",
+"what": "Shift the squared envelope by the time between two outer race hits. Does it match itself?"
+},
+{
+"id": "aci",
+"name": "Repetition at 1/BPFI",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\max_{\\tau\\approx1/f_{BPFI}}R_{ss}(\\tau)",
+"what": "The same for the inner race. Zero here means no positive match."
+},
+{
+"id": "hnr",
+"name": "Harmonics-to-noise ratio",
+"fam": "cyclo",
+"on": "any",
+"tex": "\\frac{R(\\tau_m)}{R(0)-R(\\tau_m)}",
+"what": "Repeating energy against the rest, at the best period between 30 and 200 per second. The fault frequency need not be known.",
+"ref": "xu-hnr"
+},
+{
+"id": "cko",
+"name": "Correlated kurtosis at 1/BPFO",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\frac{\\sum(y_iy_{i-T})^2}{(\\sum y_i^2)^2}N",
+"what": "Kurtosis that only counts hits followed by another hit one period later.",
+"ref": "mcdonald-ck"
+},
+{
+"id": "cki",
+"name": "Correlated kurtosis at 1/BPFI",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "T=f_s/f_{BPFI}",
+"what": "The same with the inner race period.",
+"ref": "mcdonald-ck"
+},
+{
+"id": "sbi",
+"name": "Sidebands of BPFI at ± shaft speed",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\tfrac12(|E(f_{BPFI}-f_r)|+|E(f_{BPFI}+f_r)|)/\\bar e",
+"what": "An inner race fault passes the loaded zone once per turn, so lines appear one shaft frequency left and right.",
+"ref": "smith-randall"
+},
+{
+"id": "shaft",
+"name": "Envelope line at shaft speed",
+"fam": "cyclo",
+"on": "any",
+"tex": "E(f_r)/\\bar e",
+"what": "Something that changes once per turn: load on a turning fault, or an eccentric part.",
+"ref": "smith-randall"
+},
+{
+"id": "ae",
+"name": "Approximate entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "\\Phi^m(r)-\\Phi^{m+1}(r)",
+"what": "How often do similar pieces stay similar one step later? Here m = 2, r = 0.2σ, 1,024 samples. Counts each piece as its own match.",
+"ref": "pincus"
+},
+{
+"id": "sampen",
+"name": "Sample entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\ln(A/B)",
+"what": "The repaired version: a piece is not compared with itself.",
+"ref": "richman"
+},
+{
+"id": "fuzz",
+"name": "Fuzzy entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "\\ln\\phi^m-\\ln\\phi^{m+1}",
+"what": "Similar is a matter of degree, not yes or no. Steadier for short windows.",
+"ref": "chen-fuzzy"
+},
+{
+"id": "wpe",
+"name": "Weighted permutation entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum p_\\pi^w\\ln p_\\pi^w}{\\ln m!}",
+"what": "Permutation entropy in which large movements count more than small ones.",
+"ref": "fadlallah"
+},
+{
+"id": "mde",
+"name": "Multiscale dispersion entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "\\frac15\\sum_{s=1}^{5}DE(x^{(s)})",
+"what": "Dispersion entropy of the signal averaged in blocks of 1 to 5 samples, then the mean.",
+"ref": "azami-rcmde"
+},
+{
+"id": "mpe",
+"name": "Multiscale permutation entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "\\frac15\\sum_{s=1}^5PE(x^{(s)})",
+"what": "The same idea with permutation patterns.",
+"ref": "costa-mse"
+},
+{
+"id": "hdl",
+"name": "Hierarchical entropy, low node",
+"fam": "entropy",
+"on": "any",
+"tex": "DE(Q_0Q_0Q_0x)",
+"what": "Take the average of neighbours three times, then dispersion entropy: disorder of the slow part.",
+"ref": "jiang-hier"
+},
+{
+"id": "hdh",
+"name": "Hierarchical entropy, high node",
+"fam": "entropy",
+"on": "any",
+"tex": "DE(Q_1Q_1Q_1x)",
+"what": "Take the difference of neighbours three times: disorder of the fast part, which multiscale entropy throws away.",
+"ref": "jiang-hier"
+},
+{
+"id": "slopeen",
+"name": "Slope entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\sum p\\ln p\\,/\\ln5^3",
+"what": "Each step is one of five symbols: steep up, up, flat, down, steep down. Disorder of three steps in a row.",
+"ref": "cuesta-slope"
+},
+{
+"id": "incr",
+"name": "Increment entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\sum p\\ln p\\,/\\ln 9^2",
+"what": "Direction and size of each step become a symbol. Disorder of pairs.",
+"ref": "liu-incr"
+},
+{
+"id": "bubble",
+"name": "Bubble entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "\\frac{H_2^{m+1}-H_2^m}{\\ln\\frac{m+1}{m-1}}",
+"what": "How many swaps does sorting a piece need? Nearly free of parameters. Here m = 10.",
+"ref": "manis-bubble"
+},
+{
+"id": "sde",
+"name": "Symbolic dynamic entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "\\frac{H(q)+H(q,s)}{\\ln 4^4}",
+"what": "Four symbols by equal shares, then patterns of three and what follows them.",
+"ref": "li-sde"
+},
+{
+"id": "dive",
+"name": "Diversity entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum p_b\\ln p_b}{\\ln30}",
+"what": "Angle between each piece of the signal and the next one. Many different angles: high.",
+"ref": "wang-diversity"
+},
+{
+"id": "ssa",
+"name": "Singular spectrum entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum\\hat\\sigma_i\\ln\\hat\\sigma_i}{\\ln20}",
+"what": "How many basic waves are needed to rebuild the signal from pieces of 20 samples."
+},
+{
+"id": "hfd",
+"name": "Higuchi fractal dimension",
+"fam": "fractal",
+"on": "any",
+"tex": "L(k)\\propto k^{-D}",
+"what": "Measure the length of the curve with coarser and coarser steps. 1 for a smooth line, 2 for noise.",
+"ref": "higuchi"
+},
+{
+"id": "kfd",
+"name": "Katz fractal dimension",
+"fam": "fractal",
+"on": "any",
+"tex": "\\frac{\\lg n}{\\lg n+\\lg(d/L)}",
+"what": "Total length against farthest distance. It depends on the unit, so scale all windows alike.",
+"ref": "katz"
+},
+{
+"id": "pfd",
+"name": "Petrosian fractal dimension",
+"fam": "fractal",
+"on": "any",
+"tex": "\\frac{\\lg n}{\\lg n+\\lg\\frac n{n+0.4N_\\delta}}",
+"what": "Counts how often the curve turns. Very fast, very rough."
+},
+{
+"id": "hurst",
+"name": "Hurst exponent",
+"fam": "fractal",
+"on": "any",
+"tex": "(R/S)_n\\propto n^H",
+"what": "Does a rise tend to be followed by another rise (above 0.5) or by a fall (below 0.5)?"
+},
+{
+"id": "dfa",
+"name": "DFA exponent",
+"fam": "fractal",
+"on": "any",
+"tex": "F(n)\\propto n^\\alpha",
+"what": "Long memory after slow trends are removed. 0.5 means no memory.",
+"ref": "peng-dfa"
+},
+{
+"id": "vg",
+"name": "Visibility graph degree",
+"fam": "fractal",
+"on": "any",
+"tex": "\\bar k=2E/N",
+"what": "Samples are towers; two are linked if they can see each other. High peaks see many. Average number of links, 512 samples.",
+"ref": "lacasa"
+},
+{
+"id": "corrd",
+"name": "Correlation dimension",
+"fam": "fractal",
+"on": "any",
+"tex": "C(r)\\propto r^{D_2}",
+"what": "How many variables would be needed to describe the motion. Needs long, clean signals.",
+"ref": "grassberger"
+},
+{
+"id": "lle",
+"name": "Largest Lyapunov exponent",
+"fam": "fractal",
+"on": "any",
+"tex": "d(t)\\approx d_0e^{\\lambda t}",
+"what": "How fast two nearly equal states move apart. Positive: chaos. Noise can look like it.",
+"ref": "rosenstein"
+},
+{
+"id": "rr",
+"name": "Recurrence rate",
+"fam": "fractal",
+"on": "any",
+"tex": "\\frac1{N^2}\\sum\\Theta(\\varepsilon-\\lVert x_i-x_j\\rVert)",
+"what": "How often the machine comes back to a state it had before.",
+"ref": "marwan-rqa"
+},
+{
+"id": "rdet",
+"name": "Recurrence determinism",
+"fam": "fractal",
+"on": "any",
+"tex": "\\frac{\\sum_{l\\ge l_{min}}lP(l)}{\\sum_llP(l)}",
+"what": "How many returns continue as a common path, and are not chance.",
+"ref": "marwan-rqa"
+},
+{
+"id": "imfe",
+"name": "EMD energy shares",
+"fam": "tf",
+"on": "any",
+"tex": "E_i=\\lVert c_i\\rVert^2/\\sum_j\\lVert c_j\\rVert^2",
+"what": "The signal is split into its own waves (intrinsic mode functions). Share of energy in each.",
+"ref": "yu-emd"
+},
+{
+"id": "imfent",
+"name": "EMD energy entropy",
+"fam": "tf",
+"on": "any",
+"tex": "-\\sum E_i\\ln E_i",
+"what": "Is the energy in one wave or in many?",
+"ref": "yu-emd"
+},
+{
+"id": "hms",
+"name": "Marginal Hilbert spectrum",
+"fam": "tf",
+"on": "any",
+"tex": "h(f)=\\int H(f,t)\\,dt",
+"what": "Spectrum from the instantaneous frequencies of all EMD waves. Its moments are used as features.",
+"ref": "huang-hht"
+},
+{
+"id": "vmdc",
+"name": "VMD centre frequencies",
+"fam": "tf",
+"on": "any",
+"tex": "\\omega_k=\\frac{\\int\\omega|\\hat u_k|^2d\\omega}{\\int|\\hat u_k|^2d\\omega}",
+"what": "The signal is split into a chosen number of narrow bands. Their centres and energies are the features.",
+"ref": "dragomiretskiy"
+},
+{
+"id": "cwte",
+"name": "Wavelet energy to entropy ratio",
+"fam": "wavelet",
+"on": "any",
+"tex": "E(s)/H(s)",
+"what": "For each wavelet scale: much energy, little disorder. The best scale wins. Also used to choose the wavelet.",
+"ref": "yan-wavelets"
+},
+{
+"id": "wvd",
+"name": "Moments of the Wigner–Ville map",
+"fam": "tf",
+"on": "any",
+"tex": "\\iint t^pf^q\\,W(t,f)\\,dt\\,df",
+"what": "Sharpest possible map, but with false energy between two parts. Smoothing removes both.",
+"ref": "boashash-tf"
+},
+{
+"id": "ridge",
+"name": "Ridge of the time–frequency map",
+"fam": "tf",
+"on": "gear",
+"tex": "\\hat f(t)=\\arg\\max_fP(t,f)",
+"what": "Follows a line while speed changes. Its path gives the speed, its height the strength.",
+"ref": "feng-tf"
+},
+{
+"id": "otbw",
+"name": "Order band energy",
+"fam": "cyclo",
+"on": "any",
+"tex": "E(o_1,o_2)=\\sum_{o_1<o<o_2}|X(o)|^2",
+"what": "Spectrum against orders, not Hz, so the bands stay right at every speed.",
+"ref": "randall-tut"
+},
+{
+"id": "ses",
+"name": "Harmonics in the squared envelope spectrum",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\sum_{h=1}^HSES(hf_{fault})",
+"what": "Like the envelope lines, but of the squared envelope, whose statistics are known.",
+"ref": "abboud"
+},
+{
+"id": "ies",
+"name": "Improved envelope spectrum",
+"fam": "cyclo",
+"on": "bearing",
+"tex": "\\sum_{f\\in[f_1,f_2]}|\\gamma(\\alpha,f)|^2",
+"what": "Spectral coherence is added up only over the band that shows the fault best.",
+"ref": "mauricio"
+},
+{
+"id": "nes",
+"name": "Negative entropy of the envelope spectrum",
+"fam": "sparse",
+"on": "bearing",
+"tex": "\\left\\langle\\frac{S}{\\bar S}\\ln\\frac{S}{\\bar S}\\right\\rangle",
+"what": "High if the envelope has clear lines. Second half of the infogram.",
+"ref": "antoni-infogram"
+},
+{
+"id": "arr",
+"name": "Residual kurtosis after prediction",
+"fam": "model",
+"on": "any",
+"tex": "\\operatorname{kurt}(e_i)",
+"what": "Remove what an AR model can predict (gears, shafts). What remains holds the bearing hits.",
+"ref": "sawalhi"
+},
+{
+"id": "medk",
+"name": "Kurtosis after deconvolution",
+"fam": "model",
+"on": "bearing",
+"tex": "\\max_f\\operatorname{kurt}(f*x)",
+"what": "A filter is searched that makes the hits as sharp as possible. Can also sharpen one random spike.",
+"ref": "mcdonald-ck"
+},
+{
+"id": "fm0",
+"name": "FM0",
+"fam": "gear",
+"on": "gear",
+"tex": "\\frac{PP_{TSA}}{\\sum_{h}A(hf_m)}",
+"what": "Peak-to-peak of the averaged signal over the mesh lines. Rises with one broken tooth or heavy wear.",
+"ref": "zhu-ci"
+},
+{
+"id": "fm4",
+"name": "FM4",
+"fam": "gear",
+"on": "gear",
+"tex": "\\operatorname{kurt}(d)",
+"what": "Kurtosis of the difference signal d, which is the average without mesh lines and first sidebands. About 3 if healthy; one or two bad teeth raise it.",
+"ref": "zakrajsek"
+},
+{
+"id": "m6a",
+"name": "M6A",
+"fam": "gear",
+"on": "gear",
+"tex": "\\frac{\\frac1N\\sum(d-\\bar d)^6}{\\sigma_d^6}",
+"what": "Like FM4 with the sixth power. Rises earlier and jumps more.",
+"ref": "sharma-parey"
+},
+{
+"id": "m8a",
+"name": "M8A",
+"fam": "gear",
+"on": "gear",
+"tex": "\\frac{\\frac1N\\sum(d-\\bar d)^8}{\\sigma_d^8}",
+"what": "Eighth power. 105 for a normal distribution.",
+"ref": "sharma-parey"
+},
+{
+"id": "na4",
+"name": "NA4",
+"fam": "gear",
+"on": "gear",
+"tex": "\\frac{\\frac1N\\sum(r-\\bar r)^4}{\\left(\\frac1M\\sum_{j=1}^{M}\\sigma_{r,j}^2\\right)^2}",
+"what": "Fourth moment of the residual, divided by the variance averaged over all records so far. Keeps rising while damage grows.",
+"ref": "zakrajsek"
+},
+{
+"id": "na4s",
+"name": "NA4*",
+"fam": "gear",
+"on": "gear",
+"tex": "\\frac{\\frac1N\\sum(r-\\bar r)^4}{\\tilde\\sigma_{r,\\,healthy}^4}",
+"what": "The variance average stops when a limit is passed, so late damage no longer hides itself.",
+"ref": "vecer"
+},
+{
+"id": "nb4",
+"name": "NB4",
+"fam": "gear",
+"on": "gear",
+"tex": "\\text{NA4 of the envelope around }f_m",
+"what": "The same for the envelope of the mesh band. A few bad teeth make the load rise and fall.",
+"ref": "vecer"
+},
+{
+"id": "er",
+"name": "Energy ratio",
+"fam": "gear",
+"on": "gear",
+"tex": "\\sigma_d/\\sigma_{y_{mesh}}",
+"what": "Difference signal against mesh lines. For heavy wear on many teeth, which FM4 does not see.",
+"ref": "zhu-ci"
+},
+{
+"id": "eop",
+"name": "Energy operator",
+"fam": "gear",
+"on": "gear",
+"tex": "\\operatorname{kurt}(r_i^2-r_{i-1}r_{i+1})",
+"what": "Teager energy of the residual, then kurtosis.",
+"ref": "zhu-ci"
+},
+{
+"id": "slf",
+"name": "Sideband level factor",
+"fam": "gear",
+"on": "gear",
+"tex": "\\frac{A_{-1}+A_{+1}}{\\sigma_{TSA}}",
+"what": "First sidebands around the mesh line. Rises with a bent shaft or an eccentric gear.",
+"ref": "zhu-ci"
+},
+{
+"id": "ser",
+"name": "Sideband energy ratio",
+"fam": "gear",
+"on": "gear",
+"tex": "\\frac{\\sum_{i=1}^{6}(A_{-i}+A_{+i})}{A(f_m)}",
+"what": "All six sidebands left and right against the mesh line. Used for wind turbine gearboxes."
+},
+{
+"id": "sidx",
+"name": "Sideband index",
+"fam": "gear",
+"on": "gear",
+"tex": "\\tfrac12(A_{-1}+A_{+1})",
+"what": "Average of the first two sidebands. Compare it with its own history.",
+"ref": "sharma-parey"
+},
+{
+"id": "g2",
+"name": "G2",
+"fam": "gear",
+"on": "gear",
+"tex": "A(2f_m)/A(f_m)",
+"what": "Second mesh harmonic against the first. Changes with wear and misaligned teeth.",
+"ref": "zhu-ci"
+},
+{
+"id": "dam",
+"name": "Demodulated amplitude and phase",
+"fam": "gear",
+"on": "gear",
+"tex": "a(\\theta)=|y_b+j\\hat y_b|,\\ \\phi(\\theta)",
+"what": "One curve per turn of the gear. A cracked tooth shows as a dip and a phase kick at its angle.",
+"ref": "sharma-parey"
+},
+{
+"id": "resk",
+"name": "Residual kurtosis",
+"fam": "gear",
+"on": "gear",
+"tex": "\\operatorname{kurt}(r)",
+"what": "r is the average without shaft and mesh lines.",
+"ref": "zhu-ci"
+},
+{
+"id": "te",
+"name": "Transmission error",
+"fam": "speed",
+"on": "gear",
+"tex": "\\theta_2-\\frac{z_1}{z_2}\\theta_1",
+"what": "Where the output gear is, against where it should be. Needs two encoders."
+},
+{
+"id": "ias",
+"name": "Instantaneous angular speed",
+"fam": "speed",
+"on": "any",
+"tex": "\\omega(t)=\\Delta\\theta/\\Delta t",
+"what": "Small changes of speed within one turn, from an encoder. Its lines at fault orders are the features.",
+"ref": "renaudin"
+},
+{
+"id": "tors",
+"name": "Torsional lines",
+"fam": "speed",
+"on": "any",
+"tex": "\\Omega(o),\\ o=1,2,\\ldots",
+"what": "Size of the speed variation at each order. For crankshafts, couplings, planet gears.",
+"ref": "renaudin"
+},
+{
+"id": "mcsa",
+"name": "Rotor bar sidebands",
+"fam": "current",
+"on": "motor",
+"tex": "f_s(1\\pm2s)",
+"what": "Broken bars put lines beside the supply line in the current. Their size in dB is the feature.",
+"ref": "nandi-motor"
+},
+{
+"id": "ecc",
+"name": "Eccentricity lines",
+"fam": "current",
+"on": "motor",
+"tex": "f_s\\left[(R\\pm n_d)\\frac{1-s}{p}\\pm n_\\omega\\right]",
+"what": "Lines from an uneven air gap. R is the number of rotor bars, p the pole pairs.",
+"ref": "nandi-motor"
+},
+{
+"id": "park",
+"name": "Park's vector pattern",
+"fam": "current",
+"on": "motor",
+"tex": "(i_D,\\ i_Q)",
+"what": "Three currents become one moving point. Healthy: a circle. Stator winding faults: an ellipse.",
+"ref": "cardoso-park"
+},
+{
+"id": "nsq",
+"name": "Negative sequence current",
+"fam": "current",
+"on": "motor",
+"tex": "I_2=\\tfrac13|I_a+a^2I_b+aI_c|",
+"what": "Zero for three equal phases. Short circuits between turns make them unequal. Bad supply does too.",
+"ref": "nandi-motor"
+},
+{
+"id": "thd",
+"name": "Total harmonic distortion",
+"fam": "current",
+"on": "motor",
+"tex": "\\sqrt{\\textstyle\\sum_{h\\ge2}I_h^2}/I_1",
+"what": "All harmonics against the supply line. Inverters raise it as well."
+},
+{
+"id": "cbear",
+"name": "Bearing lines in the current",
+"fam": "current",
+"on": "motor",
+"tex": "f=|f_s\\pm kf_v|",
+"what": "Bearing vibration at f_v changes the air gap and so the current. Weak, but free of extra sensors.",
+"ref": "schoen"
+},
+{
+"id": "flux",
+"name": "Stray flux lines",
+"fam": "current",
+"on": "motor",
+"tex": "\\Phi(f_s(1\\pm2ks))",
+"what": "A coil outside the frame hears the same lines as the current."
+},
+{
+"id": "x1",
+"name": "1× amplitude and phase",
+"fam": "orbit",
+"on": "rotor",
+"tex": "A_1,\\ \\varphi_1",
+"what": "Unbalance. A slow turn of the phase can mean a crack or a rub.",
+"ref": "muszynska"
+},
+{
+"id": "x2",
+"name": "2× over 1×",
+"fam": "orbit",
+"on": "rotor",
+"tex": "A_2/A_1",
+"what": "Misalignment, looseness, or a cracked shaft.",
+"ref": "muszynska"
+},
+{
+"id": "x05",
+"name": "Sub-synchronous share",
+"fam": "orbit",
+"on": "rotor",
+"tex": "\\sum_{o<1}A^2(o)/\\sum A^2(o)",
+"what": "Energy below shaft speed: oil whirl near 0.4–0.5×, rubs at 1/2×, 1/3×.",
+"ref": "muszynska"
+},
+{
+"id": "ell",
+"name": "Orbit ellipticity",
+"fam": "orbit",
+"on": "rotor",
+"tex": "b/a",
+"what": "Shape of the shaft's path: 1 for a circle, 0 for a line. Preload and misalignment flatten it.",
+"ref": "muszynska"
+},
+{
+"id": "fsp",
+"name": "Full spectrum, forward and backward",
+"fam": "orbit",
+"on": "rotor",
+"tex": "X_\\pm(f)=\\mathcal F\\{x+jy\\}",
+"what": "Is the path run with or against the rotation? Rubs often push it backward.",
+"ref": "muszynska"
+},
+{
+"id": "scl",
+"name": "Shaft centre line",
+"fam": "orbit",
+"on": "rotor",
+"tex": "(\\bar x,\\ \\bar y)",
+"what": "Mean position in a journal bearing. Shows wear and wrong alignment while vibration is still small.",
+"ref": "muszynska"
+},
+{
+"id": "aeh",
+"name": "AE counts",
+"fam": "ae",
+"on": "any",
+"tex": "\\#\\{\\text{crossings of the threshold}\\}",
+"what": "How often a burst crosses a limit at 100 kHz to 1 MHz. Depends on the limit chosen.",
+"ref": "abdallah-ae"
+},
+{
+"id": "aer",
+"name": "AE rise time",
+"fam": "ae",
+"on": "any",
+"tex": "t_{peak}-t_{start}",
+"what": "From the first crossing to the peak. Cracks: short and steep. Friction: long."
+},
+{
+"id": "aee",
+"name": "AE burst energy",
+"fam": "ae",
+"on": "any",
+"tex": "\\int x^2dt",
+"what": "Energy of one burst. Hears metal contact and small cracks before vibration does.",
+"ref": "abdallah-ae"
+},
+{
+"id": "aed",
+"name": "AE duration",
+"fam": "ae",
+"on": "any",
+"tex": "t_{end}-t_{start}",
+"what": "Longer when the ball needs longer to cross the defect, so it can show defect length.",
+"ref": "abdallah-ae"
+},
+{
+"id": "hfe",
+"name": "High-frequency envelope level",
+"fam": "ae",
+"on": "bearing",
+"tex": "\\operatorname{RMS}\\text{ or peak near 30–40 kHz}",
+"what": "The idea behind shock pulse and similar trade names: listen where only hits are loud."
+},
+{
+"id": "tempd",
+"name": "Temperature above expected",
+"fam": "process",
+"on": "any",
+"tex": "T-\\hat T(P,n,T_{amb})",
+"what": "A model predicts the normal temperature. What is left over is the feature.",
+"ref": "zaher"
+},
+{
+"id": "pcr",
+"name": "Power curve residual",
+"fam": "process",
+"on": "wind",
+"tex": "P-\\hat P(v)",
+"what": "Produced power against what the wind should give."
+},
+{
+"id": "debris",
+"name": "Particle count and size",
+"fam": "process",
+"on": "any",
+"tex": "N(d>d_0)",
+"what": "Metal pieces in the oil. Rate and size rise together when surfaces break."
+},
+{
+"id": "visc",
+"name": "Oil condition",
+"fam": "process",
+"on": "any",
+"tex": "\\nu,\\ \\text{water},\\ \\text{acid}",
+"what": "Slow values from the oil laboratory."
+},
+{
+"id": "efft",
+"name": "Efficiency loss",
+"fam": "process",
+"on": "pump",
+"tex": "1-\\eta/\\eta_0",
+"what": "Pumps, compressors and turbines waste more when blades wear or foul."
+},
+{
+"id": "spm",
+"name": "Speed-adjusted value",
+"fam": "process",
+"on": "any",
+"tex": "y-\\hat y(n,\\text{load})",
+"what": "Any feature minus what is normal at this speed and load. Often the most useful step of all."
+},
+{
+"id": "lbp",
+"name": "Local binary patterns",
+"fam": "image",
+"on": "any",
+"tex": "\\sum_{p}s(g_p-g_c)2^p",
+"what": "Each pixel of the map is compared with its neighbours and becomes a code. The histogram of codes is the feature.",
+"ref": "ojala-lbp"
+},
+{
+"id": "gaf",
+"name": "Gramian angular field",
+"fam": "image",
+"on": "any",
+"tex": "\\cos(\\phi_i+\\phi_j)",
+"what": "A signal drawn as a picture, so that image networks can read it.",
+"ref": "wang-gaf"
+},
+{
+"id": "recp",
+"name": "Recurrence plot",
+"fam": "image",
+"on": "any",
+"tex": "\\Theta(\\varepsilon-\\lVert x_i-x_j\\rVert)",
+"what": "A black dot wherever the state returns. Read by eye, by numbers or by a network.",
+"ref": "marwan-rqa"
+},
+{
+"id": "thermo",
+"name": "Hot spot features",
+"fam": "image",
+"on": "any",
+"tex": "T_{max}-\\bar T",
+"what": "From thermal pictures: size, place and temperature of the hot area."
+},
+{
+"id": "pcas",
+"name": "Principal component scores",
+"fam": "learned",
+"on": "any",
+"tex": "t=xP",
+"what": "New features: the directions in which the data vary most."
+},
+{
+"id": "t2",
+"name": "Hotelling's T²",
+"fam": "learned",
+"on": "any",
+"tex": "t\\Lambda^{-1}t^\\top",
+"what": "Distance from normal inside the main directions. One number for many sensors."
+},
+{
+"id": "spe",
+"name": "Squared prediction error (Q)",
+"fam": "learned",
+"on": "any",
+"tex": "\\lVert x-xPP^\\top\\rVert^2",
+"what": "What the main directions cannot explain: a new kind of behaviour."
+},
+{
+"id": "aer2",
+"name": "Autoencoder error",
+"fam": "learned",
+"on": "any",
+"tex": "\\lVert x-g(h(x))\\rVert^2",
+"what": "A network learns to copy healthy signals. It copies faulty ones badly."
+},
+{
+"id": "emb",
+"name": "Features inside a network",
+"fam": "learned",
+"on": "any",
+"tex": "z=f_\\theta(x)",
+"what": "The last layer before the decision. Learned for one task and one data set.",
+"ref": "zhao-dl"
+},
+{
+"id": "ssl",
+"name": "Self-supervised features",
+"fam": "learned",
+"on": "any",
+"tex": "\\max\\,\\text{agreement}(z,z^+)",
+"what": "Learned without fault labels: two versions of one window should get equal features."
+},
+{
+"id": "c22",
+"name": "catch22",
+"fam": "learned",
+"on": "any",
+"tex": "22\\text{ numbers}",
+"what": "22 features picked from thousands because they worked on many kinds of time series.",
+"ref": "lubba-catch22"
+},
+{
+"id": "tsf",
+"name": "tsfresh",
+"fam": "learned",
+"on": "any",
+"tex": "\\text{hundreds of numbers} + \\text{tests}",
+"what": "Calculates very many features and keeps those that pass a significance test.",
+"ref": "christ-tsfresh"
+},
+{
+"id": "rock",
+"name": "Random convolution features",
+"fam": "learned",
+"on": "any",
+"tex": "\\operatorname{PPV}(x*w_k)",
+"what": "Thousands of random short filters. For each: the share of positive outputs.",
+"ref": "dempster"
+}
+],
+"refs": {
+"lei-review": [
+"Lei et al.",
+2020,
+"Applications of machine learning to machine fault diagnosis: A review and roadmap",
+"10.1016/j.ymssp.2019.106587"
+],
+"hjorth": [
+"Hjorth",
+1970,
+"EEG analysis based on time domain properties",
+"10.1016/0013-4694(70)90143-4"
+],
+"bandt": [
+"Bandt and Pompe",
+2002,
+"Permutation Entropy: A Natural Complexity Measure for Time Series",
+"10.1103/PhysRevLett.88.174102"
+],
+"rostaghi-de": [
+"Rostaghi and Azami",
+2016,
+"Dispersion Entropy: A Measure for Time-Series Analysis",
+"10.1109/LSP.2016.2542881"
+],
+"lempel": [
+"Lempel and Ziv",
+1976,
+"On the Complexity of Finite Sequences",
+"10.1109/TIT.1976.1055501"
+],
+"randall-tut": [
+"Randall and Antoni",
+2011,
+"Rolling element bearing diagnostics—A tutorial",
+"10.1016/j.ymssp.2010.07.017"
+],
+"hosking": [
+"Hosking",
+1990,
+"L-Moments: Analysis and Estimation of Distributions Using Linear Combinations of Order Statistics",
+"10.1111/j.2517-6161.1990.tb01775.x"
+],
+"hudgins": [
+"Hudgins et al.",
+1993,
+"A new strategy for multifunction myoelectric control",
+"10.1109/10.204774"
+],
+"kaiser": [
+"Kaiser",
+1990,
+"On a simple algorithm to calculate the 'energy' of a signal",
+"10.1109/ICASSP.1990.115702"
+],
+"miao-gini": [
+"Miao et al.",
+2017,
+"Improvement of kurtosis-guided-grams via Gini index for bearing fault feature identification",
+"10.1088/1361-6501/aa8a57"
+],
+"hurley": [
+"Hurley and Rickard",
+2009,
+"Comparing Measures of Sparsity",
+"10.1109/TIT.2009.2027527"
+],
+"bozchalooi": [
+"Bozchalooi and Liang",
+2007,
+"A smoothness index-guided approach to wavelet parameter selection in signal de-noising and fault detection",
+"10.1016/j.jsv.2007.07.038"
+],
+"antoni-infogram": [
+"Antoni",
+2016,
+"The infogram: Entropic evidence of the signature of repetitive transients",
+"10.1016/j.ymssp.2015.04.034"
+],
+"davis-mfcc": [
+"Davis and Mermelstein",
+1980,
+"Comparison of parametric representations for monosyllabic word recognition in continuously spoken sentences",
+"10.1109/TASSP.1980.1163420"
+],
+"randall-cepstrum": [
+"Randall",
+2017,
+"A history of cepstrum analysis and its application to mechanical problems",
+"10.1016/j.ymssp.2016.12.026"
+],
+"baraniuk-renyi": [
+"Baraniuk et al.",
+2001,
+"Measuring time-frequency information content using the Renyi entropies",
+"10.1109/18.923723"
+],
+"boashash-tf": [
+"Boashash et al.",
+2015,
+"Principles of time–frequency feature extraction for change detection in non-stationary signals: Applications to newborn EEG abnormality detection",
+"10.1016/j.patcog.2014.08.016"
+],
+"antoni-sk": [
+"Antoni",
+2006,
+"The spectral kurtosis: a useful tool for characterising non-stationary signals",
+"10.1016/j.ymssp.2004.09.001"
+],
+"antoni-kurtogram": [
+"Antoni",
+2007,
+"Fast computation of the kurtogram for the detection of transient faults",
+"10.1016/j.ymssp.2005.12.002"
+],
+"huang-hht": [
+"Huang et al.",
+1998,
+"The empirical mode decomposition and the Hilbert spectrum for nonlinear and non-stationary time series analysis",
+"10.1098/rspa.1998.0193"
+],
+"haralick": [
+"Haralick et al.",
+1973,
+"Textural Features for Image Classification",
+"10.1109/TSMC.1973.4309314"
+],
+"yen-wpt": [
+"Yen and Lin",
+2000,
+"Wavelet packet feature extraction for vibration monitoring",
+"10.1109/41.847906"
+],
+"yan-wavelets": [
+"Yan et al.",
+2014,
+"Wavelets for fault diagnosis of rotary machines: A review with applications",
+"10.1016/j.sigpro.2013.04.015"
+],
+"antoni-csc": [
+"Antoni",
+2007,
+"Cyclic spectral analysis in practice",
+"10.1016/j.ymssp.2006.08.007"
+],
+"xu-hnr": [
+"Miao et al.",
+2016,
+"Sparse maximum harmonics-to-noise-ratio deconvolution for weak fault signature detection in bearings",
+"10.1088/0957-0233/27/10/105004"
+],
+"mcdonald-ck": [
+"McDonald et al.",
+2012,
+"Maximum correlated Kurtosis deconvolution and application on gear tooth chip fault detection",
+"10.1016/j.ymssp.2012.06.010"
+],
+"smith-randall": [
+"Smith and Randall",
+2015,
+"Rolling element bearing diagnostics using the Case Western Reserve University data: A benchmark study",
+"10.1016/j.ymssp.2015.04.021"
+],
+"pincus": [
+"Pincus",
+1991,
+"Approximate entropy as a measure of system complexity",
+"10.1073/pnas.88.6.2297"
+],
+"richman": [
+"Richman and Moorman",
+2000,
+"Physiological time-series analysis using approximate entropy and sample entropy",
+"10.1152/ajpheart.2000.278.6.H2039"
+],
+"chen-fuzzy": [
+"Chen et al.",
+2007,
+"Characterization of Surface EMG Signal Based on Fuzzy Entropy",
+"10.1109/TNSRE.2007.897025"
+],
+"fadlallah": [
+"Fadlallah et al.",
+2013,
+"Weighted-permutation entropy: A complexity measure for time series incorporating amplitude information",
+"10.1103/PhysRevE.87.022911"
+],
+"azami-rcmde": [
+"Azami et al.",
+2017,
+"Refined Composite Multiscale Dispersion Entropy and its Application to Biomedical Signals",
+"10.1109/TBME.2017.2679136"
+],
+"costa-mse": [
+"Costa et al.",
+2002,
+"Multiscale Entropy Analysis of Complex Physiologic Time Series",
+"10.1103/PhysRevLett.89.068102"
+],
+"jiang-hier": [
+"Jiang et al.",
+2011,
+"Hierarchical entropy analysis for biological signals",
+"10.1016/j.cam.2011.06.007"
+],
+"cuesta-slope": [
+"Cuesta-Frau",
+2019,
+"Slope Entropy: A New Time Series Complexity Estimator Based on Both Symbolic Patterns and Amplitude Information",
+"10.3390/e21121167"
+],
+"liu-incr": [
+"Liu et al.",
+2016,
+"Increment Entropy as a Measure of Complexity for Time Series",
+"10.3390/e18010022"
+],
+"manis-bubble": [
+"Manis et al.",
+2017,
+"Bubble Entropy: An Entropy Almost Free of Parameters",
+"10.1109/TBME.2017.2664105"
+],
+"li-sde": [
+"Li et al.",
+2017,
+"A fault diagnosis scheme for planetary gearboxes using modified multi-scale symbolic dynamic entropy and mRMR feature selection",
+"10.1016/j.ymssp.2016.12.040"
+],
+"wang-diversity": [
+"Wang et al.",
+2021,
+"Multiscale Diversity Entropy: A Novel Dynamical Measure for Fault Diagnosis of Rotating Machinery",
+"10.1109/tii.2020.3022369"
+],
+"higuchi": [
+"Higuchi",
+1988,
+"Approach to an irregular time series on the basis of the fractal theory",
+"10.1016/0167-2789(88)90081-4"
+],
+"katz": [
+"Katz",
+1988,
+"Fractals and the analysis of waveforms",
+"10.1016/0010-4825(88)90041-8"
+],
+"peng-dfa": [
+"Peng et al.",
+1994,
+"Mosaic organization of DNA nucleotides",
+"10.1103/PhysRevE.49.1685"
+],
+"lacasa": [
+"Lacasa et al.",
+2008,
+"From time series to complex networks: The visibility graph",
+"10.1073/pnas.0709247105"
+],
+"grassberger": [
+"Grassberger and Procaccia",
+1983,
+"Measuring the strangeness of strange attractors",
+"10.1016/0167-2789(83)90298-1"
+],
+"rosenstein": [
+"Rosenstein et al.",
+1993,
+"A practical method for calculating largest Lyapunov exponents from small data sets",
+"10.1016/0167-2789(93)90009-P"
+],
+"marwan-rqa": [
+"Marwan et al.",
+2007,
+"Recurrence plots for the analysis of complex systems",
+"10.1016/j.physrep.2006.11.001"
+],
+"yu-emd": [
+"Yu et al.",
+2005,
+"Application of EMD method and Hilbert spectrum to the fault diagnosis of roller bearings",
+"10.1016/s0888-3270(03)00099-2"
+],
+"dragomiretskiy": [
+"Dragomiretskiy and Zosso",
+2014,
+"Variational Mode Decomposition",
+"10.1109/TSP.2013.2288675"
+],
+"feng-tf": [
+"Feng et al.",
+2013,
+"Recent advances in time–frequency analysis methods for machinery fault diagnosis: A review with application examples",
+"10.1016/j.ymssp.2013.01.017"
+],
+"abboud": [
+"Abboud et al.",
+2017,
+"Envelope analysis of rotating machine vibrations in variable speed conditions: A comprehensive treatment",
+"10.1016/j.ymssp.2016.06.033"
+],
+"mauricio": [
+"Mauricio et al.",
+2020,
+"Improved Envelope Spectrum via Feature Optimisation-gram (IESFOgram): A novel tool for rolling element bearing diagnostics under non-stationary operating conditions",
+"10.1016/j.ymssp.2020.106891"
+],
+"sawalhi": [
+"Sawalhi et al.",
+2007,
+"The enhancement of fault detection and diagnosis in rolling element bearings using minimum entropy deconvolution combined with spectral kurtosis",
+"10.1016/j.ymssp.2006.12.002"
+],
+"zhu-ci": [
+"Zhu et al.",
+2014,
+"Survey of Condition Indicators for Condition Monitoring Systems",
+"10.36001/phmconf.2014.v6i1.2514"
+],
+"zakrajsek": [
+"Zakrajsek et al.",
+1994,
+"An analysis of gear fault detection methods as applied to pitting fatigue failure data",
+"10.1016/0142-1123(94)90396-4"
+],
+"sharma-parey": [
+"Sharma and Parey",
+2016,
+"A Review of Gear Fault Diagnosis Using Various Condition Indicators",
+"10.1016/j.proeng.2016.05.131"
+],
+"vecer": [
+"Večeř et al.",
+2005,
+"Condition Indicators for Gearbox Condition Monitoring Systems",
+"10.14311/782"
+],
+"renaudin": [
+"Renaudin et al.",
+2010,
+"Natural roller bearing fault detection by angular measurement of true instantaneous angular speed",
+"10.1016/j.ymssp.2010.05.005"
+],
+"nandi-motor": [
+"Nandi et al.",
+2005,
+"Condition Monitoring and Fault Diagnosis of Electrical Motors—A Review",
+"10.1109/TEC.2005.847955"
+],
+"cardoso-park": [
+"Cardoso et al.",
+1997,
+"Inter-turn stator winding fault diagnosis in three-phase induction motors, by Park's Vector approach",
+"10.1109/iemdc.1997.604083"
+],
+"schoen": [
+"Schoen et al.",
+1995,
+"Motor bearing damage detection using stator current monitoring",
+"10.1109/28.475697"
+],
+"muszynska": [
+"Muszynska",
+2005,
+"Rotordynamics",
+"10.1201/9781420027792"
+],
+"abdallah-ae": [
+"Al-Ghamd and Mba",
+2006,
+"A comparative experimental study on the use of acoustic emission and vibration analysis for bearing defect identification and estimation of defect size",
+"10.1016/j.ymssp.2004.10.013"
+],
+"zaher": [
+"Zaher et al.",
+2009,
+"Online wind turbine fault detection through automated SCADA data analysis",
+"10.1002/we.319"
+],
+"ojala-lbp": [
+"Ojala et al.",
+2002,
+"Multiresolution gray-scale and rotation invariant texture classification with local binary patterns",
+"10.1109/TPAMI.2002.1017623"
+],
+"wang-gaf": [
+"Wang and Oates",
+2015,
+"Imaging Time-Series to Improve Classification and Imputation",
+"10.48550/arXiv.1506.00327"
+],
+"zhao-dl": [
+"Zhao et al.",
+2019,
+"Deep learning and its applications to machine health monitoring",
+"10.1016/j.ymssp.2018.05.050"
+],
+"lubba-catch22": [
+"Lubba et al.",
+2019,
+"catch22: CAnonical Time-series CHaracteristics",
+"10.1007/s10618-019-00647-x"
+],
+"christ-tsfresh": [
+"Christ et al.",
+2018,
+"Time Series FeatuRe Extraction on basis of Scalable Hypothesis tests (tsfresh – A Python package)",
+"10.1016/j.neucom.2018.03.067"
+],
+"dempster": [
+"Dempster et al.",
+2020,
+"ROCKET: exceptionally fast and accurate time series classification using random convolutional kernels",
+"10.1007/s10618-020-00701-z"
+]
+}
+}
