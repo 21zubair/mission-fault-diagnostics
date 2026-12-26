@@ -4,6 +4,8 @@ Gears talk at the mesh frequency. A healthy pair hums one steady tone; a damaged
 
 [lab:gear]
 
+[See this gear pair in 3D](3d/#gears) and take it apart with your hands.
+
 ## The mesh frequency
 
 A pinion with $z_1$ teeth at $f_1$ turns per second drives a wheel with $z_2$ teeth:

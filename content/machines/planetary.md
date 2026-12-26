@@ -4,6 +4,8 @@ A planetary stage packs a large ratio into a small space, which is why wind turb
 
 [lab:planetary]
 
+[See this gearbox in 3D](3d/#planetary) and take it apart with your hands.
+
 ## Who turns and how fast
 
 With the ring fixed, the sun as input and the carrier as output:

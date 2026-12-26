@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Brain in your hands</title>
+<meta name="description" content="Turn, open and explore a 3D human brain with your hands in front of a webcam, or with mouse and touch.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23cfe8ff'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%234b6493' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%234b6493' stroke-width='2.4'/%3E%3Ccircle cx='23' cy='9' r='3.4' fill='%23ff4d40'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(../../assets/fonts/barlow-latin-400-normal.woff2)format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(../../assets/fonts/barlow-latin-600-normal.woff2)format("woff2")}
+:root{color-scheme:dark;--bg:#0b2a30;--deep:#072026;--ink:#eef6f3;--soft:#a9c6c4;--line:#2b5359;--hot:#f2a65a}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow:hidden}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;background:radial-gradient(circle at 50% 45%,#134049,#0b2a30 55%,#072026)}
+#view.drag{cursor:grabbing}
+header{position:fixed;inset:14px 20px auto;display:flex;justify-content:space-between;align-items:start;gap:16px;pointer-events:none}
+header>*{pointer-events:auto}
+h1{margin:0;font-size:32px;line-height:1.05;font-weight:600;letter-spacing:-.01em}
+#back{color:var(--soft);display:inline-block;padding:2px 0 4px}
+#cursor{position:fixed;width:26px;height:26px;margin:-13px;border:2px solid var(--hot);border-radius:50%;pointer-events:none}
+#cursor::after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--hot)}
+</style>
+<canvas id="view" tabindex="0" aria-label="3D brain. Drag or use the arrow keys to turn it, plus and minus to zoom."></canvas>
+<header><div><a id="back" href="../#bearing">Machines in 3D</a><h1>Brain in your hands</h1></div></header>
+<div id="cursor" hidden></div>
+<style>
+#card{position:fixed;right:20px;top:74px;width:300px}
+#card h2{margin:0 0 2px;font-size:24px;line-height:1.15;font-weight:600}
+#card p{margin:8px 0 0}
+#lobe{display:flex;align-items:center;gap:8px;color:var(--soft)}
+#lobe i{width:12px;height:12px;border-radius:50%;flex:none}
+#pick{width:100%;height:44px;margin-top:16px;background:var(--deep);border:1px solid var(--line);border-radius:8px;padding:0 10px;font-size:16px}
+#systems{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.b{min-height:44px;padding:0 14px;background:var(--deep);border:1px solid var(--line);border-radius:8px}
+.b:hover{border-color:var(--soft)}
+.b[aria-pressed=true]{background:var(--ink);color:var(--deep);border-color:var(--ink)}
+</style>
+<section id="card" aria-live="polite">
+  <h2 id="name">Point at a region</h2><div id="lobe"></div><p id="what">Its name and main role appear here.</p>
+  <select id="pick" aria-label="Find a region"><option value="">Find a region</option></select>
+  <div id="systems"></div>
+</section>
+<style>
+#cam{position:fixed;left:20px;bottom:20px;width:268px}
+#start{width:100%;min-height:52px;background:var(--hot);color:#23160a;border:0;border-radius:10px;font-weight:600;font-size:17px}
+#start:disabled{opacity:.75;cursor:default}
+#seen{position:relative;border-radius:10px;overflow:hidden;background:var(--deep);aspect-ratio:4/3}
+#seen canvas{width:100%;height:100%;display:block}
+#mode{position:absolute;left:10px;bottom:8px;font-weight:600;text-shadow:0 1px 4px #000}
+#stop{position:absolute;right:8px;top:8px;min-height:36px;padding:0 10px;font-size:14px}
+#note{margin:8px 0 0;font-size:14px;color:var(--soft)}
+#guide{position:fixed;left:308px;right:340px;bottom:20px;display:flex;justify-content:center;gap:26px;margin:0;padding:0;list-style:none;text-align:center;font-size:15px}
+#guide svg{display:block;height:58px;margin:0 auto 4px;stroke:var(--ink);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#guide b{display:block;font-weight:600}
+#guide span{color:var(--soft)}
+#tools{position:fixed;right:20px;bottom:20px;width:300px;display:flex;gap:8px}
+#tools .b{flex:1;padding:0 6px}
+@media(max-width:1080px){#guide{display:none}}
+@media(max-width:700px){h1{font-size:22px}header{inset:10px 14px auto}
+#card{left:14px;right:14px;top:46px;width:auto}#card h2{font-size:19px}#card p{margin:2px 0 0;font-size:15px;line-height:1.35}#lobe{font-size:15px}
+#pick{margin-top:8px}#systems{flex-wrap:nowrap;gap:6px;margin-top:6px}#systems .b{flex:1;padding:0 4px;font-size:15px}
+#cam{left:14px;right:14px;bottom:64px;width:auto}#seen{width:190px}#tools{left:14px;right:14px;bottom:12px;width:auto}#start{min-height:48px}#note{font-size:14px;line-height:1.35;margin-top:6px}}
+@media(max-width:700px) and (max-height:660px){h1{font-size:19px}#card{top:36px}#pick{position:absolute;right:0;top:0;width:44%;height:38px;margin:0}#name{padding-right:46%;font-size:17px}#systems{margin-top:8px}#systems .b{min-height:36px}#card p{min-height:0}
+#cam{bottom:58px}#start{min-height:42px}#note:not(.bad){display:none}#tools .b{min-height:38px}#seen{width:150px}}
+#note.bad{color:var(--ink);background:#5a2b1d;border-radius:8px;padding:10px 12px;font-size:15px}#note a{color:var(--hot);font-weight:600}
+</style>
+<section id="cam">
+  <button id="start">Use my hands</button>
+  <div id="seen" hidden><canvas id="feed" width="320" height="240"></canvas><span id="mode"></span><button class="b" id="stop">Stop</button></div>
+  <p id="note">Turns on the camera. The video is read on this device and is never sent anywhere.</p>
+</section>
+<ul id="guide"></ul>
+<div id="tools"><button class="b" id="split" aria-pressed="false">Open</button><button class="b" id="spin" aria-pressed="true">Auto-turn</button><button class="b" id="reset">Reset</button></div>
+<video id="video" playsinline muted hidden></video>
+<script type="module">
+import * as THREE from '../../assets/vendor/three/three.module.js';
+import { GROUPS, CORTEX, DEEP, SYSTEMS } from './regions.js';
+import { Control } from '../gestures.js';
+const $ = i => document.getElementById(i), view = $('view'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ---------- gesture guide, drawn from hand landmarks ---------- */
+const LINKS = [[0,1,2,3,4],[0,5,6,7,8],[5,9,10,11,12],[9,13,14,15,16],[13,17,18,19,20],[0,17]];
+const POSES = {
+  pinch: [[30,58],[20,52],[14,43],[12,34],[14,26],[24,36],[20,28],[16,24],[14,25],[31,34],[31,22],[31,14],[31,8],[38,36],[40,24],[41,17],[42,11],[44,40],[48,31],[50,25],[52,20]],
+  point: [[30,58],[21,53],[17,46],[20,41],[26,40],[23,36],[22,24],[21,15],[21,7],[30,35],[31,29],[31,36],[30,40],[36,37],[37,32],[37,38],[36,42],[42,41],[43,36],[42,41],[41,45]],
+  open: [[30,58],[20,52],[13,44],[7,38],[2,33],[22,34],[18,22],[16,14],[14,7],[30,32],[30,19],[30,11],[30,3],[38,34],[41,22],[43,14],[45,8],[44,39],[50,30],[54,25],[58,20]],
+  fist: [[30,58],[21,53],[17,46],[21,41],[28,41],[23,35],[22,29],[23,36],[24,40],[30,33],[30,27],[30,35],[30,40],[37,35],[37,29],[37,37],[36,41],[43,39],[44,33],[43,39],[42,43]] };
+const hand = p => LINKS.map(c => `<path d="M${c.map(i => POSES[p][i].join(' ')).join('L')}"/>`).join('');
+$('guide').innerHTML = [['pinch','Pinch and move','Turn'],['two','Pinch with both','Zoom'],['point','Point','Name a region'],['open','Open hand, hold','Open the brain'],['fist','Fist, hold','Close it']]
+  .map(([p, a, b]) => `<li><svg viewBox="0 0 ${p === 'two' ? 128 : 60} 62">${p === 'two' ? `<g>${hand('pinch')}</g><g transform="translate(128 0) scale(-1 1)">${hand('pinch')}</g>` : hand(p)}</svg><b>${a}</b><span>${b}</span></li>`).join('');
+
+/* ---------- scene ---------- */
+const gl = new THREE.WebGLRenderer({ canvas: view, antialias: true, alpha: true });
+gl.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene(), eye = new THREE.PerspectiveCamera(32, 1, 1, 2000), brain = new THREE.Group();
+scene.add(brain);
+const HOME = new THREE.Quaternion().setFromEuler(new THREE.Euler(0.12, 2.05, 0));
+brain.quaternion.copy(HOME);
+let dist = 390, want = 390, open = 0, openTo = 0, spin = !calm, hover = null, chosen = null, system = null, velocity = [0, 0];
+
+const parts = [];                                  // {mesh, lines, hemi, ids(face) , deep}
+const bytes = (s, T) => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return new T(u.buffer); };
+// atlas axes (right, front, up) to screen axes (right, up, towards viewer)
+const place = q => { const p = new Float32Array(q.length); for (let i = 0; i < q.length; i += 3) { p[i] = q[i] / 250; p[i + 1] = q[i + 2] / 250; p[i + 2] = -q[i + 1] / 250; } return p; };
+const VERT = `attribute vec3 tint;attribute float fold,lit;varying vec3 c,n,p;varying float f,l;
+void main(){c=tint;f=fold;l=lit;n=normalMatrix*normal;vec4 q=modelViewMatrix*vec4(position,1.);p=q.xyz;gl_Position=projectionMatrix*q;}`;
+const skin = () => new THREE.ShaderMaterial({ vertexShader: VERT, side: THREE.DoubleSide,
+  polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1,
+  fragmentShader: `varying vec3 c,n,p;varying float f,l;void main(){vec3 N=normalize(n),V=normalize(-p);float a=abs(dot(N,V)),rim=pow(1.-a,2.2);
+  vec3 base=mix(vec3(.028,.118,.138),vec3(.012,.055,.068),f);vec3 k=base+c*(.10+.5*rim)*(1.-.55*f)*(.35+.65*l);k+=c*max(l-1.,0.)*(.12+.5*a*a)*(1.-.45*f);gl_FragColor=vec4(k,1.);
+  #include <colorspace_fragment>
+  }` });
+const wire = () => new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  vertexShader: VERT.replace('n=normalMatrix*normal;', 'n=vec3(0.);'),
+  fragmentShader: `varying vec3 c,n,p;varying float f,l;void main(){float z=clamp((p.z+520.)/330.,.25,1.);gl_FragColor=vec4(mix(c,vec3(.85,1.,.97),.35),(.30-.17*f)*z*(.25+.75*min(l,1.6)));
+  #include <colorspace_fragment>
+  }` });
+
+function add(d, ids, deep, side, groupOf) {
+  const g = new THREE.BufferGeometry(), pos = place(bytes(d.v, Int16Array)), idx = bytes(d.f, Uint16Array), n = pos.length / 3;
+  g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  g.setIndex(new THREE.BufferAttribute(idx, 1));
+  g.computeVertexNormals();
+  const tint = new Float32Array(n * 3), col = {};
+  for (let i = 0; i < n; i++) { const k = groupOf(ids[i]); (col[k] ||= new THREE.Color(GROUPS[k][1])).toArray(tint, i * 3); }
+  const fold = d.d ? Float32Array.from(bytes(d.d, Uint8Array), v => v / 255) : new Float32Array(n);
+  g.setAttribute('tint', new THREE.BufferAttribute(tint, 3));
+  g.setAttribute('fold', new THREE.BufferAttribute(fold, 1));
+  g.setAttribute('lit', new THREE.BufferAttribute(new Float32Array(n).fill(1), 1));
+  const e = [], S = new Set();
+  for (let i = 0; i < idx.length; i += 3) for (let j = 0; j < 3; j++) { const a = idx[i + j], b = idx[i + (j + 1) % 3], k = a < b ? a * 65536 + b : b * 65536 + a; if (!S.has(k)) { S.add(k); e.push(a, b); } }
+  const lg = new THREE.BufferGeometry();
+  for (const k in g.attributes) lg.setAttribute(k, g.attributes[k]);
+  lg.setIndex(e);
+  const mesh = new THREE.Mesh(g, skin()), part = { mesh, ids, deep, side, lit: g.attributes.lit };
+  mesh.add(new THREE.LineSegments(lg, wire()));
+  mesh.userData = part;
+  parts.push(part);
+  return mesh;
+}
+const halves = [new THREE.Group(), new THREE.Group()], core = new THREE.Group();
+brain.add(...halves, core);
+const keyOf = (deep, side, id) => `${deep ? 'd' : 'c'}${side}-${id}`;
+const info = k => { const deep = k[0] === 'd', id = +k.split('-')[1], r = (deep ? DEEP : CORTEX)[id]; return r && { name: r[0], g: r[1], what: r[2], side: k[1] === '0' ? 'left' : 'right' }; };
+
+/* ---------- highlight ---------- */
+function inSystem(p, id) { if (!system) return true; const [c, d, left] = SYSTEMS[system]; return (p.deep ? d : c).includes(id) && !(left && p.side); }
+function paint() {
+  const on = hover || chosen;
+  for (const p of parts) {
+    const a = p.lit.array, memo = {};
+    for (let i = 0; i < a.length; i++) a[i] = memo[p.ids[i]] ??= keyOf(p.deep, p.side, p.ids[i]) === on ? 2.6 : on && !system ? 0.55 : inSystem(p, p.ids[i]) ? (system ? 1.7 : 1) : 0.08;
+    p.lit.needsUpdate = true;
+  }
+  const r = on && info(on), c = $('lobe');
+  $('name').textContent = r ? r.name : system ? system : 'Point at a region';
+  c.replaceChildren();
+  if (r) { const i = document.createElement('i'); i.style.background = GROUPS[r.g][1]; c.append(i, `${GROUPS[r.g][0]}, ${r.side} side`); }
+  $('what').textContent = r ? r.what : system ? `Regions most involved in ${system.toLowerCase()} are lit${SYSTEMS[system][2] ? ', shown on the usual dominant side' : ''}.` : 'Its name and main role appear here.';
+}
+const ray = new THREE.Raycaster(), at = new THREE.Vector2();
+function regionAt(x, y) {                          // x, y from 0 to 1 across the window
+  at.set(x * 2 - 1, 1 - y * 2);
+  ray.setFromCamera(at, eye);
+  const h = ray.intersectObjects(parts.filter(p => !p.deep || open > .15).map(p => p.mesh), false)[0];
+  if (!h) return null;
+  const p = h.object.userData, id = p.ids[h.face.a];
+  return !p.deep && !CORTEX[id] ? null : keyOf(p.deep, p.side, id);
+}
+function setHover(k) { if (k !== hover) { hover = k; paint(); } }
+function choose(k) { chosen = k; $('pick').value = k || ''; if (k && k[0] === 'd') setOpen(true); paint(); }
+const BOOK = new THREE.Quaternion().setFromEuler(new THREE.Euler(.32, 0, 0));      // from behind and above, both inner surfaces in view
+let face = null;
+function setOpen(v) { if (v && !openTo) { face = BOOK; velocity = [0, 0]; setSpin(false); } openTo = v ? 1 : 0; $('split').setAttribute('aria-pressed', v); $('split').textContent = v ? 'Close' : 'Open'; }
+function setSpin(v) { spin = v; $('spin').setAttribute('aria-pressed', v); }
+
+/* ---------- movement ---------- */
+const X = new THREE.Vector3(1, 0, 0), Y = new THREE.Vector3(0, 1, 0), Z = new THREE.Vector3(0, 0, 1), q = new THREE.Quaternion();
+const turn = (a, b, c = 0) => { face = null; brain.quaternion.premultiply(q.setFromAxisAngle(Y, a)).premultiply(q.setFromAxisAngle(X, b)).premultiply(q.setFromAxisAngle(Z, c)).normalize(); };
+const zoom = f => { want = Math.min(700, Math.max(130, want / f)); };
+
+let ready = false, last = performance.now();
+function frame(now) {
+  const dt = Math.min((now - last) / 1000, .1); last = now;
+  if (face) { calm ? brain.quaternion.copy(face) : brain.quaternion.slerp(face, Math.min(1, dt * 4)); if (brain.quaternion.angleTo(face) < .01) face = null; }
+  else if (spin && !hover && !busy) turn(dt * .22, 0);
+  if (!busy && (velocity[0] || velocity[1])) { turn(velocity[0] * dt, velocity[1] * dt); velocity = velocity.map(v => Math.abs(v) < .02 ? 0 : v * Math.exp(-3.2 * dt)); }
+  dist += (want - dist) * Math.min(1, dt * 9);
+  open = calm ? openTo : open + (openTo - open) * Math.min(1, dt * 4.5);
+  halves.forEach((h, i) => { const s = i ? 1 : -1; h.position.set(s * 88 * open, 0, 0); h.rotation.y = s * 1.15 * open; });
+  core.visible = open > .02 || !!(chosen && chosen[0] === 'd');
+  const w = innerWidth, h = innerHeight, small = w < 700;
+  eye.aspect = w / h;
+  eye.position.z = dist * Math.max(1, (small ? .95 : 1.25) / eye.aspect) * (1 + (small ? .75 : .42) * open);
+  const top = small ? $('card').getBoundingClientRect().bottom : 0, low = small ? $('cam').getBoundingClientRect().top : h;   // the free space between the panels
+  const room = small ? Math.max(.3, Math.min(1, (low - top) / (h * .8))) : 1;
+  eye.position.z /= Math.max(room, small ? Math.min(1, eye.aspect * .8) : 1);
+  eye.setViewOffset(w, h, small ? 0 : (w > 1080 ? 40 : 110), small ? h / 2 - (top + low) / 2 : 18, w, h);
+  eye.updateProjectionMatrix();
+  gl.render(scene, eye);
+  requestAnimationFrame(frame);
+}
+const fit = () => gl.setSize(innerWidth, innerHeight, false);
+addEventListener('resize', fit); fit();
+
+/* ---------- mouse, touch and keys ---------- */
+const touch = new Map(); let busy = false, moved = 0, spread = 0;
+view.addEventListener('pointerdown', e => { view.setPointerCapture(e.pointerId); touch.set(e.pointerId, [e.clientX, e.clientY]); moved = 0; spread = 0; busy = true; velocity = [0, 0]; view.classList.add('drag'); });
+view.addEventListener('pointermove', e => {
+  const p = touch.get(e.pointerId);
+  if (!p) { if (e.pointerType === 'mouse' && ready) setHover(regionAt(e.clientX / innerWidth, e.clientY / innerHeight)); return; }
+  const dx = e.clientX - p[0], dy = e.clientY - p[1];
+  touch.set(e.pointerId, [e.clientX, e.clientY]);
+  moved += Math.abs(dx) + Math.abs(dy);
+  if (touch.size === 2) { const [a, b] = [...touch.values()], g = Math.hypot(a[0] - b[0], a[1] - b[1]); if (spread) zoom(g / spread); spread = g; }
+  else { turn(dx * .008, dy * .008); velocity = [dx * .16, dy * .16]; }
+});
+const lift = e => { if (!touch.delete(e.pointerId)) return; spread = 0; if (!touch.size) { busy = false; view.classList.remove('drag'); if (moved < 6 && ready) choose(regionAt(e.clientX / innerWidth, e.clientY / innerHeight)); } };
+view.addEventListener('pointerup', lift); view.addEventListener('pointercancel', lift);
+view.addEventListener('pointerleave', () => { if (!touch.size) setHover(null); });
+view.addEventListener('wheel', e => { e.preventDefault(); zoom(Math.exp(-e.deltaY * .0012)); }, { passive: false });
+view.addEventListener('keydown', e => { const k = { ArrowLeft: [-.12, 0], ArrowRight: [.12, 0], ArrowUp: [0, -.12], ArrowDown: [0, .12] }[e.key]; if (k) { e.preventDefault(); turn(...k); } if (e.key === '+' || e.key === '=') zoom(1.12); if (e.key === '-') zoom(.89); });
+$('split').onclick = () => setOpen(!openTo);
+$('spin').onclick = () => setSpin(!spin);
+$('reset').onclick = () => { face = HOME; want = 390; velocity = [0, 0]; system = null; marks(); setOpen(false); choose(null); };
+$('pick').onchange = e => { system = null; marks(); choose(e.target.value || null); };
+function marks() { document.querySelectorAll('#systems button').forEach(b => b.setAttribute('aria-pressed', b.textContent === system)); }
+$('systems').append(...Object.keys(SYSTEMS).map(s => { const b = document.createElement('button'); b.className = 'b'; b.textContent = s; b.setAttribute('aria-pressed', 'false');
+  b.onclick = () => { system = system === s ? null : s; chosen = null; $('pick').value = ''; marks(); setOpen(!!system && SYSTEMS[s][1].length > 0); paint(); }; return b; }));
+
+/* ---------- hands ---------- */
+const reachX = v => Math.min(1, Math.max(0, (v - .12) / .76)), reachY = v => Math.min(1, Math.max(0, (v - .1) / .7));   // reach the edges without leaving the picture
+let swing = 0;
+const control = new Control({
+  rotate(dx, dy) { turn(dx * 6.5, dy * 5); velocity = [dx * 40, dy * 30]; },
+  zoom, roll: a => { if (Math.abs(a) < .5) turn(0, 0, -a); },
+  aim(x, y) { const c = $('cursor'); if (x === null) { if (!c.hidden) { c.hidden = true; if (hover) { chosen = hover; hover = null; $('pick').value = chosen; paint(); } } return; }
+    x = reachX(x); y = reachY(y); c.hidden = false; c.style.left = x * 100 + '%'; c.style.top = y * 100 + '%';
+    if (performance.now() - swing > 45) { swing = performance.now(); setHover(regionAt(x, y)); } },
+  open: setOpen, mode: t => { if ($('mode').textContent !== t) $('mode').textContent = t; busy = t === 'Turning' || t === 'Zooming' || t === 'Pointing'; } });
+const feed = $('feed').getContext('2d'), video = $('video');
+function onHands(r) {
+  const W = 320, H = 240;
+  feed.save(); feed.translate(W, 0); feed.scale(-1, 1); feed.globalAlpha = .55; if (r.image) feed.drawImage(r.image, 0, 0, W, H); feed.restore();
+  const hands = (r.multiHandLandmarks || []).map((l, i) => ({ id: (r.multiHandedness?.[i]?.label || i) + '', l: l.map(p => ({ x: 1 - p.x, y: p.y, z: p.z })) }));
+  if (hands.length === 2 && hands[0].id === hands[1].id) hands[1].id += '2';
+  feed.lineWidth = 2.5; feed.strokeStyle = '#eef6f3'; feed.fillStyle = '#f2a65a';
+  for (const { l } of hands) {
+    feed.beginPath(); for (const c of LINKS) c.forEach((i, j) => feed[j ? 'lineTo' : 'moveTo'](l[i].x * W, l[i].y * H)); feed.stroke();
+    for (const p of l) { feed.beginPath(); feed.arc(p.x * W, p.y * H, 3.2, 0, 7); feed.fill(); }
+  }
+  // measure shape in square pixels, or a wide camera would squash the hand
+  const asp = (video.videoWidth || 4) / (video.videoHeight || 3);
+  for (const h of hands) h.shape = h.l.map(p => ({ x: p.x, y: p.y / asp, z: p.z }));
+  control.update(hands, performance.now() / 1000);
+}
+let tracker = null, stream = null;
+const say = (t, bad) => { const n = $('note'); n.textContent = t; n.classList.toggle('bad', !!bad); };
+const HANDS = new URL('../../assets/vendor/hands/', location.href).href;
+async function start() {
+  const b = $('start'); b.disabled = true; b.textContent = 'Look for the camera question and choose Allow';
+  try {
+    if (!navigator.mediaDevices?.getUserMedia) throw Object.assign(new Error(), { name: 'NotAllowedError' });
+    stream = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, facingMode: 'user' }, audio: false });
+    video.srcObject = stream; await video.play();
+    b.textContent = 'Loading hand tracking, about 20 MB';
+    if (!tracker) {
+      if (!self.Hands) await new Promise((ok, no) => { const s = document.createElement('script'); s.src = HANDS + 'hands.js'; s.onload = ok; s.onerror = no; document.head.append(s); });
+      tracker = new Hands({ locateFile: f => HANDS + f });
+      tracker.setOptions({ maxNumHands: 2, modelComplexity: 1, minDetectionConfidence: .65, minTrackingConfidence: .6 });
+      tracker.onResults(onHands);
+      await tracker.initialize();
+    }
+    b.hidden = true; $('seen').hidden = false; setSpin(false);
+    say('Keep your hand about 50 cm from the camera, in good light. Video stays on this device.');
+    const mine = stream;
+    (async function loop() { while (stream === mine) { if (video.readyState >= 2 && !document.hidden) await tracker.send({ image: video }); await new Promise(requestAnimationFrame); } })().catch(fail);
+  } catch (e) { fail(e); }
+}
+function stop() { stream?.getTracks().forEach(t => t.stop()); stream = null; control.update([], performance.now() / 1000); busy = false; $('seen').hidden = true; const b = $('start'); b.hidden = false; b.disabled = false; b.textContent = 'Use my hands'; }
+function fail(e) {
+  console.warn('hand tracking', e); stop();
+  const no = e.name === 'NotAllowedError';
+  say(no ? 'The camera is blocked. Allow it with the camera icon in the address bar, then press the button again.'
+    : e.name === 'NotFoundError' ? 'No camera was found. You can still use the mouse or touch.'
+    : e.name === 'NotReadableError' ? 'Another app is using the camera. Close it and try again.' : 'Hand tracking could not start here. You can still use the mouse or touch.', true);
+}
+$('start').onclick = start;
+$('stop').onclick = () => { stop(); say('Camera off.'); };
+
+/* ---------- load ---------- */
+fetch('brain.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  d.hemi.forEach((m, s) => halves[s].add(add(m, bytes(m.r, Uint8Array), false, s, i => CORTEX[i] ? CORTEX[i][1] : 'M')));
+  d.deep.forEach(m => core.add(add(m, new Uint8Array(bytes(m.v, Int16Array).length / 3).fill(m.k), true, m.h, () => 'D')));
+  const opt = (k, r) => new Option(`${r[0]}, ${k[1] === '0' ? 'left' : 'right'}`, k), all = [];
+  for (const s of [0, 1]) { CORTEX.forEach((r, i) => r && all.push(opt(keyOf(0, s, i), r))); DEEP.forEach((r, i) => all.push(opt(keyOf(1, s, i), r))); }
+  $('pick').append(...all.sort((a, b) => a.text.localeCompare(b.text)));
+  ready = true; paint(); requestAnimationFrame(frame);
+}).catch(() => { $('name').textContent = 'The brain model did not load'; $('what').textContent = 'Check the connection and reload the page.'; });
+self.brainTest = { onHands, state: () => ({ dist: want, openTo, hover, chosen, q: brain.quaternion.toArray(), mode: $('mode').textContent }) };
+</script></body></html>

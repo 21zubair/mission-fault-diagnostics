@@ -4,6 +4,8 @@ A wind turbine turns slow, uneven wind into fast rotation. One machine spans a f
 
 [lab:turbine]
 
+[See the whole drivetrain in 3D](3d/#turbine) and take it apart with your hands.
+
 ## The chain
 
 Wind → blades and hub → main shaft and main bearing → planetary stage → two parallel stages → high-speed shaft and brake → generator → converter. Direct-drive turbines leave out the gearbox and use a large slow generator instead. The gear set in the drawing is an example, not a specific product.
