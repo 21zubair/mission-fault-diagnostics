@@ -1,0 +1,10 @@
+Health indicator: monotonicity 0.37, trendability 0.75, prognosability 0.99
+
+New bearing, true life 310 hours
+ now  true   trend  particles (90 % range)  similar
+ 220    90     102      68 (57 to 80)         88
+ 250    60      84      59 (52 to 68)         61
+ 280    30      32      32 (28 to 37)         31
+
+Crack from 1 mm to 10 mm: 333,498 load cycles; with 20 % more load 192,997
+Replace at 393 h: cost rate 4.30 against 9.02 per 1000 h when run to failure

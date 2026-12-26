@@ -1,0 +1,4 @@
+Best by Fisher score: ['rms', 'std', 'band 1', 'peak', 'bandwidth']
+Chosen by mRMR:       ['rms', 'kurtosis', 'std', 'band 2', 'band 3']
+Kept by the policy:   ['std', 'rms', 'crest', 'shape', 'centroid', 'bandwidth', 'rms frequency', 'band 1', 'band 2', 'band 3', 'band 4']
+Two principal components explain 77 % of the variance

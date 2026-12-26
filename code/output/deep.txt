@@ -1,0 +1,1 @@
+1-D CNN: 10068 weights, 100.0 % on unseen recordings

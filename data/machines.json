@@ -735,6 +735,729 @@
    ]
   },
   {
+   "id": "tiltrotor",
+   "name": "Tiltrotor",
+   "group": "air",
+   "kg": 15000.0,
+   "mass": "10 to 25 t",
+   "rpm": 400,
+   "drawn": false,
+   "intro": "Two huge rotors at the wing tips tilt from vertical to horizontal in about ten seconds. It hovers like a helicopter and flies twice as fast.",
+   "hard": "Loads change completely between hover and cruise, and the nacelle tilts with its sensors. A model trained in one mode fails in the other.",
+   "learn": [
+    "machines-planetary",
+    "learning-transfer",
+    "signals-order-tracking"
+   ],
+   "datasets": [
+    "hums2023",
+    "dirg"
+   ],
+   "find": [
+    "helicopter",
+    "planet"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Proprotor",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 400,
+     "fault": "blade",
+     "fails": "Erosion at the leading edges and worn hub bearings.",
+     "found": "Once-per-turn vibration that differs between the two sides."
+    },
+    {
+     "id": "gearbox",
+     "name": "Tilt gearbox",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 24,
+     "rpm": 6000,
+     "fault": "crack",
+     "fails": "Fatigue cracks in planet gears, chips in the oil.",
+     "found": "Chip detectors, and averages locked to each gear."
+    },
+    {
+     "id": "engine",
+     "name": "Turboshaft engine",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 30,
+     "rpm": 15000,
+     "fault": "blade",
+     "fails": "Dust from its own downwash wears the compressor.",
+     "found": "Less power at the same temperature."
+    },
+    {
+     "id": "shaft",
+     "name": "Interconnect shaft",
+     "icon": "coupling",
+     "type": "couple",
+     "n": 1,
+     "rpm": 6500,
+     "fault": "misalign",
+     "fails": "Worn couplings as the wing bends.",
+     "found": "Twice-per-turn vibration along the wing."
+    }
+   ]
+  },
+  {
+   "id": "cargo",
+   "name": "Heavy freighter",
+   "group": "air",
+   "kg": 250000.0,
+   "mass": "70 to 640 t",
+   "rpm": 4000,
+   "drawn": false,
+   "intro": "It carries tanks, helicopters or 100 tonnes of boxes, and lands on short, rough runways.",
+   "hard": "Four engines, long pauses and very different loads. The engines can be compared with each other on the same flight, which is often the best reference.",
+   "learn": [
+    "machines-aero-engine",
+    "learning-federated",
+    "features-statistical"
+   ],
+   "datasets": [
+    "ncmapss",
+    "cmapss",
+    "hit-intershaft"
+   ],
+   "find": [
+    "turbofan",
+    "engine"
+   ],
+   "parts": [
+    {
+     "id": "fan",
+     "name": "Fan",
+     "icon": "fan",
+     "type": "blade",
+     "n": 22,
+     "rpm": 3000,
+     "fault": "blade",
+     "fails": "Stones and birds from rough runways.",
+     "found": "Once-per-turn vibration, and borescope inspection."
+    },
+    {
+     "id": "comp",
+     "name": "High-pressure compressor",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 40,
+     "rpm": 10000,
+     "fault": "blade",
+     "fails": "Dirt on the blades, worn tips.",
+     "found": "Lower efficiency from pressure and temperature."
+    },
+    {
+     "id": "turb",
+     "name": "Turbine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 60,
+     "rpm": 10000,
+     "fault": "blade",
+     "fails": "Creep and burned coatings from many starts at full power.",
+     "found": "Exhaust temperature margin, trend per flight."
+    },
+    {
+     "id": "bearing",
+     "name": "Main shaft bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 24,
+     "rpm": 10000,
+     "fault": "spall",
+     "fails": "Skidding at light load, then spalls.",
+     "found": "Oil debris and envelope analysis."
+    }
+   ]
+  },
+  {
+   "id": "bizjet",
+   "name": "Business jet",
+   "group": "air",
+   "kg": 15000.0,
+   "mass": "4 to 50 t",
+   "rpm": 15000,
+   "drawn": false,
+   "intro": "Small turbofans at the tail push a dozen passengers above the weather and the airliners.",
+   "hard": "Small engines turn fast, so their fault frequencies are high and sensors must be small. Fleets are small and spread over many owners.",
+   "learn": [
+    "machines-aero-engine",
+    "learning-federated",
+    "signals-envelope"
+   ],
+   "datasets": [
+    "ncmapss",
+    "hit-intershaft"
+   ],
+   "find": [
+    "turbofan",
+    "engine"
+   ],
+   "parts": [
+    {
+     "id": "fan",
+     "name": "Fan",
+     "icon": "fan",
+     "type": "blade",
+     "n": 22,
+     "rpm": 11000,
+     "fault": "blade",
+     "fails": "Bird and ice strikes.",
+     "found": "Once-per-turn vibration above the limit."
+    },
+    {
+     "id": "comp",
+     "name": "High-pressure compressor",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 30,
+     "rpm": 28000,
+     "fault": "blade",
+     "fails": "Erosion and fouling.",
+     "found": "Performance trend after each flight."
+    },
+    {
+     "id": "turb",
+     "name": "Turbine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 50,
+     "rpm": 28000,
+     "fault": "blade",
+     "fails": "Creep and thermal fatigue.",
+     "found": "Temperature margin at take-off."
+    },
+    {
+     "id": "bearing",
+     "name": "Main shaft bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 14,
+     "rpm": 28000,
+     "fault": "spall",
+     "fails": "Spalls after long standstill and corrosion.",
+     "found": "Oil debris and high-frequency envelope."
+    }
+   ]
+  },
+  {
+   "id": "tandem",
+   "name": "Tandem-rotor helicopter",
+   "group": "air",
+   "kg": 12000.0,
+   "mass": "8 to 25 t",
+   "rpm": 225,
+   "drawn": false,
+   "intro": "Two rotors lift what no single one can. A long shaft on the roof keeps them in step.",
+   "hard": "Five gearboxes hang on one line of shafts. A fault anywhere is heard everywhere, so finding the place is harder than finding the fault.",
+   "learn": [
+    "machines-planetary",
+    "signals-order-tracking",
+    "learning-evaluation"
+   ],
+   "datasets": [
+    "hums2023",
+    "dirg"
+   ],
+   "find": [
+    "helicopter",
+    "planet"
+   ],
+   "parts": [
+    {
+     "id": "front",
+     "name": "Front rotor",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 225,
+     "fault": "unbalance",
+     "fails": "Blades out of track, worn hinges.",
+     "found": "Once-per-turn vibration in the cockpit."
+    },
+    {
+     "id": "rear",
+     "name": "Rear rotor",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 225,
+     "fault": "unbalance",
+     "fails": "Works in the wake of the front rotor, so its blades tire sooner.",
+     "found": "Three-per-turn vibration in the rear cabin."
+    },
+    {
+     "id": "gearbox",
+     "name": "Rotor and combining gearboxes",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 27,
+     "rpm": 1500,
+     "fault": "crack",
+     "fails": "Tooth and rim cracks.",
+     "found": "Sidebands around each mesh frequency and chip detectors."
+    },
+    {
+     "id": "shaft",
+     "name": "Synchronising shaft",
+     "icon": "coupling",
+     "type": "couple",
+     "n": 1,
+     "rpm": 7000,
+     "fault": "misalign",
+     "fails": "Worn hanger bearings and couplings.",
+     "found": "Twice-per-turn vibration and heat at the hangers."
+    },
+    {
+     "id": "engine",
+     "name": "Turboshaft engine",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 30,
+     "rpm": 15000,
+     "fault": "blade",
+     "fails": "Erosion by dust.",
+     "found": "Power check against temperature."
+    }
+   ]
+  },
+  {
+   "id": "airship",
+   "name": "Airship",
+   "group": "air",
+   "kg": 8000.0,
+   "mass": "5 to 20 t",
+   "rpm": 1500,
+   "drawn": false,
+   "intro": "It floats on helium and needs its engines only to move. It can stay up for a day and land in a field.",
+   "hard": "Engines hang on a soft structure far from the cabin, and the speed changes with every gust.",
+   "learn": [
+    "signals-order-tracking",
+    "machines-rotor",
+    "features-statistical"
+   ],
+   "datasets": [
+    "marine-engine",
+    "mafaulda"
+   ],
+   "find": [
+    "propeller",
+    "engine"
+   ],
+   "parts": [
+    {
+     "id": "engine",
+     "name": "Piston engine",
+     "icon": "crank",
+     "type": "piston",
+     "n": 4,
+     "rpm": 2700,
+     "fault": "wear",
+     "fails": "Worn rings and valves.",
+     "found": "Order analysis at half engine speed."
+    },
+    {
+     "id": "prop",
+     "name": "Ducted propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 1500,
+     "fault": "unbalance",
+     "fails": "Nicks from stones at landing.",
+     "found": "Once-per-turn vibration at the pylon."
+    },
+    {
+     "id": "vector",
+     "name": "Swivel drive",
+     "icon": "gear",
+     "type": "gear",
+     "n": 20,
+     "rpm": 5,
+     "fault": "wear",
+     "fails": "Backlash after many turns.",
+     "found": "Motor current and position error."
+    },
+    {
+     "id": "blower",
+     "name": "Ballonet blower",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 7,
+     "rpm": 6000,
+     "fault": "wear",
+     "fails": "Bearing wear.",
+     "found": "Pressure rises too slowly."
+    }
+   ]
+  },
+  {
+   "id": "amphibian",
+   "name": "Water-bombing amphibian",
+   "group": "air",
+   "kg": 19000.0,
+   "mass": "2 to 90 t",
+   "rpm": 1200,
+   "drawn": false,
+   "intro": "It lands on lakes, scoops tonnes of water in ten seconds and drops them on a fire.",
+   "hard": "Salt water, spray and hard landings attack everything. Every scooping run is a shock test for shafts and gearboxes.",
+   "learn": [
+    "machines-planetary",
+    "signals-time-frequency",
+    "signals-order-tracking"
+   ],
+   "datasets": [
+    "snu-planetary",
+    "bjut-wt"
+   ],
+   "find": [
+    "turboprop",
+    "gear"
+   ],
+   "parts": [
+    {
+     "id": "prop",
+     "name": "Propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 4,
+     "rpm": 1200,
+     "fault": "blade",
+     "fails": "Spray erodes the blade tips.",
+     "found": "Once-per-turn vibration grows after each fire season."
+    },
+    {
+     "id": "gearbox",
+     "name": "Reduction gearbox",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 24,
+     "rpm": 15000,
+     "fault": "pitting",
+     "fails": "Pitted teeth from shock loads.",
+     "found": "Mesh sidebands and oil debris."
+    },
+    {
+     "id": "engine",
+     "name": "Gas turbine core",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 30,
+     "rpm": 33000,
+     "fault": "blade",
+     "fails": "Salt corrodes compressor and turbine blades.",
+     "found": "Temperature at a given torque."
+    },
+    {
+     "id": "scoop",
+     "name": "Water scoop drive",
+     "icon": "screw",
+     "type": "gear",
+     "n": 1,
+     "rpm": 60,
+     "fault": "wear",
+     "fails": "Corroded screw, jammed hinge.",
+     "found": "Time and force of each movement."
+    }
+   ]
+  },
+  {
+   "id": "trainer",
+   "name": "Light training aircraft",
+   "group": "air",
+   "kg": 1000.0,
+   "mass": "0.5 to 1.5 t",
+   "rpm": 2400,
+   "drawn": false,
+   "intro": "One piston engine, two or four seats, and thousands of landings per year by beginners.",
+   "hard": "The engine fires irregularly by nature, so combustion hides mechanical faults. Most aircraft carry no vibration sensor at all.",
+   "learn": [
+    "signals-order-tracking",
+    "machines-rotor",
+    "signals-time-frequency"
+   ],
+   "datasets": [
+    "marine-engine",
+    "padre"
+   ],
+   "find": [
+    "propeller",
+    "engine"
+   ],
+   "parts": [
+    {
+     "id": "prop",
+     "name": "Propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 2,
+     "rpm": 2400,
+     "fault": "unbalance",
+     "fails": "Nicks from gravel can grow into cracks.",
+     "found": "Once-per-turn vibration, dynamic balancing."
+    },
+    {
+     "id": "piston",
+     "name": "Cylinder and piston",
+     "icon": "piston",
+     "type": "piston",
+     "n": 4,
+     "rpm": 2400,
+     "fault": "wear",
+     "fails": "Worn rings, burned valves.",
+     "found": "Compression test and one cylinder colder than the others."
+    },
+    {
+     "id": "crank",
+     "name": "Crankshaft",
+     "icon": "crank",
+     "type": "rotor",
+     "n": 4,
+     "rpm": 2400,
+     "fault": "crack",
+     "fails": "Fatigue after a propeller strike.",
+     "found": "Crack inspection, change in torsional vibration."
+    },
+    {
+     "id": "mag",
+     "name": "Magneto drive",
+     "icon": "gear",
+     "type": "gear",
+     "n": 18,
+     "rpm": 2400,
+     "fault": "wear",
+     "fails": "Worn gear or bearing shifts the spark.",
+     "found": "Speed drop when one magneto is switched off."
+    }
+   ]
+  },
+  {
+   "id": "awacs",
+   "name": "Early-warning aircraft",
+   "group": "air",
+   "kg": 25000.0,
+   "mass": "20 to 160 t",
+   "rpm": 6,
+   "drawn": false,
+   "intro": "A disc of seven to nine metres turns slowly on its back and sees far beyond the horizon.",
+   "hard": "The dome turns about six times per minute. Its bearing gives one knock every few seconds, buried under propeller noise.",
+   "learn": [
+    "machines-bearing",
+    "features-entropy",
+    "machines-planetary"
+   ],
+   "datasets": [
+    "just-slewing",
+    "snu-planetary"
+   ],
+   "find": [
+    "slewing",
+    "low-speed"
+   ],
+   "parts": [
+    {
+     "id": "dome",
+     "name": "Rotodome bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 60,
+     "rpm": 6,
+     "fault": "wear",
+     "fails": "Slow turning gives little grease film, and wind load wears the track.",
+     "found": "Motor current and entropy features, because knocks are rare."
+    },
+    {
+     "id": "prop",
+     "name": "Propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 8,
+     "rpm": 1100,
+     "fault": "blade",
+     "fails": "Tip damage from deck landings.",
+     "found": "Once-per-turn vibration."
+    },
+    {
+     "id": "gearbox",
+     "name": "Reduction gearbox",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 24,
+     "rpm": 14000,
+     "fault": "pitting",
+     "fails": "Pitting from shock at landing and take-off.",
+     "found": "Sidebands around mesh."
+    },
+    {
+     "id": "engine",
+     "name": "Gas turbine core",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 30,
+     "rpm": 14000,
+     "fault": "blade",
+     "fails": "Salt corrosion.",
+     "found": "Temperature margin."
+    }
+   ]
+  },
+  {
+   "id": "sst",
+   "name": "Supersonic airliner",
+   "group": "air",
+   "kg": 185000.0,
+   "mass": "80 to 210 t",
+   "rpm": 7000,
+   "drawn": false,
+   "intro": "It crosses an ocean in three and a half hours, faster than the Earth turns below it.",
+   "hard": "Hot air enters the compressor at more than 100 °C. Temperatures, speeds and loads differ in every phase of flight.",
+   "learn": [
+    "machines-aero-engine",
+    "learning-transfer",
+    "features-statistical"
+   ],
+   "datasets": [
+    "ncmapss",
+    "cmapss"
+   ],
+   "find": [
+    "turbofan",
+    "engine"
+   ],
+   "parts": [
+    {
+     "id": "comp",
+     "name": "Compressor",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 40,
+     "rpm": 7000,
+     "fault": "blade",
+     "fails": "Hot inlet air ages the blades.",
+     "found": "Efficiency trend in cruise."
+    },
+    {
+     "id": "turb",
+     "name": "Turbine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 60,
+     "rpm": 7000,
+     "fault": "blade",
+     "fails": "Hours at full temperature cause creep.",
+     "found": "Exhaust temperature margin."
+    },
+    {
+     "id": "bearing",
+     "name": "Main shaft bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 24,
+     "rpm": 7000,
+     "fault": "spall",
+     "fails": "Hot oil thins, the film breaks.",
+     "found": "Oil debris and envelope analysis."
+    },
+    {
+     "id": "ramp",
+     "name": "Intake ramp drive",
+     "icon": "screw",
+     "type": "gear",
+     "n": 1,
+     "rpm": 200,
+     "fault": "wear",
+     "fails": "Wear and jamming.",
+     "found": "Motor current and position error."
+    }
+   ]
+  },
+  {
+   "id": "gyro",
+   "name": "Gyroplane",
+   "group": "air",
+   "kg": 400.0,
+   "mass": "0.25 to 0.6 t",
+   "rpm": 350,
+   "drawn": false,
+   "intro": "A free-turning rotor carries it, and a small engine pushes from behind.",
+   "hard": "The rotor speed follows the load and the wind; nobody sets it. Every measurement needs a speed signal.",
+   "learn": [
+    "signals-order-tracking",
+    "machines-rotor",
+    "machines-bearing"
+   ],
+   "datasets": [
+    "padre",
+    "crazypad"
+   ],
+   "find": [
+    "rotor",
+    "propeller"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Free rotor",
+     "icon": "prop",
+     "type": "blade",
+     "n": 2,
+     "rpm": 350,
+     "fault": "unbalance",
+     "fails": "Blades out of track or balance.",
+     "found": "Stick shake twice per turn."
+    },
+    {
+     "id": "bearing",
+     "name": "Rotor head bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 16,
+     "rpm": 350,
+     "fault": "spall",
+     "fails": "Carries the whole aircraft, and water and load cause spalls.",
+     "found": "Rough feel by hand, envelope at low speed."
+    },
+    {
+     "id": "prerot",
+     "name": "Pre-rotator drive",
+     "icon": "gear",
+     "type": "gear",
+     "n": 14,
+     "rpm": 1500,
+     "fault": "wear",
+     "fails": "Worn belt or teeth.",
+     "found": "Rotor takes longer to spin up."
+    },
+    {
+     "id": "engine",
+     "name": "Piston engine",
+     "icon": "crank",
+     "type": "piston",
+     "n": 4,
+     "rpm": 5500,
+     "fault": "wear",
+     "fails": "Worn valves and rings.",
+     "found": "Order analysis."
+    },
+    {
+     "id": "prop",
+     "name": "Push propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 2300,
+     "fault": "blade",
+     "fails": "Hit by loose parts from the front.",
+     "found": "Once-per-turn vibration."
+    }
+   ]
+  },
+  {
    "id": "rocket",
    "name": "Launch rocket",
    "group": "space",
@@ -1014,6 +1737,157 @@
      "fault": "wear",
      "fails": "Turns once per orbit or day. The lubricant is squeezed out at slow speed.",
      "found": "Motor steps lost, current peaks at the same angle."
+    }
+   ]
+  },
+  {
+   "id": "station",
+   "name": "Space station",
+   "group": "space",
+   "kg": 400000.0,
+   "mass": "20 to 420 t",
+   "rpm": 6600,
+   "drawn": false,
+   "intro": "Machines that must run for decades, 400 kilometres above the nearest workshop.",
+   "hard": "Repairs need a spacewalk. Low gravity changes how grease and wear particles behave, and spare parts wait on the ground.",
+   "learn": [
+    "features-statistical",
+    "learning-evaluation",
+    "signals-order-tracking"
+   ],
+   "datasets": [
+    "reaction-wheel",
+    "uconn-gear"
+   ],
+   "find": [
+    "space",
+    "wheel"
+   ],
+   "parts": [
+    {
+     "id": "cmg",
+     "name": "Control moment gyro",
+     "icon": "flywheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 6600,
+     "fault": "wear",
+     "fails": "Bearing wear with too little lubricant.",
+     "found": "Rising motor current and small vibration peaks."
+    },
+    {
+     "id": "joint",
+     "name": "Solar array joint",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 36,
+     "rpm": 0.01,
+     "fault": "wear",
+     "fails": "Damaged race surface, metal dust jams the drive.",
+     "found": "Motor current grows over weeks."
+    },
+    {
+     "id": "pump",
+     "name": "Coolant pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 7,
+     "rpm": 15000,
+     "fault": "cavitation",
+     "fails": "Bearing and valve faults.",
+     "found": "Flow, pressure and current trends."
+    },
+    {
+     "id": "fan",
+     "name": "Cabin fan",
+     "icon": "fan",
+     "type": "blade",
+     "n": 7,
+     "rpm": 4000,
+     "fault": "unbalance",
+     "fails": "Dust on the blades.",
+     "found": "Noise and speed at constant power."
+    },
+    {
+     "id": "armjoint",
+     "name": "Robot arm joint",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 24,
+     "rpm": 1,
+     "fault": "wear",
+     "fails": "Friction rises as grease ages.",
+     "found": "Joint current during a standard move."
+    }
+   ]
+  },
+  {
+   "id": "rover",
+   "name": "Planetary rover",
+   "group": "space",
+   "kg": 900.0,
+   "mass": "10 kg to 1 t",
+   "rpm": 10,
+   "drawn": false,
+   "intro": "It drives alone on another world, a few metres per hour, and nobody can oil it.",
+   "hard": "A signal needs minutes to arrive. Motors turn slowly for short moments, and dust and cold change friction every day.",
+   "learn": [
+    "learning-foundation-models",
+    "features-entropy",
+    "learning-transfer"
+   ],
+   "datasets": [
+    "uconn-gear",
+    "crazypad"
+   ],
+   "find": [
+    "space",
+    "gear"
+   ],
+   "parts": [
+    {
+     "id": "wheel",
+     "name": "Wheel",
+     "icon": "wheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 10,
+     "fault": "wear",
+     "fails": "Sharp rocks tear the thin metal.",
+     "found": "Photos, and slip compared with the drive current."
+    },
+    {
+     "id": "drive",
+     "name": "Wheel drive",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 24,
+     "rpm": 5000,
+     "fault": "wear",
+     "fails": "Cold grease and dust, brush wear.",
+     "found": "Current at the same speed and slope."
+    },
+    {
+     "id": "armjoint",
+     "name": "Arm joint",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 24,
+     "rpm": 1,
+     "fault": "wear",
+     "fails": "Backlash and friction.",
+     "found": "Position error and current."
+    },
+    {
+     "id": "drill",
+     "name": "Drill",
+     "icon": "screw",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 150,
+     "fault": "wear",
+     "fails": "Worn bit, faulty feed.",
+     "found": "Drilling speed at constant force."
     }
    ]
   },
@@ -1385,6 +2259,486 @@
      "fault": "wear",
      "fails": "Abrasive fluid cuts valves and seats.",
      "found": "Pressure ripple loses its regular three-stroke pattern."
+    }
+   ]
+  },
+  {
+   "id": "carrier",
+   "name": "Aircraft carrier",
+   "group": "sea",
+   "kg": 80000000.0,
+   "mass": "20,000 to 100,000 t",
+   "rpm": 150,
+   "drawn": false,
+   "intro": "A floating airport with its own power plant, workshops and 5,000 people.",
+   "hard": "Hundreds of rotating machines run at once. Aircraft land above them, and the hull carries every shock.",
+   "learn": [
+    "machines-gear",
+    "signals-envelope",
+    "learning-federated"
+   ],
+   "datasets": [
+    "marine-engine",
+    "nln-emp",
+    "mcc5-gearbox"
+   ],
+   "find": [
+    "ship",
+    "marine"
+   ],
+   "parts": [
+    {
+     "id": "turbine",
+     "name": "Steam or gas turbine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 60,
+     "rpm": 5000,
+     "fault": "blade",
+     "fails": "Blade erosion and salt deposits.",
+     "found": "Efficiency and once-per-turn vibration."
+    },
+    {
+     "id": "gear",
+     "name": "Reduction gear",
+     "icon": "gear",
+     "type": "gear",
+     "n": 60,
+     "rpm": 5000,
+     "fault": "pitting",
+     "fails": "Pitting on very large, very quiet teeth.",
+     "found": "Mesh sidebands and oil debris."
+    },
+    {
+     "id": "shaft",
+     "name": "Propeller shaft",
+     "icon": "shaft",
+     "type": "couple",
+     "n": 1,
+     "rpm": 150,
+     "fault": "misalign",
+     "fails": "Hull bending moves the bearings.",
+     "found": "Twice-per-turn vibration, bearing temperature."
+    },
+    {
+     "id": "prop",
+     "name": "Propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 5,
+     "rpm": 150,
+     "fault": "cavitation",
+     "fails": "Cavitation eats the blade edges.",
+     "found": "Noise at blade-pass frequency."
+    },
+    {
+     "id": "catapult",
+     "name": "Catapult drive",
+     "icon": "screw",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 1,
+     "fault": "wear",
+     "fails": "Seal wear from thousands of launches.",
+     "found": "End speed at the same energy."
+    },
+    {
+     "id": "pump",
+     "name": "Cooling pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 7,
+     "rpm": 1500,
+     "fault": "cavitation",
+     "fails": "Cavitation and seal leaks.",
+     "found": "Broadband noise and pressure loss."
+    }
+   ]
+  },
+  {
+   "id": "destroyer",
+   "name": "Gas-turbine destroyer",
+   "group": "sea",
+   "kg": 9000000.0,
+   "mass": "3,000 to 15,000 t",
+   "rpm": 160,
+   "drawn": false,
+   "intro": "Four aircraft-type gas turbines push it to more than 55 km/h.",
+   "hard": "Turbines are switched on and off with speed. The gearbox sees one or two turbines, so its healthy signal has several faces.",
+   "learn": [
+    "machines-gear",
+    "machines-aero-engine",
+    "learning-transfer"
+   ],
+   "datasets": [
+    "mcc5-gearbox",
+    "ncmapss",
+    "nln-emp"
+   ],
+   "find": [
+    "marine",
+    "gas turbine"
+   ],
+   "parts": [
+    {
+     "id": "gasturbine",
+     "name": "Gas turbine",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 40,
+     "rpm": 3600,
+     "fault": "blade",
+     "fails": "Salt deposits and blade erosion.",
+     "found": "Power at a given temperature."
+    },
+    {
+     "id": "gear",
+     "name": "Main reduction gear",
+     "icon": "gear",
+     "type": "gear",
+     "n": 60,
+     "rpm": 3600,
+     "fault": "pitting",
+     "fails": "Pitting, uneven load between two inputs.",
+     "found": "Sidebands for each input shaft."
+    },
+    {
+     "id": "shaft",
+     "name": "Propeller shaft",
+     "icon": "shaft",
+     "type": "couple",
+     "n": 1,
+     "rpm": 160,
+     "fault": "misalign",
+     "fails": "Worn strut bearings.",
+     "found": "Low-frequency shaft vibration."
+    },
+    {
+     "id": "prop",
+     "name": "Adjustable propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 5,
+     "rpm": 160,
+     "fault": "cavitation",
+     "fails": "Leaks in the blade hub, cavitation.",
+     "found": "Noise and pitch error."
+    },
+    {
+     "id": "sonar",
+     "name": "Sonar dome pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 7,
+     "rpm": 1500,
+     "fault": "wear",
+     "fails": "Its noise blinds the sonar.",
+     "found": "Tones measured by the sonar itself."
+    }
+   ]
+  },
+  {
+   "id": "cruise",
+   "name": "Cruise ship with pod drives",
+   "group": "sea",
+   "kg": 100000000.0,
+   "mass": "20,000 to 250,000 t",
+   "rpm": 130,
+   "drawn": false,
+   "intro": "Its propellers hang outside the hull on electric pods that turn in any direction.",
+   "hard": "The pod bearings are under water and slow. Changing one can mean a dry dock and thousands of cancelled holidays.",
+   "learn": [
+    "machines-bearing",
+    "signals-envelope",
+    "learning-machine-learning"
+   ],
+   "datasets": [
+    "marine-engine",
+    "just-slewing",
+    "paderborn"
+   ],
+   "find": [
+    "marine",
+    "pod"
+   ],
+   "parts": [
+    {
+     "id": "pod",
+     "name": "Pod steering",
+     "icon": "gear",
+     "type": "gear",
+     "n": 80,
+     "rpm": 2,
+     "fault": "pitting",
+     "fails": "Pitted slewing teeth and bearing.",
+     "found": "Steering motor torque and debris in the oil."
+    },
+    {
+     "id": "motor",
+     "name": "Pod motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 20,
+     "rpm": 130,
+     "fault": "electric",
+     "fails": "Moisture in the winding.",
+     "found": "Insulation tests and current spectrum."
+    },
+    {
+     "id": "prop",
+     "name": "Propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 5,
+     "rpm": 130,
+     "fault": "cavitation",
+     "fails": "Cavitation and rope damage.",
+     "found": "Blade-pass vibration in the stern."
+    },
+    {
+     "id": "thruster",
+     "name": "Bow thruster",
+     "icon": "prop",
+     "type": "blade",
+     "n": 4,
+     "rpm": 300,
+     "fault": "wear",
+     "fails": "Seal leaks after contact with debris.",
+     "found": "Oil loss, vibration while docking."
+    },
+    {
+     "id": "gen",
+     "name": "Diesel generator",
+     "icon": "crank",
+     "type": "piston",
+     "n": 12,
+     "rpm": 514,
+     "fault": "wear",
+     "fails": "Bearing and valve wear.",
+     "found": "Half-order vibration and exhaust temperature per cylinder."
+    }
+   ]
+  },
+  {
+   "id": "lng",
+   "name": "LNG carrier",
+   "group": "sea",
+   "kg": 100000000.0,
+   "mass": "up to about 180,000 t loaded",
+   "rpm": 80,
+   "drawn": false,
+   "intro": "It carries gas at minus 162 °C and burns what boils off in its own engines.",
+   "hard": "Pumps run submerged in liquid gas, where no normal sensor survives. Current and pressure must tell the story.",
+   "learn": [
+    "machines-rotor",
+    "signals-envelope",
+    "features-statistical"
+   ],
+   "datasets": [
+    "marine-thermal",
+    "nln-emp",
+    "mimii"
+   ],
+   "find": [
+    "marine",
+    "pump"
+   ],
+   "parts": [
+    {
+     "id": "engine",
+     "name": "Dual-fuel engine",
+     "icon": "crank",
+     "type": "piston",
+     "n": 6,
+     "rpm": 80,
+     "fault": "wear",
+     "fails": "Knocking and worn liners.",
+     "found": "Cylinder pressure and exhaust temperature."
+    },
+    {
+     "id": "compressor",
+     "name": "Boil-off compressor",
+     "icon": "screw",
+     "type": "blade",
+     "n": 4,
+     "rpm": 12000,
+     "fault": "wear",
+     "fails": "Extreme cold shrinks the clearances.",
+     "found": "Vibration and discharge temperature."
+    },
+    {
+     "id": "pump",
+     "name": "Submerged cargo pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 7,
+     "rpm": 1800,
+     "fault": "cavitation",
+     "fails": "Bearings lubricated by the cargo wear out.",
+     "found": "Motor current and flow, since sensors cannot stay in the tank."
+    },
+    {
+     "id": "shaft",
+     "name": "Propeller shaft",
+     "icon": "shaft",
+     "type": "couple",
+     "n": 1,
+     "rpm": 80,
+     "fault": "misalign",
+     "fails": "Stern tube bearing wear.",
+     "found": "Bearing temperature and shaft position."
+    },
+    {
+     "id": "prop",
+     "name": "Propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 4,
+     "rpm": 80,
+     "fault": "cavitation",
+     "fails": "Cavitation erosion.",
+     "found": "Blade-pass vibration."
+    }
+   ]
+  },
+  {
+   "id": "hovercraft",
+   "name": "Hovercraft",
+   "group": "sea",
+   "kg": 50000.0,
+   "mass": "1 to 550 t",
+   "rpm": 900,
+   "drawn": false,
+   "intro": "It flies a hand's width above water, mud or ice on a cushion of air.",
+   "hard": "Fans, propellers and engines shake one light hull, and sand and salt spray go through everything.",
+   "learn": [
+    "machines-gear",
+    "signals-order-tracking",
+    "signals-decomposition"
+   ],
+   "datasets": [
+    "mafaulda",
+    "mcc5-gearbox",
+    "marine-engine"
+   ],
+   "find": [
+    "fan",
+    "propeller"
+   ],
+   "parts": [
+    {
+     "id": "prop",
+     "name": "Ducted propeller",
+     "icon": "prop",
+     "type": "blade",
+     "n": 5,
+     "rpm": 900,
+     "fault": "blade",
+     "fails": "Sand and salt erode the blades.",
+     "found": "Once-per-turn vibration at the duct."
+    },
+    {
+     "id": "liftfan",
+     "name": "Lift fan",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 12,
+     "rpm": 1200,
+     "fault": "unbalance",
+     "fails": "Dirt and damage from sucked-in objects.",
+     "found": "Once-per-turn vibration, cushion pressure."
+    },
+    {
+     "id": "gearbox",
+     "name": "Transmission",
+     "icon": "gear",
+     "type": "gear",
+     "n": 30,
+     "rpm": 2300,
+     "fault": "wear",
+     "fails": "Shock loads on teeth and shafts.",
+     "found": "Mesh sidebands."
+    },
+    {
+     "id": "engine",
+     "name": "Diesel engine",
+     "icon": "crank",
+     "type": "piston",
+     "n": 12,
+     "rpm": 2300,
+     "fault": "wear",
+     "fails": "Sand in the intake air.",
+     "found": "Oil analysis and order tracking."
+    }
+   ]
+  },
+  {
+   "id": "tug",
+   "name": "Harbour tug",
+   "group": "sea",
+   "kg": 500000.0,
+   "mass": "100 to 1,000 t",
+   "rpm": 230,
+   "drawn": false,
+   "intro": "Small, round and stronger than it looks: it moves ships a thousand times heavier.",
+   "hard": "Load jumps from zero to full in seconds, and the propeller hits driftwood and ropes. Steady-state methods rarely apply.",
+   "learn": [
+    "machines-gear",
+    "signals-time-frequency",
+    "learning-transfer"
+   ],
+   "datasets": [
+    "mcc5-gearbox",
+    "marine-engine"
+   ],
+   "find": [
+    "marine",
+    "thruster"
+   ],
+   "parts": [
+    {
+     "id": "azimuth",
+     "name": "Azimuth drive",
+     "icon": "bevel",
+     "type": "gear",
+     "n": 25,
+     "rpm": 1000,
+     "fault": "pitting",
+     "fails": "Bevel teeth pit when the propeller hits debris.",
+     "found": "Mesh sidebands, metal in the oil."
+    },
+    {
+     "id": "prop",
+     "name": "Propeller in nozzle",
+     "icon": "prop",
+     "type": "blade",
+     "n": 4,
+     "rpm": 230,
+     "fault": "blade",
+     "fails": "Bent blades from ropes and ice.",
+     "found": "Blade-pass vibration."
+    },
+    {
+     "id": "engine",
+     "name": "Diesel engine",
+     "icon": "crank",
+     "type": "piston",
+     "n": 8,
+     "rpm": 1000,
+     "fault": "wear",
+     "fails": "Full load many times a day wears rings and bearings.",
+     "found": "Order analysis and oil tests."
+    },
+    {
+     "id": "winch",
+     "name": "Tow winch",
+     "icon": "wheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 20,
+     "fault": "wear",
+     "fails": "Brake wear and rope damage.",
+     "found": "Brake force and motor torque."
     }
    ]
   },
@@ -2411,6 +3765,344 @@
      "fault": "crack",
      "fails": "Rare but dangerous.",
      "found": "Ultrasonic inspection at every outage."
+    }
+   ]
+  },
+  {
+   "id": "directdrive",
+   "name": "Direct-drive wind turbine",
+   "group": "energy",
+   "kg": 400000.0,
+   "mass": "100 to 700 t",
+   "rpm": 11,
+   "drawn": false,
+   "intro": "No gearbox at all: the rotor turns a generator as wide as a bus is long.",
+   "hard": "With no fast shaft, all faults live below a few hertz. One main bearing carries everything, and it speaks very quietly.",
+   "learn": [
+    "machines-wind-turbine",
+    "machines-bearing",
+    "features-entropy"
+   ],
+   "datasets": [
+    "care",
+    "just-slewing",
+    "wt-hss"
+   ],
+   "find": [
+    "wind turbine",
+    "low-speed"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Rotor blades",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 11,
+     "fault": "blade",
+     "fails": "Leading-edge erosion, cracks, ice.",
+     "found": "Once-per-turn tower motion and blade sensors."
+    },
+    {
+     "id": "bearing",
+     "name": "Main bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 40,
+     "rpm": 11,
+     "fault": "wear",
+     "fails": "Slow, heavy rolling with changing load wears the raceway.",
+     "found": "Acoustic emission, entropy features, temperature."
+    },
+    {
+     "id": "gen",
+     "name": "Ring generator",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 80,
+     "rpm": 11,
+     "fault": "electric",
+     "fails": "Shorted coils, uneven air gap.",
+     "found": "Current spectrum and air-gap sensors."
+    },
+    {
+     "id": "pitch",
+     "name": "Pitch drive",
+     "icon": "gear",
+     "type": "gear",
+     "n": 14,
+     "rpm": 5,
+     "fault": "wear",
+     "fails": "Teeth and bearing wear in a small angle range.",
+     "found": "Motor current for equal movements."
+    },
+    {
+     "id": "converter",
+     "name": "Power converter cooling",
+     "icon": "fan",
+     "type": "blade",
+     "n": 7,
+     "rpm": 3000,
+     "fault": "wear",
+     "fails": "Fan and pump bearings.",
+     "found": "Temperature at equal power."
+    },
+    {
+     "id": "yaw",
+     "name": "Yaw drive",
+     "icon": "gear",
+     "type": "gear",
+     "n": 12,
+     "rpm": 0.3,
+     "fault": "pitting",
+     "fails": "Tooth wear and brake dust.",
+     "found": "Motor current while turning."
+    }
+   ]
+  },
+  {
+   "id": "floating",
+   "name": "Floating offshore wind turbine",
+   "group": "energy",
+   "kg": 3500000.0,
+   "mass": "up to about 15,000 t with platform",
+   "rpm": 10,
+   "drawn": false,
+   "intro": "It stands on a floating platform far from the coast, where the wind is strong and steady.",
+   "hard": "Waves tilt the whole machine, so the load on bearings and gears follows the sea. A repair waits for calm weather.",
+   "learn": [
+    "machines-wind-turbine",
+    "machines-planetary",
+    "learning-transfer"
+   ],
+   "datasets": [
+    "care",
+    "wt-hss",
+    "bjut-wt"
+   ],
+   "find": [
+    "wind turbine",
+    "offshore"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Rotor blades",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 10,
+     "fault": "blade",
+     "fails": "Erosion, lightning, extra bending from platform motion.",
+     "found": "Blade sensors and once-per-turn motion."
+    },
+    {
+     "id": "bearing",
+     "name": "Main bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 30,
+     "rpm": 10,
+     "fault": "wear",
+     "fails": "Axial load changes with every wave.",
+     "found": "Temperature and low-speed envelope."
+    },
+    {
+     "id": "gearbox",
+     "name": "Gearbox",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 24,
+     "rpm": 1500,
+     "fault": "crack",
+     "fails": "Planet bearings and teeth under changing torque.",
+     "found": "Order tracking and sidebands."
+    },
+    {
+     "id": "gen",
+     "name": "Generator",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 1500,
+     "fault": "electric",
+     "fails": "Moisture and salt.",
+     "found": "Current spectrum, bearing envelope."
+    },
+    {
+     "id": "yaw",
+     "name": "Yaw drive",
+     "icon": "gear",
+     "type": "gear",
+     "n": 12,
+     "rpm": 0.3,
+     "fault": "pitting",
+     "fails": "More corrections than on land.",
+     "found": "Motor current."
+    },
+    {
+     "id": "ballast",
+     "name": "Ballast pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 7,
+     "rpm": 1500,
+     "fault": "cavitation",
+     "fails": "Corrosion and clogging.",
+     "found": "Time to pump a known volume."
+    }
+   ]
+  },
+  {
+   "id": "vawt",
+   "name": "Vertical-axis wind turbine",
+   "group": "energy",
+   "kg": 5000.0,
+   "mass": "50 kg to 100 t",
+   "rpm": 90,
+   "drawn": false,
+   "intro": "Upright blades turn around a mast and do not care where the wind comes from.",
+   "hard": "The torque pulses with every blade pass even when all is well. A diagnosis must separate this rhythm from damage.",
+   "learn": [
+    "machines-rotor",
+    "signals-order-tracking",
+    "signals-decomposition"
+   ],
+   "datasets": [
+    "bjut-wt",
+    "paderborn"
+   ],
+   "find": [
+    "wind turbine",
+    "rotor"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Upright blades",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 90,
+     "fault": "crack",
+     "fails": "Fatigue where the arms join the blades.",
+     "found": "Strain at the arms, change of natural frequency."
+    },
+    {
+     "id": "bearing",
+     "name": "Mast bearings",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 20,
+     "rpm": 90,
+     "fault": "wear",
+     "fails": "The side load turns round with the wind.",
+     "found": "Low-speed envelope analysis."
+    },
+    {
+     "id": "gen",
+     "name": "Ground generator",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 20,
+     "rpm": 90,
+     "fault": "electric",
+     "fails": "Winding and bearing faults.",
+     "found": "Current spectrum."
+    },
+    {
+     "id": "brake",
+     "name": "Brake",
+     "icon": "brake",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 90,
+     "fault": "wear",
+     "fails": "Worn pads, hot disc.",
+     "found": "Stopping time."
+    }
+   ]
+  },
+  {
+   "id": "tidal",
+   "name": "Tidal turbine",
+   "group": "energy",
+   "kg": 200000.0,
+   "mass": "50 to 500 t",
+   "rpm": 14,
+   "drawn": false,
+   "intro": "It turns with the tide, four times a day, on the floor of a strait.",
+   "hard": "Marine growth changes the balance of the blades slowly. Turbulence shakes them, and no technician can listen on site.",
+   "learn": [
+    "machines-planetary",
+    "machines-wind-turbine",
+    "learning-foundation-models"
+   ],
+   "datasets": [
+    "bjut-wt",
+    "wt-hss",
+    "snu-planetary"
+   ],
+   "find": [
+    "wind turbine",
+    "planet"
+   ],
+   "parts": [
+    {
+     "id": "rotor",
+     "name": "Rotor",
+     "icon": "prop",
+     "type": "blade",
+     "n": 3,
+     "rpm": 14,
+     "fault": "blade",
+     "fails": "Growth, impact and fatigue from turbulence.",
+     "found": "Power at a known current, once-per-turn torque."
+    },
+    {
+     "id": "seal",
+     "name": "Shaft seal",
+     "icon": "seal",
+     "type": "journal",
+     "n": 4,
+     "rpm": 14,
+     "fault": "wear",
+     "fails": "Sand and pressure wear the faces.",
+     "found": "Water sensors and leakage rate."
+    },
+    {
+     "id": "bearing",
+     "name": "Main bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 24,
+     "rpm": 14,
+     "fault": "wear",
+     "fails": "Heavy thrust that reverses with the tide.",
+     "found": "Low-speed envelope and temperature."
+    },
+    {
+     "id": "gearbox",
+     "name": "Gearbox",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 24,
+     "rpm": 1000,
+     "fault": "pitting",
+     "fails": "Overload from turbulence.",
+     "found": "Order tracking and oil debris."
+    },
+    {
+     "id": "gen",
+     "name": "Generator",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 1000,
+     "fault": "electric",
+     "fails": "Moisture in the winding.",
+     "found": "Insulation monitoring and current spectrum."
     }
    ]
   },

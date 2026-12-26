@@ -1,6 +1,32 @@
 {
  "sections": [
   {
+   "id": "university",
+   "title": "University",
+   "blurb": "A free course in six levels, from the first bearing to your own paper.",
+   "icon": "programme",
+   "topics": [
+    {
+     "id": "programme",
+     "title": "Course path",
+     "words": "course syllabus curriculum study plan levels university learn",
+     "related": {}
+    },
+    {
+     "id": "resources",
+     "title": "Resources worldwide",
+     "words": "resources china chinese 中文 故障诊断 journals code standards ISO links community",
+     "related": {}
+    },
+    {
+     "id": "cite",
+     "title": "Cite and check",
+     "words": "cite citation bibtex disclaimer claude education licence reference",
+     "related": {}
+    }
+   ]
+  },
+  {
    "id": "world",
    "title": "Machine atlas",
    "icon": "all",
@@ -40,7 +66,7 @@
     {
      "id": "models",
      "title": "Machines in 3D",
-     "words": "3d model models hands gesture camera webcam bearing gear planetary gearbox wind turbine drivetrain brain exploded anatomy",
+     "words": "3d model models hands gesture camera webcam bearing gear planetary gearbox wind turbine drivetrain exploded anatomy hangar wireframe aircraft ship",
      "related": {}
     },
     {
@@ -362,6 +388,125 @@
     }
    ],
    "icon": "deep-learning"
+  },
+  {
+   "id": "prognosis",
+   "title": "Prognosis",
+   "blurb": "How long will it still work? Health indicators, remaining useful life and the decision that follows.",
+   "icon": "rul",
+   "topics": [
+    {
+     "id": "overview",
+     "title": "What prognosis is",
+     "words": "prognosis prognostics PHM RUL condition monitoring intelligent maintenance",
+     "related": {
+      "datasets": [
+       "xjtu-sy",
+       "femto",
+       "ims"
+      ],
+      "topics": [
+       "prognostics"
+      ]
+     }
+    },
+    {
+     "id": "indicator",
+     "title": "Health indicators",
+     "words": "health indicator monotonicity trendability prognosability degradation",
+     "related": {}
+    },
+    {
+     "id": "rul",
+     "title": "Remaining useful life",
+     "words": "RUL remaining useful life particle filter Wiener Paris law similarity exponential LSTM",
+     "related": {
+      "datasets": [
+       "xjtu-sy",
+       "ncmapss",
+       "cmapss",
+       "wt-hss"
+      ],
+      "topics": [
+       "prognostics"
+      ]
+     }
+    },
+    {
+     "id": "uncertainty",
+     "title": "Judging a forecast",
+     "words": "uncertainty score alpha lambda coverage conformal Weibull L10",
+     "related": {}
+    },
+    {
+     "id": "maintenance",
+     "title": "From forecast to decision",
+     "words": "maintenance predictive condition based replacement cost P-F interval",
+     "related": {}
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "title": "Code",
+   "blurb": "Every algorithm of this site as tested Python, with the maths beside it.",
+   "icon": "code",
+   "topics": [
+    {
+     "id": "start",
+     "title": "Code library",
+     "words": "python code download install library",
+     "related": {}
+    },
+    {
+     "id": "signals",
+     "title": "Signals in code",
+     "words": "python fft envelope hilbert kurtogram cepstrum emd vmd wavelet order tracking",
+     "related": {}
+    },
+    {
+     "id": "entropy",
+     "title": "Entropy in code",
+     "words": "python shannon sample fuzzy permutation dispersion multiscale hierarchical multivariate",
+     "related": {}
+    },
+    {
+     "id": "entropyhub",
+     "title": "EntropyHub guide",
+     "words": "EntropyHub MATLAB toolkit ApEn SampEn FuzzEn PermEn DispEn cross entropy bidimensional",
+     "related": {}
+    },
+    {
+     "id": "features",
+     "title": "Features and selection",
+     "words": "python kurtosis fisher mrmr pca reinforcement learning policy gradient",
+     "related": {}
+    },
+    {
+     "id": "learning",
+     "title": "Classifiers",
+     "words": "python knn softmax svm random forest anomaly mahalanobis",
+     "related": {}
+    },
+    {
+     "id": "deep",
+     "title": "Deep learning code",
+     "words": "pytorch cnn autoencoder saliency",
+     "related": {}
+    },
+    {
+     "id": "shared",
+     "title": "Transfer and federated",
+     "words": "python coral mmd fedavg dirichlet",
+     "related": {}
+    },
+    {
+     "id": "evaluation",
+     "title": "Fair testing",
+     "words": "python split leakage t-test holm auc f1",
+     "related": {}
+    }
+   ]
   },
   {
    "id": "datasets",
