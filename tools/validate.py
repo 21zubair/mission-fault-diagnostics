@@ -22,16 +22,36 @@ for p in papers["papers"]:
 ids = {d["id"] for d in data["datasets"]}
 labs = set(re.findall(r"define\('([\w-]+)'", "".join(f.read_text(encoding="utf-8") for f in (root / "assets/js/labs").glob("*.js")))) | {"spectrogram", "orders"}
 routes = {f"{s['id']}-{t['id']}" for s in topics["sections"] for t in s["topics"]}
+machine_ids = {m["id"] for m in read("data/machines.json")["machines"]}
+types = read("data/types.json")
+models = (root / "assets/js/anatomy/types.js").read_text(encoding="utf-8")
+icons = (root / "assets/js/art.js").read_text(encoding="utf-8")
+for kind, g in types.items():
+    for x in g["types"]:
+        need(re.search(rf"^  {x['id']}\(\) {{", models, re.M), f"types {kind}/{x['id']}: no 3D model")
+        need(all(len(r) == 4 for r in x["faults"]), f"types {kind}/{x['id']}: a fault needs four texts")
+listed = [i for g in topics["groups"] for i in g["sections"]]
+need(sorted(listed) == sorted(s["id"] for s in topics["sections"]), "topics.json: groups and sections do not match")
+mfpt = read("data/real/mfpt.json")
+for r in mfpt["records"]:
+    need((root / "data/real/mfpt" / (r["id"] + ".wav")).exists(), f"missing recording {r['id']}")
 for s in topics["sections"]:
     for t in s["topics"]:
+        need(re.search(rf"[ {{]'?{t['id']}'?: \(\) =>", icons), f"no icon for {t['id']}")
+        for k in t["related"].get("topics", []):
+            need(k in papers["topics"], f"{t['id']}: unknown paper topic {k}")
         page = root / "content" / s["id"] / (t["id"] + ".md")
         need(page.exists(), f"missing page {page}")
+        for k in t["related"].get("papers", []):
+            need(k in {p["id"] for p in papers["papers"]}, f"{t['id']}: unknown paper {k}")
         for d in t["related"].get("datasets", []):
             need(d in ids, f"{t['id']}: unknown dataset {d}")
         if page.exists():
             text = page.read_text(encoding="utf-8")
             for r in re.findall(r"\]\(#([\w-]+)\)", text):
-                need(r in routes, f"{page.name}: broken link #{r}")
+                need(r in routes or r.removeprefix("machine-") in machine_ids, f"{page}: broken link #{r}")
+            for a, b in re.findall(r"^\[lab:([\w-]+) kind=([\w-]+)\]", text, re.M):
+                need(a != "gallery" or b in types, f"{page.name}: unknown kind {b}")
             for l in re.findall(r"^\[lab:([\w-]+)", text, re.M):
                 need(l in labs, f"{page.name}: unknown lab {l}")
 
@@ -63,5 +83,5 @@ if "--links" in sys.argv:
             if getattr(e, "code", 0) in (404, 410) or not hasattr(e, "code"):  # 403 usually means "no robots", not a dead link
                 print("CHECK LINK", x["id"], x["url"], e)
 
-print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults")
+print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults, {sum(len(g['types']) for g in types.values())} component types")
 sys.exit(bool(errors))

@@ -1,5 +1,164 @@
 {
+ "groups": [
+  {
+   "title": "Basics",
+   "icon": "what",
+   "sections": [
+    "intro"
+   ]
+  },
+  {
+   "title": "Machines",
+   "icon": "all",
+   "sections": [
+    "world",
+    "anatomy",
+    "types",
+    "machines"
+   ]
+  },
+  {
+   "title": "Methods",
+   "icon": "fourier",
+   "sections": [
+    "signals",
+    "features",
+    "learning",
+    "ai"
+   ]
+  },
+  {
+   "title": "Prognosis",
+   "icon": "rul",
+   "sections": [
+    "prognosis"
+   ]
+  },
+  {
+   "title": "Data",
+   "icon": "catalogue",
+   "sections": [
+    "datasets",
+    "real",
+    "multi"
+   ]
+  },
+  {
+   "title": "Research",
+   "icon": "library",
+   "sections": [
+    "research"
+   ]
+  }
+ ],
  "sections": [
+  {
+   "id": "intro",
+   "title": "Introduction",
+   "icon": "what",
+   "blurb": "What fault diagnosis is, one full example on real data, and the three families of methods.",
+   "topics": [
+    {
+     "id": "what",
+     "title": "What is fault diagnosis?",
+     "words": "introduction detection isolation identification prognosis maintenance P-F interval definition",
+     "related": {
+      "topics": [
+       "theory"
+      ],
+      "papers": [
+       "isermann-1997",
+       "jardine-2006",
+       "venkat1-2003",
+       "lei-2020"
+      ]
+     }
+    },
+    {
+     "id": "worked",
+     "title": "A diagnosis, step by step",
+     "words": "worked example calculate BPFO real data envelope",
+     "related": {
+      "topics": [
+       "signal"
+      ],
+      "datasets": [
+       "mfpt"
+      ],
+      "papers": [
+       "randall-2011",
+       "mcfadden-1984",
+       "smith-2015",
+       "kurtogram-2007"
+      ]
+     }
+    },
+    {
+     "id": "approaches",
+     "title": "Three families of methods",
+     "words": "knowledge-based model-based data-driven hybrid theory overview",
+     "related": {
+      "topics": [
+       "theory"
+      ],
+      "papers": [
+       "venkat1-2003",
+       "venkat3-2003",
+       "gao-2015",
+       "frank-1990",
+       "isermann-1997"
+      ]
+     }
+    },
+    {
+     "id": "knowledge",
+     "title": "Knowledge-based",
+     "words": "expert system rules fuzzy logic FMEA fault tree Bayes Dempster-Shafer knowledge graph",
+     "related": {
+      "topics": [
+       "knowledge"
+      ],
+      "papers": [
+       "zadeh-1965",
+       "fmea-2013",
+       "frank-1990"
+      ]
+     }
+    },
+    {
+     "id": "model",
+     "title": "Model-based",
+     "words": "observer Kalman filter parity equations residual parameter estimation CUSUM state space",
+     "related": {
+      "topics": [
+       "model"
+      ],
+      "papers": [
+       "kalman-1960",
+       "page-1954",
+       "gao-2015",
+       "frank-1990",
+       "isermann-1997"
+      ]
+     }
+    },
+    {
+     "id": "data",
+     "title": "Data-driven",
+     "words": "pipeline supervised unsupervised statistics learning",
+     "related": {
+      "topics": [
+       "ml"
+      ],
+      "datasets": [
+       "mfpt",
+       "cwru",
+       "paderborn"
+      ]
+     }
+    }
+   ]
+  },
   {
    "id": "world",
    "title": "Atlas",
@@ -84,6 +243,77 @@
      "words": "3d anatomy stator winding rotor bar slip eccentricity",
      "related": {
       "machine": "motor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "types",
+   "title": "Types",
+   "icon": "bearings",
+   "blurb": "Kinds of bearings, gears, motors and wheels in 3D: what each is for, how it fails, why, and how fast.",
+   "topics": [
+    {
+     "id": "bearings",
+     "title": "Bearing types",
+     "words": "deep groove angular contact cylindrical tapered spherical needle thrust journal plain",
+     "related": {
+      "machine": "bearing",
+      "papers": [
+       "randall-2011",
+       "mcfadden-1984",
+       "smith-2015"
+      ]
+     }
+    },
+    {
+     "id": "gears",
+     "title": "Gear and gearbox types",
+     "words": "spur helical herringbone bevel worm cycloidal harmonic internal rack hunting tooth",
+     "related": {
+      "machine": "gearbox",
+      "papers": [
+       "samuel-2005",
+       "lei-planetary-2014",
+       "mcfadden-1986",
+       "randall-1982"
+      ]
+     }
+    },
+    {
+     "id": "motors",
+     "title": "Motor types",
+     "words": "induction synchronous permanent magnet reluctance brushed DC current signature broken bar",
+     "related": {
+      "machine": "motor",
+      "papers": [
+       "nandi-2005",
+       "ince-2016"
+      ]
+     }
+    },
+    {
+     "id": "rotors",
+     "title": "Fans, pumps and turbines",
+     "words": "impeller propeller compressor francis cavitation surge blade pass",
+     "related": {
+      "machine": "pump"
+     }
+    },
+    {
+     "id": "causes",
+     "title": "Why and when faults start",
+     "words": "cause root cause fatigue wear Miner Archard Arrhenius lubrication timing how long",
+     "related": {
+      "topics": [
+       "mechanism"
+      ],
+      "papers": [
+       "paris-1963",
+       "nandi-2005",
+       "mcfadden-1984",
+       "randall-1982"
+      ]
      }
     }
    ]
@@ -311,15 +541,81 @@
        "seu"
       ]
      }
+    },
+    {
+     "id": "list",
+     "title": "All 28 features",
+     "words": "feature table formula calculate skewness crest shape impulse margin spectral",
+     "related": {
+      "topics": [
+       "features"
+      ],
+      "datasets": [
+       "mfpt"
+      ],
+      "papers": [
+       "samuel-2005",
+       "rauber-2015",
+       "lei-2020"
+      ]
+     }
+    },
+    {
+     "id": "engineering",
+     "title": "Feature engineering",
+     "words": "extraction construction normalise scaling window order domain knowledge",
+     "related": {
+      "topics": [
+       "features"
+      ],
+      "papers": [
+       "rauber-2015",
+       "lei-2020",
+       "zhao-2019"
+      ]
+     }
+    },
+    {
+     "id": "selection",
+     "title": "Feature selection",
+     "words": "Fisher score mutual information Relief mRMR wrapper LASSO PCA dimensionality",
+     "related": {
+      "topics": [
+       "features"
+      ],
+      "papers": [
+       "mrmr-2005",
+       "relieff-2003",
+       "rfe-2002",
+       "lasso-1996",
+       "rauber-2015"
+      ]
+     }
     }
    ],
    "icon": "statistical"
   },
   {
    "id": "learning",
-   "title": "Learning",
+   "title": "Machine learning",
    "blurb": "From nearest neighbours to foundation models, and how to test them honestly.",
    "topics": [
+    {
+     "id": "pattern",
+     "title": "Pattern recognition",
+     "words": "classifier Bayes LDA QDA kNN logistic tree forest SVM neural network decision regions equations",
+     "related": {
+      "topics": [
+       "ml"
+      ],
+      "papers": [
+       "svm-1995",
+       "rf-2001",
+       "widodo-2007",
+       "lei-2020"
+      ]
+     }
+    },
     {
      "id": "machine-learning",
      "title": "Machine learning",
@@ -405,6 +701,28 @@
      }
     },
     {
+     "id": "comparison",
+     "title": "Models compared",
+     "words": "benchmark accuracy state of the art table results UORED Paderborn CWRU published",
+     "related": {
+      "topics": [
+       "evaluation"
+      ],
+      "datasets": [
+       "uored",
+       "paderborn",
+       "cwru"
+      ],
+      "papers": [
+       "leakage-2026",
+       "dl-bench-2020",
+       "udtl-2021",
+       "smith-2015",
+       "gnn-2022"
+      ]
+     }
+    },
+    {
      "id": "metrics",
      "title": "Metrics",
      "words": "accuracy precision recall f1 auc roc confusion matrix mcc kappa rmse",
@@ -426,6 +744,229 @@
     }
    ],
    "icon": "deep-learning"
+  },
+  {
+   "id": "ai",
+   "title": "Advanced AI",
+   "icon": "explainable",
+   "blurb": "Explainable, reinforcement, physics-informed and quantum learning, digital twins, and modern networks, with the maths.",
+   "topics": [
+    {
+     "id": "explainable",
+     "title": "Explainable AI",
+     "words": "XAI SHAP Shapley LIME Grad-CAM attention interpretable",
+     "related": {
+      "topics": [
+       "xai"
+      ],
+      "papers": [
+       "xai-review-2026",
+       "brito-2022",
+       "lime-2016",
+       "gradcam-2017",
+       "wkn-2022"
+      ]
+     }
+    },
+    {
+     "id": "reinforcement",
+     "title": "Reinforcement learning",
+     "words": "Q-learning DQN Bellman policy reward Markov maintenance",
+     "related": {
+      "topics": [
+       "rl"
+      ]
+     }
+    },
+    {
+     "id": "physics",
+     "title": "Physics-informed networks",
+     "words": "PINN physics informed neural network differential equation loss",
+     "related": {
+      "topics": [
+       "physics"
+      ],
+      "papers": [
+       "pinn-2019",
+       "piml-2021",
+       "shen-2021",
+       "yucesan-2020"
+      ]
+     }
+    },
+    {
+     "id": "twin",
+     "title": "Digital twins",
+     "words": "digital twin virtual model update calibration simulation",
+     "related": {
+      "topics": [
+       "twin"
+      ],
+      "papers": [
+       "tao-dt-2019",
+       "wang-dt-2018",
+       "xia-2021",
+       "xia-gear-2023",
+       "tao-phm-2018"
+      ]
+     }
+    },
+    {
+     "id": "quantum",
+     "title": "Quantum machine learning",
+     "words": "quantum kernel qubit circuit variational QSVM",
+     "related": {
+      "topics": [
+       "quantum"
+      ]
+     }
+    },
+    {
+     "id": "architectures",
+     "title": "Modern network designs",
+     "words": "CNN transformer attention LSTM autoencoder GAN diffusion graph neural network self-supervised",
+     "related": {
+      "topics": [
+       "deep",
+       "generative",
+       "graph"
+      ],
+      "papers": [
+       "tst-2022",
+       "gnn-2022",
+       "drsn-2020",
+       "lstm-1997",
+       "zhao-2019"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "prognosis",
+   "title": "Prognosis",
+   "icon": "rul",
+   "blurb": "How long will it last? Life calculation, reliability, health indicators, remaining useful life and its metrics.",
+   "topics": [
+    {
+     "id": "idea",
+     "title": "What is prognosis?",
+     "words": "remaining useful life RUL predictive maintenance steps ISO 13381",
+     "related": {
+      "topics": [
+       "prognostics"
+      ],
+      "papers": [
+       "lei-2018",
+       "an-2015",
+       "si-2011",
+       "jardine-2006"
+      ]
+     }
+    },
+    {
+     "id": "life",
+     "title": "How long does a fault take?",
+     "words": "L10 life rating Paris law crack growth fatigue years cycles",
+     "related": {
+      "topics": [
+       "prognostics",
+       "mechanism"
+      ],
+      "papers": [
+       "paris-1963",
+       "an-2015"
+      ]
+     }
+    },
+    {
+     "id": "reliability",
+     "title": "Reliability and hazard",
+     "words": "Weibull hazard bathtub MTTF age replacement cost",
+     "related": {
+      "topics": [
+       "prognostics"
+      ],
+      "papers": [
+       "jardine-2006",
+       "si-2011"
+      ]
+     }
+    },
+    {
+     "id": "indicators",
+     "title": "Health indicators",
+     "words": "monotonicity trendability robustness degradation wind turbine bearing",
+     "related": {
+      "topics": [
+       "prognostics"
+      ],
+      "datasets": [
+       "wt-hss",
+       "xjtu-sy",
+       "ims"
+      ],
+      "papers": [
+       "lei-2018",
+       "chen-hi-2021",
+       "gebraeel-2005"
+      ]
+     }
+    },
+    {
+     "id": "rul",
+     "title": "Predict the remaining life",
+     "words": "exponential Wiener Kalman particle filter Bayesian threshold crossing",
+     "related": {
+      "topics": [
+       "prognostics"
+      ],
+      "datasets": [
+       "wt-hss",
+       "xjtu-sy",
+       "femto"
+      ],
+      "papers": [
+       "gebraeel-2005",
+       "si-2011",
+       "arulampalam-2002",
+       "wiener-pinn-2026",
+       "lei-2018"
+      ]
+     }
+    },
+    {
+     "id": "engines",
+     "title": "Aircraft engines: C-MAPSS",
+     "words": "turbofan CMAPSS RMSE score LSTM CNN RUL benchmark",
+     "related": {
+      "topics": [
+       "prognostics"
+      ],
+      "machine": "aero-engine",
+      "papers": [
+       "saxena-data-2008",
+       "li-cnn-2018",
+       "zheng-2017",
+       "ncmapss-2021"
+      ]
+     }
+    },
+    {
+     "id": "scores",
+     "title": "Prognosis metrics",
+     "words": "prognostic horizon alpha lambda relative accuracy convergence NASA score RMSE",
+     "related": {
+      "topics": [
+       "prognostics"
+      ],
+      "papers": [
+       "saxena-metrics-2010",
+       "lei-2018"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "datasets",
@@ -454,6 +995,155 @@
    "icon": "catalogue"
   },
   {
+   "id": "real",
+   "title": "Real data",
+   "icon": "load",
+   "blurb": "Real recordings on this website, and what a change of load does to them.",
+   "topics": [
+    {
+     "id": "load",
+     "title": "What load does",
+     "words": "load torque kurtosis RMS real recordings lb",
+     "related": {
+      "topics": [
+       "transfer"
+      ],
+      "datasets": [
+       "mfpt",
+       "cwru",
+       "uored"
+      ],
+      "papers": [
+       "smith-2015"
+      ]
+     }
+    },
+    {
+     "id": "shift",
+     "title": "When the load changes",
+     "words": "load shift domain generalisation train light test heavy",
+     "related": {
+      "topics": [
+       "transfer"
+      ],
+      "datasets": [
+       "mfpt",
+       "paderborn",
+       "hustbearing"
+      ],
+      "papers": [
+       "leakage-2026",
+       "udtl-2021",
+       "dg-bench-2024"
+      ]
+     }
+    },
+    {
+     "id": "files",
+     "title": "Files and licences",
+     "words": "download licence source wav json reuse",
+     "related": {
+      "datasets": [
+       "mfpt",
+       "wt-hss"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "multi",
+   "title": "Multivariate",
+   "icon": "monitoring",
+   "blurb": "Many sensors at once: from turbofan engines to satellites and robots.",
+   "topics": [
+    {
+     "id": "overview",
+     "title": "What is multivariate data?",
+     "words": "multichannel sensors covariance correlation tensor",
+     "related": {
+      "topics": [
+       "multi"
+      ],
+      "papers": [
+       "mvmse-2011",
+       "memd-2009",
+       "khaleghi-2013"
+      ]
+     }
+    },
+    {
+     "id": "monitoring",
+     "title": "T² and SPE monitoring",
+     "words": "PCA Hotelling Q statistic contribution plot anomaly detection",
+     "related": {
+      "topics": [
+       "multi"
+      ],
+      "papers": [
+       "spe-1979",
+       "opssat-2025"
+      ]
+     }
+    },
+    {
+     "id": "regimes",
+     "title": "Operating conditions",
+     "words": "regime clustering normalise altitude Mach speed load",
+     "related": {
+      "topics": [
+       "multi",
+       "transfer"
+      ]
+     }
+    },
+    {
+     "id": "fusion",
+     "title": "Sensor fusion",
+     "words": "data feature decision level fusion Kalman Dempster multivariate entropy",
+     "related": {
+      "topics": [
+       "fusion",
+       "multi"
+      ],
+      "papers": [
+       "khaleghi-2013",
+       "xiao-fusion-2025",
+       "graphfusion-2023",
+       "mvmde-2019",
+       "mvhmfde-2021"
+      ]
+     }
+    },
+    {
+     "id": "space",
+     "title": "Satellites, spacecraft and robots",
+     "words": "telemetry ESA OPS-SAT SMAP MSL reaction wheel cobot robot space",
+     "related": {
+      "topics": [
+       "space"
+      ],
+      "datasets": [
+       "esa-ad",
+       "opssat-ad",
+       "smap-msl",
+       "voraus-ad",
+       "ur3-cobotops",
+       "nist-ur5"
+      ],
+      "papers": [
+       "opssat-2025",
+       "voraus-2024",
+       "sat-uav-review-2024",
+       "rw-zono-2025",
+       "rw-entropy-2026",
+       "robot-joint-2022"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "research",
    "title": "Research",
    "blurb": "Papers, frontiers and a reading order.",
@@ -471,6 +1161,24 @@
      "related": {}
     },
     {
+     "id": "books",
+     "title": "Books",
+     "words": "textbook handbook Randall Isermann Lei Harris",
+     "related": {}
+    },
+    {
+     "id": "groups",
+     "title": "Research groups",
+     "words": "professor laboratory university leading researchers",
+     "related": {}
+    },
+    {
+     "id": "journals",
+     "title": "Journals and conferences",
+     "words": "MSSP ISA IEEE venue where to publish",
+     "related": {}
+    },
+    {
      "id": "start",
      "title": "Where to start reading",
      "words": "classic tutorial review reading list",
@@ -480,6 +1188,12 @@
      "id": "add",
      "title": "Add a paper",
      "words": "upload article contribute",
+     "related": {}
+    },
+    {
+     "id": "cite",
+     "title": "Cite this website",
+     "words": "reference citation link licence bibtex",
      "related": {}
     }
    ],

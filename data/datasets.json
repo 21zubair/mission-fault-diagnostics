@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25",
- "count": 113,
+ "updated": "2026-12-26",
+ "count": 119,
  "credit": "Facts for entries marked \"bauler\" come from awesome-bearing-dataset and BearingDatasets by Victor Bauler (MIT licence). Notes are our own.",
  "datasets": [
   {
@@ -3676,6 +3676,204 @@
    ],
    "url": "https://www.nature.com/articles/s41597-026-07924-7",
    "full": "Marine diesel thermal faults"
+  },
+  {
+   "yearApprox": false,
+   "task": "diagnosis",
+   "faults": "field",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": "https://arxiv.org/abs/2406.17826",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "Real telemetry of three ESA missions with marked anomalies; the two main ones have 76 and 100 channels. Very large, with commands and gaps as in real life.",
+   "star": true,
+   "src": "added",
+   "checked": true,
+   "id": "esa-ad",
+   "name": "ESA Anomaly Dataset",
+   "inst": "European Space Agency",
+   "country": "Europe",
+   "year": 2024,
+   "machines": [
+    "space"
+   ],
+   "signals": [
+    "telemetry"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.12528695",
+   "full": "ESA Anomaly Dataset"
+  },
+  {
+   "yearApprox": false,
+   "task": "diagnosis",
+   "faults": "field",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": "https://doi.org/10.1038/s41597-025-05035-3",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "About 2,000 labelled pieces of telemetry from a small satellite, a fifth of them unusual. Small and ready to use: a good first space data set.",
+   "star": true,
+   "src": "added",
+   "checked": true,
+   "id": "opssat-ad",
+   "name": "OPS-SAT AD",
+   "inst": "European Space Agency and KP Labs",
+   "country": "Europe",
+   "year": 2025,
+   "machines": [
+    "space"
+   ],
+   "signals": [
+    "telemetry"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.12588359",
+   "full": "OPS-SAT AD"
+  },
+  {
+   "yearApprox": false,
+   "task": "diagnosis",
+   "faults": "field",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": "https://doi.org/10.1145/3219819.3219845",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "82 channels of an Earth satellite and the Curiosity rover with 105 marked events. Widely used; read the critique of its labels and scoring first.",
+   "star": true,
+   "src": "added",
+   "checked": true,
+   "id": "smap-msl",
+   "name": "SMAP and MSL telemetry",
+   "inst": "NASA Jet Propulsion Laboratory",
+   "country": "USA",
+   "year": 2018,
+   "machines": [
+    "space"
+   ],
+   "signals": [
+    "telemetry"
+   ],
+   "url": "https://github.com/khundman/telemanom",
+   "full": "SMAP and MSL telemetry"
+  },
+  {
+   "yearApprox": false,
+   "task": "diagnosis",
+   "faults": "seeded",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": "https://doi.org/10.1109/TRO.2023.3332224",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "2,122 runs of a robot arm doing pick and place, normal and with many kinds of disturbance, read from the controller.",
+   "star": true,
+   "src": "added",
+   "checked": true,
+   "id": "voraus-ad",
+   "name": "voraus-AD robot",
+   "inst": "voraus robotik and Leibniz University Hannover",
+   "country": "Germany",
+   "year": 2023,
+   "machines": [
+    "robot"
+   ],
+   "signals": [
+    "motor current",
+    "torque",
+    "position"
+   ],
+   "url": "https://github.com/vorausrobotik/voraus-ad-dataset",
+   "full": "voraus-AD robot"
+  },
+  {
+   "yearApprox": true,
+   "task": "diagnosis",
+   "faults": "field",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": null,
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "7,409 rows with 20 values each from a small robot arm, with protective stops and lost grip marked. Small, good for a first try.",
+   "star": false,
+   "src": "added",
+   "checked": true,
+   "id": "ur3-cobotops",
+   "name": "UR3 CobotOps",
+   "inst": "UCI Machine Learning Repository",
+   "country": "not stated",
+   "year": 2024,
+   "machines": [
+    "robot"
+   ],
+   "signals": [
+    "motor current",
+    "temperature",
+    "speed"
+   ],
+   "url": "https://archive.ics.uci.edu/dataset/963/ur3+cobotops",
+   "full": "UR3 CobotOps"
+  },
+  {
+   "yearApprox": true,
+   "task": "prognostics",
+   "faults": "natural",
+   "fs": null,
+   "licence": "",
+   "licClass": "check",
+   "paper": null,
+   "citesPerYear": null,
+   "citesProxy": false,
+   "bearings": null,
+   "split": null,
+   "pkg": null,
+   "size": null,
+   "note": "How the position accuracy of a robot arm changes with speed, load and warm-up. For health assessment, not for fault classes.",
+   "star": true,
+   "src": "added",
+   "checked": true,
+   "id": "nist-ur5",
+   "name": "UR5 degradation",
+   "inst": "National Institute of Standards and Technology",
+   "country": "USA",
+   "year": 2018,
+   "machines": [
+    "robot"
+   ],
+   "signals": [
+    "position",
+    "motor current",
+    "temperature"
+   ],
+   "url": "https://doi.org/10.18434/M31962",
+   "full": "UR5 degradation"
   }
  ]
 }

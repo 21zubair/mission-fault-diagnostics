@@ -7,6 +7,7 @@ const LEVEL = { early: .3, mid: .65, late: 1 }, { el, build, plot, heat, color }
 let gl, env, old; // one WebGL context is shared by all pages
 function renderer() { if (gl) return gl; gl = new T.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' }); gl.toneMapping = T.NeutralToneMapping; gl.toneMappingExposure = 1.08; gl.shadowMap.enabled = true; gl.shadowMap.type = T.PCFSoftShadowMap; const p = new T.PMREMGenerator(gl); env = p.fromScene(new RoomEnvironment(), .03).texture; return gl; }
 
+export const stageKit = () => ({ r: renderer(), env });
 export async function mount(host, C) {
   const r = renderer(); if (old) old.traverse(o => { o.geometry?.dispose(); }); const scene = old = new T.Scene(), cam = new T.PerspectiveCamera(30, 1, .05, 200), M = MODELS[C.id](); scene.environment = env; scene.environmentIntensity = .95; scene.add(M.root);
   const sun = new T.DirectionalLight(0xfff4e2, 2.3), fill = new T.DirectionalLight(0xcfe2ff, .7); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -.0004; sun.shadow.normalBias = .02; fill.position.set(-6, 2, 5); const floor = new T.Mesh(new T.PlaneGeometry(80, 80), new T.ShadowMaterial({ opacity: .16 })); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(sun, sun.target, fill, floor);

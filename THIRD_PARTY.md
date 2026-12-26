@@ -7,8 +7,10 @@
 | Markdown rendering | marked 14.1.3 | MIT, `assets/vendor/marked-LICENSE.txt` |
 | 3D graphics | three.js 0.170.0, with OrbitControls and RoomEnvironment | MIT, `assets/vendor/three/LICENSE` |
 | Fonts | Barlow | SIL OFL 1.1, `assets/fonts/OFL.txt` |
+| Bearing and wind turbine recordings in `data/real/` | Eric Bechhoefer, via MathWorks on GitHub | CC BY-NC-SA 4.0, see [data/real/README.md](data/real/README.md) |
+| Engine data in `data/real/cmapss.json` | NASA Ames Prognostics Data Repository | published by NASA, see the same file |
 
-The datasets and papers themselves are only linked. Each keeps its own licence.
+All other datasets and all papers are only linked. Each keeps its own licence.
 
 ## Licence of awesome-bearing-dataset
 

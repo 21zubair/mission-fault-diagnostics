@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use anything from this website or repository, please cite it and link to it."
+type: software
+title: "Mission Fault Diagnostics: an open encyclopedia of fault diagnosis and prognosis of rotating machines"
+authors:
+  - family-names: Ahmed
+    given-names: Zubair
+    affiliation: "Northwestern Polytechnical University, Xi'an, China"
+url: "https://21zubair.github.io/mission-fault-diagnostics/"
+repository-code: "https://github.com/21zubair/mission-fault-diagnostics"
+license: MIT
+date-released: 2026-12-26
+version: "2.0"

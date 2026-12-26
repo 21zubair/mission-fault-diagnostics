@@ -1,6 +1,6 @@
 # Mission Fault Diagnostics
 
-An open learning platform for fault diagnosis of rotating machines: from palm-size drones to launch rockets, submarines and wind turbines. An animated atlas of 42 machines, working signal-processing labs, a catalogue of 113 public datasets and a growing paper library.
+An open encyclopedia of fault diagnosis and prognosis of rotating machines, from palm-size drones to launch rockets, submarines and wind turbines: theory with equations, 3D machines, labs that calculate on **real recordings**, machine learning, remaining useful life, 119 public datasets and a growing paper library.
 
 **Open the site:** https://21zubair.github.io/mission-fault-diagnostics/
 
@@ -8,20 +8,36 @@ An open learning platform for fault diagnosis of rotating machines: from palm-si
 
 ![An induction motor cut open, and a spall on a bearing ring, both in 3D](docs/anatomy.jpg)
 
+![Four of the 33 component types in 3D: spherical roller bearing, bevel gears, permanent magnet motor, Francis turbine runner](docs/types.jpg)
+
+![Real measurements: a bearing fault grows over 50 days in a wind turbine](docs/realdata.jpg)
+
+## Please link to this website if you use it
+
+You may use the text, figures, animations, 3D models, code and lists for free. **If you use anything from here, please give the reference link:**
+
+> Ahmed, Z.: *Mission Fault Diagnostics: an open encyclopedia of fault diagnosis and prognosis of rotating machines.* 2026. https://21zubair.github.io/mission-fault-diagnostics/
+
+GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff`), and the page [Cite this website](https://21zubair.github.io/mission-fault-diagnostics/#research-cite) has BibTeX. Please also cite the original papers and datasets.
+
 ## What is inside
 
-| Section | Folder | Pages |
+| Section | Folder | Content |
 |---|---|---|
-| Machine atlas | `content/world/`, `data/machines.json` | 42 machines in 7 groups, 30 components and 14 fault types, all with animated drawings; damage a part, see its spectrum and hear it |
-| 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults: take apart, cut open, look at the damage, read its three graphs |
-| Mechanisms | `content/machines/` | bearings, gears, planetary gearboxes, wind turbines, aircraft engines, rotors |
-| Signal processing | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, mode decomposition |
-| Features | `content/features/` | statistical features, entropy step by step, multiscale and multivariate |
-| Learning | `content/learning/` | machine learning, deep learning, transfer, federated, foundation models, honest evaluation, metrics, result figures |
-| Datasets | `content/datasets/`, `data/datasets.json` | catalogue, how to choose, heterogeneous data |
-| Research | `content/research/`, `data/papers.json` | library, state of the art, reading order |
+| Introduction | `content/intro/` | what diagnosis is, one full example on real bearings, knowledge-based, model-based and data-driven methods |
+| Machine atlas | `content/world/`, `data/machines.json` | 42 machines, 30 components and 14 fault types with animated drawings and sound |
+| 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults and their graphs |
+| Types | `content/types/`, `data/types.json` | 33 kinds of bearings, gears, motors and bladed wheels in 3D: use, faults, causes, how fast |
+| Mechanisms | `content/machines/` | how parts work and which frequencies their faults create |
+| Signals | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, decomposition |
+| Features | `content/features/` | 28 features with formulas on real data, entropy, engineering, selection |
+| Machine learning | `content/learning/` | pattern recognition, deep learning, transfer, federated, honest evaluation, published comparisons |
+| Advanced AI | `content/ai/` | explainable, reinforcement, physics-informed and quantum learning, digital twins, network designs |
+| Prognosis | `content/prognosis/` | life calculation, reliability, health indicators, remaining useful life, metrics |
+| Datasets, real data, multivariate | `content/datasets/`, `content/real/`, `content/multi/` | catalogue of 119, effect of load, T² and SPE, fusion, satellites and robots |
+| Research | `content/research/`, `data/papers.json` | 158 papers, books, groups, journals, how to cite |
 
-The labs compute real algorithms on simulated signals in your browser. There is no server, no tracking and nothing to install.
+The labs run in your browser. There is no server, no tracking and nothing to install. Each lab says whether its data are real or simulated.
 
 ## Add a paper
 
@@ -48,7 +64,13 @@ Colours live at the top of `assets/css/site.css`, one tint per section.
 2. Add the same id under `faults` of the component in `assets/js/anatomy/models.js`. `patch(surface, material, kind, severity)` paints the damage; the kinds are in `assets/js/anatomy/surface.js`.
 3. Run the checks below.
 
-All signals and sounds on the site are simulated. They teach patterns; they are not measurements.
+The signals and sounds of the machine atlas, the mechanisms and the 3D anatomy are simulated. They teach patterns; they are not measurements. Real recordings are in [`data/real/`](data/real/README.md), with their own licence.
+
+## Add a component type
+
+1. Describe it in `data/types.json`.
+2. Add a function with the same id in `assets/js/anatomy/types.js`.
+3. Run the checks below.
 
 ## Run it on your computer
 
@@ -60,4 +82,4 @@ Then open http://127.0.0.1:8000. Before you push: `python tools/validate.py` and
 
 ## Licence
 
-Code and text: MIT, Zubair Ahmed. Third-party parts are listed in [THIRD_PARTY.md](THIRD_PARTY.md). Datasets and papers belong to their authors.
+Code and text: MIT, Zubair Ahmed. The recordings in `data/real/` are CC BY-NC-SA 4.0: not for commercial use. Third-party parts are listed in [THIRD_PARTY.md](THIRD_PARTY.md). Datasets and papers belong to their authors.

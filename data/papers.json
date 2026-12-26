@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "topics": {
   "signal": "Signal processing",
   "entropy": "Entropy features",
@@ -16,7 +16,17 @@
   "fusion": "Sensor fusion",
   "prognostics": "Prognostics",
   "evaluation": "Honest evaluation",
-  "data": "Datasets"
+  "data": "Datasets",
+  "theory": "Theory and overview",
+  "knowledge": "Knowledge-based",
+  "model": "Model-based",
+  "mechanism": "Fault mechanisms",
+  "features": "Features and selection",
+  "rl": "Reinforcement learning",
+  "quantum": "Quantum learning",
+  "graph": "Graph networks",
+  "multi": "Multivariate data",
+  "space": "Space and robots"
  },
  "papers": [
   {
@@ -1450,6 +1460,1376 @@
    "summary": "Vibration and noise features from six cylinders of a real ship engine.",
    "start": false,
    "added": "2026-12-25"
+  },
+  {
+   "id": "isermann-1997",
+   "title": "Supervision, fault-detection and fault-diagnosis methods — An introduction",
+   "authors": "Isermann",
+   "year": 1997,
+   "venue": "Control Engineering Practice",
+   "url": "https://doi.org/10.1016/S0967-0661%2897%2900046-4",
+   "kind": "foundation",
+   "topics": [
+    "theory",
+    "model"
+   ],
+   "machines": [],
+   "summary": "Defines the words of the field and shows how detection, diagnosis and supervision fit together.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "venkat1-2003",
+   "title": "A review of process fault detection and diagnosis",
+   "authors": "Venkatasubramanian, Rengaswamy, Yin et al.",
+   "year": 2003,
+   "venue": "Computers & Chemical Engineering",
+   "url": "https://doi.org/10.1016/S0098-1354%2802%2900160-6",
+   "kind": "review",
+   "topics": [
+    "theory",
+    "model"
+   ],
+   "machines": [],
+   "summary": "First of three parts. Splits diagnosis into model-based, qualitative and history-based methods, and covers the quantitative models.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "venkat3-2003",
+   "title": "A review of process fault detection and diagnosis",
+   "authors": "Venkatasubramanian, Rengaswamy, Kavuri et al.",
+   "year": 2003,
+   "venue": "Computers & Chemical Engineering",
+   "url": "https://doi.org/10.1016/S0098-1354%2802%2900162-X",
+   "kind": "review",
+   "topics": [
+    "theory",
+    "ml"
+   ],
+   "machines": [],
+   "summary": "Third part: methods that learn from process history.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "gao-2015",
+   "title": "A Survey of Fault Diagnosis and Fault-Tolerant Techniques—Part I: Fault Diagnosis With Model-Based and Signal-Based Approaches",
+   "authors": "Gao, Cecati, Ding",
+   "year": 2015,
+   "venue": "IEEE Transactions on Industrial Electronics",
+   "url": "https://doi.org/10.1109/TIE.2015.2417501",
+   "kind": "review",
+   "topics": [
+    "theory",
+    "model",
+    "signal"
+   ],
+   "machines": [],
+   "summary": "Survey of model-based and signal-based diagnosis with many links to electrical machines.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "frank-1990",
+   "title": "Fault diagnosis in dynamic systems using analytical and knowledge-based redundancy",
+   "authors": "Frank",
+   "year": 1990,
+   "venue": "Automatica",
+   "url": "https://doi.org/10.1016/0005-1098%2890%2990018-D",
+   "kind": "review",
+   "topics": [
+    "model",
+    "knowledge"
+   ],
+   "machines": [],
+   "summary": "Classic survey of how equations and expert knowledge can replace extra sensors.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "kalman-1960",
+   "title": "A New Approach to Linear Filtering and Prediction Problems",
+   "authors": "Kalman",
+   "year": 1960,
+   "venue": "Journal of Basic Engineering",
+   "url": "https://doi.org/10.1115/1.3662552",
+   "kind": "foundation",
+   "topics": [
+    "model"
+   ],
+   "machines": [],
+   "summary": "The original filter that nearly every observer and tracker builds on.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "page-1954",
+   "title": "Continuous Inspection Schemes",
+   "authors": "Page",
+   "year": 1954,
+   "venue": "Biometrika",
+   "url": "https://doi.org/10.2307/2333009",
+   "kind": "foundation",
+   "topics": [
+    "model"
+   ],
+   "machines": [],
+   "summary": "Introduces the cumulative sum test, which finds small shifts quickly.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "zadeh-1965",
+   "title": "Fuzzy sets",
+   "authors": "Zadeh",
+   "year": 1965,
+   "venue": "Information and Control",
+   "url": "https://doi.org/10.1016/S0019-9958%2865%2990241-X",
+   "kind": "foundation",
+   "topics": [
+    "knowledge"
+   ],
+   "machines": [],
+   "summary": "Sets with soft borders: the start of fuzzy logic.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "fmea-2013",
+   "title": "Risk evaluation approaches in failure mode and effects analysis: A literature review",
+   "authors": "Liu, Liu, Liu",
+   "year": 2013,
+   "venue": "Expert Systems with Applications",
+   "url": "https://doi.org/10.1016/j.eswa.2012.08.010",
+   "kind": "review",
+   "topics": [
+    "knowledge"
+   ],
+   "machines": [],
+   "summary": "Reviews the weak points of the risk priority number and the alternatives.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mcfadden-1984",
+   "title": "Model for the vibration produced by a single point defect in a rolling element bearing",
+   "authors": "McFadden, Smith",
+   "year": 1984,
+   "venue": "Journal of Sound and Vibration",
+   "url": "https://doi.org/10.1016/0022-460X%2884%2990595-9",
+   "kind": "foundation",
+   "topics": [
+    "mechanism",
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Explains by a model which lines a single bearing defect makes in the envelope spectrum.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mcfadden-1986",
+   "title": "Detecting Fatigue Cracks in Gears by Amplitude and Phase Demodulation of the Meshing Vibration",
+   "authors": "McFadden",
+   "year": 1986,
+   "venue": "Journal of Vibration, Acoustics, Stress, and Reliability in Design",
+   "url": "https://doi.org/10.1115/1.3269317",
+   "kind": "foundation",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "summary": "Finds tooth cracks by looking at how amplitude and phase of the mesh tone change over one turn.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "randall-1982",
+   "title": "A New Method of Modeling Gear Faults",
+   "authors": "Randall",
+   "year": 1982,
+   "venue": "Journal of Mechanical Design",
+   "url": "https://doi.org/10.1115/1.3256334",
+   "kind": "foundation",
+   "topics": [
+    "mechanism"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "summary": "A way to think about gear faults: what is spread over all teeth and what sits at one tooth.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "nandi-2005",
+   "title": "Condition Monitoring and Fault Diagnosis of Electrical Motors—A Review",
+   "authors": "Nandi, Toliyat, Li",
+   "year": 2005,
+   "venue": "IEEE Transactions on Energy Conversion",
+   "url": "https://doi.org/10.1109/TEC.2005.847955",
+   "kind": "review",
+   "topics": [
+    "mechanism",
+    "signal"
+   ],
+   "machines": [
+    "motor"
+   ],
+   "summary": "Motor faults one by one, with the frequencies they leave in the current.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "samuel-2005",
+   "title": "A review of vibration-based techniques for helicopter transmission diagnostics",
+   "authors": "Samuel, Pines",
+   "year": 2005,
+   "venue": "Journal of Sound and Vibration",
+   "url": "https://doi.org/10.1016/j.jsv.2004.02.058",
+   "kind": "review",
+   "topics": [
+    "signal",
+    "features"
+   ],
+   "machines": [
+    "helicopter",
+    "gearbox"
+   ],
+   "summary": "Explains the classic gear indicators used for helicopter gearboxes.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lei-planetary-2014",
+   "title": "Condition monitoring and fault diagnosis of planetary gearboxes: A review",
+   "authors": "Lei, Lin, Zuo et al.",
+   "year": 2014,
+   "venue": "Measurement",
+   "url": "https://doi.org/10.1016/j.measurement.2013.11.012",
+   "kind": "review",
+   "topics": [
+    "signal",
+    "mechanism"
+   ],
+   "machines": [
+    "planetary",
+    "gearbox"
+   ],
+   "summary": "What makes planetary gearboxes special and which methods answer that.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "sk-2006",
+   "title": "The spectral kurtosis: a useful tool for characterising non-stationary signals",
+   "authors": "Antoni",
+   "year": 2006,
+   "venue": "Mechanical Systems and Signal Processing",
+   "url": "https://doi.org/10.1016/j.ymssp.2004.09.001",
+   "kind": "foundation",
+   "topics": [
+    "signal"
+   ],
+   "machines": [],
+   "summary": "Gives spectral kurtosis a firm definition for signals with hidden impacts.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cyclo-2009",
+   "title": "Cyclostationarity by examples",
+   "authors": "Antoni",
+   "year": 2009,
+   "venue": "Mechanical Systems and Signal Processing",
+   "url": "https://doi.org/10.1016/j.ymssp.2008.10.010",
+   "kind": "foundation",
+   "topics": [
+    "signal"
+   ],
+   "machines": [],
+   "summary": "Teaches cyclostationary signals through mechanical examples.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mrmr-2005",
+   "title": "Feature selection based on mutual information criteria of max-dependency, max-relevance, and min-redundancy",
+   "authors": "Hanchuan Peng, Fuhui Long, Ding",
+   "year": 2005,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "url": "https://doi.org/10.1109/TPAMI.2005.159",
+   "kind": "foundation",
+   "topics": [
+    "features"
+   ],
+   "machines": [],
+   "summary": "Chooses features that tell much about the class and little about each other.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "relieff-2003",
+   "title": "Theoretical and Empirical Analysis of ReliefF and RReliefF",
+   "authors": "Robnik-Šikonja, Kononenko",
+   "year": 2003,
+   "venue": "Machine Learning",
+   "url": "https://doi.org/10.1023/A:1025667309714",
+   "kind": "foundation",
+   "topics": [
+    "features"
+   ],
+   "machines": [],
+   "summary": "Theory and tests of the Relief family of feature scores.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rfe-2002",
+   "title": "Gene Selection for Cancer Classification using Support Vector Machines",
+   "authors": "Guyon, Weston, Barnhill et al.",
+   "year": 2002,
+   "venue": "Machine Learning",
+   "url": "https://doi.org/10.1023/A:1012487302797",
+   "kind": "foundation",
+   "topics": [
+    "features",
+    "ml"
+   ],
+   "machines": [],
+   "summary": "Recursive feature elimination, shown on gene data and now used everywhere.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lasso-1996",
+   "title": "Regression Shrinkage and Selection Via the Lasso",
+   "authors": "Tibshirani",
+   "year": 1996,
+   "venue": "Journal of the Royal Statistical Society, Series B",
+   "url": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x",
+   "kind": "foundation",
+   "topics": [
+    "features",
+    "ml"
+   ],
+   "machines": [],
+   "summary": "A penalty that sets weak coefficients to exactly zero.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rauber-2015",
+   "title": "Heterogeneous Feature Models and Feature Selection Applied to Bearing Fault Diagnosis",
+   "authors": "Rauber, de Assis Boldt, Varejao",
+   "year": 2015,
+   "venue": "IEEE Transactions on Industrial Electronics",
+   "url": "https://doi.org/10.1109/TIE.2014.2327589",
+   "kind": "method",
+   "topics": [
+    "features",
+    "ml"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Compares feature models and selection methods on bearing data.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "svm-1995",
+   "title": "Support-vector networks",
+   "authors": "Cortes, Vapnik",
+   "year": 1995,
+   "venue": "Machine Learning",
+   "url": "https://doi.org/10.1007/BF00994018",
+   "kind": "foundation",
+   "topics": [
+    "ml"
+   ],
+   "machines": [],
+   "summary": "The support vector machine.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rf-2001",
+   "title": "Random Forests",
+   "authors": "Breiman",
+   "year": 2001,
+   "venue": "Machine Learning",
+   "url": "https://doi.org/10.1023/A:1010933404324",
+   "kind": "foundation",
+   "topics": [
+    "ml",
+    "features"
+   ],
+   "machines": [],
+   "summary": "Random forests, including the importance score for features.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "widodo-2007",
+   "title": "Support vector machine in machine condition monitoring and fault diagnosis",
+   "authors": "Widodo, Yang",
+   "year": 2007,
+   "venue": "Mechanical Systems and Signal Processing",
+   "url": "https://doi.org/10.1016/j.ymssp.2006.12.007",
+   "kind": "review",
+   "topics": [
+    "ml"
+   ],
+   "machines": [],
+   "summary": "How support vector machines were brought to machine monitoring.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "ince-2016",
+   "title": "Real-Time Motor Fault Detection by 1-D Convolutional Neural Networks",
+   "authors": "Ince, Kiranyaz, Eren et al.",
+   "year": 2016,
+   "venue": "IEEE Transactions on Industrial Electronics",
+   "url": "https://doi.org/10.1109/TIE.2016.2582729",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "motor"
+   ],
+   "summary": "One of the first compact one-dimensional networks that works directly on motor current.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "drsn-2020",
+   "title": "Deep Residual Shrinkage Networks for Fault Diagnosis",
+   "authors": "Zhao, Zhong, Fu et al.",
+   "year": 2020,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "url": "https://doi.org/10.1109/TII.2019.2943898",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [],
+   "summary": "Builds a learned noise threshold into a residual network.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "zhao-2019",
+   "title": "Deep learning and its applications to machine health monitoring",
+   "authors": "Zhao, Yan, Chen et al.",
+   "year": 2019,
+   "venue": "Mechanical Systems and Signal Processing",
+   "url": "https://doi.org/10.1016/j.ymssp.2018.05.050",
+   "kind": "review",
+   "topics": [
+    "deep"
+   ],
+   "machines": [],
+   "summary": "Early overview of deep learning for machine health, with a comparison on one task.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "udtl-2021",
+   "title": "Applications of Unsupervised Deep Transfer Learning to Intelligent Fault Diagnosis: A Survey and Comparative Study",
+   "authors": "Zhao, Zhang, Yu et al.",
+   "year": 2021,
+   "venue": "IEEE Transactions on Instrumentation and Measurement",
+   "url": "https://doi.org/10.1109/TIM.2021.3116309",
+   "kind": "benchmark",
+   "topics": [
+    "transfer",
+    "evaluation"
+   ],
+   "machines": [],
+   "summary": "Survey and open benchmark of unsupervised transfer between loads, speeds and machines.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "gnn-2022",
+   "title": "The emerging graph neural networks for intelligent fault diagnostics and prognostics: A guideline and a benchmark study",
+   "authors": "Li, Zhou, Li et al.",
+   "year": 2022,
+   "venue": "Mechanical Systems and Signal Processing",
+   "url": "https://doi.org/10.1016/j.ymssp.2021.108653",
+   "kind": "benchmark",
+   "topics": [
+    "graph",
+    "deep"
+   ],
+   "machines": [],
+   "summary": "Explains graph networks for diagnosis and prognosis, and compares them on several data sets.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "tst-2022",
+   "title": "A Time Series Transformer based method for the rotating machinery fault diagnosis",
+   "authors": "Jin, Hou, Chen",
+   "year": 2022,
+   "venue": "Neurocomputing",
+   "url": "https://doi.org/10.1016/j.neucom.2022.04.111",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [],
+   "summary": "Applies a transformer directly to one-dimensional machine signals.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lstm-1997",
+   "title": "Long Short-Term Memory",
+   "authors": "Hochreiter, Schmidhuber",
+   "year": 1997,
+   "venue": "Neural Computation",
+   "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+   "kind": "foundation",
+   "topics": [
+    "deep"
+   ],
+   "machines": [],
+   "summary": "The recurrent cell that remembers over long times.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lime-2016",
+   "title": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
+   "authors": "Ribeiro, Singh, Guestrin",
+   "year": 2016,
+   "venue": "ACM SIGKDD Conference",
+   "url": "https://doi.org/10.1145/2939672.2939778",
+   "kind": "foundation",
+   "topics": [
+    "xai"
+   ],
+   "machines": [],
+   "summary": "Explains any single prediction with a simple local model.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "gradcam-2017",
+   "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+   "authors": "Selvaraju, Cogswell, Das et al.",
+   "year": 2017,
+   "venue": "IEEE International Conference on Computer Vision",
+   "url": "https://doi.org/10.1109/ICCV.2017.74",
+   "kind": "foundation",
+   "topics": [
+    "xai",
+    "deep"
+   ],
+   "machines": [],
+   "summary": "Shows where a convolutional network looked.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "brito-2022",
+   "title": "An explainable artificial intelligence approach for unsupervised fault detection and diagnosis in rotating machinery",
+   "authors": "Brito, Susto, Brito et al.",
+   "year": 2022,
+   "venue": "Mechanical Systems and Signal Processing",
+   "url": "https://doi.org/10.1016/j.ymssp.2021.108105",
+   "kind": "method",
+   "topics": [
+    "xai"
+   ],
+   "machines": [],
+   "summary": "Finds unusual behaviour without labels, then explains which features are responsible.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "wkn-2022",
+   "title": "WaveletKernelNet: An Interpretable Deep Neural Network for Industrial Intelligent Diagnosis",
+   "authors": "Li, Zhao, Sun et al.",
+   "year": 2022,
+   "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+   "url": "https://doi.org/10.1109/TSMC.2020.3048950",
+   "kind": "method",
+   "topics": [
+    "xai",
+    "deep",
+    "signal"
+   ],
+   "machines": [],
+   "summary": "Replaces the first network layer with wavelets that can be read.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "dqn-2015",
+   "title": "Human-level control through deep reinforcement learning",
+   "authors": "Mnih, Kavukcuoglu, Silver et al.",
+   "year": 2015,
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/nature14236",
+   "kind": "foundation",
+   "topics": [
+    "rl"
+   ],
+   "machines": [],
+   "summary": "Deep Q-learning at human level on video games. The base of most later agents.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "ding-rl-2019",
+   "title": "Intelligent fault diagnosis for rotating machinery using deep Q-network based health state classification: A deep reinforcement learning approach",
+   "authors": "Ding, Ma, Ma et al.",
+   "year": 2019,
+   "venue": "Advanced Engineering Informatics",
+   "url": "https://doi.org/10.1016/j.aei.2019.100977",
+   "kind": "method",
+   "topics": [
+    "rl",
+    "deep"
+   ],
+   "machines": [
+    "bearing",
+    "pump"
+   ],
+   "summary": "Treats diagnosis as a guessing game for a deep Q-network. Bearings and a hydraulic pump.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rlpdm-2023",
+   "title": "Reinforcement learning for predictive maintenance: a systematic technical review",
+   "authors": "Siraskar, Kumar, Patil et al.",
+   "year": 2023,
+   "venue": "Artificial Intelligence Review",
+   "url": "https://doi.org/10.1007/s10462-023-10468-6",
+   "kind": "review",
+   "topics": [
+    "rl",
+    "prognostics"
+   ],
+   "machines": [],
+   "summary": "Reviews reinforcement learning for maintenance decisions.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rl-agent-2025",
+   "title": "A novel reinforcement learning agent for rotating machinery fault diagnosis with data augmentation",
+   "authors": "Li, Jiang, Wang",
+   "year": 2025,
+   "venue": "Reliability Engineering & System Safety",
+   "url": "https://doi.org/10.1016/j.ress.2024.110570",
+   "kind": "method",
+   "topics": [
+    "rl",
+    "generative"
+   ],
+   "machines": [],
+   "summary": "A reinforcement learning agent supported by data augmentation.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rl-npp-2022",
+   "title": "Development of deep reinforcement learning-based fault diagnosis method for rotating machinery in nuclear power plants",
+   "authors": "Qian, Liu",
+   "year": 2022,
+   "venue": "Progress in Nuclear Energy",
+   "url": "https://doi.org/10.1016/j.pnucene.2022.104401",
+   "kind": "method",
+   "topics": [
+    "rl"
+   ],
+   "machines": [],
+   "summary": "Deep reinforcement learning for diagnosis of machines in nuclear plants.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "pinn-2019",
+   "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+   "authors": "Raissi, Perdikaris, Karniadakis",
+   "year": 2019,
+   "venue": "Journal of Computational Physics",
+   "url": "https://doi.org/10.1016/j.jcp.2018.10.045",
+   "kind": "foundation",
+   "topics": [
+    "physics"
+   ],
+   "machines": [],
+   "summary": "Networks that must also obey a differential equation.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "piml-2021",
+   "title": "Physics-informed machine learning",
+   "authors": "Karniadakis, Kevrekidis, Lu et al.",
+   "year": 2021,
+   "venue": "Nature Reviews Physics",
+   "url": "https://doi.org/10.1038/s42254-021-00314-5",
+   "kind": "review",
+   "topics": [
+    "physics"
+   ],
+   "machines": [],
+   "summary": "Where physics can enter a learning method, with strengths and limits.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "shen-2021",
+   "title": "A physics-informed deep learning approach for bearing fault detection",
+   "authors": "Shen, Lu, Sadoughi et al.",
+   "year": 2021,
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "url": "https://doi.org/10.1016/j.engappai.2021.104295",
+   "kind": "method",
+   "topics": [
+    "physics",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Joins a simple physical threshold with a network for bearings.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "yucesan-2020",
+   "title": "A Physics-informed Neural Network for Wind Turbine Main Bearing Fatigue",
+   "authors": "Yucesan, Viana",
+   "year": 2020,
+   "venue": "International Journal of Prognostics and Health Management",
+   "url": "https://doi.org/10.36001/ijphm.2020.v11i1.2594",
+   "kind": "method",
+   "topics": [
+    "physics",
+    "prognostics"
+   ],
+   "machines": [
+    "wind-turbine",
+    "bearing"
+   ],
+   "summary": "Known fatigue law inside a recurrent network; only the grease ageing is learned.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "tao-dt-2019",
+   "title": "Digital Twin in Industry: State-of-the-Art",
+   "authors": "Tao, Zhang, Liu et al.",
+   "year": 2019,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "url": "https://doi.org/10.1109/TII.2018.2873186",
+   "kind": "review",
+   "topics": [
+    "twin"
+   ],
+   "machines": [],
+   "summary": "State of the art of digital twins in industry.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "tao-phm-2018",
+   "title": "Digital twin driven prognostics and health management for complex equipment",
+   "authors": "Tao, Zhang, Liu et al.",
+   "year": 2018,
+   "venue": "CIRP Annals",
+   "url": "https://doi.org/10.1016/j.cirp.2018.04.055",
+   "kind": "method",
+   "topics": [
+    "twin",
+    "prognostics"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "summary": "A five-part twin for the health management of complex equipment, with a wind turbine as example.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "wang-dt-2018",
+   "title": "Digital Twin for rotating machinery fault diagnosis in smart manufacturing",
+   "authors": "Wang, Ye, Gao et al.",
+   "year": 2018,
+   "venue": "International Journal of Production Research",
+   "url": "https://doi.org/10.1080/00207543.2018.1552032",
+   "kind": "method",
+   "topics": [
+    "twin"
+   ],
+   "machines": [],
+   "summary": "A reference model of a twin for rotating machines, updated by its parameters.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "xia-2021",
+   "title": "Intelligent fault diagnosis of machinery using digital twin-assisted deep transfer learning",
+   "authors": "Xia, Shao, Williams et al.",
+   "year": 2021,
+   "venue": "Reliability Engineering & System Safety",
+   "url": "https://doi.org/10.1016/j.ress.2021.107938",
+   "kind": "method",
+   "topics": [
+    "twin",
+    "transfer"
+   ],
+   "machines": [],
+   "summary": "Learns from simulated faults of a twin and transfers to the real machine.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "xia-gear-2023",
+   "title": "Digital twin-assisted gearbox dynamic model updating toward fault diagnosis",
+   "authors": "Xia, Huang, Liao et al.",
+   "year": 2023,
+   "venue": "Frontiers of Mechanical Engineering",
+   "url": "https://doi.org/10.1007/s11465-023-0748-0",
+   "kind": "method",
+   "topics": [
+    "twin",
+    "mechanism"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "summary": "Updates a gearbox dynamic model with measured data, then uses it for diagnosis.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "dt-gear-2025",
+   "title": "Digital twin-based gearbox fault diagnosis using variational mode decomposition and dynamic vibration modeling",
+   "authors": "Habbouche, Amirat, Benkedjouh et al.",
+   "year": 2025,
+   "venue": "Measurement",
+   "url": "https://doi.org/10.1016/j.measurement.2025.116669",
+   "kind": "method",
+   "topics": [
+    "twin",
+    "signal"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "summary": "A gearbox twin combined with mode decomposition.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "qkernel-2019",
+   "title": "Supervised learning with quantum-enhanced feature spaces",
+   "authors": "Havlíček, Córcoles, Temme et al.",
+   "year": 2019,
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/s41586-019-0980-2",
+   "kind": "foundation",
+   "topics": [
+    "quantum"
+   ],
+   "machines": [],
+   "summary": "Two ways to classify with a quantum computer, one of them a kernel. Shown on real hardware.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "qml-2017",
+   "title": "Quantum machine learning",
+   "authors": "Biamonte, Wittek, Pancotti et al.",
+   "year": 2017,
+   "venue": "Nature",
+   "url": "https://doi.org/10.1038/nature23474",
+   "kind": "review",
+   "topics": [
+    "quantum"
+   ],
+   "machines": [],
+   "summary": "An overview of what quantum computers may bring to machine learning.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "qbearing-2023",
+   "title": "Bearing Fault Diagnosis Using Quantum Machine Learning",
+   "authors": "Khan, Kamran, Khan",
+   "year": 2023,
+   "venue": "2023 20th International Bhurban Conference on Applied Sciences and Technology (IBCAST)",
+   "url": "https://doi.org/10.1109/IBCAST59916.2023.10712885",
+   "kind": "method",
+   "topics": [
+    "quantum"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "An early conference study of quantum models on bearing data.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "khaleghi-2013",
+   "title": "Multisensor data fusion: A review of the state-of-the-art",
+   "authors": "Khaleghi, Khamis, Karray et al.",
+   "year": 2013,
+   "venue": "Information Fusion",
+   "url": "https://doi.org/10.1016/j.inffus.2011.08.001",
+   "kind": "review",
+   "topics": [
+    "fusion",
+    "multi"
+   ],
+   "machines": [],
+   "summary": "The map of sensor fusion: probability, evidence, fuzzy and more.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "xiao-fusion-2025",
+   "title": "Rotating machinery fault diagnosis method based on multi-level fusion framework of multi-sensor information",
+   "authors": "Xiao, Li, He et al.",
+   "year": 2025,
+   "venue": "Information Fusion",
+   "url": "https://doi.org/10.1016/j.inffus.2024.102621",
+   "kind": "method",
+   "topics": [
+    "fusion",
+    "deep"
+   ],
+   "machines": [],
+   "summary": "Fuses several sensors on more than one level for rotating machines.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "graphfusion-2023",
+   "title": "Graph features dynamic fusion learning driven by multi-head attention for large rotating machinery fault diagnosis with multi-sensor data",
+   "authors": "Zhang, Zhang, Liu et al.",
+   "year": 2023,
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "url": "https://doi.org/10.1016/j.engappai.2023.106601",
+   "kind": "method",
+   "topics": [
+    "fusion",
+    "graph",
+    "deep"
+   ],
+   "machines": [],
+   "summary": "Weights the sensors of a large machine by attention on graphs.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "spe-1979",
+   "title": "Control Procedures for Residuals Associated With Principal Component Analysis",
+   "authors": "Jackson, Mudholkar",
+   "year": 1979,
+   "venue": "Technometrics",
+   "url": "https://doi.org/10.1080/00401706.1979.10489779",
+   "kind": "foundation",
+   "topics": [
+    "multi"
+   ],
+   "machines": [],
+   "summary": "Derives the limit for the residual of principal component monitoring.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "memd-2009",
+   "title": "Multivariate empirical mode decomposition",
+   "authors": "Rehman, Mandic",
+   "year": 2009,
+   "venue": "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+   "url": "https://doi.org/10.1098/rspa.2009.0502",
+   "kind": "foundation",
+   "topics": [
+    "multi",
+    "signal"
+   ],
+   "machines": [],
+   "summary": "Splits several channels together, so that matching parts stay aligned.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mvmse-2011",
+   "title": "Multivariate multiscale entropy: A tool for complexity analysis of multichannel data",
+   "authors": "Ahmed, Mandic",
+   "year": 2011,
+   "venue": "Physical Review E",
+   "url": "https://doi.org/10.1103/PhysRevE.84.061918",
+   "kind": "foundation",
+   "topics": [
+    "multi",
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Extends multiscale entropy to several channels.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mvmde-2019",
+   "title": "Multivariate Multiscale Dispersion Entropy of Biomedical Times Series",
+   "authors": "Azami, Fernández, Escudero",
+   "year": 2019,
+   "venue": "Entropy",
+   "url": "https://doi.org/10.3390/e21090913",
+   "kind": "foundation",
+   "topics": [
+    "multi",
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Multivariate multiscale dispersion entropy, developed for biomedical signals.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mvhmfde-2021",
+   "title": "Multivariate hierarchical multiscale fluctuation dispersion entropy: Applications to fault diagnosis of rotating machinery",
+   "authors": "Zhou, Han, Yang",
+   "year": 2021,
+   "venue": "Applied Acoustics",
+   "url": "https://doi.org/10.1016/j.apacoust.2021.108271",
+   "kind": "method",
+   "topics": [
+    "multi",
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "A multivariate hierarchical entropy applied to machine faults.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mvfde-2021",
+   "title": "Rotating machinery fault diagnosis based on multivariate multiscale fuzzy distribution entropy and Fisher score",
+   "authors": "Ma, Cheng, Wang et al.",
+   "year": 2021,
+   "venue": "Measurement",
+   "url": "https://doi.org/10.1016/j.measurement.2021.109495",
+   "kind": "method",
+   "topics": [
+    "multi",
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Multivariate multiscale fuzzy distribution entropy for rotating machines.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "opssat-2025",
+   "title": "The OPS-SAT benchmark for detecting anomalies in satellite telemetry",
+   "authors": "Ruszczak, Kotowski, Evans et al.",
+   "year": 2025,
+   "venue": "Scientific Data",
+   "url": "https://doi.org/10.1038/s41597-025-05035-3",
+   "kind": "dataset",
+   "topics": [
+    "space",
+    "data",
+    "multi"
+   ],
+   "machines": [
+    "space"
+   ],
+   "summary": "Describes labelled telemetry of a small ESA satellite and compares detectors.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "voraus-2024",
+   "title": "The voraus-AD Dataset for Anomaly Detection in Robot Applications",
+   "authors": "Brockmann, Rudolph, Rosenhahn et al.",
+   "year": 2024,
+   "venue": "IEEE Transactions on Robotics",
+   "url": "https://doi.org/10.1109/TRO.2023.3332224",
+   "kind": "dataset",
+   "topics": [
+    "space",
+    "data",
+    "multi"
+   ],
+   "machines": [
+    "robot"
+   ],
+   "summary": "Data of a robot arm with many kinds of disturbance, and a detector.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rw-zono-2025",
+   "title": "Fault Detection for Satellite Reaction Wheel Based on Zonotopic Set-Membership Estimation",
+   "authors": "Wang, Xu, Liu et al.",
+   "year": 2025,
+   "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+   "url": "https://doi.org/10.1109/TAES.2024.3457745",
+   "kind": "method",
+   "topics": [
+    "space",
+    "model"
+   ],
+   "machines": [
+    "space"
+   ],
+   "summary": "Detects reaction wheel faults with guaranteed bounds instead of probabilities.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "robot-joint-2022",
+   "title": "Deep residual neural-network-based robot joint fault diagnosis method",
+   "authors": "Pan, Qu, Peng",
+   "year": 2022,
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-022-22171-7",
+   "kind": "method",
+   "topics": [
+    "space",
+    "deep"
+   ],
+   "machines": [
+    "robot"
+   ],
+   "summary": "Diagnoses robot joints with a residual network.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "jardine-2006",
+   "title": "A review on machinery diagnostics and prognostics implementing condition-based maintenance",
+   "authors": "Jardine, Lin, Banjevic",
+   "year": 2006,
+   "venue": "Mechanical Systems and Signal Processing",
+   "url": "https://doi.org/10.1016/j.ymssp.2005.09.012",
+   "kind": "review",
+   "topics": [
+    "theory",
+    "prognostics"
+   ],
+   "machines": [],
+   "summary": "Data, diagnosis and decision for condition-based maintenance in one review.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "si-2011",
+   "title": "Remaining useful life estimation – A review on the statistical data driven approaches",
+   "authors": "Si, Wang, Hu et al.",
+   "year": 2011,
+   "venue": "European Journal of Operational Research",
+   "url": "https://doi.org/10.1016/j.ejor.2010.11.018",
+   "kind": "review",
+   "topics": [
+    "prognostics"
+   ],
+   "machines": [],
+   "summary": "Statistical models for remaining life: regression, Wiener, Gamma, Markov and more.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "an-2015",
+   "title": "Practical options for selecting data-driven or physics-based prognostics algorithms with reviews",
+   "authors": "An, Kim, Choi",
+   "year": 2015,
+   "venue": "Reliability Engineering & System Safety",
+   "url": "https://doi.org/10.1016/j.ress.2014.09.014",
+   "kind": "review",
+   "topics": [
+    "prognostics"
+   ],
+   "machines": [],
+   "summary": "Practical advice on choosing between physics-based and data-driven prognosis.",
+   "start": true,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "gebraeel-2005",
+   "title": "Residual-life distributions from component degradation signals: A Bayesian approach",
+   "authors": "GEBRAEEL, LAWLEY, LI et al.",
+   "year": 2005,
+   "venue": "IIE Transactions",
+   "url": "https://doi.org/10.1080/07408170590929018",
+   "kind": "foundation",
+   "topics": [
+    "prognostics"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Updates the life distribution of one bearing each time new data arrive.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "saxena-data-2008",
+   "title": "Damage propagation modeling for aircraft engine run-to-failure simulation",
+   "authors": "Saxena, Goebel, Simon et al.",
+   "year": 2008,
+   "venue": "2008 International Conference on Prognostics and Health Management",
+   "url": "https://doi.org/10.1109/PHM.2008.4711414",
+   "kind": "dataset",
+   "topics": [
+    "prognostics",
+    "data"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "summary": "How the C-MAPSS engine data were made. Read it before using them.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "saxena-metrics-2010",
+   "title": "Metrics for Offline Evaluation of Prognostic Performance",
+   "authors": "Saxena, Celaya, Saha et al.",
+   "year": 2010,
+   "venue": "International Journal of Prognostics and Health Management",
+   "url": "https://doi.org/10.36001/ijphm.2010.v1i1.1336",
+   "kind": "foundation",
+   "topics": [
+    "prognostics",
+    "evaluation"
+   ],
+   "machines": [],
+   "summary": "Defines prognostic horizon, alpha-lambda accuracy, relative accuracy and convergence.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "paris-1963",
+   "title": "A Critical Analysis of Crack Propagation Laws",
+   "authors": "Paris, Erdogan",
+   "year": 1963,
+   "venue": "Journal of Basic Engineering",
+   "url": "https://doi.org/10.1115/1.3656900",
+   "kind": "foundation",
+   "topics": [
+    "mechanism",
+    "prognostics"
+   ],
+   "machines": [],
+   "summary": "The power law of crack growth.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arulampalam-2002",
+   "title": "A tutorial on particle filters for online nonlinear/non-Gaussian Bayesian tracking",
+   "authors": "Arulampalam, Maskell, Gordon et al.",
+   "year": 2002,
+   "venue": "IEEE Transactions on Signal Processing",
+   "url": "https://doi.org/10.1109/78.978374",
+   "kind": "foundation",
+   "topics": [
+    "prognostics",
+    "model"
+   ],
+   "machines": [],
+   "summary": "A readable tutorial on particle filters.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "li-cnn-2018",
+   "title": "Remaining useful life estimation in prognostics using deep convolution neural networks",
+   "authors": "Li, Ding, Sun",
+   "year": 2018,
+   "venue": "Reliability Engineering & System Safety",
+   "url": "https://doi.org/10.1016/j.ress.2017.11.021",
+   "kind": "method",
+   "topics": [
+    "prognostics",
+    "deep"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "summary": "A one-dimensional network for C-MAPSS that became a common baseline.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "zheng-2017",
+   "title": "Long Short-Term Memory Network for Remaining Useful Life estimation",
+   "authors": "Zheng, Ristovski, Farahat et al.",
+   "year": 2017,
+   "venue": "2017 IEEE International Conference on Prognostics and Health Management (ICPHM)",
+   "url": "https://doi.org/10.1109/ICPHM.2017.7998311",
+   "kind": "method",
+   "topics": [
+    "prognostics",
+    "deep"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "summary": "Recurrent network for remaining life, tested on several data sets.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "chen-hi-2021",
+   "title": "Health indicator construction by quadratic function-based deep convolutional auto-encoder and its application into bearing RUL prediction",
+   "authors": "Chen, Qin, Wang et al.",
+   "year": 2021,
+   "venue": "ISA Transactions",
+   "url": "https://doi.org/10.1016/j.isatra.2020.12.052",
+   "kind": "method",
+   "topics": [
+    "prognostics",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Builds a health indicator with an autoencoder and uses it to predict bearing life.",
+   "start": false,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "wiener-pinn-2026",
+   "title": "A wiener physics-informed neural network for bearing degradation modeling and remaining useful life prediction",
+   "authors": "Qiao, Yin, Xu et al.",
+   "year": 2027,
+   "venue": "Reliability Engineering & System Safety",
+   "url": "https://doi.org/10.1016/j.ress.2026.112985",
+   "kind": "method",
+   "topics": [
+    "prognostics",
+    "physics"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Combines a Wiener process with a physics-informed network for bearing life.",
+   "start": false,
+   "added": "2026-12-26"
   }
  ]
 }

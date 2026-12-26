@@ -1,0 +1,1635 @@
+{
+ "bearings": {
+  "types": [
+   {
+    "id": "deep",
+    "name": "Deep groove ball bearing",
+    "what": "The bearing you meet most often. Balls run in deep grooves, so it carries load across the shaft and a little along it. Orange arrows show the loads that a bearing can take.",
+    "facts": [
+     [
+      "Carries",
+      "Radial load, and some axial load in both directions"
+     ],
+     [
+      "Good at",
+      "High speed, low friction, low price"
+     ],
+     [
+      "Not good at",
+      "Heavy load, shock, a bent shaft"
+     ],
+     [
+      "Where",
+      "Electric motors, pumps, fans, drones, washing machines"
+     ]
+    ],
+    "faults": [
+     [
+      "Spall on a race or ball",
+      "Fatigue under the surface",
+      "Late in life; weeks to months after the first signs",
+      "Envelope lines at BPFO, BPFI or 2×BSF"
+     ],
+     [
+      "Fluting",
+      "Current from a frequency converter",
+      "Months after the converter was fitted",
+      "Noise band around 1 to 5 kHz, washboard pattern"
+     ],
+     [
+      "False brinelling",
+      "Vibration while standing still",
+      "During transport or standby",
+      "Clicks at BPFO or BPFI right after start"
+     ],
+     [
+      "Dried-out grease",
+      "Heat and age",
+      "After the grease life, often years",
+      "Temperature, broadband noise"
+     ]
+    ]
+   },
+   {
+    "id": "angular",
+    "name": "Angular contact ball bearing",
+    "what": "The grooves are shifted, so each ball touches the rings at an angle, here about 35°. That lets it carry a strong axial load, but only in one direction. Two are usually mounted against each other.",
+    "facts": [
+     [
+      "Carries",
+      "Radial load and high axial load in one direction"
+     ],
+     [
+      "Good at",
+      "High speed with axial load, stiff guidance"
+     ],
+     [
+      "Not good at",
+      "Running alone when the axial load changes direction"
+     ],
+     [
+      "Where",
+      "Machine tool spindles, compressors, jet engine main shafts"
+     ]
+    ],
+    "faults": [
+     [
+      "Spall on one side of the groove",
+      "Preload too high, or fatigue",
+      "Weeks to months",
+      "Envelope lines; the contact angle changes their frequency slightly"
+     ],
+     [
+      "Skidding balls",
+      "Preload lost at high speed",
+      "Seconds to minutes during acceleration",
+      "Cage frequency wanders, noise, heat"
+     ],
+     [
+      "Wrong mounting direction",
+      "Bearing fitted backwards",
+      "Fails within hours to days",
+      "Fast rise in temperature"
+     ],
+     [
+      "Cage wear",
+      "Poor lubrication at high speed",
+      "Months",
+      "Line near 0.4× shaft speed"
+     ]
+    ]
+   },
+   {
+    "id": "selfball",
+    "name": "Self-aligning ball bearing",
+    "what": "Two rows of balls run in an outer ring whose inside is part of a sphere. The inner ring can tilt, so a bent shaft or a crooked housing does no harm.",
+    "facts": [
+     [
+      "Carries",
+      "Light radial load, very little axial load"
+     ],
+     [
+      "Good at",
+      "Tilting by a few degrees, low friction"
+     ],
+     [
+      "Not good at",
+      "High load: each ball touches the outer ring in a small spot"
+     ],
+     [
+      "Where",
+      "Long shafts in textile, wood and farm machines"
+     ]
+    ],
+    "faults": [
+     [
+      "Spall on the outer ring",
+      "High contact pressure",
+      "Late in life",
+      "Envelope line at BPFO"
+     ],
+     [
+      "Wear of one row",
+      "Constant axial load",
+      "Months",
+      "One row louder; modulation"
+     ],
+     [
+      "Loose adapter sleeve",
+      "Wrong mounting",
+      "Days to weeks after mounting",
+      "Many harmonics of 1×, play"
+     ],
+     [
+      "Rust",
+      "Open bearing in wet air",
+      "Weeks",
+      "Rough broadband noise"
+     ]
+    ]
+   },
+   {
+    "id": "cylindrical",
+    "name": "Cylindrical roller bearing",
+    "what": "Rollers touch the rings along a line instead of a point, so the load is spread out. In this version the inner ring can slide along the shaft, which leaves room for heat expansion.",
+    "facts": [
+     [
+      "Carries",
+      "High radial load, almost no axial load"
+     ],
+     [
+      "Good at",
+      "High load at quite high speed"
+     ],
+     [
+      "Not good at",
+      "Tilting; very light load"
+     ],
+     [
+      "Where",
+      "Gearbox shafts, large motors, railway traction motors"
+     ]
+    ],
+    "faults": [
+     [
+      "Smearing",
+      "Rollers slide when the load is too light",
+      "Minutes, at start-up or idle",
+      "Temperature, metal in the oil; cage slower than calculated"
+     ],
+     [
+      "Edge loading",
+      "Shaft and housing not in line",
+      "Months",
+      "Envelope lines, later 1× sidebands"
+     ],
+     [
+      "Spall on a race",
+      "Fatigue",
+      "Late in life; weeks to months",
+      "Envelope lines at BPFO, BPFI"
+     ],
+     [
+      "White etching cracks",
+      "Under research: slip, current, hydrogen and oil are discussed",
+      "Can appear far too early, known from wind turbine gearboxes",
+      "Hard to see early; oil debris, envelope"
+     ]
+    ]
+   },
+   {
+    "id": "tapered",
+    "name": "Tapered roller bearing",
+    "what": "Rollers and races are cones that meet in one point on the axis. The bearing takes radial and axial load together. Two of them are set against each other with a chosen preload.",
+    "facts": [
+     [
+      "Carries",
+      "High radial and high axial load, one direction each"
+     ],
+     [
+      "Good at",
+      "Combined load, adjustable play"
+     ],
+     [
+      "Not good at",
+      "Wrong preload; it needs careful setting"
+     ],
+     [
+      "Where",
+      "Wheel hubs, railway axles, gearboxes, rolling mills"
+     ]
+    ],
+    "faults": [
+     [
+      "Scuffed roller ends",
+      "Thin oil film at the guiding rib",
+      "Minutes to hours after a cold start or with too much preload",
+      "Fast temperature rise"
+     ],
+     [
+      "Spall on the outer ring",
+      "Fatigue in the loaded zone",
+      "Late in life",
+      "Envelope line at BPFO"
+     ],
+     [
+      "Overheating",
+      "Preload too high",
+      "Hours to days after mounting",
+      "Temperature; on railways, hot box detectors"
+     ],
+     [
+      "Too much play",
+      "Wear or wrong setting",
+      "Months",
+      "Knocking, many harmonics of 1×"
+     ]
+    ]
+   },
+   {
+    "id": "spherical",
+    "name": "Spherical roller bearing",
+    "what": "Two rows of barrel-shaped rollers run in a spherical outer ring. It carries very heavy load and still tilts.",
+    "facts": [
+     [
+      "Carries",
+      "Very high radial load, medium axial load both ways"
+     ],
+     [
+      "Good at",
+      "Heavy, slow, imprecise machines"
+     ],
+     [
+      "Not good at",
+      "High speed; the curved contact always slides a little"
+     ],
+     [
+      "Where",
+      "Wind turbine main shafts, crushers, paper machines, ships"
+     ]
+    ],
+    "faults": [
+     [
+      "Micropitting and surface wear",
+      "Thin oil film at slow speed, sliding",
+      "Early life; grows over months to years",
+      "Hard with vibration at slow speed; grease samples, strain, acoustic emission"
+     ],
+     [
+      "One row overloaded",
+      "Constant wind thrust along the shaft",
+      "Months to years",
+      "Temperature, grease particles"
+     ],
+     [
+      "Spall",
+      "Fatigue",
+      "Late in life",
+      "Envelope with long records, because the lines lie at a few hertz"
+     ],
+     [
+      "Broken cage",
+      "Wear and shock load",
+      "Months, then sudden",
+      "Irregular impacts, line near 0.4×"
+     ]
+    ]
+   },
+   {
+    "id": "needle",
+    "name": "Needle roller bearing",
+    "what": "Many long, thin rollers fill a very small space. Often there is no inner ring, and the hardened shaft itself is the race.",
+    "facts": [
+     [
+      "Carries",
+      "High radial load in little space, no axial load"
+     ],
+     [
+      "Good at",
+      "Tight places, swinging motion"
+     ],
+     [
+      "Not good at",
+      "Tilting; dirt; poor shaft surface"
+     ],
+     [
+      "Where",
+      "Planet gears, gearbox idlers, connecting rods, universal joints"
+     ]
+    ],
+    "faults": [
+     [
+      "Spall on the shaft",
+      "The shaft is the race: wrong hardness or finish",
+      "Months",
+      "Envelope line at BPFI"
+     ],
+     [
+      "False brinelling",
+      "Small swinging movements",
+      "Weeks to months",
+      "Play, dents at needle spacing"
+     ],
+     [
+      "Skewed needles",
+      "Tilting under load",
+      "Hours to days",
+      "Heat, noise"
+     ],
+     [
+      "Worn needles",
+      "Thin or dirty oil",
+      "Months",
+      "Metal in the oil, more play"
+     ]
+    ]
+   },
+   {
+    "id": "thrust",
+    "name": "Thrust ball bearing",
+    "what": "Two washers with balls between them. It carries load along the shaft only.",
+    "facts": [
+     [
+      "Carries",
+      "High axial load, no radial load"
+     ],
+     [
+      "Good at",
+      "Slow, purely axial load"
+     ],
+     [
+      "Not good at",
+      "High speed: the balls are thrown outwards"
+     ],
+     [
+      "Where",
+      "Vertical shafts, valves, jacks, crane hooks"
+     ]
+    ],
+    "faults": [
+     [
+      "Spall on a washer",
+      "Fatigue",
+      "Late in life",
+      "Lines at n/2 × shaft speed for both washers"
+     ],
+     [
+      "Dents",
+      "Shock along the shaft",
+      "At once",
+      "Clicks from the first turn"
+     ],
+     [
+      "Uneven track",
+      "Washers not parallel",
+      "Weeks",
+      "1× and ball-pass lines"
+     ],
+     [
+      "Skidding",
+      "Too little axial load at speed",
+      "Minutes",
+      "Heat, rough noise"
+     ]
+    ]
+   },
+   {
+    "id": "journal",
+    "name": "Plain journal bearing",
+    "what": "No rolling parts at all. The turning shaft drags oil into a narrow wedge, shown in yellow, and floats on it. The upper half is lifted here so that you can see inside.",
+    "facts": [
+     [
+      "Carries",
+      "Very high load, as long as the oil film holds"
+     ],
+     [
+      "Good at",
+      "Very high speed, shock, unlimited life with a full film"
+     ],
+     [
+      "Not good at",
+      "Start, stop, and any loss of oil"
+     ],
+     [
+      "Where",
+      "Steam and gas turbines, ship shafts, car engines, large pumps"
+     ]
+    ],
+    "faults": [
+     [
+      "Wiping",
+      "Oil film lost",
+      "Seconds to minutes",
+      "White metal temperature, orbit moves"
+     ],
+     [
+      "Fatigue of the soft layer",
+      "Changing load",
+      "Months to years",
+      "Metal in the oil; late in vibration"
+     ],
+     [
+      "Oil whirl and whip",
+      "Light load, too much play",
+      "Starts at a certain speed",
+      "Line at 0.4 to 0.5×; the orbit shows loops"
+     ],
+     [
+      "Scoring",
+      "Particles in the oil",
+      "Hours to months",
+      "Oil particle count"
+     ]
+    ]
+   }
+  ]
+ },
+ "gears": {
+  "types": [
+   {
+    "id": "spur",
+    "name": "Spur gears",
+    "what": "Straight teeth, parallel to the shaft. The whole tooth width comes into contact at once, which makes them strong, simple and loud.",
+    "facts": [
+     [
+      "Shafts",
+      "Parallel, turning in opposite directions"
+     ],
+     [
+      "Good at",
+      "Efficiency, simple production, no force along the shaft"
+     ],
+     [
+      "Not good at",
+      "Quiet running at high speed"
+     ],
+     [
+      "Where",
+      "Machine tools, clocks, slow stages, planetary gearboxes"
+     ]
+    ],
+    "faults": [
+     [
+      "Root crack",
+      "Bending fatigue",
+      "After an overload or millions of cycles; days to months",
+      "Local phase dip in the averaged signal, sidebands"
+     ],
+     [
+      "Broken tooth",
+      "Crack or shock",
+      "Sudden",
+      "One strong impact per turn"
+     ],
+     [
+      "Pitting near the pitch line",
+      "Contact fatigue",
+      "After millions of meshes; months",
+      "Mesh harmonics and sidebands rise"
+     ],
+     [
+      "Scuffing",
+      "Oil film breaks",
+      "Minutes to hours",
+      "Temperature, broadband noise"
+     ]
+    ]
+   },
+   {
+    "id": "helical",
+    "name": "Helical gears",
+    "what": "The teeth run around the wheel like a screw. Contact starts at one end and moves across, so several teeth always share the load.",
+    "facts": [
+     [
+      "Shafts",
+      "Parallel, turning in opposite directions"
+     ],
+     [
+      "Good at",
+      "Quiet running, high power"
+     ],
+     [
+      "Not good at",
+      "The slant pushes the shafts sideways, here shown by the arrow; the bearings must hold that"
+     ],
+     [
+      "Where",
+      "Car gearboxes, industrial gearboxes, wind turbine fast stages"
+     ]
+    ],
+    "faults": [
+     [
+      "Pitting at one end",
+      "Shafts not parallel",
+      "Months",
+      "Mesh harmonics, 1× sidebands"
+     ],
+     [
+      "Broken corner",
+      "Load at the tooth end",
+      "Days to months",
+      "Impact once per turn, weaker than for a whole tooth"
+     ],
+     [
+      "Micropitting",
+      "Thin oil film",
+      "Early life; months to years",
+      "Mesh harmonics change slowly; oil particles"
+     ],
+     [
+      "Bearing damage",
+      "Axial force",
+      "Late in life",
+      "Envelope lines of the bearing"
+     ]
+    ]
+   },
+   {
+    "id": "double",
+    "name": "Herringbone gears",
+    "what": "Two helical halves with opposite slant. Their side forces cancel each other.",
+    "facts": [
+     [
+      "Shafts",
+      "Parallel, turning in opposite directions"
+     ],
+     [
+      "Good at",
+      "Very high power without axial load"
+     ],
+     [
+      "Not good at",
+      "Hard to make; one shaft must be free to centre itself"
+     ],
+     [
+      "Where",
+      "Ship turbines, rolling mills, large pumps, geared jet engines"
+     ]
+    ],
+    "faults": [
+     [
+      "Uneven sharing",
+      "One half is worn or not centred",
+      "Months",
+      "Axial vibration at mesh frequency"
+     ],
+     [
+      "Pitting on one half",
+      "Uneven sharing",
+      "Months",
+      "Mesh harmonics, sidebands"
+     ],
+     [
+      "Coupling locked",
+      "Axial movement blocked",
+      "Any time",
+      "Axial 1× and 2× rise"
+     ],
+     [
+      "Root crack",
+      "Overload, grinding notch",
+      "Days to months",
+      "Sidebands around the mesh frequency"
+     ]
+    ]
+   },
+   {
+    "id": "internal",
+    "name": "Internal gear",
+    "what": "The teeth point inwards, and the small gear runs inside the ring. Both turn in the same direction.",
+    "facts": [
+     [
+      "Shafts",
+      "Parallel, turning in the same direction"
+     ],
+     [
+      "Good at",
+      "Small space, gentle contact, high load"
+     ],
+     [
+      "Not good at",
+      "Thin ring can bend and crack"
+     ],
+     [
+      "Where",
+      "Planetary gearboxes, slewing rings, wheel hubs"
+     ]
+    ],
+    "faults": [
+     [
+      "Crack through the ring",
+      "Bending of the ring between its bolts",
+      "Months, then sudden",
+      "Sidebands at the passing rate of the planets"
+     ],
+     [
+      "Pitting",
+      "Contact fatigue, rarer than on the sun gear",
+      "Late in life",
+      "Mesh sidebands"
+     ],
+     [
+      "Loose ring bolts",
+      "Vibration",
+      "Weeks to months",
+      "Carrier-rate modulation, knocking"
+     ],
+     [
+      "Wear step",
+      "Dirty oil",
+      "Months to years",
+      "Mesh harmonics grow"
+     ]
+    ]
+   },
+   {
+    "id": "rack",
+    "name": "Rack and pinion",
+    "what": "A gear rolls along a straight toothed bar and turns rotation into travel.",
+    "facts": [
+     [
+      "Shafts",
+      "Rotation to straight motion"
+     ],
+     [
+      "Good at",
+      "Long travel, high force"
+     ],
+     [
+      "Not good at",
+      "Play; dirt on the open teeth"
+     ],
+     [
+      "Where",
+      "Steering, machine tools, lifts, pitch and yaw drives"
+     ]
+    ],
+    "faults": [
+     [
+      "Worn stretch",
+      "Always used in the same place",
+      "Months to years",
+      "Position error, more play there"
+     ],
+     [
+      "Broken pinion tooth",
+      "Blocked travel, shock",
+      "Sudden",
+      "Torque spike once per pinion turn"
+     ],
+     [
+      "Dry running",
+      "Grease wiped off",
+      "Weeks",
+      "Motor current rises, noise"
+     ],
+     [
+      "Loose rack",
+      "Bolts work loose",
+      "Weeks to months",
+      "Knock at each reversal"
+     ]
+    ]
+   },
+   {
+    "id": "bevel",
+    "name": "Bevel gears",
+    "what": "Cone-shaped gears whose axes cross, usually at 90 degrees. Both cones share one tip point.",
+    "facts": [
+     [
+      "Shafts",
+      "Crossing, usually at a right angle"
+     ],
+     [
+      "Good at",
+      "Changing the direction of power"
+     ],
+     [
+      "Not good at",
+      "Every small shift moves the contact spot"
+     ],
+     [
+      "Where",
+      "Car axles, ship thrusters, helicopter gearboxes, hand tools"
+     ]
+    ],
+    "faults": [
+     [
+      "Wrong contact pattern",
+      "Wrong shims, bent housing",
+      "From assembly on",
+      "2× mesh frequency, axial vibration"
+     ],
+     [
+      "Broken tooth end",
+      "Load at the edge",
+      "Days to months",
+      "Impact once per turn"
+     ],
+     [
+      "Scuffing",
+      "High sliding, thin oil",
+      "Minutes to hours, often at running-in",
+      "Temperature, noise"
+     ],
+     [
+      "Resonance of the thin wheel",
+      "A mesh harmonic meets a natural frequency",
+      "Minutes to hours at that speed",
+      "Strain gauge, noise peak at one speed"
+     ]
+    ]
+   },
+   {
+    "id": "worm",
+    "name": "Worm gear",
+    "what": "A screw drives a wheel. One turn of the screw moves the wheel by only one or two teeth, so the ratio is large. The teeth slide more than they roll.",
+    "facts": [
+     [
+      "Shafts",
+      "Crossed, not touching, at a right angle"
+     ],
+     [
+      "Good at",
+      "Large ratio in one step, quiet, can lock itself"
+     ],
+     [
+      "Not good at",
+      "Efficiency; heat"
+     ],
+     [
+      "Where",
+      "Lifts, conveyors, gates, tuning pegs"
+     ]
+    ],
+    "faults": [
+     [
+      "Worn bronze wheel",
+      "Sliding",
+      "Months to years",
+      "Bronze in the oil, more play; vibration changes little"
+     ],
+     [
+      "Overheating",
+      "Losses, old oil",
+      "Hours",
+      "Temperature"
+     ],
+     [
+      "Pitting on the wheel",
+      "Load too high",
+      "Months",
+      "Low mesh frequency and harmonics"
+     ],
+     [
+      "Bearing damage on the worm",
+      "Strong axial force",
+      "Late in life",
+      "Envelope lines at worm speed"
+     ]
+    ]
+   },
+   {
+    "id": "cycloid",
+    "name": "Cycloidal drive",
+    "what": "An eccentric cam swings a disc inside a ring of pins. The disc has one lobe less than there are pins, so it turns back by only one lobe per cam turn. Here 16 pins give a ratio of 15.",
+    "facts": [
+     [
+      "Shafts",
+      "In line"
+     ],
+     [
+      "Good at",
+      "Large ratio, almost no play, strong against shock"
+     ],
+     [
+      "Not good at",
+      "Needs balancing; many highly loaded parts"
+     ],
+     [
+      "Where",
+      "Robot joints, positioning tables, conveyors"
+     ]
+    ],
+    "faults": [
+     [
+      "Worn pins or lobes",
+      "Thin grease film, overload",
+      "Thousands of hours",
+      "Play, position error, motor current ripple"
+     ],
+     [
+      "Eccentric bearing damage",
+      "Highest load, fast rotation",
+      "Often the first part to fail",
+      "Envelope lines at cam speed"
+     ],
+     [
+      "Cracked disc",
+      "Shock load",
+      "Sudden",
+      "Torque ripple, noise"
+     ],
+     [
+      "Iron in the grease",
+      "Wear",
+      "Months",
+      "Grease sample"
+     ]
+    ]
+   }
+  ]
+ },
+ "motors": {
+  "types": [
+   {
+    "id": "cage",
+    "name": "Induction motor with cage rotor",
+    "what": "The turning field of the stator induces currents in aluminium or copper bars, and these currents pull the rotor along. It always runs a little slower than the field. The end ring that joins the bars is pulled out here.",
+    "facts": [
+     [
+      "Rotor field from",
+      "Currents induced in the bars"
+     ],
+     [
+      "Good at",
+      "Cheap, robust, no brushes or magnets"
+     ],
+     [
+      "Speed",
+      "A few percent below the field; this difference is the slip"
+     ],
+     [
+      "Where",
+      "Pumps, fans, compressors, machine tools, trains"
+     ]
+    ],
+    "faults": [
+     [
+      "Bearing damage",
+      "Fatigue, wrong mounting, current",
+      "The most common failure in many surveys; weeks to months",
+      "Envelope spectrum"
+     ],
+     [
+      "Broken rotor bar",
+      "Heat and force at each start",
+      "Months; grows from bar to bar",
+      "Current lines at (1 ± 2s) × supply frequency"
+     ],
+     [
+      "Winding short",
+      "Insulation aged by heat",
+      "Slowly for years, then minutes",
+      "Negative sequence current, heat"
+     ],
+     [
+      "Air gap off centre",
+      "Worn bearing, bent shaft",
+      "Months",
+      "Current sidebands at 1×, vibration at 2× supply frequency"
+     ]
+    ]
+   },
+   {
+    "id": "wound",
+    "name": "Induction motor with wound rotor",
+    "what": "The rotor has windings instead of bars. Three slip rings and brushes lead their current out, so that resistors or a converter can control it.",
+    "facts": [
+     [
+      "Rotor field from",
+      "Currents in rotor coils, controlled from outside"
+     ],
+     [
+      "Good at",
+      "Soft start, adjustable speed"
+     ],
+     [
+      "Not good at",
+      "Brushes and rings need care"
+     ],
+     [
+      "Where",
+      "Cranes, mills, wind turbine generators (doubly fed)"
+     ]
+    ],
+    "faults": [
+     [
+      "Worn brushes",
+      "Friction and sparks",
+      "Months",
+      "Brush length, current noise, dust"
+     ],
+     [
+      "Burnt slip ring",
+      "Bad contact",
+      "Days to weeks",
+      "Temperature, sparking"
+     ],
+     [
+      "Rotor winding short",
+      "Heat, centrifugal force",
+      "Months, then minutes",
+      "Rotor current unbalance, 1× vibration"
+     ],
+     [
+      "Bearing fluting",
+      "Converter current through the bearing",
+      "Months",
+      "Envelope lines, washboard pattern"
+     ]
+    ]
+   },
+   {
+    "id": "field",
+    "name": "Synchronous machine with field winding",
+    "what": "Direct current in the rotor coils makes a constant magnet. The rotor locks to the field and turns at exactly the same speed. This one has four poles.",
+    "facts": [
+     [
+      "Rotor field from",
+      "Direct current in rotor coils"
+     ],
+     [
+      "Good at",
+      "Very high power, controls the grid voltage"
+     ],
+     [
+      "Speed",
+      "Exactly 60 × frequency ÷ pole pairs"
+     ],
+     [
+      "Where",
+      "Power stations, ships, large compressors"
+     ]
+    ],
+    "faults": [
+     [
+      "Shorted field turns",
+      "Ageing, movement of coils",
+      "Months to years",
+      "1× vibration that follows the field current"
+     ],
+     [
+      "Loose stator core or wedges",
+      "Forces at twice the supply frequency",
+      "Years",
+      "Vibration at 100 or 120 Hz"
+     ],
+     [
+      "Excitation failure",
+      "Diodes, brushes",
+      "Sudden",
+      "Field current, reactive power"
+     ],
+     [
+      "Partial discharge",
+      "Voids in the insulation",
+      "Years",
+      "High-frequency pulses"
+     ]
+    ]
+   },
+   {
+    "id": "spm",
+    "name": "Permanent magnet motor, magnets on the surface",
+    "what": "Magnets are glued on the rotor. Orange and blue show the two poles. No current is needed for the field, so the motor is small and efficient.",
+    "facts": [
+     [
+      "Rotor field from",
+      "Magnets on the surface"
+     ],
+     [
+      "Good at",
+      "High torque in little space, precise control"
+     ],
+     [
+      "Not good at",
+      "Heat and very high speed: magnets can weaken or come off"
+     ],
+     [
+      "Where",
+      "Servo drives, robots, drones, direct-drive wind turbines"
+     ]
+    ],
+    "faults": [
+     [
+      "Weakened magnets",
+      "Heat or a strong opposing current",
+      "Minutes, and it stays",
+      "Lower back voltage, more current for the same torque"
+     ],
+     [
+      "Loose magnet",
+      "Glue or band fails",
+      "Sudden",
+      "1× vibration, rubbing noise"
+     ],
+     [
+      "Winding short",
+      "Heat, converter voltage peaks",
+      "Minutes; dangerous, because magnets keep feeding it",
+      "Current unbalance, heat"
+     ],
+     [
+      "Bearing fluting",
+      "Converter current",
+      "Months",
+      "Envelope lines"
+     ]
+    ]
+   },
+   {
+    "id": "ipm",
+    "name": "Permanent magnet motor, magnets inside",
+    "what": "The magnets sit in slots inside the steel, often in a V. The steel holds them at high speed, and its shape adds extra torque.",
+    "facts": [
+     [
+      "Rotor field from",
+      "Magnets inside the rotor, plus the shape of the steel"
+     ],
+     [
+      "Good at",
+      "High speed range, high efficiency"
+     ],
+     [
+      "Not good at",
+      "Complex control"
+     ],
+     [
+      "Where",
+      "Electric and hybrid cars, traction"
+     ]
+    ],
+    "faults": [
+     [
+      "Weakened magnets",
+      "Overheating",
+      "Minutes, and it stays",
+      "Back voltage, torque per ampere"
+     ],
+     [
+      "Cracked steel bridges",
+      "Centrifugal force",
+      "Late in life or at overspeed",
+      "1× vibration"
+     ],
+     [
+      "Winding short",
+      "Heat, voltage peaks",
+      "Minutes",
+      "Negative sequence current"
+     ],
+     [
+      "Bearing current damage",
+      "Fast converters",
+      "Months",
+      "Envelope lines, shaft voltage"
+     ]
+    ]
+   },
+   {
+    "id": "synrel",
+    "name": "Synchronous reluctance motor",
+    "what": "No magnets and no bars. Slots in the steel guide the field in one direction and block it in the other. The rotor turns to keep the easy direction in line with the field.",
+    "facts": [
+     [
+      "Rotor field from",
+      "None of its own; the shape of the steel gives the torque"
+     ],
+     [
+      "Good at",
+      "High efficiency, cool rotor, no rare metals"
+     ],
+     [
+      "Not good at",
+      "Needs a converter; torque ripple"
+     ],
+     [
+      "Where",
+      "Efficient pump and fan drives"
+     ]
+    ],
+    "faults": [
+     [
+      "Uneven air gap",
+      "Worn bearing",
+      "Months",
+      "Current sidebands, pull to one side"
+     ],
+     [
+      "Bent steel bridges",
+      "Overspeed",
+      "Sudden",
+      "Rubbing, 1× vibration"
+     ],
+     [
+      "Winding short",
+      "Heat, voltage peaks",
+      "Minutes",
+      "Current unbalance"
+     ],
+     [
+      "Bearing damage",
+      "As in all motors",
+      "Weeks to months",
+      "Envelope spectrum"
+     ]
+    ]
+   },
+   {
+    "id": "srm",
+    "name": "Switched reluctance motor",
+    "what": "Both stator and rotor have large teeth. The controller switches on one pair of coils after the other, and the nearest rotor teeth are pulled in line. Here 8 stator and 6 rotor teeth.",
+    "facts": [
+     [
+      "Rotor field from",
+      "None; teeth are pulled step by step"
+     ],
+     [
+      "Good at",
+      "Simple rotor, very robust, works on with one phase lost"
+     ],
+     [
+      "Not good at",
+      "Noise and vibration"
+     ],
+     [
+      "Where",
+      "Mining, vacuum cleaners, some vehicles"
+     ]
+    ],
+    "faults": [
+     [
+      "Lost phase",
+      "Broken switch or coil",
+      "Sudden",
+      "Torque gap once per phase cycle, current missing"
+     ],
+     [
+      "Shorted coil",
+      "Heat",
+      "Minutes",
+      "Current shape of one phase"
+     ],
+     [
+      "Uneven air gap",
+      "Worn bearing",
+      "Months",
+      "Strong radial pull, noise"
+     ],
+     [
+      "Position sensor fault",
+      "Dirt, cable",
+      "Sudden",
+      "Wrong switching, jerks"
+     ]
+    ]
+   },
+   {
+    "id": "dc",
+    "name": "Brushed DC motor",
+    "what": "Magnets stand still outside, and the coils turn. Brushes and a ring of copper segments, the commutator, switch the current to the next coil at the right moment.",
+    "facts": [
+     [
+      "Rotor field from",
+      "Current in turning coils; the magnets are in the stator"
+     ],
+     [
+      "Good at",
+      "Simple control: more voltage, more speed"
+     ],
+     [
+      "Not good at",
+      "Brushes wear and spark"
+     ],
+     [
+      "Where",
+      "Car starters, wipers, toys, older drives"
+     ]
+    ],
+    "faults": [
+     [
+      "Worn brushes",
+      "Friction",
+      "Hundreds to thousands of hours",
+      "Current ripple, brush length"
+     ],
+     [
+      "Burnt commutator",
+      "Sparking, short in a coil",
+      "Weeks",
+      "Current ripple at segments × shaft speed"
+     ],
+     [
+      "Armature short",
+      "Heat, brush dust",
+      "Minutes to days",
+      "Heat, current steps once per turn"
+     ],
+     [
+      "Bearing damage",
+      "Dust, load",
+      "Months",
+      "Envelope spectrum"
+     ]
+    ]
+   }
+  ]
+ },
+ "rotors": {
+  "types": [
+   {
+    "id": "fan",
+    "name": "Axial fan or propeller",
+    "what": "A few wide, twisted blades push air or water along the shaft.",
+    "facts": [
+     [
+      "Flow",
+      "Along the shaft"
+     ],
+     [
+      "Good at",
+      "Large flow at low pressure"
+     ],
+     [
+      "Tone",
+      "Number of blades × shaft speed"
+     ],
+     [
+      "Where",
+      "Cooling fans, drones, ships, wind tunnels"
+     ]
+    ],
+    "faults": [
+     [
+      "Unbalance",
+      "Dirt, ice, a lost piece",
+      "At once",
+      "1× in the radial direction"
+     ],
+     [
+      "Broken blade",
+      "Fatigue, impact",
+      "Sudden",
+      "Large 1×, blade tone with sidebands"
+     ],
+     [
+      "Tip rub",
+      "Worn bearing, bent guard",
+      "Hours to days",
+      "Blade tone harmonics, noise"
+     ],
+     [
+      "Loose hub",
+      "Bolts",
+      "Weeks",
+      "Many harmonics of 1×"
+     ]
+    ]
+   },
+   {
+    "id": "closed",
+    "name": "Closed pump impeller",
+    "what": "Curved vanes between two discs throw the liquid outwards. Part of the front disc is cut away here to show them.",
+    "facts": [
+     [
+      "Flow",
+      "In at the centre, out at the edge"
+     ],
+     [
+      "Good at",
+      "Efficiency with clean liquids"
+     ],
+     [
+      "Tone",
+      "Number of vanes × shaft speed"
+     ],
+     [
+      "Where",
+      "Water supply, cooling, process pumps"
+     ]
+    ],
+    "faults": [
+     [
+      "Cavitation damage",
+      "Pressure at the inlet too low",
+      "Weeks to months",
+      "Crackling, broadband noise above a few kHz"
+     ],
+     [
+      "Worn sealing ring",
+      "Sand, contact",
+      "Months to years",
+      "Less pressure and flow, more power"
+     ],
+     [
+      "Blocked channel",
+      "Solids",
+      "Sudden",
+      "1× rises, pressure falls"
+     ],
+     [
+      "Vane tone too strong",
+      "Vane tip too close to the casing tongue",
+      "From the start or after a repair",
+      "Line at vanes × 1×"
+     ]
+    ]
+   },
+   {
+    "id": "open",
+    "name": "Open pump impeller",
+    "what": "Vanes on a single disc, with no cover in front. Dirt and fibres pass more easily.",
+    "facts": [
+     [
+      "Flow",
+      "In at the centre, out at the edge"
+     ],
+     [
+      "Good at",
+      "Dirty liquids, easy cleaning"
+     ],
+     [
+      "Not good at",
+      "The gap in front must be small and grows with wear"
+     ],
+     [
+      "Where",
+      "Waste water, slurry, food"
+     ]
+    ],
+    "faults": [
+     [
+      "Front gap worn",
+      "Sand, solids",
+      "Weeks to months",
+      "Pressure falls at the same speed"
+     ],
+     [
+      "Rubbing on the front plate",
+      "Gap too small, worn bearing",
+      "Hours",
+      "Harmonics of 1×, noise"
+     ],
+     [
+      "Broken vane",
+      "Stone, cavitation",
+      "Sudden",
+      "1× and sidebands of the vane tone"
+     ],
+     [
+      "Fibres wound around",
+      "Rags",
+      "Hours",
+      "Motor current, 1×"
+     ]
+    ]
+   },
+   {
+    "id": "radial",
+    "name": "Centrifugal compressor wheel",
+    "what": "Air enters along the shaft and leaves at the edge at high speed. Long blades alternate with short ones.",
+    "facts": [
+     [
+      "Flow",
+      "Along the shaft, then outwards"
+     ],
+     [
+      "Good at",
+      "High pressure in one small stage"
+     ],
+     [
+      "Speed",
+      "Small wheels turn at more than 100,000 rpm"
+     ],
+     [
+      "Where",
+      "Turbochargers, small gas turbines, refrigeration"
+     ]
+    ],
+    "faults": [
+     [
+      "Surge",
+      "Too little flow",
+      "Seconds",
+      "Pressure and flow swing a few times per second"
+     ],
+     [
+      "Blade crack",
+      "Resonance, dust erosion",
+      "Minutes to months",
+      "Blade vibration, 1× change"
+     ],
+     [
+      "Oil whirl",
+      "Floating bush bearings",
+      "At certain speeds",
+      "Lines below 1×"
+     ],
+     [
+      "Unbalance by dirt",
+      "Deposits",
+      "Weeks",
+      "1× grows slowly"
+     ]
+    ]
+   },
+   {
+    "id": "compressor",
+    "name": "Axial compressor stage",
+    "what": "Many slim blades on a disc. Each stage adds a little pressure, and an engine has many of them.",
+    "facts": [
+     [
+      "Flow",
+      "Along the shaft"
+     ],
+     [
+      "Good at",
+      "Large flow, high efficiency"
+     ],
+     [
+      "Tone",
+      "Number of blades × shaft speed"
+     ],
+     [
+      "Where",
+      "Jet engines, gas turbines"
+     ]
+    ],
+    "faults": [
+     [
+      "Dirty blades",
+      "Dust, salt, oil",
+      "Hundreds of hours; washing helps",
+      "Efficiency falls, exhaust gets hotter"
+     ],
+     [
+      "Rotating stall and surge",
+      "Disturbed inflow, worn tips",
+      "Milliseconds to seconds",
+      "Pressure waves near half of rotor speed, bang"
+     ],
+     [
+      "Nick by a stone or bird",
+      "Foreign object",
+      "At once",
+      "1× step; camera inspection"
+     ],
+     [
+      "Blade crack",
+      "High-cycle fatigue from the nick",
+      "Minutes to hours at resonance",
+      "Blade tip timing"
+     ]
+    ]
+   },
+   {
+    "id": "turbine",
+    "name": "Axial turbine stage",
+    "what": "Thick, strongly curved blades turn hot gas into power. A ring of small plates at the tips closes the gap.",
+    "facts": [
+     [
+      "Flow",
+      "Along the shaft, hot"
+     ],
+     [
+      "Good at",
+      "Very high power for its size"
+     ],
+     [
+      "Not good at",
+      "Heat, creep, fast temperature change"
+     ],
+     [
+      "Where",
+      "Jet engines, gas and steam turbines, rocket pumps"
+     ]
+    ],
+    "faults": [
+     [
+      "Creep",
+      "Stress at high temperature",
+      "Thousands of hours",
+      "Tip gap shrinks, blade length"
+     ],
+     [
+      "Lost heat shield",
+      "Temperature cycles",
+      "Thousands of cycles",
+      "Hot spots, camera inspection"
+     ],
+     [
+      "Thermal fatigue crack",
+      "Start and stop",
+      "Hundreds to thousands of starts",
+      "Camera, eddy current"
+     ],
+     [
+      "Tip rub",
+      "Growth of the blades, hot start",
+      "Seconds",
+      "Efficiency, metal dust, 1× change"
+     ]
+    ]
+   },
+   {
+    "id": "francis",
+    "name": "Francis turbine runner",
+    "what": "Water enters from the side, turns between the curved vanes and leaves downwards. You look at the outlet here.",
+    "facts": [
+     [
+      "Flow",
+      "In from the edge, out along the shaft"
+     ],
+     [
+      "Good at",
+      "Medium height of fall, high efficiency"
+     ],
+     [
+      "Not good at",
+      "Running far away from its design flow"
+     ],
+     [
+      "Where",
+      "Hydropower stations"
+     ]
+    ],
+    "faults": [
+     [
+      "Vortex rope",
+      "Part load",
+      "While it runs at that load",
+      "Pressure swings at 0.2 to 0.4 × speed"
+     ],
+     [
+      "Cavitation damage",
+      "Low pressure behind the vanes",
+      "Months to years",
+      "High-frequency noise, acoustic emission"
+     ],
+     [
+      "Crack at the vane edge",
+      "Changing pressure, many starts",
+      "Months to years",
+      "Inspection, strain; late in vibration"
+     ],
+     [
+      "Sand erosion",
+      "Sand in the water",
+      "One season to years",
+      "Efficiency falls"
+     ]
+    ]
+   },
+   {
+    "id": "wind",
+    "name": "Wind turbine rotor",
+    "what": "Three long, twisted blades. The tips move at about 80 metres per second while the hub turns only 10 to 20 times per minute.",
+    "facts": [
+     [
+      "Flow",
+      "Free wind along the shaft"
+     ],
+     [
+      "Tone",
+      "3 × rotor speed: each blade passes the tower"
+     ],
+     [
+      "Not good at",
+      "Lightning, rain, ice"
+     ],
+     [
+      "Where",
+      "Onshore and offshore wind farms"
+     ]
+    ],
+    "faults": [
+     [
+      "Ice",
+      "Cold, wet air",
+      "Hours",
+      "1× of the rotor, power below the curve"
+     ],
+     [
+      "Edge erosion",
+      "Rain and dust",
+      "Years",
+      "Power falls slowly, drone pictures"
+     ],
+     [
+      "Pitch error",
+      "Sensor, bearing or motor",
+      "Any time",
+      "1× along the wind, uneven blade loads"
+     ],
+     [
+      "Crack in the bond line",
+      "Fatigue, lightning",
+      "Years",
+      "Acoustic emission, blade frequency"
+     ]
+    ]
+   }
+  ]
+ }
+}
