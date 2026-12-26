@@ -15,6 +15,7 @@ An open learning platform for fault diagnosis of rotating machines: from palm-si
 | Signal processing | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, mode decomposition |
 | Features | `content/features/` | statistical features, entropy step by step, multiscale and multivariate |
 | Learning | `content/learning/` | machine learning, deep learning, transfer, federated, foundation models, honest evaluation |
+| Trainer app | `app/` | 21 short lessons with labs and quizzes, a review mode and a toolbox; installs on phones and laptops and works offline |
 | Datasets | `content/datasets/`, `data/datasets.json` | catalogue, how to choose, heterogeneous data |
 | Research | `content/research/`, `data/papers.json`, `data/latest.json` | library, new papers every day, state of the art, reading order |
 
@@ -49,7 +50,7 @@ Colours live at the top of `assets/css/site.css`, one tint per section.
 python -m http.server
 ```
 
-Then open http://localhost:8000. Before you push: `python tools/validate.py` and `node --test tests/*.test.js`.
+Then open http://localhost:8000. Before you push: `python tools/validate.py`, `python tools/check_app.py` and `node --test tests/*.test.js`.
 
 ## Licence
 
