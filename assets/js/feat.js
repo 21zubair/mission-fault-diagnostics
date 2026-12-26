@@ -12,6 +12,12 @@
     return c;
   }
   const sum2 = a => { let s = 0; for (const v of a) s += v * v; return s; }, diff = x => { const d = new Float64Array(x.length - 1); for (let i = 0; i < d.length; i++) d[i] = x[i + 1] - x[i]; return d; }, vr = a => { const m = mean(a); let s = 0; for (const v of a) s += (v - m) ** 2; return s / a.length; };
+  /* number of new words in the binary signal, Lempel and Ziv 1976, counted as in Kaspar and Schuster 1987 */
+  function lz76(x) {
+    const q = Float64Array.from(x).sort(), n = x.length, md = n % 2 ? q[n >> 1] : (q[n / 2 - 1] + q[n / 2]) / 2, s = Uint8Array.from(x, v => v > md ? 1 : 0); let c = 1, l = 1, i = 0, k = 1, m = 1;
+    for (;;) { if (s[i + k - 1] === s[l + k - 1]) { k++; if (l + k > n) { c++; break; } } else { if (k > m) m = k; i++; if (i === l) { c++; l += m; if (l + 1 > n) break; i = 0; k = 1; m = 1; } else k = 1; } }
+    return c * Math.log2(n) / n;
+  }
   const T = 'time', F = 'freq', E = 'entropy', V = 'env';
   const LIST = [
     ['mav', 'Mean absolute value', T, '\\frac1N\\sum|x_i|', 'Average size of the vibration.', c => { let s = 0; for (const v of c.x) s += Math.abs(v); return s / c.x.length; }],
@@ -38,11 +44,12 @@
     ['se', 'Spectral entropy', E, '-\\frac{\\sum p_k\\ln p_k}{\\ln K}', 'Order or disorder in the spectrum.', c => { let h = 0; for (const p of c.pw) if (p > 0) h -= p * Math.log(p); return h / Math.log(c.pw.length); }],
     ['pe', 'Permutation entropy', E, '-\\frac{\\sum p_\\pi\\ln p_\\pi}{\\ln m!}', 'Disorder of the up and down patterns, here m = 4.', c => D.permutation(c.x, 4, 1).norm],
     ['de', 'Dispersion entropy', E, '-\\frac{\\sum p_v\\ln p_v}{\\ln c^m}', 'Disorder of amplitude patterns, here m = 3 and c = 4.', c => D.dispersion(c.x, 3, 4, 1).norm],
+    ['lzc', 'Lempel–Ziv complexity', E, '\\frac{c(N)\\,\\log_2N}{N}', 'How many new patterns appear when the signal is read as 0 and 1 (below or above its median).', c => lz76(c.x)],
     ['ek', 'Envelope kurtosis', V, '\\operatorname{kurt}(|x_b+j\\hat x_b|)', 'Spikiness after filtering to the resonance band.', c => D.stats(c.env).kurtosis],
     ['bpfo', 'Envelope line at BPFO', V, '|E(f_{BPFO})|/\\bar e', 'Direct evidence of an outer race fault.', c => c.line(c.bpfo)],
     ['bpfi', 'Envelope line at BPFI', V, '|E(f_{BPFI})|/\\bar e', 'Direct evidence of an inner race fault.', c => c.line(c.bpfi)],
     ['hio', 'Envelope harmonics of BPFO', V, '\\sum_{h=1}^{3}|E(hf_{BPFO})|/\\bar e', 'Three harmonics together, harder to fool.', c => [1, 2, 3].reduce((s, h) => s + c.line(h * c.bpfo), 0)]
   ].map(([id, name, group, tex, what, fn]) => ({ id, name, group, tex, what, fn }));
   const all = c => LIST.map(f => f.fn(c));
-  root.Feat = { LIST, context, all, index: Object.fromEntries(LIST.map((f, i) => [f.id, i])) }; if (typeof module !== 'undefined') module.exports = root.Feat;
+  root.Feat = { lz76, LIST, context, all, index: Object.fromEntries(LIST.map((f, i) => [f.id, i])) }; if (typeof module !== 'undefined') module.exports = root.Feat;
 })(typeof window !== 'undefined' ? window : globalThis);

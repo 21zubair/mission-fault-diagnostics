@@ -1,0 +1,3554 @@
+{
+"updated": "2026-12-27",
+"families": [
+"Signal analysis",
+"Time and frequency together",
+"Splitting a signal into parts",
+"Made for rotating machines",
+"Entropy and complexity",
+"Choosing and compressing features",
+"Watching a process",
+"Classical learning",
+"Groups and outliers",
+"Networks for signals",
+"Learning what is normal, making data",
+"Graph networks",
+"When labels are rare",
+"New machine, new load",
+"Learning together without sharing data",
+"Decisions",
+"Causes and knowledge",
+"Physics and twins",
+"How sure is it?",
+"Why this answer?",
+"Joining sensors",
+"Large models",
+"Searching for good settings",
+"On a small computer",
+"How long will it last?"
+],
+"methods": [
+{
+"name": "Fourier transform (FFT)",
+"family": 0,
+"solves": [
+"clean",
+"name"
+],
+"suits": [],
+"status": "practice",
+"what": "Splits a signal into sine waves; the start of almost every diagnosis.",
+"page": "signals-fourier"
+},
+{
+"name": "Power spectral density",
+"family": 0,
+"solves": [
+"clean",
+"name"
+],
+"suits": [
+"noise"
+],
+"status": "practice",
+"what": "Averages many short spectra, so noise becomes smooth and lines stand out.",
+"page": "signals-fourier"
+},
+{
+"name": "Autocorrelation",
+"family": 0,
+"solves": [
+"clean",
+"detect"
+],
+"suits": [
+"noise"
+],
+"status": "practice",
+"what": "Compares a signal with a delayed copy of itself to find hidden repetition.",
+"page": "signals-fourier"
+},
+{
+"name": "Cepstrum",
+"family": 0,
+"solves": [
+"clean",
+"name"
+],
+"suits": [],
+"status": "practice",
+"what": "Spectrum of a log spectrum: families of sidebands and harmonics become single peaks.",
+"page": "signals-fourier",
+"paper": "randall-1982"
+},
+{
+"name": "Digital filters (FIR, IIR)",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"noise",
+"small"
+],
+"status": "practice",
+"what": "Keep one band of frequencies and remove the rest.",
+"page": "signals-envelope"
+},
+{
+"name": "Hilbert transform",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [],
+"status": "practice",
+"what": "Gives the amplitude and phase of a signal at every moment.",
+"page": "signals-envelope"
+},
+{
+"name": "Envelope analysis",
+"family": 0,
+"solves": [
+"detect",
+"name",
+"locate"
+],
+"suits": [
+"noise",
+"small"
+],
+"status": "practice",
+"what": "Turns repeated impacts into clear lines at the fault frequency of a bearing.",
+"page": "signals-envelope",
+"paper": "randall-2011"
+},
+{
+"name": "Spectral kurtosis",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "practice",
+"what": "Shows in which frequencies a signal is impulsive.",
+"page": "signals-envelope",
+"paper": "sk-2006"
+},
+{
+"name": "Kurtogram",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "practice",
+"what": "Searches the best band for envelope analysis automatically.",
+"page": "signals-envelope",
+"paper": "kurtogram-2007"
+},
+{
+"name": "Shock pulse and high-frequency resonance",
+"family": 0,
+"solves": [
+"detect"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Listens only to the ringing of the sensor or structure after an impact.",
+"page": "signals-envelope"
+},
+{
+"name": "Motor current signature analysis",
+"family": 0,
+"solves": [
+"detect",
+"name"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Finds broken bars, eccentricity and some bearing faults from the current alone.",
+"page": "types-motors",
+"paper": "nandi-2005"
+},
+{
+"name": "Short-time Fourier transform",
+"family": 1,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "practice",
+"what": "Many short spectra side by side; simple and honest.",
+"page": "signals-time-frequency"
+},
+{
+"name": "Continuous wavelet transform",
+"family": 1,
+"solves": [
+"clean",
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "practice",
+"what": "Short windows for high and long windows for low frequencies.",
+"page": "signals-wavelet"
+},
+{
+"name": "Discrete wavelet transform",
+"family": 1,
+"solves": [
+"clean",
+"features"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Halves the band again and again; fast and compact.",
+"page": "signals-wavelet"
+},
+{
+"name": "Wavelet packet transform",
+"family": 1,
+"solves": [
+"clean",
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Splits high bands too, so energy per band makes good features.",
+"page": "signals-wavelet"
+},
+{
+"name": "Wavelet scattering",
+"family": 1,
+"solves": [
+"features"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Fixed wavelet layers that act like an untrained convolutional network.",
+"page": "signals-wavelet"
+},
+{
+"name": "S-transform",
+"family": 1,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "A Fourier transform whose window shrinks with frequency.",
+"page": "signals-time-frequency"
+},
+{
+"name": "Wigner–Ville distribution",
+"family": 1,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Very sharp, but different parts of the signal create false patterns between them.",
+"page": "signals-time-frequency"
+},
+{
+"name": "Choi–Williams distribution",
+"family": 1,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Wigner–Ville with a filter against the false patterns.",
+"page": "signals-time-frequency"
+},
+{
+"name": "Synchrosqueezing",
+"family": 1,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Pushes blurred energy back to the curve it came from.",
+"page": "signals-time-frequency"
+},
+{
+"name": "Reassigned spectrogram",
+"family": 1,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Moves every point of a spectrogram to its centre of energy.",
+"page": "signals-time-frequency"
+},
+{
+"name": "Empirical mode decomposition (EMD)",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [],
+"status": "research",
+"what": "Peels off the fastest oscillation first, without a fixed basis.",
+"page": "signals-decomposition",
+"paper": "emd-1998"
+},
+{
+"name": "Ensemble EMD",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Averages EMD over many noisy copies to stop modes from mixing.",
+"page": "signals-decomposition"
+},
+{
+"name": "CEEMDAN",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Adds noise at every step, with less leftover than ensemble EMD.",
+"page": "signals-decomposition",
+"paper": "ceemdan-2026"
+},
+{
+"name": "Variational mode decomposition (VMD)",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Finds a chosen number of narrow bands by optimisation.",
+"page": "signals-decomposition",
+"paper": "vmd-2014"
+},
+{
+"name": "Local mean decomposition",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [],
+"status": "research",
+"what": "Splits into products of an envelope and a pure frequency signal.",
+"page": "signals-decomposition"
+},
+{
+"name": "Empirical wavelet transform",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [],
+"status": "research",
+"what": "Builds wavelet filters around the peaks of the spectrum.",
+"page": "signals-decomposition"
+},
+{
+"name": "Singular spectrum analysis",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Splits a matrix of delayed copies into trend, tones and noise.",
+"page": "signals-decomposition"
+},
+{
+"name": "Symplectic geometry mode decomposition",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Similar to singular spectrum analysis, but keeps the geometry of the motion.",
+"page": "signals-decomposition"
+},
+{
+"name": "Multivariate EMD",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Decomposes all sensors together, so modes match between them.",
+"page": "multi-overview",
+"paper": "memd-2009"
+},
+{
+"name": "Multivariate VMD",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "One set of narrow bands shared by all sensors.",
+"page": "multi-overview",
+"paper": "ercmvmde-2025"
+},
+{
+"name": "Sparse and dictionary methods",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Rebuild a signal from very few patterns, for example one ringing impact.",
+"page": "signals-decomposition"
+},
+{
+"name": "Order tracking",
+"family": 3,
+"solves": [
+"clean",
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "practice",
+"what": "Samples per shaft turn instead of per second, so lines stop moving.",
+"page": "signals-order-tracking"
+},
+{
+"name": "Angular resampling",
+"family": 3,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "practice",
+"what": "The calculation behind order tracking, from a speed pulse or an estimate.",
+"page": "signals-order-tracking"
+},
+{
+"name": "Vold–Kalman filter",
+"family": 3,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "practice",
+"what": "Follows chosen orders and returns them as separate signals.",
+"page": "signals-order-tracking"
+},
+{
+"name": "Time synchronous averaging",
+"family": 3,
+"solves": [
+"clean",
+"name",
+"locate"
+],
+"suits": [
+"noise"
+],
+"status": "practice",
+"what": "Averages over many turns: one gear remains, everything else fades.",
+"page": "machines-gear"
+},
+{
+"name": "Residual and difference signals (FM4, NA4)",
+"family": 3,
+"solves": [
+"detect",
+"severity"
+],
+"suits": [],
+"status": "practice",
+"what": "Remove the regular meshing of a gear and measure what is left.",
+"page": "machines-gear",
+"paper": "samuel-2005"
+},
+{
+"name": "Demodulation of gear meshing",
+"family": 3,
+"solves": [
+"name",
+"severity"
+],
+"suits": [],
+"status": "practice",
+"what": "A local crack shows as a jump in amplitude and phase of the mesh tone.",
+"page": "machines-gear",
+"paper": "mcfadden-1986"
+},
+{
+"name": "Cyclostationary analysis",
+"family": 3,
+"solves": [
+"detect",
+"name"
+],
+"suits": [
+"noise"
+],
+"status": "practice",
+"what": "Finds hidden repetition in the power of noise, as bearings produce it.",
+"page": "signals-envelope",
+"paper": "cyclo-2009"
+},
+{
+"name": "Spectral correlation",
+"family": 3,
+"solves": [
+"detect",
+"name"
+],
+"suits": [
+"noise"
+],
+"status": "practice",
+"what": "A map of carrier frequency against repetition rate; faults are vertical lines.",
+"page": "signals-envelope",
+"paper": "cyclo-2009"
+},
+{
+"name": "Minimum entropy deconvolution",
+"family": 3,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Learns a filter that makes the output as spiky as possible.",
+"page": "signals-envelope"
+},
+{
+"name": "Correlated kurtosis deconvolution",
+"family": 3,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "The same idea, but only rewards spikes that repeat at the fault period.",
+"page": "signals-envelope"
+},
+{
+"name": "Discrete/random separation",
+"family": 3,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "practice",
+"what": "Splits steady gear tones from the slightly irregular bearing signal.",
+"page": "signals-envelope",
+"paper": "randall-2011"
+},
+{
+"name": "Orbit and full spectrum",
+"family": 3,
+"solves": [
+"name",
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "practice",
+"what": "Two sensors at a right angle show the path of the shaft.",
+"page": "machines-rotor"
+},
+{
+"name": "Modal and bump tests",
+"family": 3,
+"solves": [
+"clean"
+],
+"suits": [],
+"status": "practice",
+"what": "Finds the natural frequencies of the structure before blaming the bearing.",
+"page": "machines-rotor"
+},
+{
+"name": "Approximate entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "How often similar patterns stay similar one step later; biased for short signals.",
+"page": "features-entropy"
+},
+{
+"name": "Sample entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "A cleaner form of approximate entropy that does not count self-matches.",
+"page": "features-entropy",
+"paper": "sampen-2000"
+},
+{
+"name": "Fuzzy entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Sample entropy with a soft limit for “similar”.",
+"page": "features-entropy",
+"paper": "fuzzyen-2007"
+},
+{
+"name": "Permutation entropy",
+"family": 4,
+"solves": [
+"features",
+"detect"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Counts the order of neighbouring values; very fast.",
+"page": "features-entropy",
+"paper": "pe-2002"
+},
+{
+"name": "Dispersion entropy",
+"family": 4,
+"solves": [
+"features",
+"name"
+],
+"suits": [],
+"status": "research",
+"what": "Counts patterns of amplitude classes, so size matters as well as order.",
+"page": "features-entropy",
+"paper": "de-2016"
+},
+{
+"name": "Diversity entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Uses the spread of angles between neighbouring patterns.",
+"page": "features-entropy",
+"paper": "mde-2021"
+},
+{
+"name": "Spectral entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Is the spectrum a few lines or a flat carpet?",
+"page": "features-list"
+},
+{
+"name": "Multiscale entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Repeats the entropy after averaging the signal, to see slow and fast disorder.",
+"page": "features-multiscale",
+"paper": "mse-2002"
+},
+{
+"name": "Refined composite multiscale entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Averages over all starting points, so large scales become stable.",
+"page": "features-multiscale"
+},
+{
+"name": "Hierarchical entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Looks at slow and fast halves of the signal, level by level.",
+"page": "features-multiscale"
+},
+{
+"name": "Multivariate multiscale entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "One curve for all sensors together, including their relations.",
+"page": "multi-fusion",
+"paper": "mvmse-2011"
+},
+{
+"name": "Multivariate dispersion entropy",
+"family": 4,
+"solves": [
+"features",
+"name"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Dispersion patterns taken across sensors as well as time.",
+"page": "multi-fusion",
+"paper": "mvmde-2019"
+},
+{
+"name": "Transfer entropy",
+"family": 4,
+"solves": [
+"locate",
+"trust"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Does the past of one sensor help to predict another? A hint about direction.",
+"page": "multi-overview"
+},
+{
+"name": "Lempel–Ziv complexity",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Counts how many new words appear when the signal is read as text.",
+"page": "features-list"
+},
+{
+"name": "Fractal dimension",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "How rough the curve is when you zoom in.",
+"page": "features-entropy"
+},
+{
+"name": "Hurst exponent and detrended fluctuation",
+"family": 4,
+"solves": [
+"features",
+"severity"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Does a rise tend to be followed by another rise?",
+"page": "features-entropy"
+},
+{
+"name": "Recurrence quantification",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Statistics of when the motion comes back to where it was.",
+"page": "features-entropy"
+},
+{
+"name": "Lyapunov exponent",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "How fast two nearly equal motions drift apart; needs clean, long signals.",
+"page": "features-entropy"
+},
+{
+"name": "Fisher score",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Distance between classes divided by spread inside them.",
+"page": "features-selection"
+},
+{
+"name": "Mutual information",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "How much a feature tells about the class, also when the relation is curved.",
+"page": "features-selection"
+},
+{
+"name": "mRMR",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Picks useful features that do not repeat each other.",
+"page": "features-selection",
+"paper": "mrmr-2005"
+},
+{
+"name": "ReliefF",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Rewards features that differ between near neighbours of different classes.",
+"page": "features-selection",
+"paper": "relieff-2003"
+},
+{
+"name": "Recursive feature elimination",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Trains, drops the weakest feature and repeats.",
+"page": "features-selection",
+"paper": "rfe-2002"
+},
+{
+"name": "LASSO",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "A linear model that sets weak weights to exactly zero.",
+"page": "features-selection",
+"paper": "lasso-1996"
+},
+{
+"name": "Elastic net",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "LASSO that keeps groups of similar features together.",
+"page": "features-selection",
+"paper": "lasso-1996"
+},
+{
+"name": "Forward selection",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Adds the feature that helps most, one at a time.",
+"page": "features-selection"
+},
+{
+"name": "Tree importance",
+"family": 5,
+"solves": [
+"features",
+"trust"
+],
+"suits": [],
+"status": "practice",
+"what": "How much each feature improves the splits of a forest.",
+"page": "features-selection",
+"paper": "rf-2001"
+},
+{
+"name": "Principal component analysis (PCA)",
+"family": 5,
+"solves": [
+"features",
+"detect"
+],
+"suits": [
+"multi",
+"healthy"
+],
+"status": "practice",
+"what": "Turns many related values into a few independent ones.",
+"page": "multi-monitoring"
+},
+{
+"name": "Linear discriminant analysis (LDA)",
+"family": 5,
+"solves": [
+"features",
+"name"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "The projection that separates known classes best.",
+"page": "learning-pattern"
+},
+{
+"name": "Independent component analysis",
+"family": 5,
+"solves": [
+"clean"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Separates mixed sources when there are enough sensors.",
+"page": "multi-overview"
+},
+{
+"name": "Non-negative matrix factorisation",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Splits spectrograms into parts that only add up.",
+"page": "features-engineering"
+},
+{
+"name": "Kernel PCA",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "PCA after a curved transformation.",
+"page": "features-engineering"
+},
+{
+"name": "Isomap and locally linear embedding",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Unroll a curved surface of data into a flat map.",
+"page": "features-engineering"
+},
+{
+"name": "t-SNE",
+"family": 5,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "practice",
+"what": "A map for looking at groups. Distances between groups mean little.",
+"page": "learning-results"
+},
+{
+"name": "UMAP",
+"family": 5,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "practice",
+"what": "Like t-SNE, faster, and new points can be added.",
+"page": "learning-results"
+},
+{
+"name": "Control chart (SPC)",
+"family": 6,
+"solves": [
+"detect"
+],
+"suits": [
+"healthy",
+"small"
+],
+"status": "practice",
+"what": "A healthy average with limits; anything outside is checked.",
+"page": "prognosis-indicators"
+},
+{
+"name": "CUSUM",
+"family": 6,
+"solves": [
+"detect"
+],
+"suits": [
+"healthy",
+"small"
+],
+"status": "practice",
+"what": "Adds up small deviations, so slow drifts are found early.",
+"page": "intro-model",
+"paper": "page-1954"
+},
+{
+"name": "EWMA",
+"family": 6,
+"solves": [
+"detect"
+],
+"suits": [
+"healthy",
+"small"
+],
+"status": "practice",
+"what": "A moving average that forgets the past slowly.",
+"page": "prognosis-indicators"
+},
+{
+"name": "Hotelling T²",
+"family": 6,
+"solves": [
+"detect"
+],
+"suits": [
+"healthy",
+"multi"
+],
+"status": "practice",
+"what": "Distance from normal for many sensors in one number.",
+"page": "multi-monitoring"
+},
+{
+"name": "PCA with T² and SPE",
+"family": 6,
+"solves": [
+"detect",
+"locate"
+],
+"suits": [
+"healthy",
+"multi"
+],
+"status": "practice",
+"what": "Two alarms: unusual size, and broken relations between sensors.",
+"page": "multi-monitoring",
+"paper": "spe-1979"
+},
+{
+"name": "Dynamic PCA",
+"family": 6,
+"solves": [
+"detect"
+],
+"suits": [
+"healthy",
+"multi"
+],
+"status": "practice",
+"what": "PCA that includes earlier samples.",
+"page": "multi-monitoring"
+},
+{
+"name": "Partial least squares",
+"family": 6,
+"solves": [
+"detect",
+"life"
+],
+"suits": [
+"multi"
+],
+"status": "practice",
+"what": "Finds the sensor patterns that explain a quality value.",
+"page": "multi-monitoring"
+},
+{
+"name": "Parity equations",
+"family": 6,
+"solves": [
+"detect",
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "practice",
+"what": "Check whether sensors still agree with a physical equation.",
+"page": "intro-model"
+},
+{
+"name": "Observers and residuals",
+"family": 6,
+"solves": [
+"detect",
+"locate"
+],
+"suits": [],
+"status": "practice",
+"what": "Compare the machine with a model that runs beside it.",
+"page": "intro-model",
+"paper": "frank-1990"
+},
+{
+"name": "Parameter estimation",
+"family": 6,
+"solves": [
+"detect",
+"severity"
+],
+"suits": [],
+"status": "practice",
+"what": "Watch stiffness, resistance or friction instead of the raw signal.",
+"page": "intro-model",
+"paper": "isermann-1997"
+},
+{
+"name": "Support vector machine (SVM)",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"few",
+"small"
+],
+"status": "practice",
+"what": "The widest border between classes. Strong with few examples.",
+"page": "learning-machine-learning",
+"paper": "svm-1995"
+},
+{
+"name": "Support vector regression",
+"family": 7,
+"solves": [
+"severity",
+"life"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "The same idea for a number instead of a class.",
+"page": "prognosis-engines"
+},
+{
+"name": "Decision tree",
+"family": 7,
+"solves": [
+"name",
+"trust"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "A list of questions that people can read.",
+"page": "learning-pattern"
+},
+{
+"name": "Random forest",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Hundreds of different trees vote. A hard baseline to beat.",
+"page": "learning-machine-learning",
+"paper": "rf-2001"
+},
+{
+"name": "Extra trees",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "A forest with random cuts; faster to train.",
+"page": "learning-pattern"
+},
+{
+"name": "AdaBoost",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "practice",
+"what": "Each small model works on the errors of the last.",
+"page": "learning-pattern"
+},
+{
+"name": "Gradient boosting (XGBoost, LightGBM, CatBoost)",
+"family": 7,
+"solves": [
+"name",
+"life"
+],
+"suits": [],
+"status": "practice",
+"what": "Trees that correct each other. Often the best choice for a table of features.",
+"page": "learning-comparison"
+},
+{
+"name": "k nearest neighbours",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"few",
+"small"
+],
+"status": "practice",
+"what": "Asks the most similar known examples.",
+"page": "learning-pattern"
+},
+{
+"name": "Naive Bayes",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"few",
+"small"
+],
+"status": "practice",
+"what": "Multiplies the evidence of single features.",
+"page": "learning-pattern"
+},
+{
+"name": "Logistic regression",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "A straight border that also gives a probability.",
+"page": "learning-pattern"
+},
+{
+"name": "Gaussian process",
+"family": 7,
+"solves": [
+"severity",
+"life"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Predicts a curve together with its uncertainty.",
+"page": "prognosis-rul"
+},
+{
+"name": "Multilayer perceptron",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "practice",
+"what": "The classic neural network on a table of features.",
+"page": "learning-pattern"
+},
+{
+"name": "Extreme learning machine",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "A network with random first layer; only the last layer is trained.",
+"page": "learning-pattern"
+},
+{
+"name": "Stacking and voting",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "practice",
+"what": "Combines different models into one answer.",
+"page": "multi-fusion"
+},
+{
+"name": "Mixture of experts",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "A gate chooses which specialist answers, for example one per speed range.",
+"page": "multi-regimes"
+},
+{
+"name": "k-means",
+"family": 8,
+"solves": [
+"detect"
+],
+"suits": [],
+"status": "practice",
+"what": "Sorts data into a chosen number of round groups.",
+"page": "multi-regimes"
+},
+{
+"name": "Fuzzy c-means",
+"family": 8,
+"solves": [
+"detect"
+],
+"suits": [],
+"status": "practice",
+"what": "Every point may belong to several groups a little.",
+"page": "multi-regimes"
+},
+{
+"name": "Hierarchical clustering",
+"family": 8,
+"solves": [
+"detect"
+],
+"suits": [],
+"status": "practice",
+"what": "Joins the most similar groups step by step into a tree.",
+"page": "multi-regimes"
+},
+{
+"name": "DBSCAN and HDBSCAN",
+"family": 8,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [],
+"status": "practice",
+"what": "Finds dense groups of any shape and leaves the rest as noise.",
+"page": "multi-regimes"
+},
+{
+"name": "Gaussian mixture",
+"family": 8,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [
+"healthy"
+],
+"status": "practice",
+"what": "Healthy data as a sum of several bell curves.",
+"page": "multi-regimes"
+},
+{
+"name": "Self-organising map",
+"family": 8,
+"solves": [
+"detect",
+"severity"
+],
+"suits": [
+"healthy"
+],
+"status": "practice",
+"what": "A grid of typical states; distance from it is a health indicator.",
+"page": "prognosis-indicators"
+},
+{
+"name": "Isolation forest",
+"family": 8,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [
+"healthy"
+],
+"status": "practice",
+"what": "Unusual points are cut off after few random questions.",
+"page": "multi-space"
+},
+{
+"name": "Local outlier factor",
+"family": 8,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [
+"healthy"
+],
+"status": "practice",
+"what": "Compares how crowded a point's surroundings are.",
+"page": "multi-space"
+},
+{
+"name": "One-class SVM",
+"family": 8,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [
+"healthy"
+],
+"status": "practice",
+"what": "Draws a border around healthy data only.",
+"page": "multi-space"
+},
+{
+"name": "Robust PCA",
+"family": 8,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [
+"healthy",
+"multi"
+],
+"status": "research",
+"what": "Splits data into a simple background and rare disturbances.",
+"page": "multi-monitoring"
+},
+{
+"name": "1D CNN",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "practice",
+"what": "Small filters slide over the raw signal and learn typical shapes.",
+"page": "learning-deep-learning",
+"paper": "wdcnn-2017"
+},
+{
+"name": "CNN with a wide first layer (WDCNN)",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "A first filter long enough for one ringing removes noise.",
+"page": "learning-deep-learning",
+"paper": "wdcnn-2017"
+},
+{
+"name": "2D CNN on spectrograms",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "research",
+"what": "Treats a time-frequency map as a picture.",
+"page": "learning-deep-learning"
+},
+{
+"name": "Networks pretrained on photos",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Reuses a photo network for spectrograms.",
+"page": "learning-transfer",
+"paper": "shao-2019"
+},
+{
+"name": "ResNet",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "research",
+"what": "Shortcuts let very deep networks train.",
+"page": "ai-architectures"
+},
+{
+"name": "Residual shrinkage network",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Learns a threshold that removes noise inside the network.",
+"page": "ai-architectures"
+},
+{
+"name": "Multi-scale CNN",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Filters of several lengths side by side.",
+"page": "ai-architectures"
+},
+{
+"name": "Learnable filters (SincNet, wavelet kernels)",
+"family": 9,
+"solves": [
+"name",
+"trust"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "The first layer can only be band-pass filters, so people can read it.",
+"page": "ai-explainable"
+},
+{
+"name": "LSTM",
+"family": 9,
+"solves": [
+"name",
+"life"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "A memory cell that keeps or forgets.",
+"page": "ai-architectures",
+"paper": "lstm-1997"
+},
+{
+"name": "GRU",
+"family": 9,
+"solves": [
+"name",
+"life"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "A lighter LSTM.",
+"page": "ai-architectures"
+},
+{
+"name": "Temporal convolution (TCN)",
+"family": 9,
+"solves": [
+"name",
+"life"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Convolutions that look further and further back, without a memory cell.",
+"page": "prognosis-engines"
+},
+{
+"name": "Transformer",
+"family": 9,
+"solves": [
+"name",
+"life"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Compares every part with every other part.",
+"page": "ai-architectures"
+},
+{
+"name": "Patch transformer (PatchTST)",
+"family": 9,
+"solves": [
+"life"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Reads short pieces of the signal as words.",
+"page": "learning-foundation-models"
+},
+{
+"name": "Informer and Autoformer",
+"family": 9,
+"solves": [
+"life"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Transformers with less work for long histories.",
+"page": "learning-foundation-models"
+},
+{
+"name": "State space models (S4, Mamba)",
+"family": 9,
+"solves": [
+"name",
+"life"
+],
+"suits": [
+"long"
+],
+"status": "new",
+"what": "Read very long signals with a cost that grows only linearly.",
+"page": "ai-architectures"
+},
+{
+"name": "CNN with LSTM or transformer",
+"family": 9,
+"solves": [
+"name",
+"life"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Local shapes first, then their order.",
+"page": "ai-architectures",
+"paper": "hit-transformer-2026"
+},
+{
+"name": "Capsule network",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "research",
+"what": "Groups of neurons that keep position and size of a pattern.",
+"page": "ai-architectures"
+},
+{
+"name": "Spiking network",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [
+"small"
+],
+"status": "new",
+"what": "Neurons send pulses, which can save power on special chips.",
+"page": "learning-frontiers"
+},
+{
+"name": "Reservoir computing",
+"family": 9,
+"solves": [
+"name",
+"life"
+],
+"suits": [
+"small"
+],
+"status": "new",
+"what": "A fixed random network; only the output is trained.",
+"page": "ai-architectures"
+},
+{
+"name": "Kolmogorov–Arnold network (KAN)",
+"family": 9,
+"solves": [
+"name",
+"trust"
+],
+"suits": [],
+"status": "new",
+"what": "Learns curves on the connections instead of fixed neurons.",
+"page": "ai-architectures"
+},
+{
+"name": "Autoencoder",
+"family": 10,
+"solves": [
+"detect",
+"unknown",
+"features"
+],
+"suits": [
+"healthy"
+],
+"status": "research",
+"what": "Learns to copy healthy data; faults are copied badly.",
+"page": "ai-architectures"
+},
+{
+"name": "Denoising autoencoder",
+"family": 10,
+"solves": [
+"clean",
+"features"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Learns to repair a signal that was damaged on purpose.",
+"page": "ai-architectures"
+},
+{
+"name": "Variational autoencoder",
+"family": 10,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [
+"healthy"
+],
+"status": "research",
+"what": "An autoencoder with probabilities, so an alarm has a scale.",
+"page": "ai-architectures"
+},
+{
+"name": "Vector-quantised autoencoder",
+"family": 10,
+"solves": [
+"features"
+],
+"suits": [
+"long"
+],
+"status": "new",
+"what": "Stores a signal as a sequence of typical pieces.",
+"page": "ai-architectures"
+},
+{
+"name": "GAN",
+"family": 10,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Two networks compete until artificial signals look real.",
+"page": "ai-architectures",
+"paper": "dgm-review-2026"
+},
+{
+"name": "Conditional and Wasserstein GAN",
+"family": 10,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Make a chosen fault class, with more stable training.",
+"page": "ai-architectures",
+"paper": "dgm-review-2026"
+},
+{
+"name": "CycleGAN",
+"family": 10,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Translates signals between two conditions without matching pairs.",
+"page": "ai-architectures"
+},
+{
+"name": "Diffusion model",
+"family": 10,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "new",
+"what": "Removes noise step by step until a signal appears.",
+"page": "ai-architectures",
+"paper": "dgm-review-2026"
+},
+{
+"name": "SMOTE",
+"family": 10,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Mixes neighbouring examples of a rare class.",
+"page": "learning-evaluation"
+},
+{
+"name": "Signal augmentation",
+"family": 10,
+"solves": [
+"name"
+],
+"suits": [
+"few",
+"noise"
+],
+"status": "practice",
+"what": "Adds noise, shifts or scales. Must respect the physics.",
+"page": "learning-deep-learning"
+},
+{
+"name": "Graph convolution (GCN)",
+"family": 11,
+"solves": [
+"name",
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Every sensor averages the messages of its neighbours.",
+"page": "graphs-idea",
+"paper": "gcn-2017"
+},
+{
+"name": "GraphSAGE",
+"family": 11,
+"solves": [
+"name",
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Learns how to combine neighbours, so new sensors can join.",
+"page": "graphs-kinds"
+},
+{
+"name": "Graph attention (GAT, GATv2)",
+"family": 11,
+"solves": [
+"name",
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Learns which neighbours matter.",
+"page": "graphs-idea",
+"paper": "graphfusion-2023"
+},
+{
+"name": "Graph isomorphism network (GIN)",
+"family": 11,
+"solves": [
+"name"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Adds messages instead of averaging, so it can tell more graphs apart.",
+"page": "graphs-kinds"
+},
+{
+"name": "Chebyshev graph filter (ChebNet)",
+"family": 11,
+"solves": [
+"name"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "A filter on the graph's own frequencies.",
+"page": "graphs-kinds"
+},
+{
+"name": "Message passing network",
+"family": 11,
+"solves": [
+"name",
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "The general form: lines can carry their own data.",
+"page": "graphs-idea",
+"paper": "gnn-2009"
+},
+{
+"name": "Relational and mixed graphs (R-GCN, HAN, HGT)",
+"family": 11,
+"solves": [
+"name",
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "new",
+"what": "Different weights for different kinds of sensors and lines.",
+"page": "graphs-kinds",
+"paper": "hetgraph-2026"
+},
+{
+"name": "Hypergraph network",
+"family": 11,
+"solves": [
+"name",
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "new",
+"what": "A group of sensors shares one connection.",
+"page": "graphs-kinds",
+"paper": "hypergraph-2026"
+},
+{
+"name": "Spatio-temporal graph network",
+"family": 11,
+"solves": [
+"name",
+"life"
+],
+"suits": [
+"multi",
+"long"
+],
+"status": "research",
+"what": "Messages between sensors and through time.",
+"page": "graphs-kinds"
+},
+{
+"name": "Graph transformer",
+"family": 11,
+"solves": [
+"name"
+],
+"suits": [
+"multi"
+],
+"status": "new",
+"what": "Attention between all nodes, with the graph as a hint.",
+"page": "graphs-kinds"
+},
+{
+"name": "Graph autoencoder",
+"family": 11,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [
+"multi",
+"healthy"
+],
+"status": "research",
+"what": "Learns normal relations and reacts when one breaks.",
+"page": "graphs-kinds"
+},
+{
+"name": "Dynamic graph",
+"family": 11,
+"solves": [
+"name"
+],
+"suits": [
+"multi",
+"speed"
+],
+"status": "new",
+"what": "Connections change with the operating condition.",
+"page": "graphs-build"
+},
+{
+"name": "Graph signal processing",
+"family": 11,
+"solves": [
+"clean",
+"detect"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Fourier analysis over a network of sensors.",
+"page": "graphs-kinds"
+},
+{
+"name": "Contrastive learning (SimCLR, MoCo)",
+"family": 12,
+"solves": [
+"features"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Two changed copies of a window should look alike, others not.",
+"page": "ai-architectures"
+},
+{
+"name": "Learning without negatives (BYOL, SimSiam, VICReg)",
+"family": 12,
+"solves": [
+"features"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "The same idea without needing different examples.",
+"page": "ai-architectures"
+},
+{
+"name": "Masked signal modelling",
+"family": 12,
+"solves": [
+"features"
+],
+"suits": [
+"few",
+"long"
+],
+"status": "research",
+"what": "Hides pieces and learns to fill them in.",
+"page": "learning-foundation-models"
+},
+{
+"name": "Pseudo-labels and self-training",
+"family": 12,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Uses its own confident answers as new labels.",
+"page": "learning-transfer"
+},
+{
+"name": "Mean teacher and FixMatch",
+"family": 12,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Answers must stay the same when the input is disturbed.",
+"page": "learning-transfer"
+},
+{
+"name": "Active learning",
+"family": 12,
+"solves": [
+"name",
+"decide"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Asks an expert only about the most useful examples.",
+"page": "learning-transfer"
+},
+{
+"name": "Siamese and prototype networks",
+"family": 12,
+"solves": [
+"name",
+"unknown"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Compare with a few examples of each class.",
+"page": "learning-transfer"
+},
+{
+"name": "Meta-learning (MAML)",
+"family": 12,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Learns a starting point that adapts with a few examples.",
+"page": "learning-transfer"
+},
+{
+"name": "Zero-shot diagnosis",
+"family": 12,
+"solves": [
+"name",
+"unknown"
+],
+"suits": [
+"few"
+],
+"status": "new",
+"what": "Recognises a fault from a description, without an example of it.",
+"page": "learning-transfer"
+},
+{
+"name": "Open-set recognition",
+"family": 12,
+"solves": [
+"unknown"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "May answer: none of the faults I know.",
+"page": "learning-evaluation",
+"paper": "osdg-2026"
+},
+{
+"name": "Out-of-distribution detection",
+"family": 12,
+"solves": [
+"unknown",
+"trust"
+],
+"suits": [],
+"status": "research",
+"what": "Warns when an input is unlike the training data.",
+"page": "learning-evaluation"
+},
+{
+"name": "Fine-tuning",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"few",
+"speed"
+],
+"status": "practice",
+"what": "Continues training on a little data of the new machine.",
+"page": "learning-transfer",
+"paper": "shao-2019"
+},
+{
+"name": "Matching statistics (MMD, CORAL)",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Makes features of both conditions have the same distribution.",
+"page": "learning-transfer"
+},
+{
+"name": "Domain adversarial network (DANN)",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Punishes features that reveal the condition.",
+"page": "learning-transfer"
+},
+{
+"name": "Partial and universal adaptation",
+"family": 13,
+"solves": [
+"name",
+"unknown"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "The new machine may have fewer or other faults.",
+"page": "learning-transfer",
+"paper": "unida-2026"
+},
+{
+"name": "Source-free adaptation",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"speed",
+"private"
+],
+"status": "research",
+"what": "Adapts a model without the old data.",
+"page": "learning-transfer"
+},
+{
+"name": "Test-time adaptation",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "new",
+"what": "Adjusts itself while it is in use.",
+"page": "learning-transfer"
+},
+{
+"name": "Domain generalisation",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Prepares for conditions nobody has seen yet.",
+"page": "real-shift",
+"paper": "dg-survey-2025"
+},
+{
+"name": "Invariant risk minimisation",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "new",
+"what": "Looks for relations that hold in every condition.",
+"page": "real-shift",
+"paper": "dg-bench-2024"
+},
+{
+"name": "Condition-wise normalisation",
+"family": 13,
+"solves": [
+"detect",
+"name",
+"life"
+],
+"suits": [
+"speed",
+"small"
+],
+"status": "practice",
+"what": "Compares each value with the healthy value at the same load and speed.",
+"page": "multi-regimes"
+},
+{
+"name": "Continual learning",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Learns new faults without forgetting old ones.",
+"page": "learning-transfer"
+},
+{
+"name": "Concept drift detection",
+"family": 13,
+"solves": [
+"detect"
+],
+"suits": [
+"long"
+],
+"status": "practice",
+"what": "Notices that the world has changed since training.",
+"page": "learning-evaluation"
+},
+{
+"name": "Federated averaging",
+"family": 14,
+"solves": [
+"name"
+],
+"suits": [
+"private"
+],
+"status": "research",
+"what": "Sites share model weights, not recordings.",
+"page": "learning-federated",
+"paper": "fedavg-2017"
+},
+{
+"name": "Personalised federated learning",
+"family": 14,
+"solves": [
+"name"
+],
+"suits": [
+"private",
+"speed"
+],
+"status": "research",
+"what": "A shared model with a local part for each machine.",
+"page": "learning-federated",
+"paper": "fedanchor-2026"
+},
+{
+"name": "Split learning",
+"family": 14,
+"solves": [
+"name"
+],
+"suits": [
+"private",
+"small"
+],
+"status": "research",
+"what": "The network is cut in two; the first part stays on site.",
+"page": "learning-federated"
+},
+{
+"name": "Differential privacy",
+"family": 14,
+"solves": [
+"trust"
+],
+"suits": [
+"private"
+],
+"status": "practice",
+"what": "Adds measured noise so that nobody's data can be recovered.",
+"page": "learning-federated"
+},
+{
+"name": "Secure aggregation",
+"family": 14,
+"solves": [
+"trust"
+],
+"suits": [
+"private"
+],
+"status": "practice",
+"what": "The server only ever sees the sum.",
+"page": "learning-federated"
+},
+{
+"name": "Q-learning and deep Q-networks",
+"family": 15,
+"solves": [
+"decide"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Learns by trial which action pays off in the long run.",
+"page": "ai-reinforcement",
+"paper": "dqn-2015"
+},
+{
+"name": "Policy gradient and actor-critic (PPO, SAC)",
+"family": 15,
+"solves": [
+"decide"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Learns the policy directly; good for continuous decisions.",
+"page": "ai-reinforcement"
+},
+{
+"name": "Contextual bandit",
+"family": 15,
+"solves": [
+"decide"
+],
+"suits": [],
+"status": "research",
+"what": "Chooses the next test or inspection and learns from the result.",
+"page": "ai-reinforcement"
+},
+{
+"name": "Multi-agent learning",
+"family": 15,
+"solves": [
+"decide"
+],
+"suits": [
+"multi"
+],
+"status": "new",
+"what": "Several decision makers, for example one per turbine.",
+"page": "ai-reinforcement"
+},
+{
+"name": "Markov decision process",
+"family": 15,
+"solves": [
+"decide"
+],
+"suits": [],
+"status": "practice",
+"what": "States, actions, costs: the maths behind inspection plans.",
+"page": "ai-reinforcement"
+},
+{
+"name": "Expert rules",
+"family": 16,
+"solves": [
+"name",
+"trust"
+],
+"suits": [
+"few",
+"small"
+],
+"status": "practice",
+"what": "If this and that, then this fault. Clear and hard to maintain.",
+"page": "intro-knowledge"
+},
+{
+"name": "Fuzzy logic",
+"family": 16,
+"solves": [
+"name",
+"trust"
+],
+"suits": [
+"few",
+"small"
+],
+"status": "practice",
+"what": "Rules with “a little” and “very”.",
+"page": "intro-knowledge",
+"paper": "zadeh-1965"
+},
+{
+"name": "FMEA and FMECA",
+"family": 16,
+"solves": [
+"decide",
+"trust"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "A table of what can fail, how badly, and how to notice.",
+"page": "intro-knowledge",
+"paper": "fmea-2013"
+},
+{
+"name": "Fault tree analysis",
+"family": 16,
+"solves": [
+"locate",
+"trust",
+"decide"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "From one failure down to all its possible causes, with probabilities.",
+"page": "intro-knowledge"
+},
+{
+"name": "Bayesian network",
+"family": 16,
+"solves": [
+"locate",
+"trust"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Probabilities that flow along causes and symptoms.",
+"page": "intro-knowledge"
+},
+{
+"name": "Dempster–Shafer theory",
+"family": 16,
+"solves": [
+"name",
+"trust"
+],
+"suits": [
+"multi"
+],
+"status": "practice",
+"what": "Combines evidence and can say “I do not know”.",
+"page": "intro-knowledge"
+},
+{
+"name": "Knowledge graph",
+"family": 16,
+"solves": [
+"locate",
+"trust"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Parts, faults and symptoms as a network of facts.",
+"page": "graphs-kinds"
+},
+{
+"name": "Granger causality",
+"family": 16,
+"solves": [
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Does one signal help to predict another? Not proof of a cause.",
+"page": "multi-overview"
+},
+{
+"name": "Causal discovery (PC, NOTEARS)",
+"family": 16,
+"solves": [
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "new",
+"what": "Guesses a cause diagram from data, under strong assumptions.",
+"page": "intro-knowledge",
+"paper": "causal-2025"
+},
+{
+"name": "Causal inference",
+"family": 16,
+"solves": [
+"locate",
+"trust",
+"decide"
+],
+"suits": [
+"multi"
+],
+"status": "new",
+"what": "Asks what would happen if something were changed.",
+"page": "intro-knowledge",
+"paper": "causal-2025"
+},
+{
+"name": "Neuro-symbolic methods",
+"family": 16,
+"solves": [
+"name",
+"trust"
+],
+"suits": [
+"few"
+],
+"status": "new",
+"what": "A network that must respect rules.",
+"page": "intro-approaches",
+"paper": "prior-review-2026"
+},
+{
+"name": "Bearing and gear dynamic models",
+"family": 17,
+"solves": [
+"name",
+"severity"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Equations of motion that produce fault signals.",
+"page": "ai-twin",
+"paper": "mcfadden-1984"
+},
+{
+"name": "Finite element model",
+"family": 17,
+"solves": [
+"severity"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Calculates stress and stiffness of a damaged part.",
+"page": "ai-twin"
+},
+{
+"name": "Digital twin",
+"family": 17,
+"solves": [
+"detect",
+"severity",
+"life"
+],
+"suits": [],
+"status": "research",
+"what": "A model that is kept equal to one real machine.",
+"page": "ai-twin",
+"paper": "dt-review-2026"
+},
+{
+"name": "Physics-informed network (PINN)",
+"family": 17,
+"solves": [
+"severity",
+"life"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "A network that is punished when it breaks an equation.",
+"page": "ai-physics",
+"paper": "pinn-2019"
+},
+{
+"name": "Physics-guided features",
+"family": 17,
+"solves": [
+"name",
+"features"
+],
+"suits": [
+"few",
+"speed"
+],
+"status": "practice",
+"what": "Fault frequencies and orders as inputs or masks.",
+"page": "ai-physics",
+"paper": "prior-review-2026"
+},
+{
+"name": "Neural differential equation",
+"family": 17,
+"solves": [
+"life"
+],
+"suits": [
+"long"
+],
+"status": "new",
+"what": "Learns the law of change instead of the next value.",
+"page": "ai-physics"
+},
+{
+"name": "Neural operator",
+"family": 17,
+"solves": [
+"severity"
+],
+"suits": [],
+"status": "new",
+"what": "Learns a whole family of simulations at once.",
+"page": "ai-physics"
+},
+{
+"name": "Training on simulated faults",
+"family": 17,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Simulated faults for training, real ones for the test.",
+"page": "ai-twin",
+"paper": "physfd-2026"
+},
+{
+"name": "Conformal prediction",
+"family": 18,
+"solves": [
+"trust",
+"unknown"
+],
+"suits": [],
+"status": "research",
+"what": "Gives a set of answers that contains the truth as often as promised.",
+"page": "learning-evaluation"
+},
+{
+"name": "Monte Carlo dropout",
+"family": 18,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "research",
+"what": "Asks a slightly different network many times.",
+"page": "learning-evaluation"
+},
+{
+"name": "Deep ensemble",
+"family": 18,
+"solves": [
+"trust",
+"unknown"
+],
+"suits": [],
+"status": "research",
+"what": "Several networks; disagreement means doubt.",
+"page": "learning-evaluation"
+},
+{
+"name": "Bayesian neural network",
+"family": 18,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "research",
+"what": "Weights are distributions instead of numbers.",
+"page": "learning-evaluation"
+},
+{
+"name": "Evidential learning",
+"family": 18,
+"solves": [
+"trust",
+"unknown"
+],
+"suits": [],
+"status": "research",
+"what": "Learns how much evidence supports each class.",
+"page": "learning-evaluation"
+},
+{
+"name": "Calibration (temperature scaling)",
+"family": 18,
+"solves": [
+"trust"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Makes “90% sure” mean right nine times out of ten.",
+"page": "learning-metrics"
+},
+{
+"name": "SHAP",
+"family": 19,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "practice",
+"what": "Shares the answer fairly between the features.",
+"page": "ai-explainable"
+},
+{
+"name": "LIME",
+"family": 19,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "practice",
+"what": "Fits a simple model around one answer.",
+"page": "ai-explainable",
+"paper": "lime-2016"
+},
+{
+"name": "Permutation importance",
+"family": 19,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "practice",
+"what": "Shuffles one feature and measures how much is lost.",
+"page": "ai-explainable",
+"paper": "rf-2001"
+},
+{
+"name": "Grad-CAM",
+"family": 19,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "research",
+"what": "Shows which part of the signal the network used.",
+"page": "ai-explainable",
+"paper": "gradcam-2017"
+},
+{
+"name": "Integrated gradients",
+"family": 19,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "research",
+"what": "Adds up the influence on the way from zero to the input.",
+"page": "ai-explainable"
+},
+{
+"name": "Layer-wise relevance",
+"family": 19,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "research",
+"what": "Passes the answer back through the layers.",
+"page": "ai-explainable"
+},
+{
+"name": "Counterfactuals",
+"family": 19,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "research",
+"what": "The smallest change that would change the answer.",
+"page": "ai-explainable"
+},
+{
+"name": "Attention maps",
+"family": 19,
+"solves": [
+"trust"
+],
+"suits": [],
+"status": "research",
+"what": "Easy to draw, but not proof of the reason.",
+"page": "ai-explainable"
+},
+{
+"name": "GNNExplainer",
+"family": 19,
+"solves": [
+"trust",
+"locate"
+],
+"suits": [
+"multi"
+],
+"status": "new",
+"what": "Finds the few nodes and lines that carried the decision.",
+"page": "graphs-kinds"
+},
+{
+"name": "Data-level fusion",
+"family": 20,
+"solves": [
+"clean"
+],
+"suits": [
+"multi"
+],
+"status": "practice",
+"what": "Joins raw signals of the same kind.",
+"page": "multi-fusion",
+"paper": "khaleghi-2013"
+},
+{
+"name": "Feature-level fusion",
+"family": 20,
+"solves": [
+"name",
+"features"
+],
+"suits": [
+"multi"
+],
+"status": "practice",
+"what": "Calculates features per sensor and puts them side by side.",
+"page": "multi-fusion",
+"paper": "khaleghi-2013"
+},
+{
+"name": "Decision-level fusion",
+"family": 20,
+"solves": [
+"name"
+],
+"suits": [
+"multi"
+],
+"status": "practice",
+"what": "Every sensor votes.",
+"page": "multi-fusion",
+"paper": "khaleghi-2013"
+},
+{
+"name": "Kalman filter",
+"family": 20,
+"solves": [
+"clean",
+"life"
+],
+"suits": [
+"multi",
+"small"
+],
+"status": "practice",
+"what": "Mixes a model and noisy sensors in the best linear way.",
+"page": "intro-model",
+"paper": "kalman-1960"
+},
+{
+"name": "Canonical correlation",
+"family": 20,
+"solves": [
+"features",
+"detect"
+],
+"suits": [
+"multi"
+],
+"status": "practice",
+"what": "Finds what two groups of sensors have in common.",
+"page": "multi-overview"
+},
+{
+"name": "Cross-modal attention",
+"family": 20,
+"solves": [
+"name"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "One kind of sensor asks another where to look.",
+"page": "multi-fusion",
+"paper": "xiao-fusion-2025"
+},
+{
+"name": "Learning with missing sensors",
+"family": 20,
+"solves": [
+"name"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Stays useful when a sensor fails.",
+"page": "multi-fusion"
+},
+{
+"name": "Time-series foundation model",
+"family": 21,
+"solves": [
+"name",
+"detect",
+"life"
+],
+"suits": [
+"few",
+"long"
+],
+"status": "new",
+"what": "One large model trained on many signals, adapted with few labels.",
+"page": "learning-foundation-models",
+"paper": "tsfm-review-2026"
+},
+{
+"name": "Foundation model for machine faults",
+"family": 21,
+"solves": [
+"name"
+],
+"suits": [
+"few",
+"speed"
+],
+"status": "new",
+"what": "The same idea, trained only on machine vibration.",
+"page": "learning-foundation-models",
+"paper": "unifault-2025"
+},
+{
+"name": "Low-rank adaptation (LoRA)",
+"family": 21,
+"solves": [
+"name"
+],
+"suits": [
+"few",
+"small"
+],
+"status": "research",
+"what": "Trains a small add-on instead of the whole model.",
+"page": "learning-foundation-models"
+},
+{
+"name": "Language model as assistant",
+"family": 21,
+"solves": [
+"trust",
+"decide"
+],
+"suits": [
+"few"
+],
+"status": "new",
+"what": "Turns evidence into text and answers questions. Check every number.",
+"page": "learning-foundation-models",
+"paper": "llm-explain-2026"
+},
+{
+"name": "Retrieval (RAG)",
+"family": 21,
+"solves": [
+"trust",
+"decide"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Lets a language model read manuals before it answers.",
+"page": "learning-foundation-models"
+},
+{
+"name": "Agents with diagnosis tools",
+"family": 21,
+"solves": [
+"trust",
+"decide"
+],
+"suits": [],
+"status": "new",
+"what": "A language model that calls tested calculations step by step.",
+"page": "learning-foundation-models",
+"paper": "llm-agents-2026"
+},
+{
+"name": "Quantum kernels and circuits",
+"family": 21,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "new",
+"what": "Small experiments; no proven advantage for machines yet.",
+"page": "ai-quantum",
+"paper": "qkernel-2019"
+},
+{
+"name": "Grid and random search",
+"family": 22,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Try settings and keep the best on validation data.",
+"page": "learning-evaluation"
+},
+{
+"name": "Bayesian optimisation",
+"family": 22,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Chooses the next trial wisely; for slow experiments.",
+"page": "learning-evaluation"
+},
+{
+"name": "Genetic algorithm",
+"family": 22,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Mixes and changes good solutions, for example sets of features.",
+"page": "features-selection"
+},
+{
+"name": "Particle swarm",
+"family": 22,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Many candidates fly towards the best places found.",
+"page": "features-selection"
+},
+{
+"name": "Differential evolution",
+"family": 22,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Moves candidates along differences between others.",
+"page": "features-selection"
+},
+{
+"name": "Animal-named optimisers (grey wolf, whale, …)",
+"family": 22,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Many variants of one idea. Compare with random search at equal cost.",
+"page": "features-selection"
+},
+{
+"name": "Several goals at once (NSGA-II)",
+"family": 22,
+"solves": [
+"features",
+"decide"
+],
+"suits": [],
+"status": "practice",
+"what": "Shows the trade-off, for example accuracy against number of sensors.",
+"page": "features-selection"
+},
+{
+"name": "Neural architecture search",
+"family": 22,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "A search for the shape of a network; expensive.",
+"page": "ai-architectures"
+},
+{
+"name": "Pruning",
+"family": 23,
+"solves": [
+"trust"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Removes weights that do almost nothing.",
+"page": "learning-deep-learning"
+},
+{
+"name": "Quantisation",
+"family": 23,
+"solves": [
+"trust"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Stores weights with 8 bits or fewer.",
+"page": "learning-deep-learning"
+},
+{
+"name": "Knowledge distillation",
+"family": 23,
+"solves": [
+"name"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "A small network learns from a large one.",
+"page": "learning-deep-learning"
+},
+{
+"name": "Light networks (MobileNet, separable filters)",
+"family": 23,
+"solves": [
+"name"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Cheaper filters with nearly the same result.",
+"page": "learning-deep-learning"
+},
+{
+"name": "TinyML and FPGA",
+"family": 23,
+"solves": [
+"detect",
+"name"
+],
+"suits": [
+"small",
+"private"
+],
+"status": "practice",
+"what": "Runs the diagnosis inside the sensor.",
+"page": "learning-deep-learning"
+},
+{
+"name": "Health indicator",
+"family": 24,
+"solves": [
+"life",
+"severity"
+],
+"suits": [
+"long"
+],
+"status": "practice",
+"what": "One curve that rises steadily with damage.",
+"page": "prognosis-indicators",
+"paper": "chen-hi-2021"
+},
+{
+"name": "Exponential degradation model",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long",
+"few"
+],
+"status": "practice",
+"what": "A curve whose growth is updated with every measurement.",
+"page": "prognosis-rul",
+"paper": "gebraeel-2005"
+},
+{
+"name": "Wiener process",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long",
+"few"
+],
+"status": "practice",
+"what": "Drift plus random steps; gives a full distribution of the end.",
+"page": "prognosis-rul",
+"paper": "si-2011"
+},
+{
+"name": "Gamma process",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long",
+"few"
+],
+"status": "practice",
+"what": "Damage that only grows, such as wear.",
+"page": "prognosis-rul",
+"paper": "si-2011"
+},
+{
+"name": "Hidden Markov model",
+"family": 24,
+"solves": [
+"detect",
+"life"
+],
+"suits": [
+"long"
+],
+"status": "practice",
+"what": "The machine moves through hidden health states.",
+"page": "prognosis-rul"
+},
+{
+"name": "Extended and unscented Kalman filters",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long",
+"small"
+],
+"status": "practice",
+"what": "Kalman filters for curved laws.",
+"page": "prognosis-rul"
+},
+{
+"name": "Particle filter",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long",
+"few"
+],
+"status": "practice",
+"what": "Thousands of guesses; those that fit survive.",
+"page": "prognosis-rul",
+"paper": "arulampalam-2002"
+},
+{
+"name": "Paris law",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long",
+"few"
+],
+"status": "practice",
+"what": "How fast a fatigue crack grows with load.",
+"page": "prognosis-life",
+"paper": "paris-1963"
+},
+{
+"name": "Similarity-based prediction",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long"
+],
+"status": "practice",
+"what": "Finds past histories that look like this one.",
+"page": "prognosis-engines"
+},
+{
+"name": "Survival analysis",
+"family": 24,
+"solves": [
+"life",
+"decide"
+],
+"suits": [
+"long"
+],
+"status": "practice",
+"what": "Uses machines that have not failed yet as well.",
+"page": "prognosis-reliability"
+},
+{
+"name": "Weibull analysis",
+"family": 24,
+"solves": [
+"life",
+"decide"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Life statistics of many equal parts.",
+"page": "prognosis-reliability"
+},
+{
+"name": "Network for remaining life",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "LSTM, CNN or transformer from sensor history to hours left.",
+"page": "prognosis-engines"
+},
+{
+"name": "Reliability-centred maintenance",
+"family": 24,
+"solves": [
+"decide"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Chooses a strategy for each way a machine can fail.",
+"page": "prognosis-reliability",
+"paper": "jardine-2006"
+},
+{
+"name": "Risk-based maintenance",
+"family": 24,
+"solves": [
+"decide"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Spends effort where probability times damage is highest.",
+"page": "prognosis-reliability",
+"paper": "jardine-2006"
+}
+]
+}

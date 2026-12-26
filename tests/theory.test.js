@@ -19,7 +19,7 @@ test('Q-learning reaches the policy of value iteration in the states that matter
 test('the physics term lets the network continue where data stop', () => { const w = 2 * Math.PI * 1.5, z = .06, y0 = t => Math.exp(-z * w * t) * Math.cos(w * Math.sqrt(1 - z * z) * t), td = Array.from({ length: 12 }, (_, i) => i * .05), yd = td.map(y0), err = m => Math.sqrt([...Array(60)].map((_, i) => (m.y(i * .05) - y0(i * .05)) ** 2).reduce((a, b) => a + b) / 60), a = err(T.pielm(td, yd, 3, w, z, 0)), b = err(T.pielm(td, yd, 3, w, z, 1)); assert.ok(b < .08 && a > 3 * b, a + ' ' + b); });
 test('prognosis metrics: a perfect prediction', () => { const t = [0, 10, 20, 30], m = T.prognostic(t, t.map(v => 40 - v), 40); near(m.cra, 1); near(m.horizon, 40); near(m.inside, 1); near(m.rmse, 0); });
 
-test('all 28 features agree with an independent SciPy version on real recordings', () => {
+test('all 29 features agree with an independent SciPy version on real recordings', () => {
   const ref = require('./features.reference.json'), fs = require('node:fs'), path = require('node:path');
   for (const [id, want] of Object.entries(ref)) {
     const b = fs.readFileSync(path.join(__dirname, '../data/real/mfpt', id + '.wav')), k = real.records.find(r => r.id === id).scale, x = Float64Array.from({ length: 4096 }, (_, i) => b.readInt16LE(44 + 2 * (4096 + i)) * k), c = F.context(x, 24414, { fr: 25, bpfo: 81.125, bpfi: 118.875 });
