@@ -22,11 +22,11 @@ Macro F1 of eight classifiers on our real recordings:
 | Shape of the spectrum | 93–100 % | 56–98 % | 48–78 % |
 | Entropies | 99–100 % | 53–89 % | 62–99 % |
 | Envelope lines | 100 % | **93–100 %** | **85–100 %** |
-| All 28 | 99–100 % | 70–100 % | 59–99 % |
+| All 29 | 99–100 % | 70–100 % | 59–99 % |
 
 Lowest and highest of the eight classifiers. You can repeat every number in the lab. They come from three bearings only, so they show the effect and do not rank the methods.
 
-**Two surprises.** Taking all 28 features is worse than taking the three physical ones. And the choice of features matters more than the choice of classifier.
+**Two surprises.** Taking all 29 features is worse than taking the three physical ones. And the choice of features matters more than the choice of classifier.
 
 ## Why quiet faults are missed
 

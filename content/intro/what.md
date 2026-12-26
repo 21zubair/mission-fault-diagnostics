@@ -17,7 +17,7 @@ $$ P_{catch}=\min\left(1,\ \frac{T_{PF}-t_r}{T}\right) $$
 | How bad is it? | **Identification** | A spall, about 3 mm long |
 | How long will it last? | **Prognosis** | Three to five weeks |
 
-Isolation and identification together are called **diagnosis**. Prognosis has [its own section](#prognosis-idea).
+Isolation and identification together are called **diagnosis**. Prognosis has [its own section](#prognosis-overview).
 
 ## Words that are often mixed up
 
@@ -49,4 +49,4 @@ Wind turbines, aircraft engines and helicopters, railway axles, power stations, 
 2. Learn the [three families of methods](#intro-approaches).
 3. Study your component: [types](#types-bearings), [3D anatomy](#anatomy-bearing) and [mechanisms](#machines-bearing).
 4. Learn the tools: [signals](#signals-fourier), [features](#features-list), [machine learning](#learning-pattern), [advanced AI](#ai-explainable).
-5. Test them on [real data](#real-load), and predict the [remaining life](#prognosis-idea).
+5. Test them on [real data](#real-load), and predict the [remaining life](#prognosis-overview).

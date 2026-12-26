@@ -37,3 +37,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Added with the hangar, the looks and the code library
+
+- three.js, MIT License, `assets/vendor/three/`
+- MediaPipe Hands by Google, Apache License 2.0, `assets/vendor/hands/`
+- Saira Extra Condensed and Saira Semi Condensed (Omnibus-Type), and JetBrains Mono (JetBrains), SIL Open Font License 1.1, `assets/fonts/`. Agency FB is a commercial font and is not included; the stealth look uses it only when it is installed on the visitor's device.
+- EntropyHub (M. W. Flood and B. Grimm), Apache License 2.0. Not included. `code/entropyhub_tour.py` calls it, and the test compares results with it.

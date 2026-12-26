@@ -42,4 +42,4 @@ Allow a small difference: rollers slip a little, so real lines lie one or two pe
 
 ## What this example does not show
 
-One sensor, one speed, one rig, and faults that were made on purpose. In a wind turbine the same spall sits behind gears, changing wind and a long signal path. [The real wind turbine bearing](#prognosis-indicators) is the next step.
+One sensor, one speed, one rig, and faults that were made on purpose. In a wind turbine the same spall sits behind gears, changing wind and a long signal path. [The real wind turbine bearing](#prognosis-indicator) is the next step.

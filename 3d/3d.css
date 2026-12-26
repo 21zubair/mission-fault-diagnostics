@@ -49,3 +49,5 @@ main{display:block}#stage{height:64vh;height:64svh;min-height:380px}
 #tools{left:14px;right:14px;bottom:12px}#tools .btn{flex:1;padding:9px 4px}
 #signals{grid-template-columns:minmax(0,1fr);gap:10px;padding:12px 16px 16px}aside{border:0;border-top:1px solid var(--line);padding:16px;overflow:visible}#find{margin-top:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+:root[data-theme] #stage{background:radial-gradient(circle at 50% 42%,var(--w-bg2),var(--w-bg) 78%)}[data-theme=stealth] #head h1{font-size:40px}.bar [data-themes]{margin-left:auto}

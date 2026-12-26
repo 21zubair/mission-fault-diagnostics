@@ -4,7 +4,8 @@
    "title": "Basics",
    "icon": "what",
    "sections": [
-    "intro"
+    "intro",
+    "university"
    ]
   },
   {
@@ -24,7 +25,8 @@
     "signals",
     "features",
     "learning",
-    "ai"
+    "ai",
+    "graphs"
    ]
   },
   {
@@ -41,6 +43,14 @@
     "datasets",
     "real",
     "multi"
+   ]
+  },
+  {
+   "title": "Tools",
+   "icon": "tools-signal",
+   "sections": [
+    "tools",
+    "code"
    ]
   },
   {
@@ -160,8 +170,34 @@
    ]
   },
   {
+   "id": "university",
+   "title": "University",
+   "blurb": "A free course in six levels, from the first bearing to your own paper.",
+   "icon": "programme",
+   "topics": [
+    {
+     "id": "programme",
+     "title": "Course path",
+     "words": "course syllabus curriculum study plan levels university learn",
+     "related": {}
+    },
+    {
+     "id": "resources",
+     "title": "Resources worldwide",
+     "words": "resources china chinese 中文 故障诊断 journals code standards ISO links community",
+     "related": {}
+    },
+    {
+     "id": "cite",
+     "title": "Cite and check",
+     "words": "cite citation bibtex disclaimer claude education licence reference",
+     "related": {}
+    }
+   ]
+  },
+  {
    "id": "world",
-   "title": "Atlas",
+   "title": "Machine atlas",
    "icon": "all",
    "blurb": "Every kind of rotating machine, from a dental drill to a launch rocket.",
    "topics": [
@@ -187,6 +223,12 @@
      "id": "faults",
      "title": "Fault types",
      "words": "spall crack wear pitting unbalance misalignment looseness rub cavitation icing whirl",
+     "related": {}
+    },
+    {
+     "id": "cases",
+     "title": "Real failures",
+     "words": "accidents history incident report fatigue crash helicopter engine turbine bearing lessons learned",
      "related": {}
     }
    ]
@@ -326,7 +368,7 @@
     {
      "id": "models",
      "title": "Machines in 3D",
-     "words": "3d model models hands gesture camera webcam bearing gear planetary gearbox wind turbine drivetrain brain exploded anatomy",
+     "words": "3d model models hands gesture camera webcam bearing gear planetary gearbox wind turbine drivetrain exploded anatomy hangar wireframe aircraft ship",
      "related": {}
     },
     {
@@ -550,7 +592,7 @@
     },
     {
      "id": "list",
-     "title": "All 28 features",
+     "title": "All 29 features",
      "words": "feature table formula calculate skewness crest shape impulse margin spectral",
      "related": {
       "topics": [
@@ -855,13 +897,85 @@
    ]
   },
   {
+   "id": "graphs",
+   "title": "Graph networks",
+   "icon": "graphs-idea",
+   "blurb": "Sensors as a network: how they pass messages, how to build the graph, and a test of whether it helps.",
+   "topics": [
+    {
+     "id": "idea",
+     "title": "What is a graph network?",
+     "words": "GNN graph neural network GCN GAT message passing adjacency over-smoothing",
+     "related": {
+      "topics": [
+       "graph"
+      ],
+      "papers": [
+       "gcn-2017",
+       "gat-2018",
+       "gnn-2009",
+       "gnn-2022"
+      ]
+     }
+    },
+    {
+     "id": "build",
+     "title": "Building the graph",
+     "words": "adjacency correlation kNN threshold physical topology graph construction",
+     "related": {
+      "topics": [
+       "graph"
+      ],
+      "papers": [
+       "gnn-2022",
+       "graphfusion-2023"
+      ]
+     }
+    },
+    {
+     "id": "kinds",
+     "title": "Kinds of graphs",
+     "words": "hypergraph heterogeneous spatio-temporal GraphSAGE GIN ChebNet HGT knowledge graph Laplacian GNNExplainer",
+     "related": {
+      "topics": [
+       "graph"
+      ],
+      "papers": [
+       "hgnn-2019",
+       "sage-2017",
+       "hypergraph-2026",
+       "hetgraph-2026"
+      ]
+     }
+    },
+    {
+     "id": "test",
+     "title": "Does the graph help?",
+     "words": "experiment ablation PADRE drone propeller sensors leave one flight out",
+     "related": {
+      "topics": [
+       "graph"
+      ],
+      "machine": "uav",
+      "datasets": [
+       "padre"
+      ],
+      "papers": [
+       "padre-2024",
+       "gnn-2022"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "prognosis",
    "title": "Prognosis",
    "icon": "rul",
    "blurb": "How long will it last? Life calculation, reliability, health indicators, remaining useful life and its metrics.",
    "topics": [
     {
-     "id": "idea",
+     "id": "overview",
      "title": "What is prognosis?",
      "words": "remaining useful life RUL predictive maintenance steps ISO 13381",
      "related": {
@@ -906,7 +1020,7 @@
      }
     },
     {
-     "id": "indicators",
+     "id": "indicator",
      "title": "Health indicators",
      "words": "monotonicity trendability robustness degradation wind turbine bearing",
      "related": {
@@ -948,6 +1062,20 @@
      }
     },
     {
+     "id": "models",
+     "title": "Five models with code",
+     "words": "exponential Paris Wiener particle filter similarity python code neural network",
+     "related": {
+      "topics": [
+       "prognostics"
+      ],
+      "datasets": [
+       "femto",
+       "xjtu-sy"
+      ]
+     }
+    },
+    {
      "id": "engines",
      "title": "Aircraft engines: C-MAPSS",
      "words": "turbofan CMAPSS RMSE score LSTM CNN RUL benchmark",
@@ -977,6 +1105,18 @@
        "lei-2018"
       ]
      }
+    },
+    {
+     "id": "uncertainty",
+     "title": "Judging a forecast",
+     "words": "uncertainty score alpha lambda coverage conformal Weibull L10",
+     "related": {}
+    },
+    {
+     "id": "maintenance",
+     "title": "From forecast to decision",
+     "words": "maintenance predictive condition based replacement cost P-F interval",
+     "related": {}
     }
    ]
   },
@@ -1156,6 +1296,149 @@
    ]
   },
   {
+   "id": "tools",
+   "title": "Tools",
+   "icon": "tools-signal",
+   "blurb": "Load your own recording, find a method, check a dataset, compare features and classifiers, fly a mission.",
+   "topics": [
+    {
+     "id": "signal",
+     "title": "Analyse your own signal",
+     "words": "upload load file csv mat wav npy spectrum envelope features own data",
+     "related": {
+      "topics": [
+       "signal"
+      ]
+     }
+    },
+    {
+     "id": "methods",
+     "title": "Find a method",
+     "words": "method explorer algorithms list catalogue search GNN transformer entropy optimisation all methods",
+     "related": {}
+    },
+    {
+     "id": "checker",
+     "title": "Check a dataset",
+     "words": "dataset compatibility multivariate transfer prognosis licence split",
+     "related": {
+      "topics": [
+       "data"
+      ]
+     }
+    },
+    {
+     "id": "benchmark",
+     "title": "Benchmark",
+     "words": "compare features classifiers table ablation time stability csv group split leakage",
+     "related": {
+      "topics": [
+       "evaluation"
+      ],
+      "datasets": [
+       "mfpt"
+      ],
+      "papers": [
+       "leakage-2026",
+       "dl-bench-2020",
+       "smith-2015"
+      ]
+     }
+    },
+    {
+     "id": "mission",
+     "title": "Mission profiles",
+     "words": "takeoff climb cruise descent landing speed load simulated helicopter drone wind satellite",
+     "related": {
+      "topics": [
+       "signal"
+      ],
+      "machine": "aero-engine",
+      "datasets": [
+       "ncmapss"
+      ],
+      "papers": [
+       "ncmapss-2021"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "title": "Code",
+   "blurb": "Every algorithm of this site as tested Python with the maths beside it, and a small library in Python and MATLAB.",
+   "icon": "code",
+   "topics": [
+    {
+     "id": "start",
+     "title": "Code library",
+     "words": "python code download install library",
+     "related": {}
+    },
+    {
+     "id": "matlab",
+     "title": "MATLAB and Python",
+     "words": "matlab octave python library load cwru mfpt features entropy faultlab",
+     "related": {
+      "papers": [
+       "de-2016",
+       "rcmde-2017",
+       "mvmde-2019"
+      ]
+     }
+    },
+    {
+     "id": "signals",
+     "title": "Signals in code",
+     "words": "python fft envelope hilbert kurtogram cepstrum emd vmd wavelet order tracking",
+     "related": {}
+    },
+    {
+     "id": "entropy",
+     "title": "Entropy in code",
+     "words": "python shannon sample fuzzy permutation dispersion multiscale hierarchical multivariate",
+     "related": {}
+    },
+    {
+     "id": "entropyhub",
+     "title": "EntropyHub guide",
+     "words": "EntropyHub MATLAB toolkit ApEn SampEn FuzzEn PermEn DispEn cross entropy bidimensional",
+     "related": {}
+    },
+    {
+     "id": "features",
+     "title": "Features and selection",
+     "words": "python kurtosis fisher mrmr pca reinforcement learning policy gradient",
+     "related": {}
+    },
+    {
+     "id": "learning",
+     "title": "Classifiers",
+     "words": "python knn softmax svm random forest anomaly mahalanobis",
+     "related": {}
+    },
+    {
+     "id": "deep",
+     "title": "Deep learning code",
+     "words": "pytorch cnn autoencoder saliency",
+     "related": {}
+    },
+    {
+     "id": "shared",
+     "title": "Transfer and federated",
+     "words": "python coral mmd fedavg dirichlet",
+     "related": {}
+    },
+    {
+     "id": "evaluation",
+     "title": "Fair testing",
+     "words": "python split leakage t-test holm auc f1",
+     "related": {}
+    }
+   ]
+  },
+  {
    "id": "research",
    "title": "Research",
    "blurb": "Papers, frontiers and a reading order.",
@@ -1206,12 +1489,6 @@
      "id": "add",
      "title": "Add a paper",
      "words": "upload article contribute",
-     "related": {}
-    },
-    {
-     "id": "cite",
-     "title": "Cite this website",
-     "words": "reference citation link licence bibtex",
      "related": {}
     }
    ],

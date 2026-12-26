@@ -1,0 +1,6 @@
+Fault frequencies (Hz): {'BPFO': 107.8, 'BPFI': 161.7, 'BSF': 71.9, 'FTF': 12.0}
+none   best band  5719 to  5880 Hz (spectral kurtosis  0.4), largest envelope line at  114.5 Hz
+outer  best band  2250 to  3750 Hz (spectral kurtosis  1.0), largest envelope line at  108.0 Hz
+inner  best band  2250 to  3750 Hz (spectral kurtosis  1.4), largest envelope line at  161.5 Hz
+ball   best band  2250 to  3750 Hz (spectral kurtosis  0.9), largest envelope line at  143.5 Hz
+VMD finds the tones 5, 40 and 160 Hz at [  4.9  40.  160. ]

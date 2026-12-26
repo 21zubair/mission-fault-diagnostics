@@ -1072,7 +1072,7 @@
 ],
 "status": "practice",
 "what": "A healthy average with limits; anything outside is checked.",
-"page": "prognosis-indicators"
+"page": "prognosis-indicator"
 },
 {
 "name": "CUSUM",
@@ -1101,7 +1101,7 @@
 ],
 "status": "practice",
 "what": "A moving average that forgets the past slowly.",
-"page": "prognosis-indicators"
+"page": "prognosis-indicator"
 },
 {
 "name": "Hotelling T²",
@@ -1468,7 +1468,7 @@
 ],
 "status": "practice",
 "what": "A grid of typical states; distance from it is a health indicator.",
-"page": "prognosis-indicators"
+"page": "prognosis-indicator"
 },
 {
 "name": "Isolation forest",
@@ -1763,7 +1763,7 @@
 ],
 "status": "new",
 "what": "Neurons send pulses, which can save power on special chips.",
-"page": "learning-frontiers"
+"page": "research-frontiers"
 },
 {
 "name": "Reservoir computing",
@@ -3362,7 +3362,7 @@
 ],
 "status": "practice",
 "what": "One curve that rises steadily with damage.",
-"page": "prognosis-indicators",
+"page": "prognosis-indicator",
 "paper": "chen-hi-2021"
 },
 {

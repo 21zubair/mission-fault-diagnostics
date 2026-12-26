@@ -1,0 +1,98 @@
+// Draws one wireframe machine, names its parts and lets you turn, open and pick it. Used by the hangar, the home page and the machine pages.
+import { THREE, Machine } from './kit.js';
+import { smooth, studio, metal, holo, floor } from './concept.js';
+import * as A from './air.js';
+import * as B from './sea-land-energy.js';
+import * as C from './industry-home.js';
+export const MODELS = { ...A.models, ...B.models, ...C.models };
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v)), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const X = new THREE.Vector3(1, 0, 0), Y = new THREE.Vector3(0, 1, 0), Z = new THREE.Vector3(0, 0, 1), Q = new THREE.Quaternion(), HOME = new THREE.Quaternion().setFromEuler(new THREE.Euler(.36, .62, 0));
+const NS = 'http://www.w3.org/2000/svg';
+
+export class Viewer {
+  /* opt: labels 'all' | 'parts' | '', name(item) → text, on(item) when the marked item changes, pick(item) on click, wheel: zoom with the wheel */
+  constructor(stage, opt = {}) {
+    this.stage = stage; this.opt = opt; this.labels = opt.labels ?? 'all'; this.mode = opt.mode || Viewer.kept() || 'xray'; this.open = this.openTo = 0; this.zoomTo = this.zoomNow = 1; this.spin = !calm && opt.spin !== false; this.speed = calm ? 0 : 1; this.v = [0, 0]; this.touch = new Map(); this.q = HOME.clone(); this.face = null; this.busy = false;
+    const c = this.canvas = document.createElement('canvas'); c.className = 'wv'; c.tabIndex = 0; stage.prepend(c);
+    this.gl = new THREE.WebGLRenderer({ canvas: c, antialias: true, alpha: true, preserveDrawingBuffer: !!opt.keep }); this.gl.setPixelRatio(Math.min(devicePixelRatio, 2));
+    this.scene = new THREE.Scene(); this.eye = new THREE.PerspectiveCamera(28, 1, .1, 500); this.rig = new THREE.Group(); this.sky = new THREE.HemisphereLight('#fff', '#889', 2.2); this.scene.add(this.rig, this.sky); const l = this.sun = new THREE.DirectionalLight('#fff', 2.4); l.position.set(-3, 6, 7); this.scene.add(l);
+    this.tags = document.createElement('div'); this.tags.className = 'wv-tags'; this.lines = document.createElementNS(NS, 'svg'); this.lines.setAttribute('aria-hidden', 'true'); this.tags.append(this.lines); stage.append(this.tags);
+    this.size = this.size.bind(this); new ResizeObserver(this.size).observe(stage); new IntersectionObserver(e => { this.seen = e[e.length - 1].isIntersecting; if (this.seen) this.kick(); }).observe(stage);
+    new MutationObserver(() => this.theme()).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'data-tone'] }); matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => this.theme());
+    this.pointer(); this.size(); this.theme();
+  }
+  static kept() { try { const v = localStorage.getItem('mfd-draw'); return ['xray', 'blue', 'solid', 'real', 'holo'].includes(v) ? v : null; } catch (e) { return null; } }
+  theme() { const e = document.createElement('i'); this.stage.append(e); const get = v => { e.style.color = ''; e.style.color = v; return new THREE.Color(getComputedStyle(e).color.replace(/^color\(srgb ([\d.e-]+) ([\d.e-]+) ([\d.e-]+).*$/, (_, r, g, b) => `rgb(${[r, g, b].map(v => Math.round(v * 255)).join(',')})`)); }; this.col = { line: get('var(--w-line,var(--muted))'), part: get('var(--w-part,var(--accent))'), hot: get('var(--w-hot,#ff8a1f)'), bg: get('var(--w-bg,var(--bg))') }; this.col.key = this.col.bg.getHexString() + this.col.part.getHexString(); e.remove(); this.paint(); this.kick(); }
+  load(id) {
+    if (this.m) { this.rig.remove(this.m.root); this.m.root.traverse(o => { o.userData.grid?.dispose(); o.userData.grid?.userData.smooth?.dispose(); o.geometry?.dispose(); }); this.m.items.forEach(i => { i.line.dispose(); i.fill.dispose(); i.real?.m.dispose(); i.holo?.dispose(); }); }
+    const m = this.m = new Machine(); MODELS[id](m); this.id = id; this.hover = this.chosen = null; this.open = this.openTo = 0; this.zoomTo = 1; this.zoomNow = .82; this.v = [0, 0]; this.q.copy(HOME); this.face = null;
+    m.root.updateMatrixWorld(true); const box = new THREE.Box3().setFromObject(m.root), mid = box.getCenter(new THREE.Vector3()); this.half = box.getSize(new THREE.Vector3()).multiplyScalar(.5); this.mid = mid; m.root.position.copy(mid).negate(); this.spins = [];
+    for (const i of m.items.values()) {
+      i.line = new THREE.LineBasicMaterial({ transparent: true }); i.fill = new THREE.MeshLambertMaterial({ side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1.5, polygonOffsetUnits: 1.5 }); i.anchor = null;
+      for (const h of i.objs) { const b = new THREE.Box3().setFromObject(h), c = b.getCenter(new THREE.Vector3()); h.userData.out = c.clone().sub(mid); h.userData.home = h.position.clone(); if (!i.anchor || c.z > i.anchor.z + 1e-3) { i.anchor = c; i.lead = h; } h.traverse(o => { if (o.isMesh) o.material = i.fill; else if (o.isLineSegments) o.material = i.line; if (o.userData.spin) this.spins.push(o); }); }
+    }
+    this.rig.add(m.root); if (!this.ground) { this.ground = floor(); this.rig.add(this.ground); } this.ground.position.y = -this.half.y * 1.12; this.ground.scale.setScalar(Math.hypot(this.half.x, this.half.z) * 1.5); this.ground.material.uniforms.el.value.set(this.half.x / Math.hypot(this.half.x, this.half.z) * .75, this.half.z / Math.hypot(this.half.x, this.half.z) * .75); this.makeTags(); this.paint(); this.time = 0; this.kick();
+  }
+  items() { return [...this.m.items.values()]; }
+  find(key) { return this.m.items.get(key) || null; }
+  paint() {
+    if (!this.m) return; const on = this.hover || this.chosen, x = this.mode === 'xray', s = this.mode === 'solid', real = this.mode === 'real', ho = this.mode === 'holo', fancy = real || ho, dark = this.col.bg.getHSL({}).l < .4;
+    if (real && this.envFor !== this.col.key) { this.envFor = this.col.key; this.env?.dispose(); this.env = studio(this.gl, dark, this.col.part); } this.scene.environment = real ? this.env : null; this.scene.environmentIntensity = dark ? .85 : 1; this.sky.intensity = real ? .12 : 2.2; this.sun.intensity = real ? (dark ? .7 : 1.3) : 2.4; this.gl.toneMapping = real ? THREE.ACESFilmicToneMapping : THREE.NoToneMapping; this.gl.toneMappingExposure = dark ? 1.1 : 1; if (this.ground) { this.ground.visible = fancy; const u = this.ground.material.uniforms; u.c.value.copy(this.col.part); u.sh.value = real ? (dark ? .75 : .38) : 0; }
+    for (const i of this.items()) {
+      const p = i.kind === 'part', hot = i === on, c = hot ? this.col.hot : p ? this.col.part : this.col.line; i.line.color.copy(c); i.line.opacity = hot ? 1 : (p ? (x ? .8 : .9) : x ? .3 : .75) * (on && !hot ? .45 : 1); i.line.blending = THREE.NormalBlending;
+      i.fill.color.copy(s ? c.clone().lerp(this.col.bg, hot ? .1 : .35) : this.col.bg); if (s) i.line.opacity *= .55; i.fill.emissive = s ? new THREE.Color(0) : this.col.bg; if (!s) i.fill.color.set(0);
+      if (real) { const r = i.real ||= metal(i), m = r.m, g = dark ? .16 + .12 * r.shade : .55 + .22 * r.shade; r.glass ? m.color.setRGB(.02, .05, .07) : r.part ? m.color.copy(this.col.part).lerp(new THREE.Color('#c9ced6'), .45) : m.color.setRGB(g * .96, g, g * 1.05); m.emissive.copy(c); m.emissiveIntensity = hot ? .55 : r.part ? (dark ? .1 : .02) : 0; i.line.opacity = hot ? .9 : p ? .1 : on ? .03 : .07; i.line.color.copy(hot ? this.col.hot : dark ? this.col.line : this.col.bg.clone().multiplyScalar(.25)); }
+      if (ho) { const h = i.holo ||= holo(); h.uniforms.c.value.copy(c); h.uniforms.k.value = hot ? 1.7 : (p ? 1.4 : 1.25) * (on ? .5 : 1); i.line.opacity = hot ? .9 : (p ? .5 : .2) * (on ? .6 : 1); }
+      for (const h of i.objs) h.traverse(o => { if (o.isMesh) { o.visible = !x; const g = o.userData.grid ||= o.geometry; o.geometry = fancy ? smooth(g) : g; o.material = real ? i.real.m : ho ? i.holo : i.fill; } o.renderOrder = hot ? 2 : p ? 1 : 0; });
+    }
+    this.tags.querySelectorAll('button').forEach(b => b.classList.toggle('on', !!on && b.dataset.k === on.key)); this.lines.querySelectorAll('path').forEach(b => b.classList.toggle('on', !!on && b.dataset.k === on.key)); this.kick();
+  }
+  mark(i, chosen) { if (chosen) this.chosen = i; else if (this.hover === i) return; else this.hover = i; this.paint(); this.opt.on?.(this.hover || this.chosen, chosen); }
+  setMode(v) { this.mode = v; this.paint(); }
+  setOpen(v) { this.openTo = v ? 1 : 0; this.kick(); }
+  setLabels(v) { this.labels = v; this.makeTags(); this.paint(); }
+  reset() { this.face = HOME; this.zoomTo = 1; this.v = [0, 0]; this.setOpen(false); this.kick(); }
+  turn(a, b, c = 0) { this.face = null; this.q.premultiply(Q.setFromAxisAngle(Y, a)).premultiply(Q.setFromAxisAngle(X, b)).premultiply(Q.setFromAxisAngle(Z, c)).normalize(); this.kick(); }
+  zoom(f) { this.zoomTo = clamp(this.zoomTo * f, .5, 8); this.kick(); }
+
+  /* ---------- names beside the machine ---------- */
+  makeTags() {
+    this.tags.querySelectorAll('button').forEach(b => b.remove()); this.lines.replaceChildren(); this.tagList = []; if (!this.labels) return;
+    for (const i of this.items()) { if (i.kind !== 'part' && this.labels !== 'all') continue; const b = document.createElement('button'), p = document.createElementNS(NS, 'path'); b.type = 'button'; b.dataset.k = p.dataset.k = i.key; b.className = i.kind; b.textContent = this.opt.name ? this.opt.name(i) : i.id; b.addEventListener('pointerenter', () => this.mark(i)); b.addEventListener('pointerleave', () => this.mark(null)); b.addEventListener('click', () => this.choose(i)); if (i.kind === 'part') p.classList.add('part'); this.tags.append(b); this.lines.append(p); this.tagList.push({ i, b, p }); }
+    this.tagList.forEach(t => { t.w = t.b.offsetWidth; });
+  }
+  placeTags() {
+    if (!this.tagList?.length) return; const { W, H } = this, P = new THREE.Vector3(), gap = 27, top = this.opt.top || 14, low = H - (this.opt.bottom || 14), side = [[], []];
+    for (const t of this.tagList) { P.copy(t.i.anchor).add(t.i.lead.position).sub(t.i.lead.userData.home).sub(this.mid).applyQuaternion(this.q).project(this.eye); t.x = (P.x + 1) / 2 * W; t.y = (1 - P.y) / 2 * H; }
+    const s = [...this.tagList].sort((a, b) => a.x - b.x), n = Math.ceil(s.length / 2); s.forEach((t, k) => side[k < n ? 0 : 1].push(t));
+    side.forEach((l, r) => { l.sort((a, b) => a.y - b.y); let y = top; l.forEach(t => { t.ty = Math.max(y, t.y); y = t.ty + gap; }); y = low; [...l].reverse().forEach(t => { t.ty = Math.min(t.ty, y); y = t.ty - gap; }); y = top + 0; l.forEach(t => { if (t.ty < y) t.ty = y; y = t.ty + gap; });
+      l.forEach(t => { t.sy = t.sy === undefined || Math.abs(t.sy - t.ty) > 200 ? t.ty : t.sy + (t.ty - t.sy) * .25; const ex = r ? W - 14 - t.w : 14 + t.w, bx = r ? W - 14 - t.w : 14; t.b.style.transform = `translate(${bx.toFixed(1)}px,${(t.sy - 13).toFixed(1)}px)`; t.p.setAttribute('d', `M${ex + (r ? -4 : 4)} ${t.sy.toFixed(1)}H${ex + (r ? -18 : 18)}L${t.x.toFixed(1)} ${t.y.toFixed(1)}m-2.5 0a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0`); }); });
+  }
+
+  /* ---------- drawing ---------- */
+  size() { const r = this.stage.getBoundingClientRect(); this.W = Math.max(1, r.width); this.H = Math.max(1, r.height); this.gl.setSize(this.W, this.H, false); this.lines.setAttribute('width', this.W); this.lines.setAttribute('height', this.H); this.kick(); }
+  kick() { if (!this.raf && this.m) this.raf = requestAnimationFrame(t => this.frame(t)); }
+  frame(now) {
+    this.raf = 0; if (!this.stage.isConnected) { this.gl.dispose(); this.gl.forceContextLoss(); return; } const dt = Math.min((now - (this.last || now)) / 1000, .1); this.last = now; this.time += dt * this.speed; let again = this.speed > 0;
+    for (const o of this.spins) { const [a, w] = o.userData.spin; o.rotation[a] = w * this.time; }
+    if (this.face) { calm ? this.q.copy(this.face) : this.q.slerp(this.face, Math.min(1, dt * 5)); if (this.q.angleTo(this.face) < .01) this.face = null; again = true; } else if (this.spin && !this.hover && !this.busy) { this.q.premultiply(Q.setFromAxisAngle(Y, dt * .22)); again = true; }
+    if (!this.busy && (this.v[0] || this.v[1])) { this.q.premultiply(Q.setFromAxisAngle(Y, this.v[0] * dt)).premultiply(Q.setFromAxisAngle(X, this.v[1] * dt)).normalize(); this.v = this.v.map(v => Math.abs(v) < .02 ? 0 : v * Math.exp(-3.4 * dt)); again = true; }
+    const d = this.openTo - this.open; if (Math.abs(d) > .001) { this.open = calm ? this.openTo : this.open + d * Math.min(1, dt * 5); again = true; } else this.open = this.openTo;
+    if (Math.abs(this.zoomTo - this.zoomNow) > .001) { this.zoomNow += (this.zoomTo - this.zoomNow) * (calm ? 1 : Math.min(1, dt * 7)); again = true; }
+    for (const i of this.items()) for (const h of i.objs) { const u = h.userData; h.position.copy(u.home).addScaledVector(u.out, this.open * (i.kind === 'part' ? 1.25 : .7)); if (i.kind === 'part') h.position.y -= this.open * this.half.length() * .28; }
+    this.rig.quaternion.copy(this.q); const asp = this.W / this.H, tan = Math.tan(this.eye.fov * Math.PI / 360), R = this.half, small = this.W < 560, wide = Math.hypot(R.x, R.z) * (1 + .75 * this.open), tall = (R.y + .38 * Math.hypot(R.x, R.z)) * (1 + .8 * this.open), pad = this.opt.pad || (small ? 1.12 : this.labels ? 1.06 : 1.04), dist = Math.max(wide * pad / (tan * asp), tall * 1.12 / tan) + Math.hypot(R.x, R.z) * .22;
+    this.eye.aspect = asp; this.eye.position.z = dist / this.zoomNow; this.eye.near = dist / 200; this.eye.far = dist * 8; this.eye.setViewOffset(this.W, this.H, 0, this.opt.shift || 0, this.W, this.H); this.eye.updateProjectionMatrix(); this.eye.updateMatrixWorld();
+    if (this.mode === 'holo') for (const i of this.items()) if (i.holo) i.holo.uniforms.t.value = this.time; this.gl.render(this.scene, this.eye); this.placeTags(); if (this.seen !== false && !document.hidden && again) this.kick(); else this.last = 0;
+  }
+  at(x, y) { const ray = this.ray ||= new THREE.Raycaster(), p = new THREE.Vector2(x * 2 - 1, 1 - y * 2); ray.setFromCamera(p, this.eye); const l = []; this.m.root.traverse(o => { if (o.isMesh) l.push(o); }); const h = ray.intersectObjects(l, false).map(h => h.object.userData.c); return (this.mode === 'xray' && h.find(c => c.kind === 'part')) || h[0] || null; }
+  choose(i) { this.chosen = this.chosen === i ? null : i; this.paint(); this.opt.on?.(this.chosen, true); this.opt.pick?.(this.chosen); }
+  pointer() {
+    const v = this.canvas, T = this.touch; let moved = 0, spread = 0; const local = e => { const r = v.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
+    v.addEventListener('pointerdown', e => { v.setPointerCapture(e.pointerId); T.set(e.pointerId, [e.clientX, e.clientY]); if (T.size === 1) moved = 0; spread = 0; this.busy = true; this.v = [0, 0]; v.classList.add('drag'); });
+    v.addEventListener('pointermove', e => { const p = T.get(e.pointerId); if (!p) { if (e.pointerType === 'mouse' && this.m) this.mark(this.at(...local(e))); return; } const dx = e.clientX - p[0], dy = e.clientY - p[1]; T.set(e.pointerId, [e.clientX, e.clientY]); moved += Math.abs(dx) + Math.abs(dy); if (T.size === 2) { const [a, b] = [...T.values()], g = Math.hypot(a[0] - b[0], a[1] - b[1]); if (spread) this.zoom(g / spread); spread = g; } else { this.turn(dx * .008, this.opt.flat ? 0 : dy * .008); this.v = [dx * .16, this.opt.flat ? 0 : dy * .16]; } });
+    const up = e => { if (!T.delete(e.pointerId)) return; spread = 0; if (!T.size) { this.busy = false; v.classList.remove('drag'); if (moved < 6 && e.type === 'pointerup') { const i = this.at(...local(e)); if (i !== this.chosen) this.choose(i); } this.kick(); } };
+    v.addEventListener('pointerup', up); v.addEventListener('pointercancel', up); v.addEventListener('pointerleave', () => { if (!T.size) this.mark(null); });
+    if (this.opt.wheel) v.addEventListener('wheel', e => { e.preventDefault(); this.zoom(Math.exp(-e.deltaY * .0012)); }, { passive: false });
+    v.addEventListener('keydown', e => { const k = { ArrowLeft: [-.12, 0], ArrowRight: [.12, 0], ArrowUp: [0, -.12], ArrowDown: [0, .12] }[e.key]; if (k) { e.preventDefault(); this.turn(...k); } if (e.key === '+' || e.key === '=') this.zoom(1.12); if (e.key === '-') this.zoom(.89); });
+  }
+}

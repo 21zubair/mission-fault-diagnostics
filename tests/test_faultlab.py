@@ -1,6 +1,9 @@
 """The Python library against the website's reference values, against files in several formats, and on cases with a known answer."""
 import json, os, sys, unittest
-import numpy as np
+try:
+    import numpy as np, scipy
+except ImportError:
+    raise unittest.SkipTest('numpy and scipy are not installed')
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, os.path.join(ROOT, 'code', 'python'))
 import faultlab as fl
 REF = json.load(open(os.path.join(HERE, 'features.reference.json'))); REC = {r['id']: r for r in json.load(open(os.path.join(ROOT, 'data/real/mfpt.json')))['records']}; T = json.load(open(os.path.join(HERE, 'files/truth.json')))

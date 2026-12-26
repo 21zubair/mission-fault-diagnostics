@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mission Fault Diagnostics</title>
-<meta name="claude:search" content="An open learning platform for fault diagnosis of rotating machines, in bright soft colours. An animated atlas of 42 machines, from drones and jets to rockets, submarines, trains and turbines, lets you damage a part, see its signal and hear it. Six components open up in 3D with 56 faults. Labs cover envelope analysis, entropy, machine learning and evaluation metrics, with a searchable list of public datasets and papers.">
+<meta name="claude:search" content="An open learning platform for fault diagnosis of rotating machines, in bright soft colours. An animated atlas of 64 machines, from drones and jets to rockets, submarines, trains and turbines, lets you damage a part, see its signal and hear it. Labs cover envelope analysis, entropy and machine learning, with a searchable list of public datasets and papers.">
 <meta name="description" content="An open encyclopedia of fault diagnosis and prognosis of rotating machines: theory, 3D machines, live calculations on real data, machine learning, remaining life, public datasets and research.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23cfe8ff'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%234b6493' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%234b6493' stroke-width='2.4'/%3E%3Ccircle cx='23' cy='9' r='3.4' fill='%23ff4d40'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/art.css">
+<link rel="stylesheet" href="assets/css/themes.css">
+<script src="assets/js/theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#home" id="skip">Skip to content</a>
@@ -18,12 +20,15 @@
   <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Sections"></nav>
   <form class="find" role="search" id="find"><label class="sr" for="q">Search topics, datasets and papers</label><input id="q" type="search" placeholder="Search" autocomplete="off"></form>
+  <div data-themes></div>
 </header>
 <nav id="sub" class="subnav" aria-label="Parts of this area" hidden></nav>
 <div id="results" class="results" hidden></div>
 <main id="view" tabindex="-1"><p class="wait">Loading the page…</p></main>
 <footer class="foot">
-  <p>Free for learning and research. If you use something from here, please link to this website. Labs say whether their data are real or simulated; every dataset and paper links to its original source.</p>
+  <p>Free for learning and research. Labs say whether their data are real or simulated; every dataset and paper links to its original source.</p>
+  <p class="credit"><b>This website was made with Claude, an AI by Anthropic, under the direction of Zubair Ahmed.</b> AI can make mistakes. Please check facts, formulas, code and links against the original sources before you use them.</p>
+  <p>For education and research only. Do not use it for safety or maintenance decisions on real machines. If you use something from here, please <a href="#university-cite">cite and link this website</a>, and cite the original papers and datasets as well.</p>
   <p id="foot-links"></p>
 </footer>
 <script src="assets/vendor/katex/katex.min.js"></script>
@@ -46,6 +51,9 @@
 <script src="assets/js/labs/ai.js"></script>
 <script src="assets/js/labs/multi.js"></script>
 <script src="assets/js/labs/prognosis.js"></script>
+<script src="assets/js/readers.js"></script>
+<script src="assets/js/labs/tools.js"></script>
+<script src="assets/js/labs/graphs.js"></script>
 <script src="assets/js/labs/anatomy.js"></script>
 <script src="assets/js/labs/datasets.js"></script>
 <script src="assets/js/labs/fleet.js"></script>

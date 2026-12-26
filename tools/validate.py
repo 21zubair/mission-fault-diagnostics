@@ -38,12 +38,22 @@ for kind, g in types.items():
         need(all(len(r) == 4 for r in x["faults"]), f"types {kind}/{x['id']}: a fault needs four texts")
 listed = [i for g in topics["groups"] for i in g["sections"]]
 need(sorted(listed) == sorted(s["id"] for s in topics["sections"]), "topics.json: groups and sections do not match")
+known = {p['id'] for p in papers['papers']}
+methods = read("data/methods.json")
+for m in methods["methods"]:
+    need(m["page"] in {f"{s['id']}-{t['id']}" for s in topics["sections"] for t in s["topics"]}, f"method {m['name']}: unknown page {m['page']}")
+    need(m.get("paper") is None or m["paper"] in known, f"method {m['name']}: unknown paper")
+cases = read("data/cases.json")["cases"]
+for c in cases:
+    need(set(c["machines"]) <= machine_ids, f"case {c['id']}: unknown machine")
+    need(c["sources"] and all(x["url"].startswith("https://") for x in c["sources"]), f"case {c['id']}: no source")
+need(set(read("data/history.json")) == machine_ids, "history.json does not match the machines")
 mfpt = read("data/real/mfpt.json")
 for r in mfpt["records"]:
     need((root / "data/real/mfpt" / (r["id"] + ".wav")).exists(), f"missing recording {r['id']}")
 for s in topics["sections"]:
     for t in s["topics"]:
-        need(re.search(rf"[ {{]'?{t['id']}'?: \(\) =>", icons), f"no icon for {t['id']}")
+        need(re.search(rf"[ {{]'?({s['id']}-)?{t['id']}'?: \(\) =>", icons), f"no icon for {s['id']}-{t['id']}")
         for k in t["related"].get("topics", []):
             need(k in papers["topics"], f"{t['id']}: unknown paper topic {k}")
         page = root / "content" / s["id"] / (t["id"] + ".md")
@@ -61,11 +71,21 @@ for s in topics["sections"]:
             for l in re.findall(r"^\[lab:([\w-]+)", text, re.M):
                 need(l in labs, f"{page.name}: unknown lab {l}")
 
+for l in read("data/programme.json")["levels"]:
+    for r, _ in l["steps"]:
+        need(r in routes, f"course: unknown page {r}")
+
 fleet = read("data/machines.json")
 art = (root / "assets/js/art.js").read_text(encoding="utf-8")
+wires = "".join((root / "hangar" / f).read_text(encoding="utf-8") for f in ("air.js", "sea-land-energy.js", "industry-home.js"))
+anatomy = read("hangar/anatomy.json")
 faults = {f["id"] for f in fleet["faults"]}
 for m in fleet["machines"]:
-    need(re.search(rf"^    {m['id']}: \(\)", art, re.M), f"machine {m['id']}: no drawing in art.js")
+    if m.get("drawn", True):
+        need(re.search(rf"^    {m['id']}: \(\)", art, re.M), f"machine {m['id']}: no drawing in art.js")
+    need(re.search(rf"^  {m['id']}\(m\)", wires, re.M), f"machine {m['id']}: no 3D model in hangar/")
+    need((root / "hangar/thumbs" / f"{m['id']}.webp").exists(), f"machine {m['id']}: no picture in hangar/thumbs")
+    need(m["id"] in anatomy, f"machine {m['id']}: no text in hangar/anatomy.json")
     for d in m["datasets"]:
         need(d in ids, f"machine {m['id']}: unknown dataset {d}")
     for r in m["learn"]:
@@ -89,5 +109,5 @@ if "--links" in sys.argv:
             if getattr(e, "code", 0) in (404, 410) or not hasattr(e, "code"):  # 403 usually means "no robots", not a dead link
                 print("CHECK LINK", x["id"], x["url"], e)
 
-print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(latest)} new papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults, {sum(len(g['types']) for g in types.values())} component types")
+print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(latest)} new papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults, {sum(len(g['types']) for g in types.values())} component types, {len(methods['methods'])} methods, {len(cases)} real failures")
 sys.exit(bool(errors))

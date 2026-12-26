@@ -1,0 +1,258 @@
+{
+"quad": [
+"1922",
+"Large helicopters with four rotors were tried in the 1920s and were too hard to control. Only cheap motion sensors and small computers made the electric quadcopter an everyday machine, after about 2010."
+],
+"uav": [
+"1994",
+"Unmanned target aircraft are nearly as old as flying itself. The long-endurance surveillance drone became known with the Predator, which first flew in 1994."
+],
+"evtol": [
+"2011",
+"In 2011 a German team flew the first manned electric multicopter. Since then dozens of companies have built air taxis; certification is the hard part."
+],
+"heli": [
+"1936",
+"Paul Cornu hopped off the ground in 1907. The first really controllable helicopter flew in Germany in 1936, and Sikorsky's R-4 went into series production in the 1940s."
+],
+"turboprop": [
+"1945",
+"A jet engine that turns a propeller first flew in 1945. The Vickers Viscount of 1948 was the first turboprop airliner."
+],
+"airliner": [
+"1952",
+"The de Havilland Comet opened jet travel in 1952. Two broke up in 1954 because of metal fatigue around openings in the cabin. Since then fatigue has shaped how aircraft are designed and inspected."
+],
+"fighter": [
+"1939",
+"The first jet aircraft flew in 1939, and the first jet fighters went to war in 1944. Their engines lasted only some tens of hours."
+],
+"wing": [
+"1989",
+"Northrop flew large flying wings in the 1940s, but they were hard to control. With computers in the loop the B-2 flew in 1989."
+],
+"tiltrotor": [
+"1955",
+"The Bell XV-3 tilted its rotors in 1955, the XV-15 proved the idea in the late 1970s, and the V-22 first flew in 1989."
+],
+"cargo": [
+"1968",
+"Jet freighters that a truck can drive into date from the 1960s: the C-5 flew in 1968, the An-124 in 1982."
+],
+"bizjet": [
+"1963",
+"The first business jets came around 1960; the Learjet of 1963 made the name famous."
+],
+"tandem": [
+"1945",
+"Frank Piasecki built tandem-rotor helicopters from 1945. The Chinook first flew in 1961 and is still being made."
+],
+"airship": [
+"1852",
+"Henri Giffard flew a steam-driven airship in 1852, and the first Zeppelin rose in 1900. The fire of the Hindenburg in 1937 ended the age of hydrogen passenger airships."
+],
+"amphibian": [
+"1967",
+"The Canadair CL-215 of 1967 was designed from the start to scoop water from lakes and drop it on forest fires."
+],
+"trainer": [
+"1955",
+"The Cessna 172, first flown in 1955, has been built more often than any other aircraft."
+],
+"awacs": [
+"1960",
+"Radar went into the air during the Second World War. The Hawkeye with its turning dome first flew in 1960."
+],
+"sst": [
+"1969",
+"The Tu-144 flew on the last day of 1968, Concorde two months later. Concorde carried passengers from 1976 to 2003."
+],
+"gyro": [
+"1923",
+"Juan de la Cierva flew his autogiro in 1923. His hinged rotor blades made the helicopter possible."
+],
+"rocket": [
+"1926",
+"Robert Goddard launched the first rocket with liquid fuel in 1926. The V-2, with a turbopump, reached space in the 1940s."
+],
+"turbopump": [
+"1942",
+"The pump of the V-2 was driven by steam from hydrogen peroxide. It borrowed ideas from fire-fighting pumps."
+],
+"satellite": [
+"1957",
+"Sputnik flew in 1957. Early satellites span as a whole to stay steady; wheels inside came later and made exact pointing possible."
+],
+"station": [
+"1971",
+"Salyut 1 was the first space station, in 1971. The International Space Station has been built and repaired in orbit since 1998."
+],
+"rover": [
+"1970",
+"The first rover on another world was Lunokhod 1 on the Moon in 1970. Sojourner followed on Mars in 1997."
+],
+"ship": [
+"1956",
+"The Ideal X carried 58 containers in 1956 and changed world trade."
+],
+"submarine": [
+"1954",
+"USS Nautilus, in service from 1954, was the first submarine with nuclear power. Since then the turbine, gears and pumps have had to be as quiet as possible."
+],
+"auv": [
+"1957",
+"The University of Washington built one of the first free-swimming research vehicles in 1957."
+],
+"rig": [
+"1947",
+"In 1947 a well was drilled from a platform out of sight of land for the first time, in the Gulf of Mexico."
+],
+"carrier": [
+"1922",
+"The Japanese Hosho of 1922 was the first ship finished as an aircraft carrier from the start."
+],
+"destroyer": [
+"1975",
+"Gas turbines from aircraft entered large warships in the 1960s and 1970s. The Spruance class of 1975 used four of them."
+],
+"cruise": [
+"1998",
+"Drives in turning pods were first tried on Finnish working ships around 1990. The Elation of 1998 was the first cruise ship with them."
+],
+"lng": [
+"1959",
+"The Methane Pioneer carried the first cargo of liquefied natural gas across the Atlantic in 1959."
+],
+"hovercraft": [
+"1959",
+"The SR.N1 crossed the English Channel in 1959."
+],
+"tug": [
+"1803",
+"The steamboat Charlotte Dundas towed two barges on a Scottish canal in 1803."
+],
+"train": [
+"1964",
+"The Shinkansen started between Tokyo and Osaka in 1964 at 210 km/h."
+],
+"ev": [
+"1899",
+"Electric cars are older than most petrol cars. In 1899 an electric car was the first to pass 100 km/h."
+],
+"piston": [
+"1876",
+"Nikolaus Otto built the four-stroke engine in 1876."
+],
+"turbo": [
+"1905",
+"Alfred Büchi patented the idea of using exhaust gas to compress the intake air in 1905."
+],
+"harvester": [
+"1836",
+"Hiram Moore patented a machine in 1836 that cut and threshed in one pass. It was pulled by many horses."
+],
+"tbm": [
+"1825",
+"Marc Brunel's shield protected the workers under the Thames from 1825. Modern machines with cutting discs date from the 1950s."
+],
+"wind": [
+"1887",
+"James Blyth in Scotland and Charles Brush in the USA made electricity from wind in 1887 and 1888. The Gedser turbine of 1957 is the ancestor of today's three-blade machines."
+],
+"hydro": [
+"1827",
+"Benoît Fourneyron built the first practical water turbine in 1827; James Francis improved the inward-flow type around 1849."
+],
+"steam": [
+"1884",
+"Charles Parsons built the first modern steam turbine in 1884. It drove a small generator."
+],
+"gas": [
+"1939",
+"The first gas turbine that supplied a public power grid started in Neuchâtel, Switzerland, in 1939."
+],
+"nuclear": [
+"1954",
+"The first nuclear power station connected to a grid started in Obninsk in 1954."
+],
+"directdrive": [
+"1993",
+"Gearless turbines with a large ring generator became common in the 1990s, to get rid of the gearbox and its repairs."
+],
+"floating": [
+"2009",
+"Hywind Demo, a single floating turbine off Norway, started in 2009. The first floating wind farm followed in 2017."
+],
+"vawt": [
+"1925",
+"Georges Darrieus patented his curved upright blades in the 1920s."
+],
+"tidal": [
+"1966",
+"The tidal power station on the Rance in France has worked since 1966. Free-standing tidal turbines came after 2000."
+],
+"pump": [
+"1689",
+"Denis Papin worked on centrifugal pumps at the end of the 17th century. Curved blades made them efficient in the 19th."
+],
+"compressor": [
+"1930s",
+"Alf Lysholm developed the modern screw compressor in Sweden in the 1930s."
+],
+"blower": [
+"1556",
+"Georgius Agricola drew hand- and water-driven fans for mines in his book of 1556."
+],
+"motor": [
+"1888",
+"Galileo Ferraris and Nikola Tesla presented motors with a turning magnetic field in 1888. Mikhail Dolivo-Dobrovolsky gave them the cage rotor a year later."
+],
+"cnc": [
+"1952",
+"The first milling machine controlled by numbers was shown at MIT in 1952."
+],
+"robot": [
+"1961",
+"Unimate, the first industrial robot, started work in a General Motors factory in 1961."
+],
+"conveyor": [
+"1892",
+"Thomas Robins developed the modern belt conveyor from 1892 on, for coal and ore."
+],
+"paper": [
+"1799",
+"Louis-Nicolas Robert patented the first machine for endless paper in 1799."
+],
+"mill": [
+"1890s",
+"Ball mills have ground cement and ore since the end of the 19th century."
+],
+"kiln": [
+"1885",
+"Frederick Ransome patented the rotary kiln in 1885."
+],
+"elevator": [
+"1854",
+"Elisha Otis showed his safety brake in public in 1854: he had the rope cut above his own platform."
+],
+"washer": [
+"1900s",
+"Electric washing machines came on the market at the beginning of the 20th century."
+],
+"hdd": [
+"1956",
+"The first hard disk, the IBM 350 of 1956, had fifty disks and stored about 5 megabytes."
+],
+"ct": [
+"1971",
+"The first patient was scanned in London in 1971, with the machine of Godfrey Hounsfield."
+],
+"centrifuge": [
+"1920s",
+"Theodor Svedberg built the ultracentrifuge in the 1920s and used it to weigh proteins."
+],
+"dental": [
+"1957",
+"Drills driven by an air turbine reached dentists in 1957 and were about ten times faster than before."
+]
+}

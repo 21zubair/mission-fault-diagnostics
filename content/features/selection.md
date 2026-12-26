@@ -1,6 +1,6 @@
 # Feature selection
 
-Twenty-eight features are easy to calculate, and most of them say the same thing. Selection keeps the few that matter.
+Twenty-nine features are easy to calculate, and most of them say the same thing. Selection keeps the few that matter.
 
 [lab:select]
 

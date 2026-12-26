@@ -38,3 +38,21 @@ $$ Pro=\exp\left(-\frac{\text{std}(y_{fail})}{\text{mean}|y_{fail}-y_{start}|}\r
 ## Where to set the limit
 
 There are three honest ways: a standard such as ISO 20816 for vibration velocity, the values at which earlier machines were found damaged, or a cost calculation. Taking the last value of the same record, as many examples do, uses knowledge from the future.
+
+## Three traps
+
+1. **Smoothing with the future.** A centred moving average uses values that are not known yet. Smooth only backwards.
+2. **Scaling with the end.** Dividing by the maximum of the whole life tells the model when the end comes.
+3. **Speed and load.** Root mean square doubles when the speed rises. Compare only equal conditions, or model the condition as an input.
+
+[code:prognosis.py#smooth]
+
+> **Entropy as an indicator.** Entropy often falls when the first regular knocks appear and rises when the damage spreads. So it is not monotonic by itself. Use the distance of the whole [multiscale curve](#features-multiscale) from its healthy shape.
+
+## In Python
+
+[code:prognosis.py#monotonicity]
+
+[code:prognosis.py#prognosability]
+
+[code:learning.py#MahalanobisDetector]

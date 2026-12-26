@@ -1,0 +1,333 @@
+{
+ "updated": "2026-12-27",
+ "note": "Real failures. Every case has a public source. Add a case only with a report or another reliable page.",
+ "cases": [
+  {
+   "id": "ln-ojf",
+   "title": "A planet gear breaks and the rotor leaves the helicopter",
+   "year": 2016,
+   "place": "Turøy, Norway",
+   "machines": [
+    "heli"
+   ],
+   "parts": [
+    "gearbox",
+    "planetary",
+    "bearing"
+   ],
+   "what": "An EC225 on its way back from an oil platform lost its main rotor in level flight. All 13 people on board died.",
+   "cause": "Fatigue in one of the eight second-stage planet gears of the main gearbox. It began at a tiny pit in the bearing race inside the gear and grew below the surface.",
+   "signs": "Neither the chip detector nor the vibration system gave a warning. The investigators state that the vibration monitoring of that time could not see such a crack.",
+   "after": "The accident resembled one off Scotland in 2009 (G-REDL), after which the measures had not been enough. Certification had not considered this kind of fatigue.",
+   "sources": [
+    {
+     "title": "Accident report SL 2018/04, Norwegian Safety Investigation Authority",
+     "url": "https://nsia.no/Aviation/Published-reports/2018-04"
+    },
+    {
+     "title": "Lessons learned, FAA",
+     "url": "https://www.faa.gov/lessonslearned/rotorcraft/accidents/LN-OJF"
+    }
+   ]
+  },
+  {
+   "id": "ual232",
+   "title": "A fan disk bursts and cuts all hydraulics",
+   "year": 1989,
+   "place": "Sioux City, USA",
+   "machines": [
+    "airliner",
+    "cargo"
+   ],
+   "parts": [
+    "fan",
+    "blade"
+   ],
+   "what": "The tail engine of a DC-10 broke up in cruise. Fragments cut all three hydraulic systems. The crew steered with engine thrust alone; 111 people died and 185 survived.",
+   "cause": "A fatigue crack in the first fan disk, starting from a flaw that was in the titanium since it was made.",
+   "signs": "The crack was there at an earlier inspection and was not found.",
+   "after": "The report named the limits of people in inspection work as part of the cause, and led to changes in how titanium disks are made and inspected and how aircraft are protected against fragments.",
+   "sources": [
+    {
+     "title": "Investigation DCA89MA063, NTSB",
+     "url": "https://www.ntsb.gov/investigations/pages/dca89ma063.aspx"
+    },
+    {
+     "title": "Lessons learned, FAA",
+     "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N1819U"
+    }
+   ]
+  },
+  {
+   "id": "ual328",
+   "title": "A hollow fan blade breaks off after takeoff",
+   "year": 2021,
+   "place": "Denver, USA",
+   "machines": [
+    "airliner",
+    "cargo"
+   ],
+   "parts": [
+    "fan",
+    "blade"
+   ],
+   "what": "A fan blade of a Boeing 777 engine broke, the cowling fell off over a suburb and the engine burned. The aircraft landed safely.",
+   "cause": "Fatigue in the fan blade.",
+   "signs": "Earlier inspections had shown weak signs of cracking, but they were not recognised, and the time between inspections was too long.",
+   "after": "The investigators also criticised how the engine inlet had been designed and tested for such a failure.",
+   "sources": [
+    {
+     "title": "Investigation DCA21FA085, NTSB",
+     "url": "https://www.ntsb.gov/investigations/pages/DCA21FA085.aspx"
+    }
+   ]
+  },
+  {
+   "id": "cv22",
+   "title": "Six chip warnings and a broken pinion",
+   "year": 2023,
+   "place": "Yakushima, Japan",
+   "machines": [
+    "tiltrotor"
+   ],
+   "parts": [
+    "gearbox"
+   ],
+   "what": "A CV-22 tiltrotor crashed into the sea. Eight people died.",
+   "cause": "A pinion gear in the left proprotor gearbox broke. Why it cracked was not known when the report came out.",
+   "signs": "Vibration rose on the shaft between the engines, but the crew could not see it, because that data was read only after a flight. They did get repeated warnings of metal chips and flew on.",
+   "after": "The report names the broken gear and the decision to fly on as causes. The rule for this warning left the crew room to continue. A warning needs a clear action.",
+   "sources": [
+    {
+     "title": "Accident report of the US Air Force, USNI News",
+     "url": "https://news.usni.org/2024/08/02/investigation-into-2023-u-s-air-force-cv-22b-osprey-crash-off-japan"
+    },
+    {
+     "title": "Summary, PBS",
+     "url": "https://www.pbs.org/newshour/nation/cracks-in-gear-and-pilots-decision-to-keep-flying-led-to-osprey-crash-in-japan-air-force-says"
+    }
+   ]
+  },
+  {
+   "id": "chinook86",
+   "title": "The two rotors lose their timing",
+   "year": 1986,
+   "place": "Sumburgh, Scotland",
+   "machines": [
+    "tandem",
+    "heli"
+   ],
+   "parts": [
+    "gearbox"
+   ],
+   "what": "A Boeing 234 with oil workers crashed shortly before landing. The two overlapping rotors hit each other. 45 of 47 people died.",
+   "cause": "Fatigue of a large bevel gear in the front gearbox. It broke, and the shaft no longer kept the rotors in step.",
+   "signs": "The captain later wrote that the noise of the gear breaking up could be heard on the whole voice recording.",
+   "after": "Accidents like this one drove the introduction of vibration monitoring in North Sea helicopters.",
+   "sources": [
+    {
+     "title": "AAIB report 2/1988",
+     "url": "https://www.gov.uk/aaib-reports/2-1988-boeing-vertol-bv-234-lr-g-bwfc-6-november-1986"
+    },
+    {
+     "title": "Written answer in the UK Parliament",
+     "url": "https://api.parliament.uk/historic-hansard/written-answers/1987/jan/22/helicopter-accident-sumburgh"
+    },
+    {
+     "title": "The captain’s own account, Air Facts Journal",
+     "url": "https://airfactsjournal.com/?p=20519"
+    }
+   ]
+  },
+  {
+   "id": "f35",
+   "title": "A seal rubs too hard",
+   "year": 2014,
+   "place": "Eglin, USA",
+   "machines": [
+    "fighter",
+    "wing"
+   ],
+   "parts": [
+    "fan"
+   ],
+   "what": "The engine of an F-35A came apart during takeoff and the aircraft burned. The pilot got out. The damage was over 50 million dollars.",
+   "cause": "A part of the third fan stage rubbed too hard against its seal, became far too hot and cracked. The rotor arm broke later.",
+   "signs": "Other engines were checked for signs of the same rubbing.",
+   "after": "At first a special flight manoeuvre widened the gap gently; then the seal was made with a groove from the start.",
+   "sources": [
+    {
+     "title": "US Air Force, Air Education and Training Command",
+     "url": "https://www.aetc.af.mil/News/Article-Display/Article/590754/f-35-accident-investigation-complete"
+    },
+    {
+     "title": "Air & Space Forces Magazine",
+     "url": "https://airandspaceforces.com/aib-report-on-f-35a-engine-fire-released"
+    }
+   ]
+  },
+  {
+   "id": "h2f8",
+   "title": "Bubbles break a pump blade",
+   "year": 1999,
+   "place": "Tanegashima, Japan",
+   "machines": [
+    "rocket",
+    "turbopump"
+   ],
+   "parts": [
+    "pump",
+    "blade"
+   ],
+   "what": "The main engine of the eighth H-II rocket stopped about four minutes after launch, and the rocket was lost.",
+   "cause": "Fatigue of a blade of the inducer, the first wheel of the hydrogen pump. Rotating cavitation, perhaps together with resonance, shook the blade.",
+   "signs": "The engine was found and lifted from the sea floor, 3,000 m deep. Only then could the broken blade be examined.",
+   "after": "The lesson: the fluid itself can shake a blade until it cracks. No part has to touch it.",
+   "sources": [
+    {
+     "title": "Failure Knowledge Database, Japan",
+     "url": "https://shippai.org/fkd/en/cfen/CB1011004.html"
+    },
+    {
+     "title": "Search and recovery of the engine, J-STAGE",
+     "url": "https://www.jstage.jst.go.jp/article/amstec/8/1/8_3/_article/-char/en"
+    }
+   ]
+  },
+  {
+   "id": "sarj",
+   "title": "A bearing of three metres peels in space",
+   "year": 2007,
+   "place": "International Space Station",
+   "machines": [
+    "station",
+    "satellite"
+   ],
+   "parts": [
+    "bearing"
+   ],
+   "what": "One of the two large joints that turn the solar panels began to need more motor current. Astronauts found metal flakes and a damaged ring.",
+   "cause": "Too little lubrication. Friction tilted the rollers, their edges pressed too hard and broke the hard surface layer.",
+   "signs": "Two signs came early: a rising motor current, about 83 days after installation, and a camera that shook.",
+   "after": "Astronauts cleaned and greased the ring and replaced the roller units. Current and vibration fell.",
+   "sources": [
+    {
+     "title": "Root cause investigation, NASA",
+     "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20090034477.pdf"
+    },
+    {
+     "title": "Lessons learned, NASA/TP-2011-217116",
+     "url": "https://ntrs.nasa.gov/api/citations/20110015384/downloads/20110015384.pdf"
+    }
+   ]
+  },
+  {
+   "id": "palestine",
+   "title": "A wheel bearing burns and an axle breaks",
+   "year": 2023,
+   "place": "East Palestine, USA",
+   "machines": [
+    "train"
+   ],
+   "parts": [
+    "bearing"
+   ],
+   "what": "38 wagons of a freight train derailed. Chemicals burned and people had to leave their homes.",
+   "cause": "A wheel bearing overheated until the axle broke off.",
+   "signs": "Detectors beside the track measured a rising temperature, but the alarm came only at the last one, when it was too late to stop.",
+   "after": "The investigators asked for better rules for detectors: alarm limits, distances, and a look at the trend instead of one value.",
+   "sources": [
+    {
+     "title": "Report RIR-24-05, NTSB",
+     "url": "https://www.ntsb.gov/news/press-releases/pages/nr20240625.aspx"
+    }
+   ]
+  },
+  {
+   "id": "sayano",
+   "title": "Vibration breaks the bolts of a turbine cover",
+   "year": 2009,
+   "place": "Sayano-Shushenskaya, Russia",
+   "machines": [
+    "hydro"
+   ],
+   "parts": [
+    "pump"
+   ],
+   "what": "The cover of turbine 2 tore off. Water threw the machine out of its seat and flooded the hall. 75 people died.",
+   "cause": "The studs of the cover had cracked by fatigue. 41 of 49 studs found later had fatigue cracks.",
+   "signs": "This turbine had vibrated strongly for a long time and was run again and again through a range that was known to be rough. The data showed it, nobody stopped it.",
+   "after": "A vibration limit is worth nothing if crossing it has no consequence.",
+   "sources": [
+    {
+     "title": "Process Safety Beacon, AIChE",
+     "url": "https://www.aiche.org/sites/default/files/docs/pages/hydropower_station_flooding_dec2026.pdf"
+    },
+    {
+     "title": "Lessons to be learnt, Engineering New Zealand",
+     "url": "https://www.engineeringnz.org/documents/1335/Lesson_Learnt_6__Sayano_Failure_-_FINAL.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hywind",
+   "title": "Five floating turbines go home for new bearings",
+   "year": 2024,
+   "place": "Hywind Scotland",
+   "machines": [
+    "floating",
+    "directdrive",
+    "wind"
+   ],
+   "parts": [
+    "bearing"
+   ],
+   "what": "All five turbines of the first floating wind farm were towed to Norway, and their main bearings were replaced.",
+   "cause": "The main bearings had to be replaced. We found no public description of the exact damage.",
+   "signs": "Operating data showed that heavy maintenance was needed, so the work could be planned for the calm summer months.",
+   "after": "At sea a large bearing cannot simply be changed on site. Here an early warning decides between a planned tow and a lost winter.",
+   "sources": [
+    {
+     "title": "Equinor",
+     "url": "https://www.equinor.com/news/uk/heavy-maintenance-campaign-completed-on-hywind-scotland-floating-offshore-wind-farm"
+    },
+    {
+     "title": "American Journal of Transportation",
+     "url": "https://ajot.com/insights/full/ai-equinor-says-scotland-floating-wind-turbine-flaw-has-been-repaired"
+    }
+   ]
+  },
+  {
+   "id": "crystal",
+   "title": "Two pump shafts break in three years",
+   "year": 1986,
+   "place": "Crystal River, USA",
+   "machines": [
+    "nuclear",
+    "pump"
+   ],
+   "parts": [
+    "shaft",
+    "pump"
+   ],
+   "what": "The shaft of a reactor coolant pump broke and the reactor shut itself down. In January 1989 a second shaft broke.",
+   "cause": "Cracks in the shaft.",
+   "signs": "Just before the shutdown the monitor on the motor frame showed high vibration.",
+   "after": "The regulator warned all operators, twice. At another plant in 1993, slowly rising vibration at one and two times shaft speed revealed a cracked shaft in time.",
+   "sources": [
+    {
+     "title": "Information Notice 86-19, US NRC",
+     "url": "https://www.nrc.gov/reading-rm/doc-collections/gen-comm/info-notices/1986/in86019.html"
+    },
+    {
+     "title": "Information Notice 89-15, US NRC",
+     "url": "https://www.nrc.gov/reading-rm/doc-collections/gen-comm/info-notices/1989/in89015.html"
+    },
+    {
+     "title": "A cracked shaft found in time, 1993",
+     "url": "https://www.nrc.gov/docs/ML1722/ML17228A546.pdf"
+    }
+   ]
+  }
+ ]
+}

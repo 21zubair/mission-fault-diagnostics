@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "count": 119,
  "credit": "Facts for entries marked \"bauler\" come from awesome-bearing-dataset and BearingDatasets by Victor Bauler (MIT licence). Notes are our own.",
  "datasets": [
@@ -32,7 +32,11 @@
    "size": "0.7 GB",
    "note": "The common reference point. Use it to check that code works, not to prove a method: several files are nearly trivial to separate and only one healthy bearing was recorded.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 2,
+   "vary": [
+    "load"
+   ]
   },
   {
    "id": "xjtu-sy",
@@ -63,7 +67,12 @@
    "size": "4.4 GB",
    "note": "Fifteen bearings run to natural failure under three conditions. A standard choice for degradation tracking and remaining useful life.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 2,
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "seu",
@@ -97,7 +106,12 @@
    "size": "1.6 GB",
    "note": "Eight channels from a drivetrain simulator with separate bearing and gear subsets. Heavily used in transfer learning papers.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 8,
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "hustbearing",
@@ -128,7 +142,10 @@
    "size": "1.2 GB",
    "note": "Ten constant speeds plus one varying profile and two severities. Built with domain generalisation studies in mind.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "paderborn",
@@ -161,7 +178,11 @@
    "size": "5.4 GB",
    "note": "Real fatigue damage next to artificial damage, with vibration and motor current. The best public set for an honest bearing-wise split.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "paderborn-rtf",
@@ -193,7 +214,11 @@
    "size": "152 GB",
    "note": "Seventeen life tests under randomly varying speed and load. Large (about 150 GB), and much closer to service conditions than constant-speed tests.",
    "star": false,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "ims",
@@ -224,7 +249,9 @@
    "size": "1.1 GB",
    "note": "Three life tests with four bearings on one shaft. Labels exist only for the final state, so the onset of damage must be estimated.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 4,
+   "vary": []
   },
   {
    "id": "ottawa-2018",
@@ -256,7 +283,10 @@
    "size": "0.8 GB",
    "note": "Speed rises, falls or both within each record, with an encoder channel. The natural test bed for order tracking.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "uored",
@@ -292,7 +322,8 @@
    "size": "0.3 GB",
    "note": "Each bearing is recorded healthy, developing and faulty, so every bearing is its own reference.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": []
   },
   {
    "id": "kaist-rtf",
@@ -360,7 +391,10 @@
    "size": "4.3 GB",
    "note": "Vibration, sound, temperature and motor current recorded together, with misalignment and unbalance as well as bearing faults. Good for fusion studies.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "load"
+   ]
   },
   {
    "id": "kaist-speed",
@@ -394,7 +428,10 @@
    "size": "21.4 GB",
    "note": "",
    "star": false,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "femto",
@@ -426,7 +463,12 @@
    "size": "1.2 GB",
    "note": "The PHM 2012 challenge data: seventeen accelerated life tests, no fault-type labels.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 2,
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "hust-hanoi",
@@ -457,7 +499,10 @@
    "size": "0.7 GB",
    "note": "Five bearing sizes with single and compound faults, so bearing-wise splits are possible. Not the same as HUSTbearing from Wuhan.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "load"
+   ]
   },
   {
    "id": "dirg",
@@ -489,7 +534,12 @@
    "size": "3.2 GB",
    "note": "Aeronautical roller bearings at up to 30,000 rpm, plus an endurance test. One of the few high-speed aerospace-type sets.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 6,
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "jnu",
@@ -520,7 +570,11 @@
    "size": "0.08 GB",
    "note": "Small and simple: four states at three speeds. Often used as a cross-speed transfer task.",
    "star": false,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 1,
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "unsw",
@@ -551,7 +605,10 @@
    "size": "9.7 GB",
    "note": "Naturally growing spalls measured at four speeds with encoder and load signals. Strong for severity estimation.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "sdol",
@@ -614,7 +671,11 @@
    "size": "0.06 GB",
    "note": "A small rig set plus three real machines, one of them a wind turbine. Good for teaching envelope analysis.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 1,
+   "vary": [
+    "load"
+   ]
   },
   {
    "id": "mafaulda",
@@ -647,7 +708,11 @@
    "size": "12.9 GB",
    "note": "Unbalance, misalignment and bearing faults over many speeds, with a microphone channel. The first stop for shaft faults.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 8,
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "phm09",
@@ -679,7 +744,12 @@
    "size": "0.53 GB",
    "note": "Challenge data where gear, bearing and shaft faults occur together. Hard, multi-label and realistic.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 2,
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "sdust",
@@ -745,7 +815,10 @@
    "size": "2.9 GB",
    "note": "A dual-rotor aero-engine rig with 28 speed pairs, rotor displacement and casing vibration. The main public vibration set for aero-engine bearings.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "mcc5-gearbox",
@@ -779,7 +852,11 @@
    "size": "6.9 GB",
    "note": "Gear faults and gear-bearing compounds while speed and load change, with torque and key-phase signals. A modern replacement for constant-speed gear data.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "susu",
@@ -873,7 +950,10 @@
    "size": "1.97 GB",
    "note": "Full run-up and run-down from 0 to 3000 rpm with speed pulses. Useful for angular resampling practice.",
    "star": false,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "nln-emp",
@@ -939,7 +1019,10 @@
    "size": null,
    "note": "One month from one turbine with a dated gearbox bearing failure. Small enough to understand completely.",
    "star": false,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "id": "uoemd",
@@ -1330,7 +1413,12 @@
    "size": "30.4 GB",
    "note": "Motor, gearbox and axle box of a train bogie on 24 channels. Excellent for system-level diagnosis.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 24,
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "haust-ldv",
@@ -1522,7 +1610,10 @@
    "size": "14.5 GB",
    "note": "Very low speed (2 to 12 rpm), like yaw and pitch bearings.",
    "star": false,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "vibrobox",
@@ -1618,7 +1709,11 @@
    "size": "38.8 GB",
    "note": "A designed experiment over speed, load and mounting, made to study domain shift.",
    "star": false,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "moira",
@@ -2039,7 +2134,10 @@
    "size": "11.7 GB",
    "note": "A scaled pitch bearing at 1 to 3 rpm with vibration and acoustic channels.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "id": "hdu-pt500",
@@ -2551,7 +2649,11 @@
    "size": "0.77 GB",
    "note": "Sound-based anomaly detection with deliberate domain shift.",
    "star": false,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 1,
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "id": "selcuk",
@@ -2650,7 +2752,11 @@
    "size": "9.2 GB",
    "note": "",
    "star": false,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "id": "im-vacd",
@@ -2847,7 +2953,11 @@
    "size": "0.22 GB",
    "note": "Fifty daily records from a real 2 MW turbine while an inner race fault grew. Ideal for learning health indicators.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "channels": 1,
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "id": "sca",
@@ -2878,7 +2988,10 @@
    "size": "0.84 GB",
    "note": "Months of measurements from working machines in a pulp and paper mill. Field data, so labels are scarce and messy.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "id": "lbf-wt",
@@ -2912,7 +3025,10 @@
    "size": null,
    "note": "A 750 W turbine outdoors in real wind, with imbalance, pitch and bearing faults.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "id": "care",
@@ -2943,7 +3059,10 @@
    "size": null,
    "note": "95 event windows from 36 turbines in three wind farms, with documented faults. The reference benchmark for SCADA anomaly detection.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "id": "lulea",
@@ -2977,7 +3096,10 @@
    "size": null,
    "note": "46 months of vibration from six turbines, including two bearing failures. Failure dates are only in the paper.",
    "star": true,
-   "src": "bauler"
+   "src": "bauler",
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "id": "dtu-wec",
@@ -3044,7 +3166,10 @@
     "speed"
    ],
    "url": "https://github.com/Liudd-BJUT/WT-planetary-gearbox-dataset",
-   "full": "WT planetary gearbox (BJUT)"
+   "full": "WT planetary gearbox (BJUT)",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "yearApprox": false,
@@ -3078,7 +3203,10 @@
     "speed"
    ],
    "url": "https://doi.org/10.6084/m9.figshare.32025606",
-   "full": "SNU planetary gearbox"
+   "full": "SNU planetary gearbox",
+   "vary": [
+    "speed"
+   ]
   },
   {
    "yearApprox": false,
@@ -3112,7 +3240,11 @@
     "vibration"
    ],
    "url": "https://zenodo.org/records/24981437",
-   "full": "UT Dallas planetary degradation"
+   "full": "UT Dallas planetary degradation",
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "yearApprox": false,
@@ -3180,7 +3312,11 @@
     "speed"
    ],
    "url": "https://github.com/CH-0909/UM-Gearbox-Dataset",
-   "full": "UM gearbox"
+   "full": "UM gearbox",
+   "vary": [
+    "speed",
+    "load"
+   ]
   },
   {
    "yearApprox": false,
@@ -3212,7 +3348,8 @@
     "vibration"
    ],
    "url": "https://doi.org/10.6084/m9.figshare.6127874",
-   "full": "UConn gear"
+   "full": "UConn gear",
+   "channels": 1
   },
   {
    "yearApprox": false,
@@ -3276,7 +3413,11 @@
     "vibration"
    ],
    "url": "https://catalog.data.gov/dataset/gearbox-fault-diagnosis-data",
-   "full": "DOE gearbox fault data"
+   "full": "DOE gearbox fault data",
+   "channels": 4,
+   "vary": [
+    "load"
+   ]
   },
   {
    "yearApprox": true,
@@ -3311,7 +3452,8 @@
     "speed"
    ],
    "url": "https://data.openei.org/submissions/738",
-   "full": "NREL gearbox reliability"
+   "full": "NREL gearbox reliability",
+   "channels": 8
   },
   {
    "yearApprox": false,
@@ -3343,7 +3485,11 @@
     "gas-path sensors"
    ],
    "url": "https://data.nasa.gov/dataset/simulating-degradation-data-for-prognostic-algorithm-development",
-   "full": "C-MAPSS turbofan"
+   "full": "C-MAPSS turbofan",
+   "channels": 21,
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "yearApprox": false,
@@ -3376,7 +3522,10 @@
     "flight conditions"
    ],
    "url": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
-   "full": "N-CMAPSS turbofan"
+   "full": "N-CMAPSS turbofan",
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "yearApprox": false,
@@ -3408,7 +3557,10 @@
     "SCADA"
    ],
    "url": "https://doi.org/10.5281/zenodo.5841833",
-   "full": "Kelmarsh wind farm"
+   "full": "Kelmarsh wind farm",
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "yearApprox": false,
@@ -3440,7 +3592,10 @@
     "SCADA"
    ],
    "url": "https://doi.org/10.5281/zenodo.5946808",
-   "full": "Penmanshiel wind farm"
+   "full": "Penmanshiel wind farm",
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "yearApprox": false,
@@ -3473,7 +3628,11 @@
     "sound"
    ],
    "url": "https://doi.org/10.5281/zenodo.3384388",
-   "full": "MIMII"
+   "full": "MIMII",
+   "channels": 8,
+   "vary": [
+    "conditions"
+   ]
   },
   {
    "yearApprox": false,
@@ -3507,7 +3666,8 @@
     "gyroscope"
    ],
    "url": "https://github.com/AeroLabPUT/UAV_measurement_data",
-   "full": "PADRE drone propellers"
+   "full": "PADRE drone propellers",
+   "channels": 24
   },
   {
    "yearApprox": true,
@@ -3707,7 +3867,8 @@
     "telemetry"
    ],
    "url": "https://doi.org/10.5281/zenodo.12528695",
-   "full": "ESA Anomaly Dataset"
+   "full": "ESA Anomaly Dataset",
+   "channels": 76
   },
   {
    "yearApprox": false,
@@ -3771,7 +3932,8 @@
     "telemetry"
    ],
    "url": "https://github.com/khundman/telemanom",
-   "full": "SMAP and MSL telemetry"
+   "full": "SMAP and MSL telemetry",
+   "channels": 82
   },
   {
    "yearApprox": false,
@@ -3873,7 +4035,11 @@
     "temperature"
    ],
    "url": "https://doi.org/10.18434/M31962",
-   "full": "UR5 degradation"
+   "full": "UR5 degradation",
+   "vary": [
+    "speed",
+    "load"
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "topics": {
   "signal": "Signal processing",
   "entropy": "Entropy features",
@@ -645,10 +645,10 @@
   {
    "id": "dg-survey-2025",
    "title": "Domain generalization for rotating machinery fault diagnosis: A survey",
-   "authors": "",
+   "authors": "Y. Xiao, H. Shao, S. Yan, J. Wang, Y. Peng, B. Liu",
    "year": 2025,
    "venue": "Advanced Engineering Informatics 64, 103063",
-   "url": "https://scholar.google.com/scholar?q=%22Domain+generalization+for+rotating+machinery+fault+diagnosis%3A+A+survey%22",
+   "url": "https://doi.org/10.1016/j.aei.2024.103063",
    "kind": "review",
    "topics": [
     "transfer"
@@ -2830,6 +2830,174 @@
    "summary": "Combines a Wiener process with a physics-informed network for bearing life.",
    "start": false,
    "added": "2026-12-26"
+  },
+  {
+   "id": "hypergraph-2026",
+   "title": "Hyperbolic Hypergraph Neural Networks for Hierarchical Fault Diagnosis in Rotating Machinery",
+   "authors": "L. Pan, K. H. Bwar, R. Chai, Y. Wang, B. X. Chai",
+   "year": 2026,
+   "venue": "Sensors 26(14), 4549",
+   "url": "https://doi.org/10.3390/s26144549",
+   "kind": "method",
+   "topics": [
+    "graph"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "summary": "Joins several views of one vibration signal by group connections, in a curved space made for hierarchies. Tested on CWRU and MFPT, where many methods come close to perfect, so check how the data were split.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hetgraph-2026",
+   "title": "Multi-modal and multi-condition fault diagnosis of rotating machinery via a heterogeneous graph learning framework",
+   "authors": "X. Han, Y. Cao, P. Hu, W. Feng",
+   "year": 2026,
+   "venue": "Information Fusion 130, 104106",
+   "url": "https://doi.org/10.1016/j.inffus.2025.104106",
+   "kind": "method",
+   "topics": [
+    "graph",
+    "fusion",
+    "transfer"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "summary": "Different kinds of sensors on a gas turbine rig become different kinds of nodes. Nearly perfect when data of the new condition may be used, about 83% when that condition is unseen.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "causal-2025",
+   "title": "Research, application, and challenges of causal inference in industrial fault diagnosis: A survey",
+   "authors": "Bo Li et al.",
+   "year": 2025,
+   "venue": "Engineering Applications of Artificial Intelligence 158, 111376",
+   "url": "https://doi.org/10.1016/j.engappai.2025.111376",
+   "kind": "review",
+   "topics": [
+    "xai",
+    "model"
+   ],
+   "machines": [],
+   "summary": "Sorts causal methods by the problem they solve: how a fault spreads, what caused it, and why a model decides as it does.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tsfm-review-2026",
+   "title": "Time Series Foundation Models: Architectures, Adaptation Strategies, and Applications in Predictive Maintenance",
+   "authors": "Y. Ammouri, Y. Karfa Bekali, R. Saidi",
+   "year": 2026,
+   "venue": "ICATH 2026, Engineering Proceedings 168, 88",
+   "url": "https://doi.org/10.3390/engproc2026168088",
+   "kind": "review",
+   "topics": [
+    "foundation",
+    "prognostics"
+   ],
+   "machines": [],
+   "summary": "A short overview of large models trained on many time series, and of ways to adapt them to maintenance.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "gnn-2009",
+   "title": "The Graph Neural Network Model",
+   "authors": "F. Scarselli, M. Gori, A. C. Tsoi, M. Hagenbuchner, G. Monfardini",
+   "year": 2009,
+   "venue": "IEEE Transactions on Neural Networks 20(1), 61-80",
+   "url": "https://doi.org/10.1109/TNN.2008.2005605",
+   "kind": "foundation",
+   "topics": [
+    "graph"
+   ],
+   "machines": [],
+   "summary": "An early complete theory of networks that work on graphs.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "gcn-2017",
+   "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+   "authors": "T. N. Kipf, M. Welling",
+   "year": 2017,
+   "venue": "ICLR; arXiv 1609.02907",
+   "url": "https://arxiv.org/abs/1609.02907",
+   "kind": "foundation",
+   "topics": [
+    "graph"
+   ],
+   "machines": [],
+   "summary": "The simple layer that most graph networks for machines start from.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "gat-2018",
+   "title": "Graph Attention Networks",
+   "authors": "P. Veličković et al.",
+   "year": 2018,
+   "venue": "ICLR; arXiv 1710.10903",
+   "url": "https://arxiv.org/abs/1710.10903",
+   "kind": "foundation",
+   "topics": [
+    "graph"
+   ],
+   "machines": [],
+   "summary": "Learns how much each neighbour counts.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "sage-2017",
+   "title": "Inductive Representation Learning on Large Graphs",
+   "authors": "W. L. Hamilton, R. Ying, J. Leskovec",
+   "year": 2017,
+   "venue": "NeurIPS; arXiv 1706.02216",
+   "url": "https://arxiv.org/abs/1706.02216",
+   "kind": "foundation",
+   "topics": [
+    "graph"
+   ],
+   "machines": [],
+   "summary": "GraphSAGE learns a rule for combining neighbours, so it also works for nodes it has never seen.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hgnn-2019",
+   "title": "Hypergraph Neural Networks",
+   "authors": "Y. Feng, H. You, Z. Zhang, R. Ji, Y. Gao",
+   "year": 2019,
+   "venue": "AAAI 33(1), 3558-3565",
+   "url": "https://doi.org/10.1609/aaai.v33i01.33013558",
+   "kind": "foundation",
+   "topics": [
+    "graph"
+   ],
+   "machines": [],
+   "summary": "Connections that join whole groups of nodes instead of pairs.",
+   "start": false,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "rcmde-2017",
+   "title": "Refined Composite Multiscale Dispersion Entropy and its Application to Biomedical Signals",
+   "authors": "H. Azami, M. Rostaghi, D. Abásolo, J. Escudero",
+   "year": 2017,
+   "venue": "IEEE Transactions on Biomedical Engineering 64(12), 2872-2879",
+   "url": "https://doi.org/10.1109/TBME.2017.2679136",
+   "kind": "foundation",
+   "topics": [
+    "entropy"
+   ],
+   "machines": [],
+   "summary": "Dispersion entropy over many scales, and an averaged form that is more stable for short signals.",
+   "start": false,
+   "added": "2026-12-25"
   }
  ]
 }

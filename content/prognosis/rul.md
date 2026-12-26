@@ -44,3 +44,5 @@ If you have many old histories, find those that look most like today, and averag
 - The exponential model expects ever faster growth, but this fault grew more steadily. So the prediction is too early, and its narrow interval gives false safety.
 - Choose *steady* growth and compare.
 - The interval covers only noise and unknown parameters. It does **not** cover the choice of the model. That is the most common mistake in published intervals.
+
+The formulas above, a physical model and similarity are worked out in Python on the [next page](#prognosis-models).

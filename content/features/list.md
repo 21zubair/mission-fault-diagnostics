@@ -1,6 +1,6 @@
-# All 28 features, on real data
+# All 29 features, on real data
 
-A feature turns thousands of samples into one number. This table calculates 28 of them from real recordings and compares a healthy bearing with a damaged one.
+A feature turns thousands of samples into one number. This table calculates 29 of them from real recordings and compares a healthy bearing with a damaged one.
 
 [lab:featcalc]
 
@@ -20,7 +20,7 @@ Below 1 the two groups overlap a lot. Above 3 a single limit nearly separates th
 
 **Frequency.** With power $P_k$ at frequency $f_k$ and $p_k=P_k/\sum P_k$, the features are moments of the spectrum: its centre, its width, its shape.
 
-**Entropy.** How unpredictable is the pattern? Entropy does not ask how large the vibration is. [Entropy, step by step](#features-entropy) shows how each one is calculated.
+**Entropy.** How unpredictable is the pattern? Entropy does not ask how large the vibration is. Lempel–Ziv complexity belongs here too: it counts how many new words appear when the signal is read as 0 and 1. [Entropy, step by step](#features-entropy) shows how each one is calculated.
 
 **Envelope.** The only family that knows the bearing. It reads the size of the line at a frequency that you calculated from the geometry.
 

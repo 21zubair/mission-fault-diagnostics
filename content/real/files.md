@@ -7,7 +7,7 @@ Some labs on this website calculate with real recordings. Here is what they are,
 | File | Content | Origin | Licence |
 |---|---|---|---|
 | `data/real/mfpt/*.wav` | 20 recordings of a bearing, 2 s each, 24,414 Hz | MFPT Society, provided by Eric Bechhoefer, via [MathWorks on GitHub](https://github.com/mathworks/RollingElementBearingFaultDiagnosis-Data) | CC BY-NC-SA 4.0 |
-| `data/real/mfpt.json` | 28 features of 448 windows | calculated from the above | CC BY-NC-SA 4.0 |
+| `data/real/mfpt.json` | 29 features of 448 windows | calculated from the above | CC BY-NC-SA 4.0 |
 | `data/real/wind.json` | 25 features and the envelope spectrum of 50 days | wind turbine bearing, Green Power Monitoring Systems, via [MathWorks on GitHub](https://github.com/mathworks/WindTurbineHighSpeedBearingPrognosis-Data) | CC BY-NC-SA 4.0 |
 | `data/real/cmapss.json` | 14 sensors, 100 engines of FD001 and 40 of FD002 | [NASA C-MAPSS](https://data.nasa.gov/dataset/simulating-degradation-data-for-prognostic-algorithm-development), simulated | provided by NASA for public use; cite [Saxena et al. 2008](https://doi.org/10.1109/PHM.2008.4711414) |
 

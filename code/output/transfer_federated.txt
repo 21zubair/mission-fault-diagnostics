@@ -1,0 +1,4 @@
+Same machine 89 %, new machine 61 %, after CORAL 90 %
+MMD before 0.214, after 0.002
+alpha 100.0: each site alone 81 %, together with FedAvg 90 %
+alpha   0.3: each site alone 60 %, together with FedAvg 86 %

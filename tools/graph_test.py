@@ -41,14 +41,14 @@ def graph(kind, X, tr):
 
 def train(X, Y, tr, te, kind, seed):
     r = np.random.default_rng(seed); mu, sd = X[tr].mean(0), X[tr].std(0) + 1e-9
-    Z = np.concatenate([(X - mu) / sd, np.broadcast_to(np.eye(4), (len(X), 4, 4))], 2); A = graph(kind, (X - mu) / sd, tr); d = Z.shape[2]
+    Z = np.concatenate([(X - mu) / sd, np.broadcast_to(np.eye(4), (len(X), 4, 4))], 2).astype('f4'); A = graph(kind, (X - mu) / sd, tr).astype('f4'); d = Z.shape[2]
     flat = kind == 'flat'
     if flat: Z = np.broadcast_to(Z[:, None, :, :-4].reshape(len(X), 1, -1), (len(X), 1, 4 * 54))
     def neigh(H, perm): H = H if perm is None else H[perm]; return np.einsum('ij,bjk->bik', A, H)
     he = lambda a, b: r.normal(size=(a, b)) * np.sqrt(2 / a)
     if flat: P = [he(216, 2 * HID), np.zeros(2 * HID), he(2 * HID, 4) * .3, np.zeros(4)]
     else: P = [he(d, HID) * .7, he(d, HID) * .7, np.zeros(HID), he(HID, HID) * .7, he(HID, HID) * .7, np.zeros(HID), he(HID, 1) * .3, np.zeros(1)]
-    m = [np.zeros_like(p) for p in P]; v = [np.zeros_like(p) for p in P]; xt, yt = Z[tr], Y[tr]; n = yt.size; pos = yt.mean(); wt = np.where(yt > 0, .5 / pos, .5 / (1 - pos))
+    P = [p.astype('f4') for p in P]; m = [np.zeros_like(p) for p in P]; v = [np.zeros_like(p) for p in P]; xt, yt = Z[tr], Y[tr]; n = yt.size; pos = yt.mean(); wt = np.where(yt > 0, .5 / pos, .5 / (1 - pos)).astype('f4'); yt = yt.astype('f4')
     for t in range(1, EPOCHS + 1):
         if flat:
             x = xt[:, 0]; h = np.maximum(0, x @ P[0] + P[1]); o = h @ P[2] + P[3]; g = (1 / (1 + np.exp(-o)) - yt) * wt / n; gh = (g @ P[2].T) * (h > 0); G = [x.T @ gh, gh.sum(0), h.T @ g, g.sum(0)]
@@ -70,7 +70,12 @@ def job(a):
 KINDS = ['flat', 'none', 'mixed', 'frame', 'measured', 'all']
 if __name__ == '__main__':
     X, Y, F, codes = load(sys.argv[1]); print(X.shape, len(codes), Y.mean())
-    with Pool(2) as p: R = p.map(job, [(k, s, q) for k in KINDS for s in range(SEEDS) for q in range(len(codes))], chunksize=4)
+    part = sys.argv[2] + '.part'; done = {}
+    if os.path.exists(part): done = {tuple(a[:3]): np.array(a[3]) for a in map(json.loads, open(part))}               # a stopped run goes on where it was
+    todo = [(k, s, q) for s in range(SEEDS) for k in KINDS for q in range(len(codes)) if (k, s, q) not in done]
+    with Pool(2) as p, open(part, 'a') as out:
+        for k, s, q, o in p.imap_unordered(job, todo, chunksize=2): done[k, s, q] = o; out.write(json.dumps([k, s, q, o.astype(int).tolist()]) + '\n'); out.flush()
+    R = [(*a, np.array(o).astype(bool)) for a, o in done.items()]
     out = {}
     for k in KINDS:
         S, flights = [], []
@@ -80,4 +85,4 @@ if __name__ == '__main__':
                 if kk == k and ss == s: P[F == q] = o
             t = Y > 0; S.append([(P[t].mean() + (~P[~t]).mean()) / 2, P[t].mean(), (P & ~t).sum() / (~t).sum(), (P == t).all(1).mean()]); flights.append([(P[F == q] == t[F == q]).all(1).mean() for q in range(len(codes))])
         S = np.array(S); fl = np.mean(flights, 0); out[k] = dict(balanced=round(S[:, 0].mean(), 4), sd=round(S[:, 0].std(ddof=1), 4), found=round(S[:, 1].mean(), 4), false=round(S[:, 2].mean(), 4), all4=round(S[:, 3].mean(), 4), all4sd=round(S[:, 3].std(ddof=1), 4), flights=[round(v, 3) for v in fl]); print(k, {a: b for a, b in out[k].items() if a != 'flights'})
-    json.dump(dict(source='PADRE, Parrot Bebop 2, https://github.com/AeroLabPUT/UAV_measurement_data', flights=codes, windows=len(Y), seconds=N / FS, seeds=SEEDS, results=out), open(sys.argv[2], 'w'), indent=1)
+    os.remove(part); json.dump(dict(source='PADRE, Parrot Bebop 2, https://github.com/AeroLabPUT/UAV_measurement_data', flights=codes, windows=len(Y), seconds=N / FS, seeds=SEEDS, results=out), open(sys.argv[2], 'w'), indent=1)

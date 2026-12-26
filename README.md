@@ -1,6 +1,8 @@
 # Mission Fault Diagnostics
 
-An open encyclopedia of fault diagnosis and prognosis of rotating machines, from palm-size drones to launch rockets, submarines and wind turbines: theory with equations, 3D machines, labs that calculate on **real recordings**, machine learning, remaining useful life, 119 public datasets and a growing paper library.
+An open encyclopedia and course for condition monitoring, fault diagnosis and fault prognosis of rotating machines, from palm-size drones to launch rockets, submarines and wind turbines: theory with equations, 64 machines in 3D, labs that calculate on **real recordings** or on **your own files**, machine learning, remaining useful life, a tested code library in Python and MATLAB, 119 public datasets and a growing paper library.
+
+**Made with Claude, an AI by Anthropic, under the direction of Zubair Ahmed, for education.** AI can make mistakes: check facts, formulas and code against the original sources. How to cite: see [CITATION.cff](CITATION.cff) or the section below.
 
 **Open the site:** https://21zubair.github.io/mission-fault-diagnostics/
 
@@ -18,24 +20,29 @@ You may use the text, figures, animations, 3D models, code and lists for free. *
 
 > Ahmed, Z.: *Mission Fault Diagnostics: an open encyclopedia of fault diagnosis and prognosis of rotating machines.* 2026. https://21zubair.github.io/mission-fault-diagnostics/
 
-GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff`), and the page [Cite this website](https://21zubair.github.io/mission-fault-diagnostics/#research-cite) has BibTeX. Please also cite the original papers and datasets.
+GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff`), and the page [Cite and check](https://21zubair.github.io/mission-fault-diagnostics/#university-cite) has BibTeX. Please also cite the original papers and datasets.
 
 ## What is inside
 
 | Section | Folder | Content |
 |---|---|---|
 | Introduction | `content/intro/` | what diagnosis is, one full example on real bearings, knowledge-based, model-based and data-driven methods |
-| Machine atlas | `content/world/`, `data/machines.json` | 42 machines, 30 components and 14 fault types with animated drawings and sound |
+| University | `content/university/`, `data/programme.json` | course path in six levels, resources worldwide with a Chinese part, how to cite |
+| Machine atlas | `content/world/`, `data/machines.json` | 64 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
+| Machine hangar | `hangar/` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; take apart, names of parts and frame, hand control |
 | 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults and their graphs |
 | Types | `content/types/`, `data/types.json` | 33 kinds of bearings, gears, motors and bladed wheels in 3D: use, faults, causes, how fast |
-| 3D models | `3d/` | A bearing, a gear pair, a planetary gearbox, a wind turbine drivetrain and a brain to turn and take apart, by hand in front of a camera or with a mouse; sources in `3d/SOURCES.md` |
-| Mechanisms | `content/machines/` | how parts work and which frequencies their faults create |
+| 3D models | `3d/` | A bearing, a gear pair, a planetary gearbox and a wind turbine drivetrain to turn and take apart, by hand in front of a camera or with a mouse; sources in `3d/SOURCES.md` |
+| Mechanisms | `content/machines/` | bearings, gears, planetary gearboxes, wind turbines, aircraft engines, rotors |
 | Signals | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, decomposition |
-| Features | `content/features/` | 28 features with formulas on real data, entropy, engineering, selection |
+| Features | `content/features/` | 29 features with formulas on real data, entropy, multiscale and multivariate, engineering, selection |
 | Machine learning | `content/learning/` | pattern recognition, deep learning, transfer, federated, honest evaluation, published comparisons |
 | Advanced AI | `content/ai/` | explainable, reinforcement, physics-informed and quantum learning, digital twins, network designs |
-| Prognosis | `content/prognosis/` | life calculation, reliability, health indicators, remaining useful life, metrics |
+| Graph networks | `content/graphs/` | sensors as a network: messages, five ways to build the graph, kinds of graphs, and a test on real drone flights |
+| Prognosis | `content/prognosis/` | life calculation, reliability, health indicators, five models of remaining useful life with code, uncertainty, metrics, maintenance decisions |
 | Datasets, real data, multivariate | `content/datasets/`, `content/real/`, `content/multi/` | catalogue of 119, effect of load, T² and SPE, fusion, satellites and robots |
+| Tools | `content/tools/`, `data/methods.json` | analyse your own recording in the browser, 265 methods to search, dataset checker, benchmark, mission profiles |
+| Code | `code/`, `content/code/` | Python files for every topic, one small library in Python and MATLAB with the same results, a guide to EntropyHub |
 | Research | `content/research/`, `data/papers.json`, `data/latest.json` | 158 papers, new papers every day, books, groups, journals, how to cite |
 | Trainer app | `app/` | 21 short lessons with labs and quizzes, a review mode and a toolbox; installs on phones and laptops and works offline |
 
@@ -58,11 +65,22 @@ Edit the Markdown file in `content/`. Formulas use `$...$` and `$$...$$`. A line
 
 ## Add a machine
 
-1. Draw it in `assets/js/art.js` (a 240 × 160 box; wrap each part in `q('part-id', ...)`).
-2. Describe it in `data/machines.json` with the same part ids and the position `at` of each part.
-3. Run `python tools/validate.py`.
+1. Describe it in `data/machines.json` with `"drawn": false`, and in `hangar/anatomy.json`.
+2. Build its wireframe in `hangar/` from the shapes in `hangar/kit.js`, with the same part ids. Give frame parts a sentence in `hangar/frame.json`.
+3. Save a picture as `hangar/thumbs/<id>.webp` (black lines on a transparent background).
+4. Run `python tools/validate.py`.
 
-Colours live at the top of `assets/css/site.css`, one tint per section.
+A cartoon is optional: draw it in `assets/js/art.js`, add the position `at` of each part, and remove `"drawn": false`.
+
+## Add a method, a dataset fact
+
+`data/methods.json` holds the list behind the method search: name, family, what it solves, what data it suits, how mature it is, one sentence, a page and a paper. In `data/datasets.json` the fields `channels` and `vary` (speed, load, conditions) feed the dataset checker. Leave a field out when you do not know it; the checker then says so.
+
+Colours live at the top of `assets/css/site.css`, one tint per section. The looks (bright, GitHub light and dark, five stealth tones) and the hover effects are in `assets/css/themes.css`; the background music is composed by `assets/js/music.js` in the browser.
+
+## Change the code library
+
+Each file in `code/` runs by itself. A page shows a function with `[code:entropy.py#sample]` and a saved output with `[out:entropy]`. After a change run the file, save what it prints in `code/output/`, and run `python -m unittest discover tests`.
 
 ## Add a 3D fault
 
