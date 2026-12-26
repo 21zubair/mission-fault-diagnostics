@@ -1,0 +1,31 @@
+# Every morning at 07:23 in Xi'an (23:23 UTC), and whenever you press "Run workflow":
+# look for new papers and put them on the page "New papers".
+name: Find new papers
+on:
+  schedule: [{ cron: "23 23 * * *" }]
+  workflow_dispatch:
+    inputs:
+      days: { description: "How many days to look back", default: "10" }
+permissions: { contents: write, pages: write }
+concurrency: papers
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look for papers
+        env: { DAYS: "${{ inputs.days || '10' }}" }
+        run: python3 tools/find_papers.py --days "$DAYS" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash   # stops the job if the search fails
+      - run: python3 tools/validate.py
+      - name: Save
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          if git diff --cached --quiet; then echo "Nothing new today."; exit 0; fi
+          git commit -m "New papers found on $(date -u +%F)"
+          git pull --rebase && git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true   # pushes by a workflow do not rebuild the site by themselves

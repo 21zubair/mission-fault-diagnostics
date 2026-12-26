@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machines in 3D | Mission Fault Diagnostics</title>
+<meta name="description" content="Turn a bearing, a gear pair, a planetary gearbox and a wind turbine drivetrain with your hands, take them apart, add a fault and watch its vibration.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23cfe8ff'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%234b6493' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%234b6493' stroke-width='2.4'/%3E%3Ccircle cx='23' cy='9' r='3.4' fill='%23ff4d40'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="3d.css">
+</head>
+<body data-s="machines">
+<header class="bar">
+  <a class="home" href="../#machines-models" aria-label="Back to Mission Fault Diagnostics"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Mission Fault<br>Diagnostics</span></a>
+  <nav id="models" aria-label="3D models"><a href="#bearing">Bearing</a><a href="#gears">Gear pair</a><a href="#planetary">Planetary gearbox</a><a href="#turbine">Wind turbine</a><a href="brain/">Brain</a></nav>
+</header>
+<main>
+  <section id="stage" aria-label="3D model">
+    <canvas id="view" tabindex="0" aria-label="3D model. Drag or use the arrow keys to turn it, plus and minus to zoom."></canvas>
+    <div id="head"><h1 id="title"></h1><p id="lead"></p></div>
+    <div id="cursor" hidden></div>
+    <div id="cam"><button class="btn main" id="start">Use my hands</button><div id="seen" hidden><canvas id="feed" width="320" height="240"></canvas><span id="mode"></span><button id="stop">Stop</button></div><p id="note">Turns on the camera. The video stays on this device.</p></div>
+    <ul id="guide" hidden></ul>
+    <div id="tools"><button class="btn" id="split" aria-pressed="false">Take apart</button><button class="btn" id="spin" aria-pressed="false">Auto-turn</button><button class="btn" id="reset">Reset</button></div>
+  </section>
+  <section id="signals" aria-label="Signals">
+    <p id="say" aria-live="polite"></p>
+    <figure><figcaption id="cap1"></figcaption><canvas id="wave"></canvas></figure>
+    <figure><figcaption id="cap2"></figcaption><canvas id="spec"></canvas></figure>
+  </section>
+  <aside>
+    <fieldset id="faults"><legend>Fault</legend></fieldset>
+    <label id="pace"><span>Speed <output id="slow"></output></span><input type="range" id="speed" min="-2" max="2" step="0.05" value="0"></label>
+    <section id="card" aria-live="polite"><h2 id="name"></h2><p id="does"></p><dl id="facts"></dl><a class="btn" id="open" hidden></a></section>
+    <label id="find"><span>Parts</span><select id="pick"></select></label>
+    <p id="learn"><a id="page"></a></p>
+  </aside>
+</main>
+<video id="video" playsinline muted hidden></video>
+<noscript><p class="wait">This page needs JavaScript.</p></noscript>
+<script src="../assets/js/dsp.js"></script>
+<script type="module" src="3d.js"></script>
+</body>
+</html>

@@ -19,6 +19,12 @@ for p in papers["papers"]:
     need(p["title"], f"paper {p['id']}: no title")
     for t in p["topics"]:
         need(t in papers["topics"], f"paper {p['id']}: unknown topic {t}")
+latest = read("data/latest.json")["papers"]
+need(len({p["url"].lower() for p in latest}) == len(latest), "latest.json: a paper is listed twice")
+for p in latest:
+    need(p["title"] and p["url"].startswith("https://"), f"new paper {p['title']}: title or link")
+    need(re.fullmatch(r"\d{4}-\d\d-\d\d", p["date"]), f"new paper {p['title']}: date {p['date']}")
+    need(set(p["topics"]) <= set(papers["topics"]), f"new paper {p['title']}: unknown topic")
 ids = {d["id"] for d in data["datasets"]}
 labs = set(re.findall(r"define\('([\w-]+)'", "".join(f.read_text(encoding="utf-8") for f in (root / "assets/js/labs").glob("*.js")))) | {"spectrogram", "orders"}
 routes = {f"{s['id']}-{t['id']}" for s in topics["sections"] for t in s["topics"]}
@@ -83,5 +89,5 @@ if "--links" in sys.argv:
             if getattr(e, "code", 0) in (404, 410) or not hasattr(e, "code"):  # 403 usually means "no robots", not a dead link
                 print("CHECK LINK", x["id"], x["url"], e)
 
-print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults, {sum(len(g['types']) for g in types.values())} component types")
+print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(latest)} new papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults, {sum(len(g['types']) for g in types.values())} component types")
 sys.exit(bool(errors))

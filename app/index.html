@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fault diagnosis trainer</title>
+<meta name="claude:search" content="A learning app for fault diagnosis of rotating machines: 21 short lessons on bearings, gears, planetary gearboxes, wind turbines, aircraft engines, signal processing, entropy features and machine learning. Each lesson has an animated lab to play with, a few cards and a quiz; missed questions come back for review. Also a toolbox with bearing and gear frequency calculators. Bright, soft colours, made for phones and laptops.">
+<meta name="description" content="Short lessons, animated labs and quizzes on fault diagnosis of rotating machines.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#dff0ff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#1a2238" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fault trainer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/art.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="app" tabindex="-1"><p class="wait">Loading the lessons…</p></main>
+<nav id="tabs" aria-label="Main">
+  <a href="#learn"><svg viewBox="0 0 24 24"><path d="M3 5.5C6 4 9 4 12 6c3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5zM12 6v13.5"/></svg>Learn</a>
+  <a href="#review"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.600L20 8.500M20 4v4.500h-4.500M20 12a8 8 0 0 1-13.7 5.600L4 15.500M4 20v-4.500h4.500"/></svg>Review<b id="due" hidden></b></a>
+  <a href="#toolbox"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8 7h8M8 12h1M12 12h1M16 12h.5M8 16h1M12 16h1M16 16h.5"/></svg>Toolbox</a>
+</nav>
+<script src="../assets/vendor/katex/katex.min.js"></script>
+<script src="../assets/js/dsp.js"></script>
+<script src="../assets/js/lab.js"></script>
+<script src="../assets/js/art.js"></script>
+<script src="../assets/js/labs/machines.js"></script>
+<script src="../assets/js/labs/signals.js"></script>
+<script src="../assets/js/labs/features.js"></script>
+<script src="../assets/js/labs/learning.js"></script>
+<script src="lessons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

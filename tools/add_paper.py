@@ -6,7 +6,7 @@
 
 Uses only the Python standard library.
 """
-import argparse, datetime, json, os, re, sys, urllib.parse, urllib.request
+import argparse, datetime, html, json, os, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 FILE = Path(__file__).resolve().parent.parent / "data" / "papers.json"
@@ -30,7 +30,7 @@ def find_doi(text):
 
 
 def plain(s):
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s or "")).strip()
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
 
 
 def lookup(doi):
@@ -40,6 +40,11 @@ def lookup(doi):
         return dict(title=plain(a["titles"][0]["title"]), authors=", ".join(name(c.get("givenName"), c.get("familyName") or c["name"]) for c in a["creators"]),
                     year=int(a["publicationYear"]), venue="arXiv " + num, url="https://arxiv.org/abs/" + num)
     m = fetch("https://api.crossref.org/works/" + urllib.parse.quote(doi, safe="/"))["message"]
+    return record(m, doi)
+
+
+def record(m, doi):
+    """Turn a Crossref record into the fields that the library uses."""
     dates = m.get("published") or m.get("issued")
     venue = plain((m.get("container-title") or [m.get("publisher", "")])[0])
     if m.get("volume"):

@@ -28,6 +28,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Machine atlas | `content/world/`, `data/machines.json` | 42 machines, 30 components and 14 fault types with animated drawings and sound |
 | 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults and their graphs |
 | Types | `content/types/`, `data/types.json` | 33 kinds of bearings, gears, motors and bladed wheels in 3D: use, faults, causes, how fast |
+| 3D models | `3d/` | A bearing, a gear pair, a planetary gearbox, a wind turbine drivetrain and a brain to turn and take apart, by hand in front of a camera or with a mouse; sources in `3d/SOURCES.md` |
 | Mechanisms | `content/machines/` | how parts work and which frequencies their faults create |
 | Signals | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, decomposition |
 | Features | `content/features/` | 28 features with formulas on real data, entropy, engineering, selection |
@@ -35,9 +36,14 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Advanced AI | `content/ai/` | explainable, reinforcement, physics-informed and quantum learning, digital twins, network designs |
 | Prognosis | `content/prognosis/` | life calculation, reliability, health indicators, remaining useful life, metrics |
 | Datasets, real data, multivariate | `content/datasets/`, `content/real/`, `content/multi/` | catalogue of 119, effect of load, T² and SPE, fusion, satellites and robots |
-| Research | `content/research/`, `data/papers.json` | 158 papers, books, groups, journals, how to cite |
+| Research | `content/research/`, `data/papers.json`, `data/latest.json` | 158 papers, new papers every day, books, groups, journals, how to cite |
+| Trainer app | `app/` | 21 short lessons with labs and quizzes, a review mode and a toolbox; installs on phones and laptops and works offline |
 
 The labs run in your browser. There is no server, no tracking and nothing to install. Each lab says whether its data are real or simulated.
+
+## New papers, every day
+
+The workflow **Find new papers** runs every morning. It asks Crossref and arXiv for papers on fault diagnosis of rotating machines and lists them on the page [New papers](https://21zubair.github.io/mission-fault-diagnostics/#research-latest). These entries are found by a program and not checked by a person; the library itself changes only when you add a paper. The search words are at the top of `tools/find_papers.py`.
 
 ## Add a paper
 
@@ -78,7 +84,7 @@ The signals and sounds of the machine atlas, the mechanisms and the 3D anatomy a
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open http://127.0.0.1:8000. Before you push: `python tools/validate.py` and `node --test tests/*.test.js`.
+Then open http://127.0.0.1:8000. Before you push: `python tools/validate.py`, `python tools/check_app.py` and `node --test tests/*.test.js`.
 
 ## Licence
 
