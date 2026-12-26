@@ -20,6 +20,7 @@ These people and groups have shaped the field. Follow their pages to see new wor
 | [Ruqiang Yan](https://ieee-ims.org/contact/ruqiang-yan) | Xi'an Jiaotong University, China | deep and transfer learning, wavelets |
 | [Xiang Li](https://gr.xjtu.edu.cn/lixiang/en/index.htm) | Xi'an Jiaotong University, China | deep learning for diagnosis and remaining life |
 | [Yongbo Li](https://ieee-ims.org/contact/prof-dr-yongbo-li) | Northwestern Polytechnical University, China | entropy features, aircraft and rotating machinery |
+| Hongkai Jiang | Northwestern Polytechnical University, China | deep learning, transfer and generated data for bearings and aircraft |
 | [Olga Fink, IMOS](https://www.epfl.ch/labs/imos) | EPFL, Switzerland | physics and learning, few faults, whole fleets |
 
 ## Prognosis and health management

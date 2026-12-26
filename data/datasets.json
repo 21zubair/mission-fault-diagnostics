@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count": 119,
+ "count": 122,
  "credit": "Facts for entries marked \"bauler\" come from awesome-bearing-dataset and BearingDatasets by Victor Bauler (MIT licence). Notes are our own.",
  "datasets": [
   {
@@ -4039,6 +4039,111 @@
    "vary": [
     "speed",
     "load"
+   ]
+  },
+  {
+   "country": "China",
+   "yearApprox": false,
+   "licence": "",
+   "licClass": "check",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "pkg": null,
+   "size": "",
+   "star": false,
+   "src": "added",
+   "id": "nwpu-life",
+   "name": "NWPU gearbox life test",
+   "full": "NWPU Multi-type Gearbox Accelerated Life Test Datasets",
+   "inst": "Northwestern Polytechnical University, Xi'an",
+   "year": 2026,
+   "machines": [
+    "gearbox"
+   ],
+   "task": "prognostics",
+   "faults": "natural",
+   "signals": [
+    "vibration",
+    "sound"
+   ],
+   "fs": null,
+   "url": "https://doi.org/10.3901/JME.260468",
+   "paper": "https://doi.org/10.3901/JME.260468",
+   "bearings": "",
+   "split": "",
+   "note": "Three kinds of gearbox (parallel shaft, planetary, bevel) run from healthy to failure under seven conditions, with vibration and sound measured at several points. The paper (in Chinese) describes the data and its release.",
+   "vary": [
+    "load"
+   ]
+  },
+  {
+   "country": "China",
+   "yearApprox": false,
+   "licence": "",
+   "licClass": "check",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "pkg": null,
+   "size": "",
+   "star": false,
+   "src": "added",
+   "id": "xjtu-gearbox",
+   "name": "XJTU gearbox",
+   "full": "XJTUGearbox",
+   "inst": "Institute of Aero-engine, Xi'an Jiaotong University",
+   "year": 2022,
+   "machines": [
+    "gearbox",
+    "bearing"
+   ],
+   "task": "diagnosis",
+   "faults": "seeded",
+   "signals": [
+    "vibration"
+   ],
+   "fs": 20.48,
+   "url": "https://github.com/HazeDT/PHMGNNBenchmark",
+   "paper": "https://doi.org/10.1016/j.ymssp.2021.108653",
+   "bearings": "",
+   "split": "",
+   "note": "Two-stage planetary gearbox at 1800 rpm: healthy, four gear faults and four bearing faults, two accelerometers. The authors ask users to cite their paper.",
+   "channels": 2,
+   "vary": []
+  },
+  {
+   "country": "China",
+   "yearApprox": false,
+   "licence": "",
+   "licClass": "check",
+   "citesPerYear": null,
+   "citesProxy": false,
+   "pkg": null,
+   "size": "",
+   "star": false,
+   "src": "added",
+   "id": "xjtu-spurgear",
+   "name": "XJTU spur gear",
+   "full": "XJTUSpurgear",
+   "inst": "Institute of Aero-engine, Xi'an Jiaotong University",
+   "year": 2022,
+   "machines": [
+    "gearbox"
+   ],
+   "task": "diagnosis",
+   "faults": "seeded",
+   "signals": [
+    "vibration",
+    "speed"
+   ],
+   "fs": 10,
+   "url": "https://github.com/HazeDT/PHMGNNBenchmark",
+   "paper": "https://doi.org/10.1016/j.ymssp.2021.108653",
+   "bearings": "",
+   "split": "",
+   "note": "A spur gear with four depths of root crack at 900 rpm, 1200 rpm and changing speed, measured at twelve places. Good for sensor networks and crack size.",
+   "channels": 12,
+   "vary": [
+    "speed"
    ]
   }
  ]

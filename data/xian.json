@@ -1,0 +1,3163 @@
+{
+"updated": "2026-12-27",
+"unis": {
+"npu": "Northwestern Polytechnical University",
+"xjtu": "Xi'an Jiaotong University",
+"other": "Other universities in Xi'an"
+},
+"topics": {
+"language": "Language models and knowledge graphs",
+"twin": "Digital twins and physics",
+"entropy": "Entropy and complexity",
+"life": "Remaining life",
+"graph": "Graph networks",
+"transfer": "Transfer and domain adaptation",
+"federated": "Federated learning",
+"generate": "Generated data and few samples",
+"reinforce": "Reinforcement learning",
+"deep": "Deep networks",
+"signal": "Signal processing"
+},
+"papers": [
+[
+"Adaptive dynamic hypergraphs for robust event-based fault diagnosis",
+"Hu, Zhou, Li et al.",
+2027,
+"Information Sciences",
+"10.1016/j.ins.2026.124464",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"FPENet: An explainable frequency prior embedded deep neural network for intelligent fault diagnosis",
+"Li, Li, Sun et al.",
+2027,
+"Expert Systems with Applications",
+"10.1016/j.eswa.2026.135532",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Industrial robot fault detection and diagnosis for intelligent maintenance: A review of data, methods, and emerging trends",
+"Yan, Zhu, Dong et al.",
+2027,
+"Robotics and Computer-Integrated Manufacturing",
+"10.1016/j.rcim.2026.103434",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Physics-guided structured wavelet attention for interpretable cross-condition gearbox fault diagnosis",
+"Gao, Qian, Lei et al.",
+2027,
+"Expert Systems with Applications",
+"10.1016/j.eswa.2026.134233",
+"xjtu",
+"Yaguo Lei and co-workers",
+"twin"
+],
+[
+"RP-LLM: A semantically conditioned cross-modal large language model framework for remaining useful life prediction",
+"Fan, Song, Li et al.",
+2027,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2026.105375",
+"xjtu",
+"Yaguo Lei and co-workers",
+"language"
+],
+[
+"Self-data-driven remaining useful life prediction for semi-observable systems by integrating online monitoring data and offline inspection measurements",
+"Lei, Xu, Wang et al.",
+2027,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2026.115367",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Self-evolving trustworthy fault diagnosis and its application in digital twin system",
+"Chen, Wang, Zhang et al.",
+2027,
+"Expert Systems with Applications",
+"10.1016/j.eswa.2026.135429",
+"npu",
+"Yongbo Li and co-workers",
+"twin"
+],
+[
+"Spectrally synchronized non-redundant graph wavelet learning for knowledge-informed aeroengine bearing fault diagnosis",
+"Zhao, Li, Li et al.",
+2027,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2026.105435",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"Uncertainty-aware selective fault diagnosis of helicopter main gearboxes using category-wise Beta evidential learning",
+"Lin, Gu, Zhao et al.",
+2027,
+"Aerospace Science and Technology",
+"10.1016/j.ast.2026.113758",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"A Kolmogorov–Arnold-Informed Interpretable Graph Wavelet Activation Network for Machine Fault Diagnosis",
+"Li, Sun, Zhao et al.",
+2026,
+"IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+"10.1109/tsmc.2025.3647102",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"A semi-observable state-driven self-tuning remaining useful life prediction method for mechanical systems",
+"Li, Luo, Lei et al.",
+2026,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2026.112909",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Adaptive demodulation based spectral encoded Lempel-Ziv complexity as nonlinear measure for prognostic maintenance of rolling element bearing",
+"Noman, Ashfak, Navid et al.",
+2026,
+"Measurement",
+"10.1016/j.measurement.2025.119440",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"Adaptive spectral graph wavelet network for open set domain generalization in variable working condition fault diagnosis",
+"Yang, Li, Ren et al.",
+2026,
+"Computers & Industrial Engineering",
+"10.1016/j.cie.2026.111972",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"An adaptive conditional diffusion generative adversarial network for machinery fault diagnosis",
+"Liu, Jiang, Wang et al.",
+2026,
+"Structural Health Monitoring",
+"10.1177/14759217251407114",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"An interpretable transfer bayesian method for remaining useful life prediction",
+"Xu, Li, Lei et al.",
+2026,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2026.112283",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"An uncertainty-guided contrastive learning method for OOD detection in trustworthy fault diagnosis",
+"Lin, Ren, Zhao et al.",
+2026,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2025.111967",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Artificial Intelligence for Fault Diagnosis in Harmonic Drives of Industrial Robots: A Comprehensive Real-World Dataset and a Review",
+"Yang, Zhao, Deng et al.",
+2026,
+"IEEE/ASME Transactions on Mechatronics",
+"10.1109/tmech.2026.3699839",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Dynamic knowledge graph enhanced large language model with cascade relation extraction optimized for aviation equipment fault diagnosis",
+"Haruna, Li, Noman et al.",
+2026,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2026.115762",
+"npu",
+"Khandaker Noman and co-workers",
+"language"
+],
+[
+"Dynamic vision-based machinery intelligent fault diagnosis with robustness on camera positions",
+"Li, Yu, Yang et al.",
+2026,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2026.114548",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Dynamic vision-enabled contactless machine fault diagnosis with neuromorphic domain generalization",
+"Chen, Li, Lei et al.",
+2026,
+"Journal of Industrial Information Integration",
+"10.1016/j.jii.2026.101155",
+"xjtu",
+"Yaguo Lei and co-workers",
+"transfer"
+],
+[
+"Entropy-Embedded Partial Domain Adaption Network for Digital Twin-Enhanced Rolling Bearing Fault Diagnosis",
+"Wang, Wang, Zhang et al.",
+2026,
+"IEEE Transactions on Reliability",
+"10.1109/tr.2026.3702510",
+"npu",
+"Yongbo Li and co-workers",
+"twin"
+],
+[
+"Explainable Spectral Graph Wavelet Packet Network for Gearbox Intelligent Fault Diagnosis",
+"Yang, Li, Ren et al.",
+2026,
+"IEEE Transactions on Reliability",
+"10.1109/tr.2026.3738495",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"Explainable artificial intelligence based intelligent fault diagnosis: A systematic review from applications to insights",
+"Li, Chen, Liu et al.",
+2026,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2025.111935",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Fault diagnosis of actuators in UAV swarm based on personalized federated graph networks",
+"Su, Noman, Li et al.",
+2026,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ae6ac9",
+"npu",
+"Khandaker Noman and co-workers",
+"graph"
+],
+[
+"FaultAgent: A Human-in-the-Loop Intelligent Agent for Explainable and Knowledge-Enhanced Fault Diagnosis",
+"Chen, Li, Ren et al.",
+2026,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2026.3743994",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"FedDwa: A lightweight federated learning with dynamic weighted average aggregation method for machines RUL prediction",
+"Bai, Li, Qiao et al.",
+2026,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2025.104075",
+"npu",
+"Khandaker Noman and co-workers",
+"federated"
+],
+[
+"Federated Physics-Informed Graph Framework Guided by Multianchors for Heterogeneous Wheeled Robots Collaborative Fault Diagnosis",
+"Mao, Li, Zhang et al.",
+2026,
+"IEEE Transactions on Industrial Informatics",
+"10.1109/tii.2025.3638307",
+"npu",
+"Khandaker Noman and co-workers",
+"twin"
+],
+[
+"GFKAN: An Interpretable Graph Fourier Kolmogorov–Arnold Network for Multisensor Signal Fusion and Machine Fault Diagnosis",
+"Li, Li, Wang et al.",
+2026,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2026.3690807",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"GWLSTM: A Spatial–Temporal Fusion Graph Wavelet LSTM for Trustworthy Open-Set Fault Diagnosis",
+"Li, He, Sun et al.",
+2026,
+"IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+"10.1109/tsmc.2026.3703212",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"Generative adversarial augmented multi-scale CNN for machine fault diagnosis",
+"Kang, Zhou, Guo et al.",
+2026,
+"Control Engineering Practice",
+"10.1016/j.conengprac.2025.106625",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"generate"
+],
+[
+"Graph Continual Learning Network: An Incremental Intelligent Diagnosis Method of Machines for New Fault Detection",
+"Wang, Lei, Lu et al.",
+2026,
+"IEEE Transactions on Automation Science and Engineering",
+"10.1109/tase.2024.3417208",
+"xjtu",
+"Yaguo Lei and co-workers",
+"graph"
+],
+[
+"Intelligent Maintenance Review for Robots: Multimodal Information, Deep Diagnosis and Embodied Artificial Intelligence",
+"Qiao, Wang, Li et al.",
+2026,
+"Advanced Robotics Research",
+"10.1002/adrr.202500205",
+"xjtu",
+"Yaguo Lei and co-workers",
+"deep"
+],
+[
+"Intelligent Servo Motor Diagnosis via Control-Sensing Consistency Contrast in Industrial Environments: Toward Noninvasive Monitoring",
+"Jiang, Lei, Feng et al.",
+2026,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2026.3663726",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Intelligent wear state diagnosis: Wear rate and mechanism integrated model based on multi-dimensional particle informatics",
+"Wang, Xia, Lei et al.",
+2026,
+"Tribology International",
+"10.1016/j.triboint.2026.112293",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Knowledge graph-driven fault diagnosis for aviation equipment: Integrating improved joint extraction with large language model",
+"Li, Haruna, Ying et al.",
+2026,
+"Journal of Industrial Information Integration",
+"10.1016/j.jii.2025.101039",
+"npu",
+"Khandaker Noman and co-workers",
+"language"
+],
+[
+"Knowledge-Oriented Lightweight Spiking Graph Wavelet Convolutional Networks for Intelligent Fault Diagnosis",
+"Liu, Jiang, Jiang et al.",
+2026,
+"IEEE Internet of Things Journal",
+"10.1109/jiot.2026.3747345",
+"npu",
+"Hongkai Jiang and co-workers",
+"graph"
+],
+[
+"Large models for machinery fault diagnosis: Current advances and future directions",
+"Yan, Ren, Wen et al.",
+2026,
+"Chinese Journal of Mechanical Engineering",
+"10.1016/j.cjme.2026.100277",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"MGLWN: An Interpretable Multi-hop Graph Lifting Wavelet Network With Mixture-of-Experts Fusion for Robust Fault Diagnosis",
+"Li, Li, Wang et al.",
+2026,
+"IEEE Transactions on Industrial Informatics",
+"10.1109/tii.2026.3750143",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"Mixed-attention variational autoencoding generative adversarial networks for rolling bearing fault diagnosis",
+"Meng, Zhang, Xu et al.",
+2026,
+"Measurement",
+"10.1016/j.measurement.2025.119414",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Multimodal data-enabled large model for machine fault diagnosis towards intelligent operation and maintenance",
+"Yu, Li, Lei et al.",
+2026,
+"Journal of Industrial Information Integration",
+"10.1016/j.jii.2026.101061",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"NWPU Multi-type Gearbox Accelerated Life Test Datasets: A Tutorial",
+"Li, Li, Xia et al.",
+2026,
+"Journal of Mechanical Engineering",
+"10.3901/JME.260468",
+"npu",
+"Yongbo Li and co-workers",
+"life"
+],
+[
+"Neuromorphic Computing of Multimodal Temporal Data for Machine Fault Diagnosis: Methodology and Hardware Deployment",
+"Fan, Li, Lei et al.",
+2026,
+"IEEE/CAA Journal of Automatica Sinica",
+"10.1109/jas.2025.125813",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Neuromorphic computing-enabled multimodal data fusion for intelligent machine fault diagnosis",
+"Chen, Li, Lei et al.",
+2026,
+"Journal of Industrial Information Integration",
+"10.1016/j.jii.2026.101108",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Non-Parametric Bayes Embedded Dual-Scale Perception Network for open-world fault diagnosis of rotating machinery",
+"Song, Wang, Li et al.",
+2026,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2026.116584",
+"npu",
+"Yongbo Li and co-workers",
+"deep"
+],
+[
+"Out-of-distribution challenges in intelligent fault diagnosis: a survey of generalization and detection",
+"Lin, Zhang, Guo et al.",
+2026,
+"Artificial Intelligence Review",
+"10.1007/s10462-026-11722-3",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"PD-FedOS: Prototype-driven federated open-set learning framework for collaborative intelligent fault diagnosis of aero-engine rotor systems",
+"Mao, Li, Cai et al.",
+2026,
+"Expert Systems with Applications",
+"10.1016/j.eswa.2026.132133",
+"npu",
+"Khandaker Noman and co-workers",
+"transfer"
+],
+[
+"Reinforced open-set domain adaptation with a trainable generalized extreme value model for fault diagnosis",
+"Yu, Zhang, Wang et al.",
+2026,
+"Neurocomputing",
+"10.1016/j.neucom.2026.134984",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Remaining useful life prediction of milling tool under segmented variable machining conditions considering the coupling effect of degradation indicators",
+"Feng, Guo, Li et al.",
+2026,
+"ISA Transactions",
+"10.1016/j.isatra.2026.01.023",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Robust feature selection for cross-domain fault diagnosis using deep reinforcement learning",
+"Wei, Zhao, Wang et al.",
+2026,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2026.114754",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Scale-Compensation Community Distance Entropy: A Novel Feature Extraction Tool for Fault Identification of Rotating Machinery",
+"Ma, Cai, Feng et al.",
+2026,
+"IEEE Transactions on Industrial Informatics",
+"10.1109/tii.2025.3625820",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Sparse time-domain synchronous averaging with adaptive bandwidth for rotating machinery fault diagnosis under speed fluctuation conditions",
+"Wang, Wang, Zhou et al.",
+2026,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2026.114119",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Spatial-channel collaborative multi-scale graph interaction deep transfer learning for unsupervised rotating machinery fault diagnosis",
+"Wang, Jiang, Dong et al.",
+2026,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2026.114691",
+"npu",
+"Hongkai Jiang and co-workers",
+"graph"
+],
+[
+"Spectral Symbolic Lempel-Ziv Complexity: A Novel Nonlinear Measure for Fault Diagnosis of Rotating Machinery",
+"Ashfak, Noman, Liu et al.",
+2026,
+"IEEE Transactions on Reliability",
+"10.1109/tr.2026.3735387",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"The Sedpgram: A Novel Optimal Demodulation Frequency Band Selection Framework for Multitype Gearbox Early Fault Diagnosis",
+"Li, Wei, Wang et al.",
+2026,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2026.3670541",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"Uncertainty aware federated averaging approach for privacy secured collaborative remaining useful life prediction of rolling element bearing",
+"Navid, Noman, Ashfak et al.",
+2026,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2026.112221",
+"npu",
+"Khandaker Noman and co-workers",
+"life"
+],
+[
+"VA-TFSC-Focusgram: a multi-candidate collaborative framework for industrial gearboxes weak fault diagnosis based on vibration-acoustic cross-modal guidance",
+"Li, Ying, Wang et al.",
+2026,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2026.114784",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"Vibration-Language Model for Fault Diagnosis with Numerically Reliable Evidence",
+"Liu, Li, Yang et al.",
+2026,
+"Journal of Dynamics, Monitoring and Diagnostics",
+"10.37965/jdmd.2026.1588",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Weak fault feature extraction from vibration signals for wind turbine rotary components using spectral symbolic fuzzy entropy",
+"Adnan, Noman, Moon et al.",
+2026,
+"Journal of Physics: Conference Series",
+"10.1088/1742-6596/3325/1/012033",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"XFD-LVLM: An explainable multimodal framework for aviation hydraulic pump intelligent fault diagnosis with large Vision-Language models",
+"Xu, Lei, Wen et al.",
+2026,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2026.104726",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"XJTU-DV: Open-source dynamic vision dataset for non-contact vibration measurement and fault diagnosis of mechanical systems",
+"Li, Yu, Chen et al.",
+2026,
+"Chinese Journal of Mechanical Engineering",
+"10.1016/j.cjme.2025.100163",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"A Universal Domain Adaptation Method With Cluster Matching for Machinery Fault Diagnosis",
+"Lin, Guo, Zhao et al.",
+2025,
+"IEEE Internet of Things Journal",
+"10.1109/jiot.2024.3496928",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"A convolutional-transformer reinforcement learning agent for rotating machinery fault diagnosis",
+"Li, Jiang, Dong",
+2025,
+"Expert Systems with Applications",
+"10.1016/j.eswa.2025.126669",
+"npu",
+"Hongkai Jiang and co-workers",
+"reinforce"
+],
+[
+"A dynamic barycenter bridging network for federated transfer fault diagnosis in machine groups",
+"Yang, Lei, Li et al.",
+2025,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2025.112605",
+"xjtu",
+"Yaguo Lei and co-workers",
+"transfer"
+],
+[
+"A dynamic collaborative adversarial domain adaptation network for unsupervised rotating machinery fault diagnosis",
+"Wang, Jiang, Mu et al.",
+2025,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2024.110662",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A novel reinforcement learning agent for rotating machinery fault diagnosis with data augmentation",
+"Li, Jiang, Wang",
+2025,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2024.110570",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"A resonance demodulation method based on amplitude Z-score of envelope spectrum for weak bearing fault detection",
+"Liu, Wei, Hu et al.",
+2025,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2025.113265",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"A self-data-driven approach for online remaining useful life prediction of machinery using a recursive update strategy",
+"Xu, Lei, Wang et al.",
+2025,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2025.112541",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"A trackable multi-domain collaborative generative adversarial network for rotating machinery fault diagnosis",
+"Wang, Jiang, Mu et al.",
+2025,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2024.111950",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A trustworthy lightweight multi-expert wavelet transformer for rotating machinery fault diagnosis",
+"Dong, Jiang, Mu et al.",
+2025,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2025.112945",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"A weighted frequency domain energy operator spectral method based on soft thresholding fast iterative filtering for rolling bearing incipient fault feature extraction",
+"Jiang, Jiang, Yao et al.",
+2025,
+"Structural Health Monitoring",
+"10.1177/14759217241306723",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"ACWIgram: An adaptive composite weighted indexgram based on acoustic signals for rotating machinery fault diagnosis",
+"Jiang, Cao, Wei et al.",
+2025,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2025.113559",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"AHWCN: An interpretable attention-guided hierarchical wavelet convolutional network for rotating machinery intelligent fault diagnosis",
+"Zeng, Jiang, Liu et al.",
+2025,
+"Expert Systems with Applications",
+"10.1016/j.eswa.2025.126815",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Advanced Fault Diagnosis and Health Monitoring Techniques for Complex Engineering Systems: 2nd Edition",
+"Li, Wang, Noman et al.",
+2025,
+"Sensors",
+"10.3390/s25227054",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"An Interpretable Wavelet Kolmogorov–Arnold Convolutional LSTM for Spatial-temporal Feature Extraction and Intelligent Fault Diagnosis",
+"Chen, Li, He et al.",
+2025,
+"Journal of Dynamics, Monitoring and Diagnostics",
+"10.37965/jdmd.2025.854",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"An Interpretable Wavelet-Based Spectrum Augmentation Network for Intelligent Fault Diagnosis",
+"Bai, Shang, Zhao et al.",
+2025,
+"IEEE Sensors Journal",
+"10.1109/jsen.2025.3592697",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"generate"
+],
+[
+"An attention-based knowledge fusion dual-stream network for intelligent machinery fault diagnosis",
+"Bai, Jiang, Zeng et al.",
+2025,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ade554",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"An interpretable multiscale graph wavelet neural network for aeroengine fault diagnosis under time-varying speeds",
+"Jia, Li, Sun et al.",
+2025,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2025.113308",
+"npu",
+"Khandaker Noman and co-workers",
+"graph"
+],
+[
+"Balance recovery and collaborative adaptation approach for federated fault diagnosis of inconsistent machine groups",
+"Yang, Lei, Li et al.",
+2025,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2025.113480",
+"xjtu",
+"Yaguo Lei and co-workers",
+"federated"
+],
+[
+"Comprehensive Dynamic Prognosis of Rolling Element Bearing Health Through Adaptively Demodulated Nonlinear Dispersive Spectral Entropy",
+"Noman, Ashfak, Ul Navid et al.",
+2025,
+"IEEE Transactions on Automation Science and Engineering",
+"10.1109/tase.2025.3628122",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"Concentric fuzzy entropy for the fault diagnosis of cylindrical roller bearing",
+"Wang, Zhang, Li",
+2025,
+"IET Conference Proceedings",
+"10.1049/icp.2025.3531",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Consistency-regularized-label-aware contrastive learning with uncertainty-aware periodic pseudo-labeling for machinery fault diagnosis under limited labeled data",
+"Ahmad, Cheng, Wang et al.",
+2025,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2025.103656",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Deep multi-scale multi-head attention network for aero-engine remaining useful life prediction",
+"Xie, Jiang, Dong et al.",
+2025,
+"Applied Intelligence",
+"10.1007/s10489-025-06705-w",
+"npu",
+"Hongkai Jiang and co-workers",
+"life"
+],
+[
+"Domain weighted distribution adaptation network: a novel remaining useful life prediction framework for machinery targeting time-varying operation conditions",
+"Liu, Lei, Li et al.",
+2025,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2025.103794",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Dynamic vision-based machine vibration sensing and fault diagnosis with signal alignment and feature clustering",
+"Guang, Li, Lei et al.",
+2025,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2025.112445",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Dynamic weighted adversarial domain adaptation network with sparse representation denoising module for rotating machinery fault diagnosis",
+"Niu, Jiang, Shao",
+2025,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2024.109963",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"Entropy-Oriented Semi-Supervised Dynamic Prototype Contrastive Learning for Rotating Machinery Fault Diagnosis",
+"Dong, Jiang, Wang et al.",
+2025,
+"IEEE/ASME Transactions on Mechatronics",
+"10.1109/tmech.2025.3570186",
+"npu",
+"Hongkai Jiang and co-workers",
+"entropy"
+],
+[
+"Extended Sliding Time Synchronous Averaging for Enhancing Weak Fault Feature of Rolling Bearings",
+"Li, Li, Liu et al.",
+2025,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2025.3552473",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"Extraction of bearing fault features by sliding time-frequency synchronous averaging by maximum amplitudes at potential fault frequencies in envelope spectrum",
+"Liu, Wang, Hu et al.",
+2025,
+"Nondestructive Testing and Evaluation",
+"10.1080/10589759.2025.2555537",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"FedPM-SGN: A federated graph network for aviation equipment fault diagnosis by multi-sensor fusion in decentralized and heterogeneous setting",
+"Mao, Li, Xue et al.",
+2025,
+"Information Fusion",
+"10.1016/j.inffus.2024.102876",
+"npu",
+"Khandaker Noman and co-workers",
+"graph"
+],
+[
+"Fuzzy diversity entropy as a nonlinear measure for the intelligent fault diagnosis of rotating machinery",
+"Jiao, Noman, He et al.",
+2025,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2024.103057",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Gearbox fault diagnosis based on temporal shrinkage interpretable deep reinforcement learning under strong noise",
+"Wei, Wang, Zhao et al.",
+2025,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2024.109644",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"reinforce"
+],
+[
+"Intelligent Diagnosis of Closed-Loop Motor Drives Using Interior Control Signals Under Industrial Low Sampling Rate Conditions",
+"Jiang, Lei, Wang et al.",
+2025,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2025.3572980",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Lifting wavelet-informed hierarchical domain adaptation network: An interpretable digital twin-driven gearbox fault diagnosis method",
+"Jia, Sun, Noman et al.",
+2025,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2024.110660",
+"npu",
+"Yongbo Li and co-workers",
+"twin"
+],
+[
+"Multisource Heterogeneous Information Fusion Based on Graph Convolutional Network for Gearbox Fault Diagnosis",
+"Gao, Noman, Mao et al.",
+2025,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2025.3579843",
+"npu",
+"Khandaker Noman and co-workers",
+"graph"
+],
+[
+"Physical knowledge-driven feature fusion and reconstruction network for fault diagnosis with incomplete multisource data",
+"Sun, Li, Jia et al.",
+2025,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2024.112222",
+"npu",
+"Khandaker Noman and co-workers",
+"twin"
+],
+[
+"Research Progress on Data-Driven Industrial Fault Diagnosis Methods",
+"Lei, Li, Zhang et al.",
+2025,
+"Sensors",
+"10.3390/s25092952",
+"other",
+"Xidian University",
+"deep"
+],
+[
+"Self-Data-Driven Intelligent Fault Diagnosis of Gearboxes With Sparse Group Lasso",
+"Li, Li, Liu et al.",
+2025,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2025.3576003",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Stockwell transform spectral amplitude modulation method for rotating machinery fault diagnosis",
+"Ying, Li, Noman et al.",
+2025,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2024.111884",
+"npu",
+"Yongbo Li and co-workers",
+"signal"
+],
+[
+"Time–Frequency Mode Adaptive Decomposition Based on the Maximum Kurtosis for Extracting Fault Component of Bearings",
+"Liu, Wang, Li et al.",
+2025,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2025.3568987",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"Trustworthy multimodal feature-enhanced fusion network for non-contact rotating machinery fault diagnosis",
+"Ying, Li, Li et al.",
+2025,
+"Information Fusion",
+"10.1016/j.inffus.2025.103377",
+"npu",
+"Yongbo Li and co-workers",
+"deep"
+],
+[
+"Weighted demodulation-based spectral fuzzy entropy for bearing prognostics and maintenance",
+"Ashfak, Li, Noman et al.",
+2025,
+"Nondestructive Testing and Evaluation",
+"10.1080/10589759.2025.2532051",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"A Novel Nonlinear Dynamic Measure for Early Detection of Bearing Fault Using Weighted Squared Envelope-Based Symbolic Lempel-Ziv Complexity",
+"Noman, Ali, Li et al.",
+2024,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2024.3463030",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"A Rotating Machinery Fault Diagnosis Method Based on Dynamic Graph Convolution Network and Hard Threshold Denoising",
+"Zhou, Xue, He et al.",
+2024,
+"Sensors",
+"10.3390/s24154887",
+"npu",
+"Yongbo Li and co-workers",
+"graph"
+],
+[
+"A multimodal dynamic parameterized bilinear factorized framework for remaining useful life prediction under variational data",
+"Wang, Lei, Li et al.",
+2024,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2024.110025",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"A nonparametric degradation modeling method for remaining useful life prediction with fragment data",
+"Li, Wang, Lei et al.",
+2024,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2024.110224",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"A novel unsupervised graph wavelet autoencoder for mechanical system fault detection",
+"Li, Sun, Yan et al.",
+2024,
+"Journal of Intelligent Manufacturing",
+"10.1007/s10845-024-02511-2",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"A task-oriented theil index-based meta-learning network with gradient calibration strategy for rotating machinery fault diagnosis with limited samples",
+"Mu, Jiang, Wang et al.",
+2024,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2024.102870",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"An Optimal-Subdomain Generalization Method for Remaining Useful Life Prediction of Machinery Under Time-Varying Operation Conditions",
+"Liu, Lei, Li et al.",
+2024,
+"IEEE Transactions on Industrial Informatics",
+"10.1109/tii.2023.3342885",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"An adaptive feature mode decomposition-guided phase space feature extraction method for rolling bearing fault diagnosis",
+"Xin, Jiang, Jiang et al.",
+2024,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ad662e",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"An enhanced sparse autoencoder for machinery interpretable fault diagnosis",
+"Niu, Jiang, Wu et al.",
+2024,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ad24ba",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Attribute-driven fuzzy fault tree model for adaptive lubricant failure diagnosis",
+"Wang, Chang, Wu et al.",
+2024,
+"Journal of Dynamics, Monitoring and Diagnostics",
+"10.37965/jdmd.2024.604",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Broad zero-shot diagnosis for rotating machinery with untrained compound faults",
+"Ma, Wang, Li et al.",
+2024,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2023.109704",
+"npu",
+"Yongbo Li and co-workers",
+"transfer"
+],
+[
+"CIS2N: Causal independence and sparse shift network for rotating machinery fault diagnosis in unseen domains",
+"Guo, Shang, Ren et al.",
+2024,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2024.110381",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Causal explaining guided domain generalization for rotating machinery intelligent fault diagnosis",
+"Guo, Zhao, Ren et al.",
+2024,
+"Expert Systems with Applications",
+"10.1016/j.eswa.2023.122806",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Condition monitoring and fault diagnosis of industrial robots: A review",
+"Lei, Liu, Li et al.",
+2024,
+"Science China Technological Sciences",
+"10.1007/s11431-024-2810-2",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Counterfactual-augmented few-shot contrastive learning for machinery intelligent fault diagnosis with limited samples",
+"Liu, Jiang, Yao et al.",
+2024,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2024.111507",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Cumulative spectrum distribution entropy for rotating machinery fault diagnosis",
+"Wang, Li, Noman et al.",
+2024,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2023.110905",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Deep discriminative sparse representation learning for machinery fault diagnosis",
+"Yao, Jiang, Jiang et al.",
+2024,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2024.108836",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Differentiable sampling based efficient architecture search for automatic fault diagnosis",
+"Zhang, Ma, Zhao et al.",
+2024,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2023.107214",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Dynamic Vision Enabled Contactless Cross-Domain Machine Fault Diagnosis with Neuromorphic Computing",
+"Chen, Li, Yu et al.",
+2024,
+"IEEE/CAA Journal of Automatica Sinica",
+"10.1109/jas.2023.124107",
+"xjtu",
+"Yaguo Lei and co-workers",
+"transfer"
+],
+[
+"Dynamic Vision-Based Machinery Fault Diagnosis with Cross-Modality Feature Alignment",
+"Li, Yu, Lei et al.",
+2024,
+"IEEE/CAA Journal of Automatica Sinica",
+"10.1109/jas.2024.124470",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Dynamic model-assisted transferable network for liquid rocket engine fault diagnosis using limited fault samples",
+"Wang, Zhang, Zhao et al.",
+2024,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2023.109837",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Energy bubble entropy guided symplectic geometry mode decomposition for rotating machinery incipient fault feature extraction",
+"Jiang, Jiang, Yao et al.",
+2024,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ad7b69",
+"npu",
+"Hongkai Jiang and co-workers",
+"entropy"
+],
+[
+"Explainable Graph Wavelet Denoising Network for Intelligent Fault Diagnosis",
+"Li, Sun, Li et al.",
+2024,
+"IEEE Transactions on Neural Networks and Learning Systems",
+"10.1109/tnnls.2022.3230458",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"Fault causes identification of rotating machinery based on multiphase zoom permutation entropy",
+"Ma, Wang, Li et al.",
+2024,
+"Measurement",
+"10.1016/j.measurement.2023.114028",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Filter-Informed Spectral Graph Wavelet Networks for Multiscale Feature Extraction and Intelligent Fault Diagnosis",
+"Li, Sun, Fink et al.",
+2024,
+"IEEE Transactions on Cybernetics",
+"10.1109/tcyb.2023.3256080",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"Intelligent Machinery Fault Diagnosis With Event-Based Camera",
+"Li, Yu, Lei et al.",
+2024,
+"IEEE Transactions on Industrial Informatics",
+"10.1109/tii.2023.3262854",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Intelligent diagnosis method of rolling bearing based on BiGAN",
+"Zhang, Gu, Guo",
+2024,
+"Journal of Measurement Science and Instrumentation",
+"10.62756/jmsi.1674-8042.2024027",
+"other",
+"Xi'an University of Architecture and Technology",
+"generate"
+],
+[
+"Interactive Prognosis Framework Between Deep Learning and a Stochastic Process Model for Remaining Useful Life Prediction",
+"Pei, Si, Li et al.",
+2024,
+"IEEE Transactions on Neural Networks and Learning Systems",
+"10.1109/tnnls.2023.3310482",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Label Recovery and Trajectory Designable Network for Transfer Fault Diagnosis of Machines With Incorrect Annotation",
+"Yang, Lei, Li et al.",
+2024,
+"IEEE/CAA Journal of Automatica Sinica",
+"10.1109/jas.2023.124083",
+"xjtu",
+"Yaguo Lei and co-workers",
+"transfer"
+],
+[
+"Local maximum instantaneous extraction transform based on extended autocorrelation function for bearing fault diagnosis",
+"Liu, Li, Noman et al.",
+2024,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2024.102487",
+"npu",
+"Yongbo Li and co-workers",
+"signal"
+],
+[
+"Model-based health monitoring of rotate-vector reducers in robot manipulators",
+"Liu, Emami, Lei",
+2024,
+"Mechatronics",
+"10.1016/j.mechatronics.2024.103162",
+"xjtu",
+"Yaguo Lei and co-workers",
+"twin"
+],
+[
+"Multi-modal data cross-domain fusion network for gearbox fault diagnosis under variable operating conditions",
+"Zhang, Ding, Li et al.",
+2024,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2024.108236",
+"npu",
+"Yongbo Li and co-workers",
+"transfer"
+],
+[
+"Multi-sensor data fusion-enabled lightweight convolutional double regularization contrast transformer for aerospace bearing small samples fault diagnosis",
+"Dong, Jiang, Mu et al.",
+2024,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2024.102573",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Multiscale fluctuation-based symbolic dynamic entropy: a novel entropy method for fault diagnosis of rotating machinery",
+"Shen, Li, Noman et al.",
+2024,
+"Structural Health Monitoring",
+"10.1177/14759217241237717",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Multivariate multiscale dispersion Lempel–Ziv complexity for fault diagnosis of machinery with multiple channels",
+"Wang, Li, Noman et al.",
+2024,
+"Information Fusion",
+"10.1016/j.inffus.2023.102152",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"Physics-inspired multimodal machine learning for adaptive correlation fusion based rotating machinery fault diagnosis",
+"Sun, Li, Liu et al.",
+2024,
+"Information Fusion",
+"10.1016/j.inffus.2024.102394",
+"npu",
+"Yongbo Li and co-workers",
+"twin"
+],
+[
+"Rolling bearing intelligent fault diagnosis towards variable speed and imbalanced samples using multiscale dynamic supervised contrast learning",
+"Dong, Jiang, Yao et al.",
+2024,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2023.109805",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Sliding time synchronous averaging based on independent extended autocorrelation function for feature extraction of bearing fault",
+"Liu, Li, Noman et al.",
+2024,
+"Measurement",
+"10.1016/j.measurement.2024.115130",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"Sliding time–frequency synchronous average based on autocorrelation function for extracting fault feature of bearings",
+"Liu, Li, Li et al.",
+2024,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2024.102876",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"Targeted transfer learning through distribution barycenter medium for intelligent fault diagnosis of machines with data decentralization",
+"Yang, Lei, Li et al.",
+2024,
+"Expert Systems with Applications",
+"10.1016/j.eswa.2023.122997",
+"xjtu",
+"Yaguo Lei and co-workers",
+"transfer"
+],
+[
+"WPConvNet: An Interpretable Wavelet Packet Kernel-Constrained Convolutional Network for Noise-Robust Fault Diagnosis",
+"Li, Li, Sun et al.",
+2024,
+"IEEE Transactions on Neural Networks and Learning Systems",
+"10.1109/tnnls.2023.3282599",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Weighted squared envelope dispersion entropy as nonlinear measure for dynamic health monitoring of rotating machineries",
+"Noman, Wang, Feng et al.",
+2024,
+"NDT & E International",
+"10.1016/j.ndteint.2024.103207",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"A Novel Weak Feature Extraction Method for Rotating Machinery: Link Dispersion Entropy",
+"Ding, Ji, Li et al.",
+2023,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2023.3312483",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"A framework via impulses-oriented Gini index and extreme value distribution for rolling bearing dynamic fault alarm and identification",
+"Yao, Jiang, Liu et al.",
+2023,
+"Mechanism and Machine Theory",
+"10.1016/j.mechmachtheory.2023.105437",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"A graph neural network-based data cleaning method to prevent intelligent fault diagnosis from data contamination",
+"Wang, Lei, Yang et al.",
+2023,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2023.107071",
+"xjtu",
+"Yaguo Lei and co-workers",
+"graph"
+],
+[
+"A knowledge dynamic matching unit-guided multi-source domain adaptation network with attention mechanism for rolling bearing fault diagnosis",
+"Wu, Jiang, Zhu et al.",
+2023,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2023.110098",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A reinforcement double deep Q-network with prioritised experience replay for rolling bearing fault diagnosis",
+"Li, Jiang, Liu",
+2023,
+"Measurement Science and Technology",
+"10.1088/1361-6501/acf23d",
+"npu",
+"Hongkai Jiang and co-workers",
+"reinforce"
+],
+[
+"A reinforcement neural architecture search convolutional neural network for rolling bearing fault diagnosis",
+"Li, Jiang, Wang et al.",
+2023,
+"Measurement Science and Technology",
+"10.1088/1361-6501/acec06",
+"npu",
+"Hongkai Jiang and co-workers",
+"reinforce"
+],
+[
+"A spectral self-focusing fault diagnosis method for automotive transmissions under gear-shifting conditions",
+"Li, Lei, Xu et al.",
+2023,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2023.110499",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"A universal transfer network for machinery fault diagnosis",
+"Yu, Zhao, Zhang et al.",
+2023,
+"Computers in Industry",
+"10.1016/j.compind.2023.103976",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Adaptive variational autoencoding generative adversarial networks for rolling bearing fault diagnosis",
+"Wang, Jiang, Wu et al.",
+2023,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2023.102027",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Conditional distribution-guided adversarial transfer learning network with multi-source domains for rolling bearing fault diagnosis",
+"Wu, Jiang, Liu et al.",
+2023,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2023.101993",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"Continuous monitoring of rolling element bearing health by nonlinear weighted squared envelope-based fuzzy entropy",
+"Noman, Li, Wen et al.",
+2023,
+"Structural Health Monitoring",
+"10.1177/14759217231163090",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"Data-augmented patch variational autoencoding generative adversarial networks for rolling bearing fault diagnosis",
+"Wang, Jiang, Liu et al.",
+2023,
+"Measurement Science and Technology",
+"10.1088/1361-6501/acb377",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Deep Targeted Transfer Learning Along Designable Adaptation Trajectory for Fault Diagnosis Across Different Machines",
+"Yang, Lei, Li et al.",
+2023,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2022.3212415",
+"xjtu",
+"Yaguo Lei and co-workers",
+"transfer"
+],
+[
+"Deep causal factorization network: A novel domain generalization method for cross-machine bearing fault diagnosis",
+"Jia, Li, Wang et al.",
+2023,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2023.110228",
+"npu",
+"Yongbo Li and co-workers",
+"transfer"
+],
+[
+"Deep multisource parallel bilinear-fusion network for remaining useful life prediction of machinery",
+"Wang, Lei, Li et al.",
+2023,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2022.109006",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Denoising Fault-Aware Wavelet Network: A Signal Processing Informed Neural Network for Fault Diagnosis",
+"Shang, Zhao, Yan",
+2023,
+"Chinese Journal of Mechanical Engineering",
+"10.1186/s10033-023-00838-0",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Early fault diagnosis of rotating machinery based on composite zoom permutation entropy",
+"Ma, Li, Wang et al.",
+2023,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2022.108967",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Fault Diagnosis and Health Management of Power Machinery",
+"Han, Liu, Zhao et al.",
+2023,
+"Machines",
+"10.3390/machines11040424",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Graph attention U-Net to fuse multi-sensor signals for long-tailed distribution fault diagnosis",
+"Yang, Li, Sun et al.",
+2023,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2023.106927",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"Improved broad learning system for machinery intelligent fault diagnosis with increasing fault samples, fault modes, and running conditions",
+"Fu, Cao, Chen et al.",
+2023,
+"ISA Transactions",
+"10.1016/j.isatra.2022.10.014",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Instantaneous Angular Speed-Based Fault Diagnosis of Multicylinder Marine Diesel Engine Using Intrinsic Multiscale Dispersion Entropy",
+"Li, Guo, Li et al.",
+2023,
+"IEEE Sensors Journal",
+"10.1109/jsen.2023.3257832",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"Intelligent fault diagnosis of rotating machinery using a multi-source domain adaptation network with adversarial discrepancy matching",
+"Liu, Jiang, Wu et al.",
+2023,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2022.109036",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"Internal adversarial guided unsupervised multi-domain adaptation network for collaborative fault diagnosis of bearing",
+"SHAO, CHEN, CAO et al.",
+2023,
+"SCIENTIA SINICA Technologica",
+"10.1360/sst-2022-0446",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"Interpretable data-augmented adversarial variational autoencoder with sequential attention for imbalanced fault diagnosis",
+"Liu, Jiang, Yao et al.",
+2023,
+"Journal of Manufacturing Systems",
+"10.1016/j.jmsy.2023.09.019",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Knowledge and data dual-driven transfer network for industrial robot fault diagnosis",
+"Yin, Lu, Guo et al.",
+2023,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2022.109597",
+"xjtu",
+"Yaguo Lei and co-workers",
+"transfer"
+],
+[
+"Knowledge correlation graph-guided multi-source interaction domain adaptation network for rotating machinery fault diagnosis",
+"Wu, Jiang, Wang et al.",
+2023,
+"ISA Transactions",
+"10.1016/j.isatra.2023.07.036",
+"npu",
+"Hongkai Jiang and co-workers",
+"graph"
+],
+[
+"Multi-representation symbolic convolutional neural network: a novel multisource cross-domain fault diagnosis method for rotating system",
+"Jia, Li, Mao et al.",
+2023,
+"Structural Health Monitoring",
+"10.1177/14759217231157487",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Multiband weights-induced periodic sparse representation for bearing incipient fault diagnosis",
+"Yao, Jiang, Yang et al.",
+2023,
+"ISA Transactions",
+"10.1016/j.isatra.2022.10.022",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"Multilayer Grad-CAM: An effective tool towards explainable deep neural networks for intelligent fault diagnosis",
+"Li, Li, Sun et al.",
+2023,
+"Journal of Manufacturing Systems",
+"10.1016/j.jmsy.2023.05.027",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Multiscale three-dimensional Holo–Hilbert spectral entropy: a novel complexity-based early fault feature representation method for rotating machinery",
+"Zheng, Ying, Tong et al.",
+2023,
+"Nonlinear Dynamics",
+"10.1007/s11071-023-08392-z",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Optimal symbolic entropy: An adaptive feature extraction algorithm for condition monitoring of bearings",
+"Li, Noman, Liu et al.",
+2023,
+"Information Fusion",
+"10.1016/j.inffus.2023.101831",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"Oscillatory Lempel–Ziv Complexity Calculation as a Nonlinear Measure for Continuous Monitoring of Bearing Health",
+"Noman, Li, Si et al.",
+2023,
+"IEEE Transactions on Reliability",
+"10.1109/tr.2022.3198127",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"Oscillatory time–frequency concentration for adaptive bearing fault diagnosis under nonstationary time-varying speed",
+"Li, Fu, Feng et al.",
+2023,
+"Measurement",
+"10.1016/j.measurement.2023.113177",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"Prognostics and Remaining Useful Life Prediction of Machinery: Advances, Opportunities and Challenges",
+"JDMD Editorial Office, Gebraeel, Lei et al.",
+2023,
+"Journal of Dynamics, Monitoring and Diagnostics",
+"10.37965/jdmd.2023.148",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Remaining Useful Life Prediction With Partial Sensor Malfunctions Using Deep Adversarial Networks",
+"Li, Xu, Li et al.",
+2023,
+"IEEE/CAA Journal of Automatica Sinica",
+"10.1109/jas.2022.105935",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Remaining Useful Life Prediction of Lubricating Oil With Small Samples",
+"Pan, Han, Wu et al.",
+2023,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2022.3201289",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Remaining useful life prediction of lubrication oil by integrating multi-source knowledge and multi-indicator data",
+"Pan, Wu, Jing et al.",
+2023,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2023.110174",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Rolling bearing incipient fault feature extraction using impulse-enhanced sparse time-frequency representation",
+"Zhu, Jiang, Yao et al.",
+2023,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ace545",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"Smart filter aided domain adversarial neural network for fault diagnosis in noisy industrial scenarios",
+"Dai, Frusque, Li et al.",
+2023,
+"Engineering Applications of Artificial Intelligence",
+"10.1016/j.engappai.2023.107202",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Statistical identification guided open-set domain adaptation in fault diagnosis",
+"Yu, Zhao, Zhang et al.",
+2023,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2022.109047",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"A Gaussian-guided adversarial adaptation transfer network for rolling bearing fault diagnosis",
+"Wu, Jiang, Liu et al.",
+2022,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2022.101651",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A Multisource Dense Adaptation Adversarial Network for Fault Diagnosis of Machinery",
+"Huang, Lei, Wen et al.",
+2022,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2021.3086707",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"generate"
+],
+[
+"A conditional variational autoencoding generative adversarial networks with self-modulation for rolling bearing fault diagnosis",
+"Liu, Jiang, Wang et al.",
+2022,
+"Measurement",
+"10.1016/j.measurement.2022.110888",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"A deep feature alignment adaptation network for rolling bearing intelligent fault diagnosis",
+"Liu, Jiang, Wang et al.",
+2022,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2022.101598",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"A deep feature enhanced reinforcement learning method for rolling bearing fault diagnosis",
+"Wang, Jiang, Zhu et al.",
+2022,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2022.101750",
+"npu",
+"Hongkai Jiang and co-workers",
+"reinforce"
+],
+[
+"A deep reinforcement transfer convolutional neural network for rolling bearing fault diagnosis",
+"Wu, Jiang, Liu et al.",
+2022,
+"ISA Transactions",
+"10.1016/j.isatra.2022.02.032",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A fusion CNN driven by images and vibration signals for fault diagnosis of gearbox",
+"Zhou, Mao, Li",
+2022,
+"Journal of Physics: Conference Series",
+"10.1088/1742-6596/2252/1/012076",
+"npu",
+"Yongbo Li and co-workers",
+"signal"
+],
+[
+"A new data generation approach with modified Wasserstein auto-encoder for rotating machinery fault diagnosis with limited fault data",
+"Zhao, Jiang, Liu et al.",
+2022,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2021.107892",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"A reinforcement ensemble deep transfer learning network for rolling bearing fault diagnosis with Multi-source domains",
+"Li, Jiang, Xie et al.",
+2022,
+"Advanced Engineering Informatics",
+"10.1016/j.aei.2021.101480",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A reinforcement transfer learning method based on a policy gradient for rolling bearing fault diagnosis",
+"Wang, Jiang, Wu et al.",
+2022,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ac50e7",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A self-data-driven method for remaining useful life prediction of wind turbines considering continuously varying speeds",
+"Li, Xu, Lei et al.",
+2022,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2021.108315",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"An integrated deep multiscale feature fusion network for aeroengine remaining useful life prediction with multisensor data",
+"Li, Jiang, Liu et al.",
+2022,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2021.107652",
+"npu",
+"Hongkai Jiang and co-workers",
+"life"
+],
+[
+"Application of oscillatory time frequency manifold for extraction of rolling element bearing fault signature",
+"Li, Noman, Li et al.",
+2022,
+"Journal of Physics: Conference Series",
+"10.1088/1742-6596/2252/1/012039",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"Broad auto-encoder for machinery intelligent fault diagnosis with incremental fault samples and fault modes",
+"Fu, Cao, Chen et al.",
+2022,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2022.109353",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Continuous Health Monitoring of Bearing by Oscillatory Sparsity Indices Under Non Stationary Time Varying Speed Condition",
+"Noman, Li, Peng et al.",
+2022,
+"IEEE Sensors Journal",
+"10.1109/jsen.2022.3146264",
+"npu",
+"Khandaker Noman and co-workers",
+"signal"
+],
+[
+"Continuous Health Monitoring of Rolling Element Bearing Based on Nonlinear Oscillatory Sample Entropy",
+"Noman, Li, Wang",
+2022,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2022.3191712",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"Data synthesis using deep feature enhanced generative adversarial networks for rolling bearing imbalanced fault diagnosis",
+"Liu, Jiang, Wu et al.",
+2022,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2021.108139",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Data-augmented wavelet capsule generative adversarial network for rolling bearing fault diagnosis",
+"Liu, Jiang, Liu et al.",
+2022,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2022.109439",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Diversity entropy-based Bayesian deep learning method for uncertainty quantification of remaining useful life prediction in rolling bearings",
+"Bai, Li, Noman et al.",
+2022,
+"Journal of Vibration and Control",
+"10.1177/10775463221129930",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"Enhanced hierarchical symbolic sample entropy: Efficient tool for fault diagnosis of rotating machinery",
+"Wang, Li, Si et al.",
+2022,
+"Structural Health Monitoring",
+"10.1177/14759217221116417",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Fusion Domain-Adaptation CNN Driven by Images and Vibration Signals for Fault Diagnosis of Gearbox Cross-Working Conditions",
+"Mao, Zhang, Qiao et al.",
+2022,
+"Entropy",
+"10.3390/e24010119",
+"npu",
+"Yongbo Li and co-workers",
+"transfer"
+],
+[
+"Hierarchical diversity entropy for the early fault diagnosis of rolling bearing",
+"Wang, Si, Li",
+2022,
+"Nonlinear Dynamics",
+"10.1007/s11071-021-06728-1",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"IMS Technical Committee TC-3: Condition Monitoring and Fault Diagnosis Instrument",
+"Li, Chen",
+2022,
+"IEEE Instrumentation & Measurement Magazine",
+"10.1109/mim.2022.9908274",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Improved spiking neural network for intershaft bearing fault diagnosis",
+"Wang, Li, Sun et al.",
+2022,
+"Journal of Manufacturing Systems",
+"10.1016/j.jmsy.2022.09.003",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Industrial gearbox fault diagnosis based on multi-scale convolutional neural networks and thermal imaging",
+"Li, Du, Wang et al.",
+2022,
+"ISA Transactions",
+"10.1016/j.isatra.2022.02.048",
+"npu",
+"Yongbo Li and co-workers",
+"deep"
+],
+[
+"Interactive dual adversarial neural network framework: An open-set domain adaptation intelligent fault diagnosis method of rotating machinery",
+"Mao, Li, Jia et al.",
+2022,
+"Measurement",
+"10.1016/j.measurement.2022.111125",
+"npu",
+"Yongbo Li and co-workers",
+"transfer"
+],
+[
+"Model-driven deep unrolling: Towards interpretable deep learning against noise attacks for intelligent fault diagnosis",
+"Zhao, Li, An et al.",
+2022,
+"ISA Transactions",
+"10.1016/j.isatra.2022.02.027",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"twin"
+],
+[
+"Multiscale symbolic fuzzy entropy: An entropy denoising method for weak feature extraction of rotating machinery",
+"Li, Wang, Yang et al.",
+2022,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2021.108052",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Online joint replacement-order optimization driven by a nonlinear ensemble remaining useful life prediction method",
+"Yan, Lei, Li et al.",
+2022,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2022.109053",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Refined time-shift multiscale diversity entropy: a novel feature extraction algorithm for fault diagnosis of planetary gearbox",
+"Wang, Li",
+2022,
+"Journal of Physics: Conference Series",
+"10.1088/1742-6596/2184/1/012010",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Task-incremental broad learning system for multi-component intelligent fault diagnosis of machinery",
+"Fu, Cao, Chen et al.",
+2022,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2022.108730",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"The emerging graph neural networks for intelligent fault diagnostics and prognostics: A guideline and a benchmark study",
+"Li, Zhou, Li et al.",
+2022,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2021.108653",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"life"
+],
+[
+"Variational Embedding Multiscale Diversity Entropy for Fault Diagnosis of Large-Scale Machinery",
+"Wang, Si, Li",
+2022,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2021.3063979",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Weighted squared envelope diversity entropy as a nonlinear dynamic prognostic measure of rolling element bearing",
+"Noman, Hou, Wang et al.",
+2022,
+"Nonlinear Dynamics",
+"10.1007/s11071-022-08157-0",
+"npu",
+"Khandaker Noman and co-workers",
+"entropy"
+],
+[
+"A Novel Cross-Domain Intelligent Fault Diagnosis Method Based on Entropy Features and Transfer Learning",
+"Li, Ren, Zheng et al.",
+2021,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2021.3122742",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"A deep ensemble dense convolutional neural network for rolling bearing fault diagnosis",
+"Wu, Jiang, Liu et al.",
+2021,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ac05f5",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"A unified framework incorporating predictive generative denoising autoencoder and deep Coral network for rolling bearing fault diagnosis with unbalanced data",
+"Li, Jiang, Liu et al.",
+2021,
+"Measurement",
+"10.1016/j.measurement.2021.109345",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Adaptive Broad Learning System for High-Efficiency Fault Diagnosis of Rotating Machinery",
+"Fu, Cao, Chen",
+2021,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2021.3085940",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Applications of Unsupervised Deep Transfer Learning to Intelligent Fault Diagnosis: A Survey and Comparative Study",
+"Zhao, Zhang, Yu et al.",
+2021,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2021.3116309",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Cross-Domain Intelligent Fault Diagnosis Method of Rotating Machinery Using Multi-Scale Transfer Fuzzy Entropy",
+"Dangdang, Han, Liu et al.",
+2021,
+"IEEE Access",
+"10.1109/access.2021.3063743",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Data augmentation for rolling bearing fault diagnosis using an enhanced few-shot Wasserstein auto-encoder with meta-learning",
+"Pei, Jiang, Li et al.",
+2021,
+"Measurement Science and Technology",
+"10.1088/1361-6501/abe5e3",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Degradation modeling and remaining useful life prediction for dependent competing failure processes",
+"Yan, Lei, Li et al.",
+2021,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2021.107638",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Domain Adversarial Graph Convolutional Network for Fault Diagnosis Under Variable Working Conditions",
+"Li, Zhao, Sun et al.",
+2021,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2021.3075016",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"Ensemble adaptive convolutional neural networks with parameter transfer for rotating machinery fault diagnosis",
+"Zhao, Jiang, Li et al.",
+2021,
+"International Journal of Machine Learning and Cybernetics",
+"10.1007/s13042-020-01249-6",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"Joint distribution adaptation network with adversarial learning for rolling bearing fault diagnosis",
+"Zhao, Jiang, Wang et al.",
+2021,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2021.106974",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Low-dimensional multi-scale Fisher discriminant dictionary learning for intelligent gear-fault diagnosis",
+"Zhou, Wang, Zhao et al.",
+2021,
+"Measurement Science and Technology",
+"10.1088/1361-6501/abf619",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Modified Gaussian convolutional deep belief network and infrared thermal imaging for intelligent fault diagnosis of rotor-bearing system under time-varying speeds",
+"Xin, Haidong, Hongkai et al.",
+2021,
+"Structural Health Monitoring",
+"10.1177/1475921721998957",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Multi-Sensor Data-Driven Remaining Useful Life Prediction of Semi-Observable Systems",
+"Li, Lei, Gebraeel et al.",
+2021,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2020.3038069",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Multireceptive Field Graph Convolutional Networks for Machine Fault Diagnosis",
+"Li, Zhao, Sun et al.",
+2021,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2020.3040669",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"graph"
+],
+[
+"Multiscale Convolutional Attention Network for Predicting Remaining Useful Life of Machinery",
+"Wang, Lei, Li et al.",
+2021,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2020.3003649",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Multiscale Diversity Entropy: A Novel Dynamical Measure for Fault Diagnosis of Rotating Machinery",
+"Wang, Si, Li",
+2021,
+"IEEE Transactions on Industrial Informatics",
+"10.1109/tii.2020.3022369",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Periodicity-enhanced sparse representation for rolling bearing incipient fault detection",
+"Yao, Jiang, Wu et al.",
+2021,
+"ISA Transactions",
+"10.1016/j.isatra.2021.02.023",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"Remaining useful life prediction based on a multi-sensor data fusion model",
+"Li, Gebraeel, Lei et al.",
+2021,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2020.107249",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Residual Convolution Long Short-Term Memory Network for Machines Remaining Useful Life Prediction and Uncertainty Quantification",
+"Wang, Lei, Yan et al.",
+2021,
+"Journal of Dynamics, Monitoring and Diagnostics",
+"10.37965/jdmd.v2i2.43",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Rolling bearing fault diagnosis using optimal ensemble deep transfer network",
+"Li, Jiang, Wang et al.",
+2021,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2020.106695",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"Rolling bearing fault diagnosis using variational autoencoding generative adversarial networks with deep regret analysis",
+"Liu, Jiang, Wu et al.",
+2021,
+"Measurement",
+"10.1016/j.measurement.2020.108371",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"Rolling bearing fault feature detection using nonconvex wavelet total variation",
+"Wang, Jiang, Hai et al.",
+2021,
+"Measurement",
+"10.1016/j.measurement.2021.109471",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"Rolling bearing fault feature extraction using Adaptive Resonance-based Sparse Signal Decomposition",
+"Wang, Jiang, Wu et al.",
+2021,
+"Engineering Research Express",
+"10.1088/2631-8695/abb28e",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"Rolling bearing fault feature extraction using non-convex periodic group sparse method",
+"Hai, Jiang, Yao et al.",
+2021,
+"Measurement Science and Technology",
+"10.1088/1361-6501/abfe84",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"A Hybrid Prognostics Approach for Estimating Remaining Useful Life of Rolling Element Bearings",
+"Wang, Lei, Li et al.",
+2020,
+"IEEE Transactions on Reliability",
+"10.1109/tr.2018.2882682",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"A Wasserstein gradient-penalty generative adversarial network with deep auto-encoder for bearing intelligent fault diagnosis",
+"Xiong, Hongkai, Li et al.",
+2020,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ab47df",
+"npu",
+"Hongkai Jiang and co-workers",
+"generate"
+],
+[
+"A deep transfer maximum classifier discrepancy method for rolling bearing fault diagnosis under few labeled data",
+"Wu, Jiang, Lu et al.",
+2020,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2020.105814",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A novel transfer learning fault diagnosis method based on Manifold Embedded Distribution Alignment with a little labeled data",
+"Zhao, Jiang, Wu et al.",
+2020,
+"Journal of Intelligent Manufacturing",
+"10.1007/s10845-020-01657-z",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A reinforcement neural architecture search method for rolling bearing fault diagnosis",
+"Wang, Jiang, Li et al.",
+2020,
+"Measurement",
+"10.1016/j.measurement.2019.107417",
+"npu",
+"Hongkai Jiang and co-workers",
+"reinforce"
+],
+[
+"An adaptive deep transfer learning method for bearing fault diagnosis",
+"Wu, Jiang, Zhao et al.",
+2020,
+"Measurement",
+"10.1016/j.measurement.2019.107227",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"An enhanced selective ensemble deep learning method for rolling bearing fault diagnosis with beetle antennae search algorithm",
+"Li, Jiang, Niu et al.",
+2020,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2020.106752",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Few-shot transfer learning for intelligent fault diagnosis of machine",
+"Wu, Zhao, Sun et al.",
+2020,
+"Measurement",
+"10.1016/j.measurement.2020.108202",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"transfer"
+],
+[
+"Intelligent Fault Diagnosis of Rotating Machinery Using Hierarchical Lempel-Ziv Complexity",
+"Han, Wang, Zhu et al.",
+2020,
+"Applied Sciences",
+"10.3390/app10124221",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"Intelligent fault diagnosis among different rotating machines using novel stacked transfer auto-encoder optimized by PSO",
+"Haidong, Ziyang, Junsheng et al.",
+2020,
+"ISA Transactions",
+"10.1016/j.isatra.2020.05.041",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"Recurrent convolutional neural network: A new framework for remaining useful life prediction of machinery",
+"Wang, Lei, Yan et al.",
+2020,
+"Neurocomputing",
+"10.1016/j.neucom.2019.10.064",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Reweighted generalized minimax-concave sparse regularization and application in machinery fault diagnosis",
+"Cai, Wang, Chen et al.",
+2020,
+"ISA Transactions",
+"10.1016/j.isatra.2020.05.043",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Rotating machinery fault diagnosis based on convolutional neural network and infrared thermal imaging",
+"LI, DU, WAN et al.",
+2020,
+"Chinese Journal of Aeronautics",
+"10.1016/j.cja.2019.08.014",
+"npu",
+"Yongbo Li and co-workers",
+"deep"
+],
+[
+"Sparsity-assisted bearing fault diagnosis using multiscale period group lasso",
+"An, Zhao, Wang et al.",
+2020,
+"ISA Transactions",
+"10.1016/j.isatra.2019.08.042",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"A Deep Transfer Nonnegativity-Constraint Sparse Autoencoder for Rolling Bearing Fault Diagnosis With Few Labeled Data",
+"Li, Jiang, Zhao et al.",
+2019,
+"IEEE Access",
+"10.1109/access.2019.2926234",
+"npu",
+"Hongkai Jiang and co-workers",
+"transfer"
+],
+[
+"A New Intelligent Fault Diagnosis Method of Rotating Machinery under Varying‐Speed Conditions Using Infrared Thermography",
+"Li, Wang, Si et al.",
+2019,
+"Complexity",
+"10.1155/2019/2619252",
+"npu",
+"Yongbo Li and co-workers",
+"graph"
+],
+[
+"A Wiener-Process-Model-Based Method for Remaining Useful Life Prediction Considering Unit-to-Unit Variability",
+"Li, Lei, Yan et al.",
+2019,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2018.2838078",
+"xjtu",
+"Yaguo Lei and co-workers",
+"twin"
+],
+[
+"A fault diagnosis scheme for rotating machinery using hierarchical symbolic analysis and convolutional neural network",
+"Yang, Zheng, Li et al.",
+2019,
+"ISA Transactions",
+"10.1016/j.isatra.2019.01.018",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"A weighted multi-scale dictionary learning model and its applications on bearing fault diagnosis",
+"Zhao, Qiao, Wang et al.",
+2019,
+"Journal of Sound and Vibration",
+"10.1016/j.jsv.2019.01.042",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"An optimal deep sparse autoencoder with gated recurrent unit for rolling bearing fault diagnosis",
+"Zhao, Jiang, Li et al.",
+2019,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ab3a59",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"An optimal variational mode decomposition for rolling bearing fault feature extraction",
+"Wei, Jiang, Shao et al.",
+2019,
+"Measurement Science and Technology",
+"10.1088/1361-6501/ab0352",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"Data‐driven multiscale sparse representation for bearing fault diagnosis in wind turbine",
+"Guo, Zhao, Sun et al.",
+2019,
+"Wind Energy",
+"10.1002/we.2309",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Deep Learning Theory with Application in Intelligent Fault Diagnosis of Aircraft",
+"JIANG",
+2019,
+"Journal of Mechanical Engineering",
+"10.3901/jme.2019.07.027",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Deep Transfer Diagnosis Method for Machinery in Big Data Era",
+"LEI",
+2019,
+"Journal of Mechanical Engineering",
+"10.3901/jme.2019.07.001",
+"xjtu",
+"Yaguo Lei and co-workers",
+"transfer"
+],
+[
+"Deep separable convolutional network for remaining useful life prediction of machinery",
+"Wang, Lei, Li et al.",
+2019,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2019.106330",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Enhanced Sparse Period-Group Lasso for Bearing Fault Diagnosis",
+"Zhao, Wu, Qiao et al.",
+2019,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2018.2838070",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Fast Nonlinear Chirplet Dictionary-Based Sparse Decomposition for Rotating Machinery Fault Diagnosis Under Nonstationary Conditions",
+"Yang, Yang, Sun et al.",
+2019,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2019.2900886",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Remaining useful life prediction of machinery under time-varying operating conditions based on a two-factor state-space model",
+"Li, Gebraeel, Lei et al.",
+2019,
+"Reliability Engineering & System Safety",
+"10.1016/j.ress.2019.02.017",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Synthesis versus analysis priors via generalized minimax-concave penalty for sparsity-assisted machinery fault diagnosis",
+"Wang, Selesnick, Cai et al.",
+2019,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2019.02.053",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"The Optimized Multi-Scale Permutation Entropy and Its Application in Compound Fault Diagnosis of Rotating Machinery",
+"Wang, Si, Wei et al.",
+2019,
+"Entropy",
+"10.3390/e21020170",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"A feature fusion deep belief network method for intelligent fault diagnosis of rotating machinery",
+"Jiang, Shao, Chen et al.",
+2018,
+"Journal of Intelligent & Fuzzy Systems",
+"10.3233/jifs-169530",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"A method based on refined composite multi-scale symbolic dynamic entropy and ISVM-BT for rotating machinery fault diagnosis",
+"Li, Liang, Wei et al.",
+2018,
+"Neurocomputing",
+"10.1016/j.neucom.2018.07.021",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"A novel method for intelligent fault diagnosis of rolling bearings using ensemble deep auto-encoders",
+"Shao, Jiang, Lin et al.",
+2018,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2017.09.026",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"A novel tracking deep wavelet auto-encoder method for intelligent fault diagnosis of electric locomotive bearings",
+"Haidong, Hongkai, Ke et al.",
+2018,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2018.03.011",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Artificial intelligence for fault diagnosis of rotating machinery: A review",
+"Liu, Yang, Zio et al.",
+2018,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2018.02.016",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Deep Coupling Autoencoder for Fault Diagnosis With Multimodal Sensory Data",
+"Ma, Sun, Chen",
+2018,
+"IEEE Transactions on Industrial Informatics",
+"10.1109/tii.2018.2793246",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"deep"
+],
+[
+"Degradation data analysis and remaining useful life estimation: A review on Wiener-process-based methods",
+"Zhang, Si, Hu et al.",
+2018,
+"European Journal of Operational Research",
+"10.1016/j.ejor.2018.02.033",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Electric Locomotive Bearing Fault Diagnosis Using a Novel Convolutional Deep Belief Network",
+"Shao, Jiang, Zhang et al.",
+2018,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2017.2745473",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Intelligent fault diagnosis of rolling bearing using deep wavelet auto-encoder with extreme learning machine",
+"Haidong, Hongkai, Xingqiu et al.",
+2018,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2017.10.024",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Intelligent fault diagnosis of rolling bearings using an improved deep recurrent neural network",
+"Jiang, Li, Shao et al.",
+2018,
+"Measurement Science and Technology",
+"10.1088/1361-6501/aab945",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Opportunities and Challenges of Machinery Intelligent Fault Diagnosis in Big Data Era",
+"LEI",
+2018,
+"Journal of Mechanical Engineering",
+"10.3901/jme.2018.05.094",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Rolling bearing fault detection using continuous deep belief network with locally linear embedding",
+"Shao, Jiang, Li et al.",
+2018,
+"Computers in Industry",
+"10.1016/j.compind.2018.01.005",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Rolling element bearing fault feature extraction using an optimal chirplet",
+"Jiang, Lin, Meng",
+2018,
+"Measurement Science and Technology",
+"10.1088/1361-6501/aad8e8",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"Sparse Time-Frequency Representation for Incipient Fault Diagnosis of Wind Turbine Drive Train",
+"Yang, Liu, Chen",
+2018,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2018.2828739",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"The Entropy Algorithm and Its Variants in the Fault Diagnosis of Rotating Machinery: A Review",
+"Li, Wang, Liu et al.",
+2018,
+"IEEE Access",
+"10.1109/access.2018.2873782",
+"npu",
+"Yongbo Li and co-workers",
+"entropy"
+],
+[
+"A novel deep autoencoder feature learning method for rotating machinery fault diagnosis",
+"Shao, Jiang, Zhao et al.",
+2017,
+"Mechanical Systems and Signal Processing",
+"10.1016/j.ymssp.2017.03.034",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"A recurrent neural network based health indicator for remaining useful life prediction of bearings",
+"Guo, Li, Jia et al.",
+2017,
+"Neurocomputing",
+"10.1016/j.neucom.2017.02.045",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"An adaptive deep convolutional neural network for rolling bearing fault diagnosis",
+"Fuan, Hongkai, Haidong et al.",
+2017,
+"Measurement Science and Technology",
+"10.1088/1361-6501/aa6e22",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"An enhancement deep feature fusion method for rotating machinery fault diagnosis",
+"Shao, Jiang, Wang et al.",
+2017,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2016.12.012",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Basic research on machinery fault diagnostics: Past, present, and future trends",
+"Chen, Wang, Qiao et al.",
+2017,
+"Frontiers of Mechanical Engineering",
+"10.1007/s11465-018-0472-3",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Early Fault Diagnosis of Rotating Machinery by Combining Differential Rational Spline-Based LMD and K–L Divergence",
+"Li, Liang, Yang et al.",
+2017,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2017.2664599",
+"npu",
+"Yongbo Li and co-workers",
+"signal"
+],
+[
+"Mechanism of Fast Time-Varying Vibration for Rotor–Stator Contact System: With Application to Fault Diagnosis",
+"Yang, Chen, Wang",
+2017,
+"Journal of Vibration and Acoustics",
+"10.1115/1.4037509",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Remaining Useful Life Prediction Based on a General Expression of Stochastic Process Models",
+"Li, Lei, Guo et al.",
+2017,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2017.2677334",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Rolling bearing fault diagnosis using adaptive deep belief network with dual-tree complex wavelet packet",
+"Shao, Jiang, Wang et al.",
+2017,
+"ISA Transactions",
+"10.1016/j.isatra.2017.03.017",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Rolling bearing fault identification using multilayer deep learning convolutional neural network",
+"Jiang, Wang, Shao et al.",
+2017,
+"Journal of Vibroengineering",
+"10.21595/jve.2016.16939",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"A Model-Based Method for Remaining Useful Life Prediction of Machinery",
+"Lei, Li, Gontarz et al.",
+2016,
+"IEEE Transactions on Reliability",
+"10.1109/tr.2016.2570568",
+"xjtu",
+"Yaguo Lei and co-workers",
+"twin"
+],
+[
+"A New Method Based on Stochastic Process Models for Machine Remaining Useful Life Prediction",
+"Lei, Li, Lin",
+2016,
+"IEEE Transactions on Instrumentation and Measurement",
+"10.1109/tim.2016.2601004",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"A Relevance Vector Machine Prediction Method Based on Adaptive Multi-kernel Combination and Its Application to Remaining Useful Life Prediction of Machinery",
+"LEI",
+2016,
+"Journal of Mechanical Engineering",
+"10.3901/jme.2016.01.087",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Rolling Bearing Fault Diagnosis Based on STFT-Deep Learning and Sound Signals",
+"Liu, Li, Ma",
+2016,
+"Shock and Vibration",
+"10.1155/2016/6127479",
+"other",
+"Xi'an University of Technology",
+"deep"
+],
+[
+"Rolling bearing fault feature extraction under variable conditions using hybrid order tracking and EEMD",
+"Jiang, Cai, Zhao et al.",
+2016,
+"Journal of Vibroengineering",
+"10.21595/jve.2016.17189",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"Wind turbine condition monitoring and fault diagnosis in China",
+"Chen, Yan, Liu",
+2016,
+"IEEE Instrumentation & Measurement Magazine",
+"10.1109/mim.2016.7462789",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"A Deep Learning-based Method for Machinery Health Monitoring with Big Data",
+"LEI",
+2015,
+"Journal of Mechanical Engineering",
+"10.3901/jme.2015.21.049",
+"xjtu",
+"Yaguo Lei and co-workers",
+"deep"
+],
+[
+"An Improved Exponential Model for Predicting Remaining Useful Life of Rolling Element Bearings",
+"Li, Lei, Lin et al.",
+2015,
+"IEEE Transactions on Industrial Electronics",
+"10.1109/tie.2015.2455055",
+"xjtu",
+"Yaguo Lei and co-workers",
+"life"
+],
+[
+"Intelligent fault diagnosis of roller bearings with multivariable ensemble-based incremental support vector machine",
+"Zhang, Wang, Chen",
+2015,
+"Knowledge-Based Systems",
+"10.1016/j.knosys.2015.06.017",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Intelligent fault diagnosis of rotating machinery using support vector machine with ant colony algorithm for synchronous feature selection and parameter optimization",
+"Zhang, Chen, Wang et al.",
+2015,
+"Neurocomputing",
+"10.1016/j.neucom.2015.04.069",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Rolling bearing fault diagnosis using an optimization deep belief network",
+"Shao, Jiang, Zhang et al.",
+2015,
+"Measurement Science and Technology",
+"10.1088/0957-0233/26/11/115002",
+"npu",
+"Hongkai Jiang and co-workers",
+"deep"
+],
+[
+"Wavelets for fault diagnosis of rotary machines: A review with applications",
+"Yan, Gao, Chen",
+2014,
+"Signal Processing",
+"10.1016/j.sigpro.2013.04.015",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"LMD Method and Multi-Class RWSVM of Fault Diagnosis for Rotating Machinery Using Condition Monitoring Information",
+"Liu, Chen, He et al.",
+2013,
+"Sensors",
+"10.3390/s130708679",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Multi-stable stochastic resonance and its application research on mechanical fault diagnosis",
+"Li, Chen, He",
+2013,
+"Journal of Sound and Vibration",
+"10.1016/j.jsv.2013.06.017",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+],
+[
+"Rolling bearing fault detection using an adaptive lifting multiwavelet packet with a dimension spectrum",
+"Jiang, Xia, Wang",
+2013,
+"Measurement Science and Technology",
+"10.1088/0957-0233/24/12/125002",
+"npu",
+"Hongkai Jiang and co-workers",
+"signal"
+],
+[
+"Machinery Fault Diagnosis Based on Improved Hilbert-Huang Transform",
+"LEI",
+2011,
+"Journal of Mechanical Engineering",
+"10.3901/jme.2011.05.071",
+"xjtu",
+"Yaguo Lei and co-workers",
+"signal"
+],
+[
+"Research and Application of Condition Monitoring and Fault Diagnosis Technology in Wind Turbines",
+"CHEN",
+2011,
+"Journal of Mechanical Engineering",
+"10.3901/jme.2011.09.045",
+"xjtu",
+"Xuefeng Chen, Ruqiang Yan and co-workers",
+"signal"
+]
+]
+}

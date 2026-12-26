@@ -30,6 +30,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Measurement | `content/measure/`, `assets/js/course.js` | first course chapter: 13 animated sensors, mounting, converter, 12 exercises with fresh numbers |
 | University | `content/university/`, `data/programme.json` | course path in seven levels, resources worldwide with a Chinese part, how to cite |
 | Real failures | `data/cases.json` | accidents and breakdowns with their causes, each with a public source |
+| Register by name | `data/register.json` | 380 real aircraft, rockets, spacecraft, ships and submarines from 36 countries, with their engines and what is watched on them |
 | Machine atlas | `content/world/`, `data/machines.json` | 64 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
 | Machine hangar | `hangar/`, `data/components.json` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; click a part to fly to it, then look inside one of 28 components with 167 pieces and 203 marked fault places |
 | 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults and their graphs |
@@ -43,7 +44,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Advanced AI | `content/ai/` | explainable, reinforcement, physics-informed and quantum learning, digital twins, network designs |
 | Graph networks | `content/graphs/` | sensors as a network: messages, five ways to build the graph, kinds of graphs, and a test on real drone flights |
 | Prognosis | `content/prognosis/` | life calculation, reliability, health indicators, five models of remaining useful life with code, uncertainty, metrics, maintenance decisions |
-| Datasets, real data, multivariate | `content/datasets/`, `content/real/`, `content/multi/` | catalogue of 119, effect of load, T² and SPE, fusion, satellites and robots |
+| Datasets, real data, multivariate | `content/datasets/`, `content/real/`, `content/multi/` | catalogue of 122, effect of load, T² and SPE, fusion, satellites and robots |
 | Tools | `content/tools/`, `data/methods.json` | analyse your own recording in the browser, 265 methods to search, dataset checker, benchmark, mission profiles |
 | Code | `code/`, `content/code/`, `code/examples/` | write and run Python in the browser with 20 teaching programs, step-through and a helper; Python files for every topic, one small library in Python and MATLAB with the same results, a guide to EntropyHub |
 | Research | `content/research/`, `data/papers.json`, `data/latest.json` | 158 papers, new papers every day, books, groups, journals, how to cite |
