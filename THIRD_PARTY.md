@@ -44,3 +44,12 @@ SOFTWARE.
 - MediaPipe Hands by Google, Apache License 2.0, `assets/vendor/hands/`
 - Saira Extra Condensed and Saira Semi Condensed (Omnibus-Type), and JetBrains Mono (JetBrains), SIL Open Font License 1.1, `assets/fonts/`. Agency FB is a commercial font and is not included; the stealth look uses it only when it is installed on the visitor's device.
 - EntropyHub (M. W. Flood and B. Grimm), Apache License 2.0. Not included. `code/entropyhub_tour.py` calls it, and the test compares results with it.
+
+## Added with the code window
+
+`assets/vendor/pyodide/` holds Python for the browser, unchanged from the official release 314.0.8 of Pyodide (https://github.com/pyodide/pyodide), with these packages. Each `.whl` file contains its own licence text.
+
+- Pyodide, Mozilla Public License 2.0; Python 3.14, PSF License
+- NumPy, SciPy, scikit-learn, pandas, joblib, threadpoolctl, contourpy, kiwisolver, cycler: BSD 3-Clause
+- Matplotlib: Matplotlib license (PSF style)
+- fontTools, pytz, six, pyparsing: MIT; Pillow: MIT-CMU; packaging and python-dateutil: Apache 2.0 or BSD

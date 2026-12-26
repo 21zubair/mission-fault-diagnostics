@@ -1,6 +1,6 @@
 # Mission Fault Diagnostics
 
-An open encyclopedia and course for condition monitoring, fault diagnosis and fault prognosis of rotating machines, from palm-size drones to launch rockets, submarines and wind turbines: theory with equations, 64 machines in 3D, labs that calculate on **real recordings** or on **your own files**, machine learning, remaining useful life, a tested code library in Python and MATLAB, 119 public datasets and a growing paper library.
+An open encyclopedia and course for condition monitoring, fault diagnosis and fault prognosis of rotating machines, from palm-size drones to launch rockets, submarines and wind turbines: theory with equations, 64 machines in 3D, labs that calculate on **real recordings** or on **your own files**, Python that runs in the browser, machine learning, remaining useful life, a tested code library in Python and MATLAB, 119 public datasets and a growing paper library.
 
 **Made with Claude, an AI by Anthropic, under the direction of Zubair Ahmed, for education.** AI can make mistakes: check facts, formulas and code against the original sources. How to cite: see [CITATION.cff](CITATION.cff) or the section below.
 
@@ -28,6 +28,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 |---|---|---|
 | Introduction | `content/intro/` | what diagnosis is, one full example on real bearings, knowledge-based, model-based and data-driven methods |
 | University | `content/university/`, `data/programme.json` | course path in six levels, resources worldwide with a Chinese part, how to cite |
+| Real failures | `data/cases.json` | accidents and breakdowns with their causes, each with a public source |
 | Machine atlas | `content/world/`, `data/machines.json` | 64 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
 | Machine hangar | `hangar/` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; take apart, names of parts and frame, hand control |
 | 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults and their graphs |
@@ -42,7 +43,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Prognosis | `content/prognosis/` | life calculation, reliability, health indicators, five models of remaining useful life with code, uncertainty, metrics, maintenance decisions |
 | Datasets, real data, multivariate | `content/datasets/`, `content/real/`, `content/multi/` | catalogue of 119, effect of load, T² and SPE, fusion, satellites and robots |
 | Tools | `content/tools/`, `data/methods.json` | analyse your own recording in the browser, 265 methods to search, dataset checker, benchmark, mission profiles |
-| Code | `code/`, `content/code/` | Python files for every topic, one small library in Python and MATLAB with the same results, a guide to EntropyHub |
+| Code | `code/`, `content/code/`, `code/examples/` | write and run Python in the browser with 20 teaching programs, step-through and a helper; Python files for every topic, one small library in Python and MATLAB with the same results, a guide to EntropyHub |
 | Research | `content/research/`, `data/papers.json`, `data/latest.json` | 158 papers, new papers every day, books, groups, journals, how to cite |
 | Trainer app | `app/` | 21 short lessons with labs and quizzes, a review mode and a toolbox; installs on phones and laptops and works offline |
 

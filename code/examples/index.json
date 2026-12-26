@@ -1,0 +1,122 @@
+[
+ {
+  "file": "01_numbers.py",
+  "group": "First steps",
+  "title": "Numbers and names",
+  "text": "Calculate the fault frequencies of a bearing, like on paper."
+ },
+ {
+  "file": "02_decisions.py",
+  "group": "First steps",
+  "title": "Decisions",
+  "text": "if, elif and else turn a measurement into an action."
+ },
+ {
+  "file": "03_loops.py",
+  "group": "First steps",
+  "title": "Loops and lists",
+  "text": "Go through values one by one and find the first alarm."
+ },
+ {
+  "file": "04_functions.py",
+  "group": "First steps",
+  "title": "Functions",
+  "text": "Write a calculation once and use it for every speed."
+ },
+ {
+  "file": "05_logic.py",
+  "group": "First steps",
+  "title": "Logic of an alarm",
+  "text": "\"3 of the last 5\" stops false alarms from single spikes."
+ },
+ {
+  "file": "06_make_signal.py",
+  "group": "Signals",
+  "title": "Build a bearing signal",
+  "text": "A row of small bells: impacts that ring and fade."
+ },
+ {
+  "file": "07_spectrum.py",
+  "group": "Signals",
+  "title": "Spectrum of a real recording",
+  "text": "Which frequencies are inside?"
+ },
+ {
+  "file": "08_envelope.py",
+  "group": "Signals",
+  "title": "Envelope analysis",
+  "text": "Filter, take the envelope, and the fault line appears."
+ },
+ {
+  "file": "09_aliasing.py",
+  "group": "Signals",
+  "title": "Sample too slowly",
+  "text": "A fast vibration pretends to be a slow one."
+ },
+ {
+  "file": "10_features.py",
+  "group": "Features",
+  "title": "Healthy against damaged",
+  "text": "Ten numbers from two real recordings."
+ },
+ {
+  "file": "11_entropy.py",
+  "group": "Features",
+  "title": "Entropy by hand",
+  "text": "Count the patterns, turn counts into chances, chances into one number."
+ },
+ {
+  "file": "12_probability.py",
+  "group": "Features",
+  "title": "Chance and alarms",
+  "text": "How often does a healthy machine cross a limit by accident?"
+ },
+ {
+  "file": "13_classifier.py",
+  "group": "Learning",
+  "title": "Easy test, honest test",
+  "text": "The same model, tested in two ways on real bearings."
+ },
+ {
+  "file": "14_ablation.py",
+  "group": "Learning",
+  "title": "Ablation study",
+  "text": "Take one group of features away and see what is lost."
+ },
+ {
+  "file": "15_network.py",
+  "group": "Learning",
+  "title": "A neural network from nothing",
+  "text": "Forward, error, backward, step. No library."
+ },
+ {
+  "file": "16_remaining_life.py",
+  "group": "Prognosis",
+  "title": "A real wind turbine bearing",
+  "text": "Fit a growing curve and ask when it reaches a limit."
+ },
+ {
+  "file": "17_weibull.py",
+  "group": "Prognosis",
+  "title": "Bearing life as a number",
+  "text": "L10, reliability and the mean life."
+ },
+ {
+  "file": "18_q_learning.py",
+  "group": "Advanced",
+  "title": "Reinforcement learning",
+  "text": "Learn by trial when to repair."
+ },
+ {
+  "file": "19_quantum.py",
+  "group": "Advanced",
+  "title": "A quantum kernel, simulated",
+  "text": "Two qubits compare two measurements. On a normal computer."
+ },
+ {
+  "file": "20_physics_net.py",
+  "group": "Advanced",
+  "title": "Physics in the training",
+  "text": "Find mass, damping and stiffness by obeying the equation of motion."
+ }
+]

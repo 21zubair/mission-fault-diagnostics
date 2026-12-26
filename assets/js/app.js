@@ -80,7 +80,7 @@
   };
 
   /* ---------- code blocks: read from the tested files in code/ ---------- */
-  const Code = {
+  const Code = window.Code = {
     paint(t, lang) {
       const KW = /^(def|class|return|for|in|if|elif|else|while|import|from|as|with|try|except|finally|raise|lambda|yield|not|and|or|is|None|True|False|break|continue|pass|assert|global|end|function|git|pip|cd|python)$/;
       const re = lang === 'matlab' ? /(%[^\n]*)|('(?:[^'\n])*')|\b(\d[\w.]*)|([A-Za-z_]\w*)/g : /("{3}[\s\S]*?"{3}|#[^\n]*)|((?:[frbu]{0,2})"(?:\\.|[^"\\\n])*"|(?:[frbu]{0,2})'(?:\\.|[^'\\\n])*')|\b(\d[\w.]*(?:e-?\d+)?)|([A-Za-z_]\w*)/g;
@@ -90,9 +90,10 @@
     files: {}, file(f) { return this.files[f] ||= get('code/' + f, 'text'); }
   };
   async function copy(b, t) { try { await navigator.clipboard.writeText(t); b.textContent = 'Copied'; } catch (e) { b.textContent = 'Press Ctrl+C'; const r = document.createRange(); r.selectNodeContents($('pre', b.closest('.code'))); getSelection().removeAllRanges(); getSelection().addRange(r); } setTimeout(() => b.textContent = 'Copy', 1800); }
+  const tryIt = s => { try { sessionStorage.setItem('mfd-try', s); } catch (e) { } location.hash = '#code-run'; };
   function codeBlocks(root) {
-    root.querySelectorAll('.doc>pre').forEach(p => { const box = el('div', { class: 'code' }), b = el('button', { type: 'button', text: 'Copy', onclick: () => copy(b, p.textContent) }); p.before(box); box.append(el('div', {}, el('b', { text: 'Example' }), b), p); });
-    root.querySelectorAll('[data-code]').forEach(async n => { const f = n.dataset.code, name = n.dataset.name; n.className = 'code'; n.textContent = 'Loading the code…'; let t; try { t = await Code.file(f); } catch (e) { n.textContent = 'The code could not be loaded. Check your connection and reload.'; return; } if (name) t = Code.part(t, name); const b = el('button', { type: 'button', text: 'Copy', onclick: () => copy(b, t) }), p = el('pre', { tabindex: '0' }); p.innerHTML = `<code>${Code.paint(t.trimEnd(), 'python')}</code>`; n.replaceChildren(el('div', {}, el('b', { text: name ? `${name}  in ${f}` : f }), b, el('a', { href: 'code/' + f, download: f, text: 'Whole file' })), p); });
+    root.querySelectorAll('.doc>pre').forEach(p => { const box = el('div', { class: 'code' }), b = el('button', { type: 'button', text: 'Copy', onclick: () => copy(b, p.textContent) }); const py = p.querySelector('.language-python'); p.before(box); box.append(el('div', {}, el('b', { text: 'Example' }), py && el('button', { type: 'button', text: 'Try it', onclick: () => tryIt(p.textContent) }), b), p); });
+    root.querySelectorAll('[data-code]').forEach(async n => { const f = n.dataset.code, name = n.dataset.name; n.className = 'code'; n.textContent = 'Loading the code…'; let t; try { t = await Code.file(f); } catch (e) { n.textContent = 'The code could not be loaded. Check your connection and reload.'; return; } if (name) t = Code.part(t, name); const b = el('button', { type: 'button', text: 'Copy', onclick: () => copy(b, t) }), p = el('pre', { tabindex: '0' }); p.innerHTML = `<code>${Code.paint(t.trimEnd(), 'python')}</code>`; const m = f.replace('.py', ''), can = name && !/deep|entropyhub/.test(f) && /^\w+$/.test(name); n.replaceChildren(el('div', {}, el('b', { text: name ? `${name}  in ${f}` : f }), can && el('button', { type: 'button', text: 'Try it', onclick: () => tryIt(`import numpy as np\nfrom ${m} import ${name}\n\nhelp(${name})\n\n# Now call it with your own values, for example:\n# from mission import recording\n# x, fs = recording("o1")\n`) }), b, el('a', { href: 'code/' + f, download: f, text: 'Whole file' })), p); });
     root.querySelectorAll('[data-out]').forEach(async n => { n.className = 'code out'; let t; try { t = await get(`code/output/${n.dataset.out}.txt`, 'text'); } catch (e) { n.remove(); return; } n.replaceChildren(el('div', {}, el('b', { text: `python ${n.dataset.out}.py` })), el('pre', { tabindex: '0', text: t.trimEnd() })); });
   }
   Object.assign(views, {

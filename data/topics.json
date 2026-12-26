@@ -1377,6 +1377,12 @@
      "related": {}
     },
     {
+     "id": "run",
+     "title": "Write and run Python",
+     "words": "python online run code editor execute browser playground learn programming beginner loop plot copilot helper notebook",
+     "related": {}
+    },
+    {
      "id": "matlab",
      "title": "MATLAB and Python",
      "words": "matlab octave python library load cwru mfpt features entropy faultlab",
