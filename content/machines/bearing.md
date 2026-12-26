@@ -4,6 +4,8 @@ Most rotating machines rest on rolling bearings, and most of what we know about 
 
 [lab:bearing]
 
+[See this bearing in 3D](3d/#bearing) and take it apart with your hands.
+
 ## The four parts
 
 A rolling bearing has an **outer ring** (usually fixed in the housing), an **inner ring** (usually turning with the shaft), **rolling elements** (balls or rollers) and a **cage** that keeps them apart. Fatigue starts below the surface where the contact stress is highest. After enough load cycles a flake breaks out and leaves a small pit, called a spall. From then on, every rolling element that crosses the pit gives the structure a tiny hammer blow.

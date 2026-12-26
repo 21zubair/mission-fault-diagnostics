@@ -15,6 +15,7 @@ An open learning platform for fault diagnosis of rotating machines: from palm-si
 | Signal processing | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, mode decomposition |
 | Features | `content/features/` | statistical features, entropy step by step, multiscale and multivariate |
 | Learning | `content/learning/` | machine learning, deep learning, transfer, federated, foundation models, honest evaluation |
+| 3D models | `3d/` | A bearing, a gear pair, a planetary gearbox, a wind turbine drivetrain and a brain to turn and take apart, by hand in front of a camera or with a mouse; sources in `3d/SOURCES.md` |
 | Trainer app | `app/` | 21 short lessons with labs and quizzes, a review mode and a toolbox; installs on phones and laptops and works offline |
 | Datasets | `content/datasets/`, `data/datasets.json` | catalogue, how to choose, heterogeneous data |
 | Research | `content/research/`, `data/papers.json`, `data/latest.json` | library, new papers every day, state of the art, reading order |

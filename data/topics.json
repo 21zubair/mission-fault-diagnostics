@@ -38,6 +38,12 @@
    "blurb": "How bearings, gears, turbines and rotors work, and which frequencies their faults create.",
    "topics": [
     {
+     "id": "models",
+     "title": "Machines in 3D",
+     "words": "3d model models hands gesture camera webcam bearing gear planetary gearbox wind turbine drivetrain brain exploded anatomy",
+     "related": {}
+    },
+    {
      "id": "bearing",
      "title": "Rolling bearings",
      "words": "ball roller race cage BPFO BPFI BSF FTF spall fault frequency",
