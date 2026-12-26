@@ -393,6 +393,14 @@
 "ref": "kaiser"
 },
 {
+"id": "jerk",
+"name": "Kurtosis of the jerk",
+"fam": "shape",
+"on": "any",
+"tex": "\\operatorname{kurt}(x_{i+1}-x_i)",
+"what": "Jerk is the change of acceleration. Differences strengthen high frequencies and so the ringing after an impact."
+},
+{
 "id": "ar1",
 "name": "AR coefficient 1",
 "fam": "model",
@@ -998,6 +1006,59 @@
 "ref": "wang-diversity"
 },
 {
+"id": "fde",
+"name": "Fluctuation dispersion entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum p_\\delta\\ln p_\\delta}{\\ln(2c-1)^{m-1}}",
+"what": "Dispersion patterns are reduced to the steps between classes, so a slow drift changes nothing. Here m = 3, c = 6.",
+"ref": "azami-fde"
+},
+{
+"id": "rde",
+"name": "Reverse dispersion entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "\\frac{\\sum(p_v-c^{-m})^2}{1-c^{-m}}",
+"what": "Distance of the pattern counts from pure noise: 0 for noise, larger for order. Here m = 2, c = 6.",
+"ref": "li-rde"
+},
+{
+"id": "aape",
+"name": "Amplitude-aware permutation entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "p_\\pi\\propto\\sum\\left(\\frac{A}{m}\\sum|x|+\\frac{1-A}{m-1}\\sum|\\Delta x|\\right)",
+"what": "Order patterns, weighted by the size of the samples and their steps. Here m = 4, A = 0.5.",
+"ref": "azami-aape"
+},
+{
+"id": "phen",
+"name": "Phase entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum_{i=1}^{16}p_i\\ln p_i}{\\ln16}",
+"what": "Each step is drawn against the step before. How evenly do the points spread over 16 directions?",
+"ref": "rohila"
+},
+{
+"id": "aten",
+"name": "Attention entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\overline{\\sum p_d\\ln p_d}",
+"what": "Looks only at the peaks and valleys: how regular are the distances between them?"
+},
+{
+"id": "distr",
+"name": "Distribution entropy",
+"fam": "entropy",
+"on": "any",
+"tex": "-\\frac{\\sum_{b=1}^{64}p_b\\ln p_b}{\\ln64}",
+"what": "Distances between all pairs of pieces, sorted into 64 bins. Uses every distance, so short records are enough.",
+"ref": "li-distr"
+},
+{
 "id": "ssa",
 "name": "Singular spectrum entropy",
 "fam": "entropy",
@@ -1056,6 +1117,49 @@
 "tex": "\\bar k=2E/N",
 "what": "Samples are towers; two are linked if they can see each other. High peaks see many. Average number of links, 512 samples.",
 "ref": "lacasa"
+},
+{
+"id": "hvg",
+"name": "Horizontal visibility exponent",
+"fam": "fractal",
+"on": "any",
+"tex": "P(k)\\propto e^{-\\lambda k}",
+"what": "Two samples are linked if everything between them is lower. The number of links falls off with λ, which is ln 1.5 = 0.41 for noise.",
+"ref": "luque"
+},
+{
+"id": "mfd",
+"name": "Multifractal width",
+"fam": "fractal",
+"on": "any",
+"tex": "\\Delta\\alpha=\\alpha_{max}-\\alpha_{min}",
+"what": "DFA for small and for large fluctuations separately. Wide: they follow different laws.",
+"ref": "kantelhardt"
+},
+{
+"id": "optn",
+"name": "Ordinal transition network",
+"fam": "fractal",
+"on": "any",
+"tex": "p(\\pi_i\\to\\pi_j)",
+"what": "Which order pattern follows which, drawn as a network. Its links and loops are the features."
+},
+{
+"id": "topo",
+"name": "Persistent homology",
+"fam": "fractal",
+"on": "any",
+"tex": "\\text{birth and death of loops}",
+"what": "The delayed signal is a cloud of points. Loops that live over many distances show repetition."
+},
+{
+"id": "lam",
+"name": "Recurrence laminarity and trapping time",
+"fam": "fractal",
+"on": "any",
+"tex": "\\frac{\\sum_{v\\ge v_{min}}vP(v)}{\\sum_vvP(v)}",
+"what": "How often, and for how long, the machine stays in one state.",
+"ref": "marwan-rqa"
 },
 {
 "id": "corrd",
@@ -1924,6 +2028,36 @@
 "Multiscale Diversity Entropy: A Novel Dynamical Measure for Fault Diagnosis of Rotating Machinery",
 "10.1109/tii.2020.3022369"
 ],
+"azami-fde": [
+"Azami and Escudero",
+2018,
+"Amplitude- and Fluctuation-Based Dispersion Entropy",
+"10.3390/e20030210"
+],
+"li-rde": [
+"Li et al.",
+2019,
+"Reverse Dispersion Entropy: A New Complexity Measure for Sensor Signal",
+"10.3390/s19235203"
+],
+"azami-aape": [
+"Azami and Escudero",
+2016,
+"Amplitude-aware permutation entropy: Illustration in spike detection and signal segmentation",
+"10.1016/j.cmpb.2016.02.008"
+],
+"rohila": [
+"Rohila and Sharma",
+2019,
+"Phase entropy: a new complexity measure for heart rate variability",
+"10.1088/1361-6579/ab499e"
+],
+"li-distr": [
+"Li et al.",
+2014,
+"Assessing the complexity of short-term heartbeat interval series by distribution entropy",
+"10.1007/s11517-014-1216-0"
+],
 "higuchi": [
 "Higuchi",
 1988,
@@ -1948,6 +2082,24 @@
 "From time series to complex networks: The visibility graph",
 "10.1073/pnas.0709247105"
 ],
+"luque": [
+"Luque et al.",
+2009,
+"Horizontal visibility graphs: Exact results for random time series",
+"10.1103/PhysRevE.80.046103"
+],
+"kantelhardt": [
+"Kantelhardt et al.",
+2002,
+"Multifractal detrended fluctuation analysis of nonstationary time series",
+"10.1016/S0378-4371(02)01383-3"
+],
+"marwan-rqa": [
+"Marwan et al.",
+2007,
+"Recurrence plots for the analysis of complex systems",
+"10.1016/j.physrep.2006.11.001"
+],
 "grassberger": [
 "Grassberger and Procaccia",
 1983,
@@ -1959,12 +2111,6 @@
 1993,
 "A practical method for calculating largest Lyapunov exponents from small data sets",
 "10.1016/0167-2789(93)90009-P"
-],
-"marwan-rqa": [
-"Marwan et al.",
-2007,
-"Recurrence plots for the analysis of complex systems",
-"10.1016/j.physrep.2006.11.001"
 ],
 "yu-emd": [
 "Yu et al.",

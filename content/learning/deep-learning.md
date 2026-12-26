@@ -4,6 +4,8 @@ A deep network learns its own features from the raw signal. The basic step, a sm
 
 [lab:conv]
 
+How the weights are found is shown on [Learning, step by step](#learning-steps), where you can do it by hand.
+
 ## From filter to network
 
 A one-dimensional convolution layer computes

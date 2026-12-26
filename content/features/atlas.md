@@ -1,6 +1,6 @@
 # The feature atlas
 
-People have invented hundreds of numbers to describe a signal. This page collects 185 of them, with formula, meaning and source. 113 are calculated here from the real MFPT bearing recordings, so you can see what they do and not only read about it.
+People have invented hundreds of numbers to describe a signal. This page collects 197 of them, with formula, meaning and source. 121 are calculated here from the real MFPT bearing recordings, so you can see what they do and not only read about it.
 
 [lab:atlas]
 

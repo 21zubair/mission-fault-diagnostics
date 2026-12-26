@@ -4,6 +4,8 @@ The newest direction: train one large model on many machines without labels, the
 
 [lab:mask]
 
+New to this? Start with [attention](#language-attention), [BERT](#language-bert) and [large language models](#language-llm).
+
 ## Two families
 
 **Signal foundation models** learn from raw vibration of many datasets, by filling in hidden patches or by pulling two views of the same signal together (contrastive learning). Examples in the [library](#research-library) are UniFault, TFC-MMFD and PhysFD.

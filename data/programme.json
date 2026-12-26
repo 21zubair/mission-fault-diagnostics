@@ -185,6 +185,14 @@
    "text": "Let a model decide, then check whether it deserves trust.",
    "steps": [
     [
+     "learning-stack",
+     "All methods in eight stages"
+    ],
+    [
+     "learning-steps",
+     "Learning, step by step"
+    ],
+    [
      "learning-machine-learning",
      "Machine learning"
     ],
@@ -203,6 +211,26 @@
     [
      "learning-foundation-models",
      "Foundation models"
+    ],
+    [
+     "language-text",
+     "Texts from maintenance"
+    ],
+    [
+     "language-attention",
+     "Attention, by hand"
+    ],
+    [
+     "language-bert",
+     "BERT"
+    ],
+    [
+     "language-llm",
+     "Large language models"
+    ],
+    [
+     "language-kgraph",
+     "Knowledge graphs"
     ],
     [
      "learning-evaluation",

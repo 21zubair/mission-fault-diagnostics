@@ -28,6 +28,7 @@
     "features",
     "learning",
     "ai",
+    "language",
     "graphs"
    ]
   },
@@ -794,6 +795,29 @@
    "blurb": "From nearest neighbours to foundation models, and how to test them honestly.",
    "topics": [
     {
+     "id": "steps",
+     "title": "Learning, step by step",
+     "words": "how a neural network learns gradient descent backpropagation forward backward weights loss optimiser Adam batch epoch overfitting dropout regularisation deep belief network restricted Boltzmann machine supervised unsupervised self-supervised",
+     "related": {
+      "topics": [
+       "ml"
+      ],
+      "datasets": [
+       "mfpt"
+      ]
+     }
+    },
+    {
+     "id": "stack",
+     "title": "All methods in eight stages",
+     "words": "overview map taxonomy stack stages list of methods",
+     "related": {
+      "topics": [
+       "ml"
+      ]
+     }
+    },
+    {
      "id": "pattern",
      "title": "Pattern recognition",
      "words": "classifier Bayes LDA QDA kNN logistic tree forest SVM neural network decision regions equations",
@@ -1036,6 +1060,64 @@
        "drsn-2020",
        "lstm-1997",
        "zhao-2019"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "title": "Language and knowledge",
+   "icon": "language-text",
+   "blurb": "Work orders, BERT, large language models and knowledge graphs, with small real models that run in your browser.",
+   "topics": [
+    {
+     "id": "text",
+     "title": "Texts from maintenance",
+     "words": "work order log report tokens bag of words TF-IDF naive Bayes classification embeddings word2vec NLP",
+     "related": {
+      "topics": [
+       "ml"
+      ]
+     }
+    },
+    {
+     "id": "attention",
+     "title": "Attention, by hand",
+     "words": "self-attention query key value softmax transformer vision transformer conformer multi-head",
+     "related": {
+      "topics": [
+       "ml"
+      ]
+     }
+    },
+    {
+     "id": "bert",
+     "title": "BERT",
+     "words": "masked language model encoder fine-tuning token named entity recognition maintenance text",
+     "related": {
+      "topics": [
+       "ml"
+      ]
+     }
+    },
+    {
+     "id": "llm",
+     "title": "Large language models",
+     "words": "LLM GPT next word temperature prompt hallucination retrieval RAG LoRA agent tools",
+     "related": {
+      "topics": [
+       "ml"
+      ]
+     }
+    },
+    {
+     "id": "kgraph",
+     "title": "Knowledge graphs",
+     "words": "knowledge graph triples entity relation ontology Neo4j TransE GraphRAG FMEA reasoning",
+     "related": {
+      "topics": [
+       "knowledge"
       ]
      }
     }

@@ -39,13 +39,14 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Mechanisms | `content/machines/` | bearings, gears, planetary gearboxes, wind turbines, aircraft engines, rotors |
 | Signals | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, decomposition |
 | From signal to features | `content/flow/`, `assets/js/labs/flow.js` | a real recording is sampled, cleaned, turned into numbers and reduced to the few that matter |
-| Features | `content/features/`, `data/features.json`, `assets/js/featx.js` | atlas of 185 features with formulas and sources, 113 calculated on real data; time-frequency features, entropy, multiscale, engineering, selection. After a change: `node tools/build_features.js` |
-| Machine learning | `content/learning/` | pattern recognition, deep learning, transfer, federated, honest evaluation, published comparisons |
+| Features | `content/features/`, `data/features.json`, `assets/js/featx.js` | atlas of 197 features with formulas and sources, 121 calculated on real data; time-frequency features, entropy, multiscale, engineering, selection. After a change: `node tools/build_features.js` |
+| Machine learning | `content/learning/` | a network by hand, all methods in eight stages, pattern recognition, deep learning, transfer, federated, honest evaluation, published comparisons |
+| Language and knowledge | `content/language/`, `assets/js/tinylm.js`, `data/lm/` | texts, attention, BERT, language models and knowledge graphs, with two very small real models that were trained on the text of this site |
 | Advanced AI | `content/ai/` | explainable, reinforcement, physics-informed and quantum learning, digital twins, network designs |
 | Graph networks | `content/graphs/` | sensors as a network: messages, five ways to build the graph, kinds of graphs, and a test on real drone flights |
 | Prognosis | `content/prognosis/` | life calculation, reliability, health indicators, five models of remaining useful life with code, uncertainty, metrics, maintenance decisions |
 | Datasets, real data, multivariate | `content/datasets/`, `content/real/`, `content/multi/` | catalogue of 122, effect of load, T² and SPE, fusion, satellites and robots |
-| Tools | `content/tools/`, `data/methods.json` | analyse your own recording in the browser, 265 methods to search, dataset checker, benchmark, mission profiles |
+| Tools | `content/tools/`, `data/methods.json` | analyse your own recording in the browser, 342 methods to search, dataset checker, benchmark, mission profiles |
 | Code | `code/`, `content/code/`, `code/examples/` | write and run Python in the browser with 20 teaching programs, step-through and a helper; Python files for every topic, one small library in Python and MATLAB with the same results, a guide to EntropyHub |
 | Research | `content/research/`, `data/papers.json`, `data/latest.json` | 158 papers, new papers every day, books, groups, journals, how to cite |
 | Trainer app | `app/` | 21 short lessons with labs and quizzes, a review mode and a toolbox; installs on phones and laptops and works offline |

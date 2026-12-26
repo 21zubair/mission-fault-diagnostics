@@ -180,6 +180,140 @@
 "paper": "nandi-2005"
 },
 {
+"name": "Resampling with an anti-alias filter",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Changes the sampling rate without folding high frequencies into low ones, so that sensors fit together.",
+"page": "measure-acquisition"
+},
+{
+"name": "Savitzky–Golay smoothing",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"noise",
+"small"
+],
+"status": "practice",
+"what": "Fits a small polynomial in a moving window; keeps peaks better than an average.",
+"page": "flow-clean"
+},
+{
+"name": "Hampel filter",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Replaces a sample that lies far from the median of its neighbours.",
+"page": "flow-clean"
+},
+{
+"name": "Windowing and overlap",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Cuts a long record into pieces and fades their ends.",
+"page": "flow-acquire"
+},
+{
+"name": "Standardising and scaling",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Gives every channel mean 0 and scatter 1, with numbers from the training data only.",
+"page": "flow-clean"
+},
+{
+"name": "Squared envelope spectrum",
+"family": 0,
+"solves": [
+"detect",
+"name",
+"locate"
+],
+"suits": [
+"noise",
+"small"
+],
+"status": "practice",
+"what": "Spectrum of the squared envelope; its noise level can be calculated, so a real test is possible.",
+"page": "signals-envelope"
+},
+{
+"name": "Protrugram",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Chooses the band by the spikes in the envelope spectrum, and not in the time signal.",
+"page": "signals-envelope"
+},
+{
+"name": "Infogram",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Kurtogram with negative entropy, once for time and once for frequency; less fooled by single spikes.",
+"page": "signals-envelope"
+},
+{
+"name": "Autogram",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Chooses the band whose envelope repeats best with itself.",
+"page": "signals-envelope"
+},
+{
+"name": "Teager–Kaiser energy operator",
+"family": 0,
+"solves": [
+"clean"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Three samples give an energy that sharpens impacts.",
+"page": "features-timefreq"
+},
+{
 "name": "Short-time Fourier transform",
 "family": 1,
 "solves": [
@@ -309,6 +443,47 @@
 "status": "research",
 "what": "Moves every point of a spectrogram to its centre of energy.",
 "page": "signals-time-frequency"
+},
+{
+"name": "Multisynchrosqueezing",
+"family": 1,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Repeats the squeezing several times for lines that change quickly.",
+"page": "signals-time-frequency"
+},
+{
+"name": "Chirplet transform",
+"family": 1,
+"solves": [
+"clean"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Uses little waves whose frequency slides, for machines that run up.",
+"page": "signals-time-frequency"
+},
+{
+"name": "Cyclic modulation spectrum",
+"family": 1,
+"solves": [
+"clean",
+"name",
+"locate"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Fourier transform along each row of a time-frequency map: which band repeats how often?",
+"page": "features-timefreq"
 },
 {
 "name": "Empirical mode decomposition (EMD)",
@@ -450,6 +625,46 @@
 ],
 "status": "research",
 "what": "Rebuild a signal from very few patterns, for example one ringing impact.",
+"page": "signals-decomposition"
+},
+{
+"name": "Wavelet thresholding",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"noise",
+"small"
+],
+"status": "practice",
+"what": "Sets small wavelet coefficients to zero (hard) or shrinks all of them (soft), then goes back to time.",
+"page": "signals-wavelet"
+},
+{
+"name": "Intrinsic time-scale decomposition",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Fast splitting into rotating parts without splines.",
+"page": "signals-decomposition"
+},
+{
+"name": "Successive VMD",
+"family": 2,
+"solves": [
+"clean"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "VMD that finds one band after the other, so the number need not be known.",
 "page": "signals-decomposition"
 },
 {
@@ -627,6 +842,48 @@
 "status": "practice",
 "what": "Finds the natural frequencies of the structure before blaming the bearing.",
 "page": "machines-rotor"
+},
+{
+"name": "Order tracking without a speed sensor",
+"family": 3,
+"solves": [
+"clean",
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "Follows a strong line in the time-frequency map, often with the Viterbi algorithm, and takes the speed from it.",
+"page": "signals-order-tracking"
+},
+{
+"name": "MOMEDA",
+"family": 3,
+"solves": [
+"clean",
+"name"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Finds a filter for a train of hits with a given period directly, without iteration.",
+"page": "signals-envelope"
+},
+{
+"name": "Blind deconvolution by cyclostationarity (CYCBD)",
+"family": 3,
+"solves": [
+"clean",
+"name"
+],
+"suits": [
+"noise"
+],
+"status": "research",
+"what": "Searches the filter that makes the fault rate stand out most.",
+"page": "signals-envelope"
 },
 {
 "name": "Approximate entropy",
@@ -856,6 +1113,259 @@
 "page": "features-entropy"
 },
 {
+"name": "Rényi and Tsallis entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Shannon entropy with a dial: rare or frequent events count more.",
+"page": "features-entropy"
+},
+{
+"name": "Weighted permutation entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Order patterns in which large movements count more.",
+"page": "features-entropy"
+},
+{
+"name": "Amplitude-aware permutation entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Order patterns that also keep the average size and steps.",
+"page": "features-entropy"
+},
+{
+"name": "Fluctuation-based dispersion entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Dispersion patterns from differences of neighbours, so slow drift has no effect.",
+"page": "features-entropy"
+},
+{
+"name": "Reverse dispersion entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Measures the distance of the pattern counts from pure noise.",
+"page": "features-entropy"
+},
+{
+"name": "Slope entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Symbols for steep, gentle and flat steps.",
+"page": "features-atlas"
+},
+{
+"name": "Bubble entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Counts the swaps needed to sort each piece; almost no settings.",
+"page": "features-atlas"
+},
+{
+"name": "Increment entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Direction and size of each step become a word.",
+"page": "features-atlas"
+},
+{
+"name": "Phase entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "How evenly the points spread over the directions of a difference plot.",
+"page": "features-entropy"
+},
+{
+"name": "Attention entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Looks only at the peaks and the distances between them.",
+"page": "features-entropy"
+},
+{
+"name": "Distribution entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"few"
+],
+"status": "research",
+"what": "Entropy of all distances between pieces; works on short records.",
+"page": "features-entropy"
+},
+{
+"name": "Composite multiscale entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Averages over all starting points of the coarse graining, so the curve is calmer.",
+"page": "features-multiscale"
+},
+{
+"name": "Time-shift multiscale entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Takes every k-th sample instead of block averages, so no frequency is lost.",
+"page": "features-multiscale"
+},
+{
+"name": "Hierarchical dispersion entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Averages and differences in a tree, dispersion entropy at every node.",
+"page": "features-multiscale"
+},
+{
+"name": "Multivariate sample, fuzzy and permutation entropy",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"multi"
+],
+"status": "research",
+"what": "Several channels are read together as one pattern.",
+"page": "features-multiscale"
+},
+{
+"name": "Phase-space reconstruction",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Rebuilds the hidden motion from one signal and its delayed copies (Takens).",
+"page": "features-atlas"
+},
+{
+"name": "Correlation dimension",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "How many variables the motion needs.",
+"page": "features-atlas"
+},
+{
+"name": "Multifractal fluctuation analysis",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Different scaling for large and small fluctuations.",
+"page": "features-atlas"
+},
+{
+"name": "Visibility graph",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Samples become nodes that are linked if they can see each other.",
+"page": "features-atlas"
+},
+{
+"name": "Ordinal transition network",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Which order pattern follows which? Drawn as a network.",
+"page": "features-atlas"
+},
+{
+"name": "Persistent homology",
+"family": 4,
+"solves": [
+"features"
+],
+"suits": [
+"noise"
+],
+"status": "new",
+"what": "Counts loops and holes in the shape of the data over all distances.",
+"page": "features-atlas"
+},
+{
 "name": "Fisher score",
 "family": 5,
 "solves": [
@@ -1061,6 +1571,68 @@
 "page": "learning-results"
 },
 {
+"name": "Pearson and Spearman correlation",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Finds features that say the same, or that follow the damage.",
+"page": "flow-select"
+},
+{
+"name": "Laplacian score",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Prefers features that keep neighbours together; needs no labels.",
+"page": "features-selection"
+},
+{
+"name": "Chi-square and ANOVA F test",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Do the classes differ more than chance allows?",
+"page": "features-selection"
+},
+{
+"name": "Monotonicity, trendability, prognosability",
+"family": 5,
+"solves": [
+"life",
+"features"
+],
+"suits": [
+"long"
+],
+"status": "practice",
+"what": "Three marks for a health indicator: does it only rise, always alike, and end at the same value?",
+"page": "prognosis-indicator"
+},
+{
+"name": "Multi-cluster and discriminative selection without labels",
+"family": 5,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Choose features that show the hidden groups best (MCFS, UDFS, NDFS).",
+"page": "features-selection"
+},
+{
 "name": "Control chart (SPC)",
 "family": 6,
 "solves": [
@@ -1200,6 +1772,21 @@
 "what": "Watch stiffness, resistance or friction instead of the raw signal.",
 "page": "intro-model",
 "paper": "isermann-1997"
+},
+{
+"name": "Mahalanobis distance",
+"family": 6,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [
+"healthy",
+"small"
+],
+"status": "practice",
+"what": "Distance from normal that respects how the features move together.",
+"page": "multi-monitoring"
 },
 {
 "name": "Support vector machine (SVM)",
@@ -1398,6 +1985,32 @@
 "page": "multi-regimes"
 },
 {
+"name": "Least-squares SVM",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "An SVM that only needs a set of linear equations.",
+"page": "learning-pattern"
+},
+{
+"name": "Kernel extreme learning machine",
+"family": 7,
+"solves": [
+"name"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "An extreme learning machine with a kernel in place of random neurons.",
+"page": "learning-pattern"
+},
+{
 "name": "k-means",
 "family": 8,
 "solves": [
@@ -1526,6 +2139,20 @@
 "status": "research",
 "what": "Splits data into a simple background and rare disturbances.",
 "page": "multi-monitoring"
+},
+{
+"name": "Support vector data description",
+"family": 8,
+"solves": [
+"detect",
+"unknown"
+],
+"suits": [
+"healthy"
+],
+"status": "practice",
+"what": "The smallest ball around the healthy data; outside means unusual.",
+"page": "learning-pattern"
 },
 {
 "name": "1D CNN",
@@ -1792,6 +2419,93 @@
 "page": "ai-architectures"
 },
 {
+"name": "Deep belief network",
+"family": 9,
+"solves": [
+"name",
+"features"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Layers of restricted Boltzmann machines, trained one after another without labels, then all together with labels.",
+"page": "learning-steps"
+},
+{
+"name": "DenseNet",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "research",
+"what": "Every layer sees the output of all layers before it.",
+"page": "learning-deep-learning"
+},
+{
+"name": "EfficientNet and ConvNeXt",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "research",
+"what": "Image networks that are well balanced in depth, width and size; used on spectrograms.",
+"page": "learning-deep-learning"
+},
+{
+"name": "Channel attention (SE-Net, CBAM)",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [
+"noise"
+],
+"status": "practice",
+"what": "A small side network decides which channels and places matter.",
+"page": "ai-architectures"
+},
+{
+"name": "Two-way recurrent networks (BiLSTM, BiGRU)",
+"family": 9,
+"solves": [
+"name",
+"life"
+],
+"suits": [
+"long"
+],
+"status": "practice",
+"what": "Read the window forwards and backwards.",
+"page": "ai-architectures"
+},
+{
+"name": "Vision transformer",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [],
+"status": "research",
+"what": "Cuts a spectrogram into tiles and lets them attend to each other.",
+"page": "language-attention"
+},
+{
+"name": "Conformer",
+"family": 9,
+"solves": [
+"name"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Convolution for the detail and attention for the whole in one block.",
+"page": "language-attention"
+},
+{
 "name": "Autoencoder",
 "family": 10,
 "solves": [
@@ -1928,6 +2642,20 @@
 "status": "practice",
 "what": "Adds noise, shifts or scales. Must respect the physics.",
 "page": "learning-deep-learning"
+},
+{
+"name": "Sparse autoencoder",
+"family": 10,
+"solves": [
+"features",
+"detect"
+],
+"suits": [
+"healthy"
+],
+"status": "practice",
+"what": "Only a few neurons may be active, so each learns one pattern.",
+"page": "ai-architectures"
 },
 {
 "name": "Graph convolution (GCN)",
@@ -2263,6 +2991,57 @@
 "page": "learning-evaluation"
 },
 {
+"name": "Contrastive learning for time series (TS2Vec, TNC)",
+"family": 12,
+"solves": [
+"features"
+],
+"suits": [
+"few",
+"long"
+],
+"status": "research",
+"what": "Neighbouring pieces of a record should look alike, distant ones not.",
+"page": "ai-architectures"
+},
+{
+"name": "Mixup",
+"family": 12,
+"solves": [
+"name"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "Mixes two examples and their labels; a simple cure for overconfidence.",
+"page": "learning-transfer"
+},
+{
+"name": "OpenMax",
+"family": 12,
+"solves": [
+"unknown"
+],
+"suits": [],
+"status": "research",
+"what": "Adds the class \"none of these\" to a trained network.",
+"page": "learning-transfer"
+},
+{
+"name": "Energy score for unknown faults",
+"family": 12,
+"solves": [
+"unknown"
+],
+"suits": [
+"small"
+],
+"status": "research",
+"what": "Reads from the outputs of a network how familiar an input is.",
+"page": "learning-transfer"
+},
+{
 "name": "Fine-tuning",
 "family": 13,
 "solves": [
@@ -2416,6 +3195,45 @@
 "page": "learning-evaluation"
 },
 {
+"name": "Conditional adversarial adaptation (CDAN)",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "DANN that also looks at the predicted class.",
+"page": "learning-transfer"
+},
+{
+"name": "Wasserstein distance",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"speed"
+],
+"status": "research",
+"what": "How much earth must be moved to turn one distribution into the other? Used as a loss.",
+"page": "learning-transfer"
+},
+{
+"name": "Elastic weights and rehearsal (EWC, iCaRL)",
+"family": 13,
+"solves": [
+"name"
+],
+"suits": [
+"long"
+],
+"status": "research",
+"what": "Protects what was learned before when new faults arrive.",
+"page": "learning-transfer"
+},
+{
 "name": "Federated averaging",
 "family": 14,
 "solves": [
@@ -2482,6 +3300,33 @@
 ],
 "status": "practice",
 "what": "The server only ever sees the sum.",
+"page": "learning-federated"
+},
+{
+"name": "FedProx",
+"family": 14,
+"solves": [
+"name"
+],
+"suits": [
+"private"
+],
+"status": "research",
+"what": "Keeps every local model near the common one when the sites differ.",
+"page": "learning-federated"
+},
+{
+"name": "FedBN",
+"family": 14,
+"solves": [
+"name"
+],
+"suits": [
+"private",
+"speed"
+],
+"status": "research",
+"what": "Every machine keeps its own normalisation layers and shares the rest.",
 "page": "learning-federated"
 },
 {
@@ -2706,6 +3551,29 @@
 "what": "A network that must respect rules.",
 "page": "intro-approaches",
 "paper": "prior-review-2026"
+},
+{
+"name": "Knowledge graph embedding (TransE, RotatE)",
+"family": 16,
+"solves": [
+"name",
+"locate"
+],
+"suits": [],
+"status": "research",
+"what": "Things and relations become vectors, so missing links can be guessed.",
+"page": "language-kgraph"
+},
+{
+"name": "Knowledge extraction from text",
+"family": 16,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Finds parts, faults and causes in reports and puts them into a graph.",
+"page": "language-kgraph"
 },
 {
 "name": "Bearing and gear dynamic models",
@@ -3195,6 +4063,91 @@
 "paper": "qkernel-2019"
 },
 {
+"name": "Bag of words and TF-IDF",
+"family": 21,
+"solves": [
+"name",
+"features"
+],
+"suits": [
+"small"
+],
+"status": "practice",
+"what": "Counts words; rare words count more. Still hard to beat for sorting work orders.",
+"page": "language-text"
+},
+{
+"name": "Word vectors (word2vec, GloVe)",
+"family": 21,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Words with similar neighbours get similar numbers.",
+"page": "language-text"
+},
+{
+"name": "BERT",
+"family": 21,
+"solves": [
+"name",
+"features"
+],
+"suits": [],
+"status": "practice",
+"what": "Reads a whole sentence in both directions; learned by filling gaps. Sorts and searches maintenance texts.",
+"page": "language-bert"
+},
+{
+"name": "Named entity recognition",
+"family": 21,
+"solves": [
+"features"
+],
+"suits": [],
+"status": "research",
+"what": "Marks parts, faults and actions in a sentence.",
+"page": "language-bert"
+},
+{
+"name": "GPT-style language model",
+"family": 21,
+"solves": [
+"decide"
+],
+"suits": [],
+"status": "practice",
+"what": "Guesses the next word again and again; writes, summarises, answers.",
+"page": "language-llm"
+},
+{
+"name": "Prompting and examples in the prompt",
+"family": 21,
+"solves": [
+"name",
+"decide"
+],
+"suits": [
+"few"
+],
+"status": "practice",
+"what": "The task is explained in words, with a few solved cases.",
+"page": "language-llm"
+},
+{
+"name": "Knowledge graph with language model (GraphRAG)",
+"family": 21,
+"solves": [
+"name",
+"decide"
+],
+"suits": [],
+"status": "new",
+"what": "The model may only answer along links that exist in a checked graph.",
+"page": "language-kgraph"
+},
+{
 "name": "Grid and random search",
 "family": 22,
 "solves": [
@@ -3549,6 +4502,33 @@
 "what": "Spends effort where probability times damage is highest.",
 "page": "prognosis-reliability",
 "paper": "jardine-2006"
+},
+{
+"name": "Inverse Gaussian process",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long",
+"few"
+],
+"status": "research",
+"what": "Damage that only grows, with a handy formula for the life.",
+"page": "prognosis-rul"
+},
+{
+"name": "Cox model and DeepSurv",
+"family": 24,
+"solves": [
+"life"
+],
+"suits": [
+"long"
+],
+"status": "practice",
+"what": "How much does each condition raise the risk of failure?",
+"page": "prognosis-reliability"
 }
 ]
 }

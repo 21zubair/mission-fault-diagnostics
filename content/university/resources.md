@@ -7,7 +7,7 @@ Where to go beyond this site: data, code, communities, journals and standards. C
 | What | Where | Why |
 |---|---|---|
 | Reading order | [Where to start reading](#research-start) | classic papers and reviews, with short summaries |
-| Public data | [Dataset catalogue](#datasets-catalogue) | 113 sets with facts about faults, splits and licences |
+| Public data | [Dataset catalogue](#datasets-catalogue) | 122 sets with facts about faults, splits and licences |
 | New papers | [New papers](#research-latest) | collected every day by a program |
 | Entropy toolkit | [EntropyHub](https://www.entropyhub.xyz) and [our guide](#code-entropyhub) | free functions for MATLAB, Python and Julia |
 
