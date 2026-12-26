@@ -48,7 +48,42 @@
    "task": "Take a machine from the hangar. Write down three parts, their speeds, and one fault frequency for each."
   },
   {
-   "name": "Level 2. Signals",
+   "name": "Level 2. Measurement",
+   "text": "Get a signal that you can trust.",
+   "steps": [
+    [
+     "measure-idea",
+     "Measuring a machine"
+    ],
+    [
+     "measure-history",
+     "Sensors through time"
+    ],
+    [
+     "measure-contact",
+     "Contact and non-contact sensors"
+    ],
+    [
+     "measure-mounting",
+     "Place and mounting"
+    ],
+    [
+     "measure-acquisition",
+     "From voltage to numbers"
+    ],
+    [
+     "measure-kinds",
+     "Kinds of signals"
+    ],
+    [
+     "measure-exercises",
+     "Twelve exercises"
+    ]
+   ],
+   "task": "Write a measuring plan for one machine: sensor, place, mounting, sampling rate, record length. Give one reason for each choice."
+  },
+  {
+   "name": "Level 3. Signals",
    "text": "Turn a wavy line into evidence.",
    "steps": [
     [
@@ -83,7 +118,7 @@
    "task": "Simulate an inner race fault with the code. Find its band with the kurtogram and its frequency with the envelope, without looking at the settings."
   },
   {
-   "name": "Level 3. Features and entropy",
+   "name": "Level 4. Features and entropy",
    "text": "Describe a window with a few honest numbers.",
    "steps": [
     [
@@ -114,7 +149,7 @@
    "task": "Compute three entropies for ten windows of a healthy and a damaged bearing. Is the difference larger than the scatter?"
   },
   {
-   "name": "Level 4. Learning",
+   "name": "Level 5. Learning",
    "text": "Let a model decide, then check whether it deserves trust.",
    "steps": [
     [
@@ -149,7 +184,7 @@
    "task": "Test one model twice, with random windows and with unseen recordings. Explain the gap in two sentences."
   },
   {
-   "name": "Level 5. Prognosis and maintenance",
+   "name": "Level 6. Prognosis and maintenance",
    "text": "Look ahead, with a range, and act in time.",
    "steps": [
     [
@@ -176,7 +211,7 @@
    "task": "Run the forecasting code with another noise level. Which model breaks first, and does its range tell you?"
   },
   {
-   "name": "Level 6. Research",
+   "name": "Level 7. Research",
    "text": "Ask a new question and answer it so that others can check.",
    "steps": [
     [

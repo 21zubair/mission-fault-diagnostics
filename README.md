@@ -27,7 +27,8 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Section | Folder | Content |
 |---|---|---|
 | Introduction | `content/intro/` | what diagnosis is, one full example on real bearings, knowledge-based, model-based and data-driven methods |
-| University | `content/university/`, `data/programme.json` | course path in six levels, resources worldwide with a Chinese part, how to cite |
+| Measurement | `content/measure/`, `assets/js/course.js` | first course chapter: 13 animated sensors, mounting, converter, 12 exercises with fresh numbers |
+| University | `content/university/`, `data/programme.json` | course path in seven levels, resources worldwide with a Chinese part, how to cite |
 | Real failures | `data/cases.json` | accidents and breakdowns with their causes, each with a public source |
 | Machine atlas | `content/world/`, `data/machines.json` | 64 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
 | Machine hangar | `hangar/` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; take apart, names of parts and frame, hand control |

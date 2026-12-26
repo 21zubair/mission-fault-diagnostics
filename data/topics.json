@@ -5,7 +5,8 @@
    "icon": "what",
    "sections": [
     "intro",
-    "university"
+    "university",
+    "measure"
    ]
   },
   {
@@ -191,6 +192,64 @@
      "id": "cite",
      "title": "Cite and check",
      "words": "cite citation bibtex disclaimer claude education licence reference",
+     "related": {}
+    }
+   ]
+  },
+  {
+   "id": "measure",
+   "title": "Measurement",
+   "icon": "measure-idea",
+   "blurb": "Sensors at work, how to fix them, and how a voltage becomes numbers you can trust.",
+   "topics": [
+    {
+     "id": "idea",
+     "title": "Measuring a machine",
+     "words": "measurement chain sensor cable amplifier filter converter accuracy precision uncertainty calibration instrumentation",
+     "related": {
+      "papers": [
+       "randall-2011"
+      ]
+     }
+    },
+    {
+     "id": "history",
+     "title": "Sensors through time",
+     "words": "history invention seebeck faraday curie piezoelectric bently strain gauge chronological timeline",
+     "related": {}
+    },
+    {
+     "id": "contact",
+     "title": "Contact and non-contact sensors",
+     "words": "accelerometer velocity strain gauge thermocouple acoustic emission encoder eddy current proximity laser vibrometer microphone infrared current clamp camera oil debris transducer",
+     "related": {}
+    },
+    {
+     "id": "mounting",
+     "title": "Place and mounting",
+     "words": "stud glue magnet hand held resonance position direction load zone ISO 5348",
+     "related": {}
+    },
+    {
+     "id": "acquisition",
+     "title": "From voltage to numbers",
+     "words": "data acquisition ADC converter bits quantisation sampling rate aliasing anti-aliasing filter record length gain clipping",
+     "related": {
+      "papers": [
+       "randall-2011"
+      ]
+     }
+    },
+    {
+     "id": "kinds",
+     "title": "Kinds of signals",
+     "words": "deterministic random periodic stationary non-stationary cyclostationary transient",
+     "related": {}
+    },
+    {
+     "id": "exercises",
+     "title": "Exercises",
+     "words": "practice problems numericals calculation solutions",
      "related": {}
     }
    ]

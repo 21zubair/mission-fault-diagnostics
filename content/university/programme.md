@@ -1,6 +1,6 @@
 # Course path
 
-An open course in condition monitoring, fault diagnosis and fault prognosis of rotating machines. Six levels, from the first bearing to your own paper. Tick what you have finished; the ticks stay in this browser.
+An open course in condition monitoring, fault diagnosis and fault prognosis of rotating machines. Seven levels, from the first bearing to your own paper. Tick what you have finished; the ticks stay in this browser.
 
 [view:programme]
 
