@@ -265,6 +265,12 @@
    "blurb": "From nearest neighbours to foundation models, and how to test them honestly.",
    "topics": [
     {
+     "id": "trainer",
+     "title": "Trainer app",
+     "words": "app phone lessons quiz practice review offline install calculator",
+     "related": {}
+    },
+    {
      "id": "machine-learning",
      "title": "Machine learning",
      "words": "SVM random forest kNN XGBoost feature selection",
