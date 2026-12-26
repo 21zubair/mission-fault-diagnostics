@@ -1,5 +1,5 @@
 /* Keeps the app usable without a connection. Raise VERSION when any listed file changes; tools/check_app.py verifies the list. */
-const VERSION = 'trainer-4';
+const VERSION = 'trainer-5';
 const FILES = ['./', 'index.html', 'app.css', 'app.js', 'lessons.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   '../assets/css/site.css', '../assets/css/art.css', '../assets/css/themes.css', '../assets/js/theme.js', '../assets/js/music.js', '../assets/js/dsp.js', '../assets/js/lab.js', '../assets/js/art.js',
   '../assets/js/labs/machines.js', '../assets/js/labs/signals.js', '../assets/js/labs/features.js', '../assets/js/labs/learning.js',

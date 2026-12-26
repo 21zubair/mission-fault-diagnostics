@@ -1,32 +1,26 @@
-/* Background music for the looks: slow chords, cabin air, a far sonar and a quiet pulse. It is composed and played by this file; no recording is used.
-   Loaded only when somebody switches it on. */
+/* Background music for the looks: calm chords that breathe slowly, a soft bass and a few quiet bell notes. No drums, no hiss, no hum.
+   It is composed and played by this file; no recording is used. Loaded only when somebody switches it on. */
 (function () {
   'use strict';
-  const BEAT = 60 / 66, BAR = BEAT * 4, hz = n => 440 * 2 ** ((n - 69) / 12);
-  /* four chords of two bars each, in D minor: low note, then the pad */
-  const CH = [[38, 57, 62, 65, 69, 76], [34, 58, 62, 65, 69, 74], [31, 55, 58, 62, 67, 74], [33, 57, 62, 64, 69, 76]], RUN = [74, 69, 76, 72, 81, 77, 76, 69];
+  const BEAT = 60 / 50, BAR = BEAT * 4, hz = n => 440 * 2 ** ((n - 69) / 12);
+  /* four warm chords of two bars each, in D major: low note, then the pad; NOTES are the bell notes that fit each chord */
+  const CH = [[38, 57, 62, 66, 69], [43, 59, 62, 66, 69], [47, 57, 62, 66, 69], [45, 57, 61, 64, 71]], NOTES = [[74, 78, 81, 76], [74, 79, 78, 71], [74, 78, 73, 81], [76, 73, 81, 71]];
   function engine(ac, out) {
     const N = (t, o) => Object.assign(ac['create' + t](), o), par = (n, k, v) => { n[k].value = v; return n; }, chain = (...n) => { n.reduce((a, b) => (a.connect(b), b)); return n[0]; }, rnd = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(9001);
-    const master = par(N('Gain'), 'gain', 0), comp = N('DynamicsCompressor'); comp.threshold.value = -20; comp.ratio.value = 3; master.connect(comp); comp.connect(out);
-    const len = Math.floor(ac.sampleRate * 4.5), ir = ac.createBuffer(2, len, ac.sampleRate); for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); let l = 0; for (let i = 0; i < len; i++) { l += ((rnd() * 2 - 1) - l) * (.55 - .45 * i / len); d[i] = l * Math.exp(-4.2 * i / len); } }
-    const hall = N('Convolver', { buffer: ir }), wet = par(N('Gain'), 'gain', .55), dry = par(N('Gain'), 'gain', .7), bus = N('Gain'); bus.connect(dry).connect(master); bus.connect(hall); hall.connect(wet).connect(master);
-    const echo = N('Delay', {}), fb = par(N('Gain'), 'gain', .42), dark = par(N('BiquadFilter'), 'frequency', 1700); echo.delayTime.value = BEAT * .75; echo.connect(dark).connect(fb).connect(echo); echo.connect(bus);
-    const always = [], keep = n => { n.start(0); always.push(n); return n; };
-    /* cabin air */
-    const nb = ac.createBuffer(1, ac.sampleRate * 5, ac.sampleRate), nd = nb.getChannelData(0); let b = 0; for (let i = 0; i < nd.length; i++) { b += ((rnd() * 2 - 1) - b) * .06; nd[i] = b * 3; } const m = 4000; for (let i = 0; i < m; i++) nd[i] = nd[i] * i / m + nd[nd.length - m + i] * (1 - i / m);
-    const air = keep(N('BufferSource', { buffer: nb, loop: true, loopEnd: (nd.length - m) / ac.sampleRate })), af = par(N('BiquadFilter', { type: 'bandpass' }), 'frequency', 240); af.Q.value = .5; chain(air, af, par(N('Gain'), 'gain', .13), master); const lf = keep(par(N('Oscillator'), 'frequency', .043)); chain(lf, par(N('Gain'), 'gain', 90), af.frequency);
-    /* low hum that never stops */
-    const hum = par(N('Gain'), 'gain', .032), hf = par(N('BiquadFilter'), 'frequency', 330); [[38, -5], [38, 5], [45, 3]].forEach(([n, c]) => { const o = keep(N('Oscillator', { type: 'sawtooth' })); o.frequency.value = hz(n); o.detune.value = c; o.connect(hf); }); hf.connect(hum).connect(master); const l2 = keep(par(N('Oscillator'), 'frequency', .031)); chain(l2, par(N('Gain'), 'gain', 70), hf.frequency);
-    const env = (t, a, h, r, v) => { const g = N('Gain'); g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + a); g.gain.setValueAtTime(v, t + a + h); g.gain.exponentialRampToValueAtTime(.0001, t + a + h + r); return g; };
-    const tone = (type, f, t, a, h, r, v, to, det = 0, pan = 0) => { const o = N('Oscillator', { type }), g = env(t, a, h, r, v), p = par(N('StereoPanner'), 'pan', pan); o.frequency.value = f; o.detune.value = det; chain(o, g, p, to); o.start(t); o.stop(t + a + h + r + .05); return o; };
+    const master = par(N('Gain'), 'gain', 0), soft = par(N('BiquadFilter'), 'frequency', 2600); soft.Q.value = .4; master.connect(soft); soft.connect(out);
+    /* a large, dark hall made of many decaying tones, so that its tail stays smooth */
+    const len = Math.floor(ac.sampleRate * 6), ir = ac.createBuffer(2, len, ac.sampleRate); for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); let l = 0, m = 0; for (let i = 0; i < len; i++) { const k = .22 - .17 * i / len; l += ((rnd() * 2 - 1) - l) * k; m += (l - m) * k; d[i] = m * Math.min(1, i / (ac.sampleRate * .04)) * Math.exp(-5 * i / len); } }
+    const hall = N('Convolver', { buffer: ir }), wet = par(N('Gain'), 'gain', .5), dry = par(N('Gain'), 'gain', .6), bus = N('Gain'); bus.connect(dry).connect(master); bus.connect(hall); hall.connect(wet).connect(master);
+    const swell = (g, t, a, end, v) => { g.setValueAtTime(0, t); g.setTargetAtTime(v, t, a / 3); g.setTargetAtTime(0, end, a / 2.4); };
+    const pad = (n, t, end, v, pan, det) => { const o = N('Oscillator', { type: 'sine' }), u = N('Oscillator', { type: 'triangle' }), ug = par(N('Gain'), 'gain', .22), g = par(N('Gain'), 'gain', 0), p = par(N('StereoPanner'), 'pan', pan); o.frequency.value = u.frequency.value = hz(n); o.detune.value = det; u.detune.value = -det; swell(g.gain, t, 3.2, end, v); o.connect(g); u.connect(ug).connect(g); chain(g, p, bus); [o, u].forEach(x => { x.start(t); x.stop(end + 9); }); };
+    const bell = (n, t, v, pan) => { const p = par(N('StereoPanner'), 'pan', pan); [[1, 1, 3.4], [2, .16, 1.6], [3, .04, .8]].forEach(([k, a, d]) => { const o = par(N('Oscillator'), 'frequency', hz(n) * k), g = par(N('Gain'), 'gain', 0); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v * a, t + .05); g.gain.setTargetAtTime(0, t + .05, d / 3); chain(o, g, p); o.start(t); o.stop(t + d * 3); }); p.connect(bus); };
     function bar(i, t) {
-      const [low, ...pad] = CH[(i >> 1) % 4], first = i % 2 === 0, part = Math.floor(i / 8) % 4;
-      if (first) { const f = N('BiquadFilter'); f.frequency.setValueAtTime(620, t); f.frequency.linearRampToValueAtTime(1500 + 450 * (part % 3), t + BAR); f.frequency.linearRampToValueAtTime(620, t + 2 * BAR + 2); f.Q.value = .8; f.connect(bus); pad.forEach((n, k) => [-7, 6].forEach(d => tone('sawtooth', hz(n), t, 2.4, 2 * BAR - 2.6, 2.6, .042, f, d, (k - 2) * .3))); tone('sine', hz(low), t, 1.2, 2 * BAR - 2, 1.6, .07, master); tone('triangle', hz(low + 12), t, 1.2, 2 * BAR - 2, 1.6, .06, master); }
-      if (part > 0) [0, 1.5, 2, 3.5].forEach((q, k) => { const u = t + q * BEAT, o = tone('sine', 58, u, .006, .02, .26, k % 2 ? .07 : .12, master); o.frequency.setValueAtTime(92, u); o.frequency.exponentialRampToValueAtTime(44, u + .1); });
-      if (part > 1) for (let q = 0; q < 8; q++) if (rnd() < .62) tone('triangle', hz(RUN[(q + i * 3) % 8] - (rnd() < .3 ? 12 : 0)), t + q * BEAT / 2, .01, .04, .42, .055, echo, 0, rnd() * 1.4 - .7);
-      if (i % 4 === 1) { const u = t + BEAT * 1.5, o = tone('sine', 1174.7, u, .012, .05, 1.7, .06, echo, 0, .45); o.frequency.setValueAtTime(1190, u); o.frequency.exponentialRampToValueAtTime(1165, u + .5); }
+      const c = (i >> 1) % 4, [low, ...up] = CH[c], part = Math.floor(i / 8) % 4;
+      if (i % 2 === 0) { const end = t + 2 * BAR - .6; up.forEach((n, k) => pad(n, t + k * .22, end, .036, (k - 1.5) * .35, 2 + k * .4)); pad(low, t, end, .046, 0, 0); pad(low + 12, t, end, .026, 0, 1); }
+      /* a bell note now and then, never on every beat; the first and the third part are almost empty */
+      const Q = part % 2 ? [0, 2, 3] : i % 2 ? [2] : [1]; Q.forEach((q, k) => { if (k && rnd() < .4) return; bell(NOTES[c][(k + i + (rnd() < .3 ? 1 : 0)) % 4], t + q * BEAT + .03 * rnd(), .07 + .02 * rnd(), rnd() * 1.1 - .55); });
     }
-    return { master, bar, stop: () => always.forEach(o => { try { o.stop(); } catch (e) { } }) };
+    return { master, bar };
   }
   let ac, E, timer, next = 0, n = 0, vol = .5, on = false;
   const feed = () => { while (next < ac.currentTime + 1.2) { E.bar(n++, next); next += BAR; } }, fade = (v, s) => { const g = E.master.gain, t = ac.currentTime; g.cancelScheduledValues(t); g.setValueAtTime(g.value, t); g.linearRampToValueAtTime(v, t + s); };
