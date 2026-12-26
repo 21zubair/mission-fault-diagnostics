@@ -1,6 +1,8 @@
 # Mission Fault Diagnostics
 
-An open learning platform for fault diagnosis of rotating machines: from palm-size drones to launch rockets, submarines and wind turbines. An animated atlas of 42 machines, working signal-processing labs, a catalogue of 113 public datasets and a growing paper library.
+An open university for condition monitoring, fault diagnosis and fault prognosis of rotating machines: from palm-size drones to launch rockets, submarines and wind turbines. A course in six levels, 64 machines with wireframe 3D models, working signal-processing labs, a tested code library with the maths, a catalogue of 113 public datasets and a growing paper library.
+
+**Made with Claude, an AI by Anthropic, under the direction of Zubair Ahmed, for education.** AI can make mistakes: check facts, formulas and code against the original sources. How to cite: see [CITATION.cff](CITATION.cff) or the page *Cite and check*.
 
 **Open the site:** https://21zubair.github.io/mission-fault-diagnostics/
 
@@ -10,12 +12,16 @@ An open learning platform for fault diagnosis of rotating machines: from palm-si
 
 | Section | Folder | Pages |
 |---|---|---|
-| Machine atlas | `content/world/`, `data/machines.json` | 42 machines in 7 groups, 30 components and 14 fault types, all with animated drawings; damage a part, see its spectrum and hear it |
+| University | `content/university/`, `data/programme.json` | course path in six levels, resources worldwide with a Chinese part, how to cite |
+| Machine atlas | `content/world/`, `data/machines.json` | 64 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
+| Machine hangar | `hangar/` | wireframe 3D model of every machine: X-ray, blueprint or solid, take apart, names of parts and frame, hand control |
 | Mechanisms | `content/machines/` | bearings, gears, planetary gearboxes, wind turbines, aircraft engines, rotors |
 | Signal processing | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, mode decomposition |
 | Features | `content/features/` | statistical features, entropy step by step, multiscale and multivariate |
 | Learning | `content/learning/` | machine learning, deep learning, transfer, federated, foundation models, honest evaluation |
-| 3D models | `3d/` | A bearing, a gear pair, a planetary gearbox, a wind turbine drivetrain and a brain to turn and take apart, by hand in front of a camera or with a mouse; sources in `3d/SOURCES.md` |
+| Prognosis | `content/prognosis/` | health indicators, five models of remaining useful life, uncertainty, maintenance decisions |
+| Code | `code/`, `content/code/` | signals, entropy, features, learning, deep learning, transfer, federated, fair testing and prognosis in Python; a guide to EntropyHub |
+| 3D models | `3d/` | A bearing, a gear pair, a planetary gearbox and a wind turbine drivetrain to turn and take apart, by hand in front of a camera or with a mouse; sources in `3d/SOURCES.md` |
 | Trainer app | `app/` | 21 short lessons with labs and quizzes, a review mode and a toolbox; installs on phones and laptops and works offline |
 | Datasets | `content/datasets/`, `data/datasets.json` | catalogue, how to choose, heterogeneous data |
 | Research | `content/research/`, `data/papers.json`, `data/latest.json` | library, new papers every day, state of the art, reading order |
@@ -39,11 +45,18 @@ Edit the Markdown file in `content/`. Formulas use `$...$` and `$$...$$`. A line
 
 ## Add a machine
 
-1. Draw it in `assets/js/art.js` (a 240 × 160 box; wrap each part in `q('part-id', ...)`).
-2. Describe it in `data/machines.json` with the same part ids and the position `at` of each part.
-3. Run `python tools/validate.py`.
+1. Describe it in `data/machines.json` with `"drawn": false`, and in `hangar/anatomy.json`.
+2. Build its wireframe in `hangar/` from the shapes in `hangar/kit.js`, with the same part ids. Give frame parts a sentence in `hangar/frame.json`.
+3. Save a picture as `hangar/thumbs/<id>.webp` (black lines on a transparent background).
+4. Run `python tools/validate.py`.
 
-Colours live at the top of `assets/css/site.css`, one tint per section.
+A cartoon is optional: draw it in `assets/js/art.js`, add the position `at` of each part, and remove `"drawn": false`.
+
+Colours live at the top of `assets/css/site.css`, one tint per section. The four looks (bright, GitHub light, GitHub dark, stealth) and the hover effects are in `assets/css/themes.css`.
+
+## Change the code library
+
+Each file in `code/` runs by itself. A page shows a function with `[code:entropy.py#sample]` and a saved output with `[out:entropy]`. After a change run the file, save what it prints in `code/output/`, and run `python -m unittest discover tests`.
 
 ## Run it on your computer
 

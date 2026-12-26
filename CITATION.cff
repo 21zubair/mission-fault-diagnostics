@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If this website or its code helped you, please cite it, and cite the original papers and datasets as well."
+title: "Mission Fault Diagnostics: An open learning platform for fault diagnosis and prognosis of rotating machines"
+type: software
+authors:
+  - family-names: Ahmed
+    given-names: Zubair
+    affiliation: "Northwestern Polytechnical University, Xi'an, China"
+url: "https://21zubair.github.io/mission-fault-diagnostics/"
+repository-code: "https://github.com/21zubair/mission-fault-diagnostics"
+license: MIT
+date-released: 2026-12-27
+notes: "Made with Claude, an AI by Anthropic, for education. Check facts against the original sources."

@@ -1,0 +1,322 @@
+{
+ "quad": {
+  "how": "A light frame carries four arms with a motor at each end. Two propellers turn clockwise and two counter-clockwise, so their reaction torques cancel. The flight computer steers only by changing motor speed: faster on one side to tilt, faster on one diagonal pair to turn. The battery sits low in the middle and is often a third of the total weight.",
+  "examples": "camera drones, racing drones, survey drones",
+  "wiki": "Quadcopter"
+ },
+ "uav": {
+  "how": "Wing, slim fuselage and tail are shaped like a glider's to save power. The engine sits at the back and pushes, which leaves the nose free for a satellite antenna and the sensor turret. Fuel fills the wing and the centre of the fuselage, close to the centre of gravity, so the balance hardly changes as it burns.",
+  "examples": "long-endurance survey and patrol drones",
+  "wiki": "Unmanned_aerial_vehicle"
+ },
+ "evtol": {
+  "how": "Eight lift rotors on two booms raise the cabin vertically. In cruise the wing carries the weight, the lift rotors stop in line with the wind, and one push propeller drives the aircraft. The battery under the floor feeds each motor through its own controller, so one failure stays local.",
+  "examples": "air taxi prototypes and passenger drones",
+  "wiki": "Air_taxi"
+ },
+ "heli": {
+  "how": "The turboshaft engines drive the main gearbox, which bends the power upwards and slows it from about 20,000 to a few hundred turns per minute. Blades change their angle once per turn, which steers the thrust. The tail rotor, fed by a long shaft along the boom, stops the body from spinning against the main rotor.",
+  "examples": "transport, rescue and training helicopters",
+  "wiki": "Helicopter"
+ },
+ "turboprop": {
+  "how": "A compact gas turbine sits behind each propeller, with a reduction gearbox between them. The high wing keeps the propellers clear of the ground and the T-tail out of their wake. Most of the thrust comes from the propeller, only a little from the exhaust.",
+  "examples": "regional airliners and military transports",
+  "wiki": "Turboprop"
+ },
+ "airliner": {
+  "how": "The fuselage is a pressure tube of frames and thin skin. The swept wing carries fuel in its box and holds the engines on pylons in front of it. In each engine the fan pushes most of the air around the core; the core compresses, burns and expands the rest to drive the fan. The tail keeps the aircraft straight and level.",
+  "examples": "single-aisle and wide-body passenger jets",
+  "wiki": "Airliner"
+ },
+ "fighter": {
+  "how": "Two engines lie side by side in a blended body that also lifts. Thin swept wings suit high speed, and all-moving tail surfaces give control at large angles. Air intakes slow the flow before the fan. The variable nozzle opens when fuel is burned behind the turbine for extra thrust. The aircraft is balanced near the edge of stability, so computers fly it at all times.",
+  "examples": "twin-engine combat and training jets",
+  "wiki": "Fighter_aircraft"
+ },
+ "wing": {
+  "how": "Body and wing are one surface, so nothing sticks out that would only cause drag or reflect radar. Curved ducts hide the fan faces from the front. Without a tail, split flaps at the wing tips steer left and right, and computers correct the attitude many times per second.",
+  "examples": "flying-wing bombers and test aircraft",
+  "wiki": "Flying_wing"
+ },
+ "rocket": {
+  "how": "Two tanks take up almost the whole first stage: one for fuel, one for liquid oxygen. Turbopumps feed the engines at the bottom, and engines on gimbals steer by tilting. After the first stage is empty it drops away, and one upper engine carries the payload under the fairing to orbit.",
+  "examples": "orbital launch vehicles with one, two or three stages",
+  "wiki": "Launch_vehicle"
+ },
+ "turbopump": {
+  "how": "The inducer raises the pressure a little so that the main impeller does not boil the liquid. The impeller then flings it outwards into the volute. A hot-gas turbine on the other end of the same shaft supplies the power. Seals and a purge keep fuel, oxygen and hot gas apart, because a leak would be an explosion.",
+  "examples": "liquid-fuel rocket engines",
+  "wiki": "Turbopump"
+ },
+ "satellite": {
+  "how": "A box of honeycomb panels carries the electronics. Solar arrays unfold after launch and follow the Sun through slow drives. Three or four reaction wheels point the body: when a wheel speeds up one way, the satellite turns the other way. Small thrusters unload the wheels when they reach their speed limit.",
+  "examples": "weather, navigation, Earth observation and telecom satellites",
+  "wiki": "Reaction_wheel"
+ },
+ "ship": {
+  "how": "The hull is a long box girder with a bulb at the bow that lowers wave drag. Containers stand in cell guides below deck and in stacks above it. The slow two-stroke engine sits near the stern, so the propeller shaft stays short. Bridge and engine are often placed apart to use the space for cargo.",
+  "examples": "feeder ships up to ultra-large container ships",
+  "wiki": "Container_ship"
+ },
+ "submarine": {
+  "how": "The pressure hull is a ring-stiffened tube that carries the sea load; ballast tanks around it decide whether the boat floats or dives. Turbines or motors turn one large, slow propeller, because slow blades make less noise. Machines stand on rafts with rubber mounts so that their vibration does not reach the water.",
+  "examples": "research, rescue and naval submarines",
+  "wiki": "Submarine"
+ },
+ "auv": {
+  "how": "A slim pressure hull holds batteries, computer and electronics. The nose looks ahead with sonar, and arrays along the sides map the sea floor. A single ducted propeller at the tail pushes; four fins steer. It surfaces to call home by satellite, since radio does not pass through sea water.",
+  "examples": "survey drones, gliders and inspection vehicles",
+  "wiki": "Autonomous_underwater_vehicle"
+ },
+ "rig": {
+  "how": "Columns on two pontoons keep the deck above the waves; anchors or thrusters hold the position. The derrick lifts pipe, the top drive turns it from above, and mud pumps press fluid down the inside. The mud cools the bit, carries the cuttings up and holds back the pressure of the well.",
+  "examples": "semi-submersible, jack-up and drill-ship units",
+  "wiki": "Oil_platform"
+ },
+ "train": {
+  "how": "Streamlined cars share the traction, so many axles drive. Each bogie holds two wheelsets, motors, gears, brakes and two stages of springs. The pantograph takes power from the wire, and converters turn it into three-phase current for the motors. Wheels are slightly conical, which steers the axle along the rail.",
+  "examples": "trains for 250 km/h and more",
+  "wiki": "High-speed_rail"
+ },
+ "ev": {
+  "how": "The battery is part of the floor and the lowest, heaviest piece. The motor sits between the driven wheels together with inverter and a single-speed gear. When the car brakes, the motor works as a generator and charges the battery. Without a combustion engine to hide them, gear and bearing noise become audible.",
+  "examples": "battery-electric passenger cars",
+  "wiki": "Electric_car"
+ },
+ "piston": {
+  "how": "Pistons move up and down, and the crankshaft turns that into rotation. Four strokes repeat: intake, compression, power, exhaust. The camshaft runs at half crank speed and opens the valves. Oil pressed into the main bearings lets the crankshaft float on a thin film.",
+  "examples": "car, truck, ship and generator engines",
+  "wiki": "Reciprocating_engine"
+ },
+ "turbo": {
+  "how": "Turbine wheel and compressor wheel share one thin shaft. Exhaust gas enters the turbine housing around the rim and leaves in the middle; fresh air goes the opposite way through the compressor. The floating bearings turn at about half shaft speed in their own oil film.",
+  "examples": "truck, ship and car engines",
+  "wiki": "Turbocharger"
+ },
+ "harvester": {
+  "how": "The reel bends the crop into the cutter bar. A drum rubs the grain out of the ears, sieves and a fan separate it from the chaff, and the tank stores it until the pipe unloads it into a trailer. One engine drives all of it through belts, chains and hydraulic motors.",
+  "examples": "grain, maize and rice harvesters",
+  "wiki": "Combine_harvester"
+ },
+ "tbm": {
+  "how": "The cutterhead presses steel discs against the rock until it chips. Hydraulic jacks push the machine forward from the last finished ring of the tunnel. The screw conveyor removes the soil and keeps the pressure at the face. An erector then places the next concrete ring, and the cycle starts again.",
+  "examples": "metro, road and water tunnels",
+  "wiki": "Tunnel_boring_machine"
+ },
+ "wind": {
+  "how": "Three blades turn the main shaft. The gearbox raises the speed about a hundred times for a compact generator. Blades turn around their own axis to limit the power, and the yaw drive keeps the nacelle facing the wind. Everything above the tower must survive wind, frost and salt for 20 years or more.",
+  "examples": "onshore turbines with gearbox and high-speed generator",
+  "wiki": "Wind_turbine"
+ },
+ "hydro": {
+  "how": "Water enters the spiral case and flows inwards through adjustable guide vanes, which set the power. The runner takes its energy and sends it down the draft tube. The generator sits on top of the same vertical shaft, and one thrust bearing carries the rotating parts and the push of the water.",
+  "examples": "Francis, Kaplan and pump-turbine units",
+  "wiki": "Water_turbine"
+ },
+ "steam": {
+  "how": "Steam expands from the small high-pressure rotor to the large low-pressure rotors, where the last blades can be longer than a metre. The condenser below turns the exhaust back into water at almost zero pressure. All rotors are coupled to one generator that must follow the grid frequency exactly.",
+  "examples": "coal, gas, nuclear and solar thermal plants",
+  "wiki": "Steam_turbine"
+ },
+ "gas": {
+  "how": "The axial compressor raises the air pressure 15 to 25 times, using more than half of the turbine's power. Fuel burns in a ring of combustion cans. The first turbine blades stand in gas hotter than their own melting point and survive through air cooling and coatings. A generator is coupled at the cold end.",
+  "examples": "peaking plants, combined-cycle plants, pipeline drives",
+  "wiki": "Gas-turbine_engine"
+ },
+ "nuclear": {
+  "how": "One large impeller in a round casing moves the coolant of a reactor loop. Several seals in a row lower the pressure from about 155 bar to the room. The motor stands on top with a heavy flywheel, so that the flow fades slowly if power is lost and the core stays cooled.",
+  "examples": "pressurised water reactors",
+  "wiki": "Centrifugal_pump"
+ },
+ "pump": {
+  "how": "Liquid enters the eye of the impeller and is thrown outwards. The volute grows in area and slows the flow, which turns speed into pressure. A mechanical seal closes the gap at the shaft. Two bearings carry it, and a flexible coupling connects the motor.",
+  "examples": "water supply, chemistry, oil, heating",
+  "wiki": "Centrifugal_pump"
+ },
+ "compressor": {
+  "how": "A male rotor with four or five lobes turns in the grooves of a female rotor. Each groove fills with gas at the inlet, closes, shrinks towards the outlet and lets the compressed gas go. Oil is often sprayed in to seal, cool and lubricate.",
+  "examples": "workshop air, refrigeration, process gas",
+  "wiki": "Rotary-screw_compressor"
+ },
+ "blower": {
+  "how": "Air enters through the inlet cone into the middle of the wheel. The blades throw it outwards into the scroll, which guides it to the outlet. The wheel often sits on the free end of the shaft, so dust that sticks to it unbalances the machine at once.",
+  "examples": "ventilation, boilers, dust removal",
+  "wiki": "Industrial_fan"
+ },
+ "motor": {
+  "how": "Three-phase current in the stator makes a magnetic field that rotates. It induces current in the bars of the rotor cage, and the force on these bars turns the rotor. The rotor is always slightly slower than the field; this slip creates the torque. A fan on the shaft cools the ribs.",
+  "examples": "pumps, fans, compressors, conveyors",
+  "wiki": "Induction_motor"
+ },
+ "cnc": {
+  "how": "A stiff cast bed and column carry the axes. Ball screws move table and head with an accuracy of a few micrometres. The spindle runs in preloaded bearings and holds the tool, which a magazine changes in seconds.",
+  "examples": "milling, drilling and turning centres",
+  "wiki": "Machine_tool"
+ },
+ "robot": {
+  "how": "Six joints in series give the hand any position and angle in reach. The first three place it, the last three turn it. Each joint has a servo motor and a reducer with a ratio of about 100, because motors are fast and arms are slow. Bevel gears turn the last axes in the slim wrist.",
+  "examples": "welding, assembly, handling, painting",
+  "wiki": "Industrial_robot"
+ },
+ "conveyor": {
+  "how": "A long rubber belt runs over idler rollers and is pulled by a drive pulley. A weight or a screw keeps it tight. The return side runs below the load side. A line can have thousands of rollers, each with two small bearings.",
+  "examples": "mines, ports, airports, parcel centres",
+  "wiki": "Conveyor_belt"
+ },
+ "paper": {
+  "how": "Thin pulp is sprayed on a moving wire, where most of the water drains. Press rolls squeeze the sheet against a felt, heated cylinders dry it, and the reel winds it up. Each section runs a little faster than the one before, to keep the sheet tight.",
+  "examples": "printing, packaging and tissue paper",
+  "wiki": "Paper_machine"
+ },
+ "mill": {
+  "how": "The motor turns a pinion, and the pinion turns the girth gear around the drum. Steel balls rise with the wall and fall on the ore. The drum rests on two trunnion bearings that also serve as inlet and outlet.",
+  "examples": "ore, cement and coal grinding",
+  "wiki": "Ball_mill"
+ },
+ "kiln": {
+  "how": "The tube is slightly tilted, so the material creeps down as it turns. Riding rings around the shell roll on support rollers. A flame at the lower end heats the material to about 1,450 °C. The shell grows with heat, so every support must allow it to move.",
+  "examples": "cement, lime and ore reduction",
+  "wiki": "Rotary_kiln"
+ },
+ "elevator": {
+  "how": "Steel ropes run over the traction sheave from the cabin to a counterweight. The counterweight equals the cabin plus about half of its load, so the motor stays small. Guide rails lead both, and a mechanical safety gear grips the rail if the cabin runs too fast.",
+  "examples": "traction lifts in houses and towers",
+  "wiki": "Elevator"
+ },
+ "washer": {
+  "how": "The drum turns inside a tub that hangs on springs and stands on dampers. Heavy weights on the tub reduce its movement. During spinning, wet laundry on one side makes a large unbalance, so the controller first spreads the load at low speed.",
+  "examples": "front-loading and top-loading machines",
+  "wiki": "Washing_machine"
+ },
+ "hdd": {
+  "how": "Several coated disks turn on one fluid bearing. The arm carries a head for each surface, and a coil in a magnetic field positions it. The heads fly on an air or helium cushion a few nanometres thick, thinner than a fingerprint.",
+  "examples": "data centres, video recorders, desktop computers",
+  "wiki": "Hard_disk_drive"
+ },
+ "ct": {
+  "how": "The rotating ring carries the X-ray tube and, on the other side, the curved detector. Slip rings bring power to the ring, so it can turn without stopping while the table moves the patient through. A computer turns the many views into cross-sections.",
+  "examples": "hospital scanners and airport baggage scanners",
+  "wiki": "CT_scan"
+ },
+ "centrifuge": {
+  "how": "Tubes hang at an angle in the rotor. At full speed the heavy parts of the sample move outwards and form a pellet. A steel bowl around the rotor catches the fragments if it ever breaks. Rubber mounts let the rotor find its own axis of balance.",
+  "examples": "blood, cell and chemistry laboratories",
+  "wiki": "Laboratory_centrifuge"
+ },
+ "dental": {
+  "how": "Compressed air blows on a tiny turbine wheel in the head, and the drill sits in its hollow shaft. Two ceramic bearings, held in rubber rings, carry the rotor. Separate lines bring water to cool the tooth. The bearings must stand steam sterilisation after every patient.",
+  "examples": "dental practice handpieces",
+  "wiki": "Dental_drill"
+ },
+ "tiltrotor": {
+  "how": "Engine, gearbox and rotor sit in a nacelle at each wing tip. Upright nacelles let it take off like a helicopter; tilted forward they turn the rotors into large propellers. A shaft through the wing connects both rotors, so one engine can drive both sides.",
+  "examples": "military transports, civil tiltrotor prototypes",
+  "wiki": "Tiltrotor"
+ },
+ "cargo": {
+  "how": "The high wing leaves a clear, flat floor close to the ground, and a ramp at the back lets vehicles drive in. The T-tail stays out of the way of the ramp. Many wheels spread the weight on rough or soft runways.",
+  "examples": "four-engine military and civil freighters",
+  "wiki": "Cargo_aircraft"
+ },
+ "bizjet": {
+  "how": "Two small turbofans sit on the rear fuselage, so the wing stays clean and the cabin quiet. The low wing passes under the floor. Winglets lower the drag of long flights at high altitude.",
+  "examples": "light, mid-size and long-range business jets",
+  "wiki": "Business_jet"
+ },
+ "tandem": {
+  "how": "Two large rotors turn in opposite directions, so no tail rotor is needed and all power makes lift. A synchronising shaft along the roof keeps the blades from touching, since the rotor circles overlap. The rear pylon holds the engines and the combining gearbox.",
+  "examples": "heavy-lift transport helicopters",
+  "wiki": "Tandem-rotor_aircraft"
+ },
+ "airship": {
+  "how": "Helium in the envelope carries most of the weight. Air bags inside, called ballonets, keep the pressure constant as the gas expands with height, and trim the nose up or down. Ducted propellers beside the gondola swivel for take-off and landing.",
+  "examples": "advertising, survey and tourist airships",
+  "wiki": "Airship"
+ },
+ "amphibian": {
+  "how": "The lower fuselage is a boat hull with a step, which lets the aircraft break away from the water. The high wing keeps the propellers out of the spray, and floats at the tips stop it from rolling over. Scoops fill the water tanks in seconds during a fast run over a lake.",
+  "examples": "fire-fighting and coastal rescue aircraft",
+  "wiki": "Amphibious_aircraft"
+ },
+ "trainer": {
+  "how": "One piston engine drives the propeller directly, without a gearbox. The high wing with struts is light, stable and gives a good view down. Simple systems make it easy to check: the pilot walks around it before each flight.",
+  "examples": "flying school and private aircraft",
+  "wiki": "Light_aircraft"
+ },
+ "awacs": {
+  "how": "A radar in a rotating dome sees hundreds of kilometres in all directions. The dome is shaped to carry its own weight in flight. Several fins make up for the disturbed air behind it. Operators work at consoles in the cabin.",
+  "examples": "carrier-based and land-based early-warning aircraft",
+  "wiki": "Airborne_early_warning_and_control"
+ },
+ "sst": {
+  "how": "The slender delta wing gives lift at low speed through vortices and low drag above the speed of sound. Air intakes with moving ramps slow the air before the engines. In fast flight the skin heats up and the fuselage grows longer by many centimetres.",
+  "examples": "Concorde, Tu-144 and new low-boom concepts",
+  "wiki": "Supersonic_transport"
+ },
+ "gyro": {
+  "how": "The rotor is not driven in flight. Air flows up through it and keeps it turning, while the engine at the back pushes the aircraft forward. It cannot hover, but it also cannot stall; with a dead engine it sinks like a maple seed.",
+  "examples": "sport and observation gyroplanes",
+  "wiki": "Autogyro"
+ },
+ "station": {
+  "how": "Pressurised modules hold the laboratories and living space. A long truss carries solar arrays, radiators and pumps. Rotating joints turn the arrays towards the Sun once per orbit, every 90 minutes or so. Control moment gyros hold the attitude without using fuel.",
+  "examples": "orbital research stations",
+  "wiki": "Space_station"
+ },
+ "rover": {
+  "how": "Six wheels hang on a rocker-bogie suspension that keeps all of them on the ground over rocks. Each wheel has its own motor and gear inside the hub. The mast carries cameras, the arm a drill and instruments, and a radioisotope source or solar panels give power.",
+  "examples": "Mars and Moon rovers",
+  "wiki": "Rover_(space_exploration)"
+ },
+ "carrier": {
+  "how": "The flight deck is an airfield with catapults at the bow and arresting wires at the stern. Aircraft are stored and repaired in the hangar below, and lifts bring them up. Turbines drive two to four propellers through reduction gears.",
+  "examples": "large naval ships with catapults or ski jumps",
+  "wiki": "Aircraft_carrier"
+ },
+ "destroyer": {
+  "how": "A long, narrow hull allows high speed. Four gas turbines work in pairs on two gearboxes, each with a long shaft and a propeller with adjustable blades. Small turbines save fuel at slow speed. A sonar sits in the bulb under the bow.",
+  "examples": "destroyers and frigates with gas turbines",
+  "wiki": "Destroyer"
+ },
+ "cruise": {
+  "how": "The ship is a hotel on a hull. Diesel generators feed one electric grid for everything on board. The propellers hang under the stern on pods that turn in any direction, each with a motor inside. Tunnel thrusters at the bow move the ship sideways to the quay.",
+  "examples": "passenger cruise ships",
+  "wiki": "Cruise_ship"
+ },
+ "lng": {
+  "how": "Natural gas is carried as a liquid at about −162 °C in insulated tanks. A little always boils off; compressors send it to the engines as fuel. Pumps at the bottom of the tanks unload the cargo, with the liquid gas as their only lubricant.",
+  "examples": "ships with spherical or membrane tanks",
+  "wiki": "LNG_carrier"
+ },
+ "hovercraft": {
+  "how": "Lift fans press air under the hull, and a flexible skirt keeps it there, so the craft floats on a cushion a hand's width above ground or water. Two ducted propellers push it, and rudders in their stream steer. It can cross water, mud and ice without stopping.",
+  "examples": "ferries, rescue craft and landing craft",
+  "wiki": "Hovercraft"
+ },
+ "tug": {
+  "how": "A tug is an engine room with a hull around it. Two drives under the stern turn through 360 degrees, so it can pull in any direction. Nozzles around the propellers add thrust at low speed. A winch pays out or pulls in the line to the big ship.",
+  "examples": "harbour, escort and salvage tugs",
+  "wiki": "Tugboat"
+ },
+ "directdrive": {
+  "how": "The hub is bolted directly to a large ring generator with many magnet poles, so no gearbox is needed. The generator is heavy and several metres wide, but it turns at rotor speed. A converter makes grid current from the slow, changing frequency.",
+  "examples": "offshore and low-maintenance onshore turbines",
+  "wiki": "Wind_turbine"
+ },
+ "floating": {
+  "how": "The turbine stands on a platform of columns that is moored with chains, so it can work where the sea is too deep for a foundation. Pumps move ballast water between the columns to keep it upright. The power cable hangs in a wave shape to follow the motion.",
+  "examples": "floating wind farms and test turbines",
+  "wiki": "Floating_offshore_wind"
+ },
+ "vawt": {
+  "how": "The blades stand upright and turn around a vertical mast. The turbine takes wind from any direction, and the generator can stay near the ground. Each blade is pushed twice per turn, so the torque pulses and the mast feels a constant change of load.",
+  "examples": "small urban turbines and research machines",
+  "wiki": "Vertical-axis_wind_turbine"
+ },
+ "tidal": {
+  "how": "It is a wind turbine for the sea. Water is about 800 times denser than air, so a short, strong rotor is enough. The current is known years ahead. The nacelle must stay sealed for years under water, where every visit needs a ship.",
+  "examples": "tidal stream turbines in straits",
+  "wiki": "Tidal_stream_generator"
+ }
+}

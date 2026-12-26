@@ -118,7 +118,7 @@ const paceText = () => { const s = M.slow / pace; $('slow').textContent = pace ?
 $('speed').oninput = e => { const v = +e.target.value; pace = v <= -2 ? 0 : 2 ** v; paceText(); };
 let last = performance.now(), W = 1, H = 1, dirty = true;
 function size() { const r = stage.getBoundingClientRect(); W = Math.max(1, r.width); H = Math.max(1, r.height); gl.setSize(W, H, false); dirty = true; }
-new ResizeObserver(size).observe(stage); size(); inks(); matchMedia('(prefers-color-scheme:dark)').addEventListener('change', inks); addEventListener('resize', () => dirty = true);
+new ResizeObserver(size).observe(stage); size(); inks(); matchMedia('(prefers-color-scheme:dark)').addEventListener('change', inks); new MutationObserver(() => { inks(); drawn = null; }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); addEventListener('resize', () => dirty = true);
 function step(dt) {
   time += dt * pace / M.slow; if (time > 600) time = 0;
   if (face) { calm ? rig.quaternion.copy(face) : rig.quaternion.slerp(face, Math.min(1, dt * 5)); if (rig.quaternion.angleTo(face) < .01) face = null; } else if (spin && !hover && !busy) turn(dt * .25, 0);

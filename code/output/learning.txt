@@ -1,0 +1,5 @@
+kNN       55.0 % on unseen recordings
+Softmax   52.5 %
+SVM with RBF kernel: 42.5 %
+Random forest: 52.5 %
+Trained on healthy data only: 92 % of the damaged windows found, 5 % false alarms

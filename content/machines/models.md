@@ -4,6 +4,8 @@ Turn a machine, take it apart, add a fault and watch the vibration change while 
 
 <p><a class="btn main" href="3d/">Open the 3D models</a></p>
 
+For wireframe models of 64 whole machines, from drones to ships, go to the [machine hangar](hangar/).
+
 ## What you can open
 
 | Model | What you can damage |
@@ -12,7 +14,6 @@ Turn a machine, take it apart, add a fault and watch the vibration change while 
 | [Gear pair](3d/#gears) | root crack, broken tooth, pitting |
 | [Planetary gearbox](3d/#planetary) | sun, planet or ring tooth |
 | [Wind turbine drivetrain](3d/#turbine) | no fault to choose; every part tells its speed and how it fails |
-| [Human brain](3d/brain/) | no fault; point at a region to read its name and role |
 
 The parts turn with the correct speed ratios. Each knock in the signal comes at the moment when the damaged spot is hit in the model, so you can see where BPFO, BPFI and the other [fault frequencies](#machines-bearing) come from.
 

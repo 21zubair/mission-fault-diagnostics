@@ -1,0 +1,214 @@
+{
+ "levels": [
+  {
+   "name": "Level 1. Machines",
+   "text": "Know what turns, how fast, and what can break.",
+   "steps": [
+    [
+     "world-all",
+     "Walk through the machine atlas"
+    ],
+    [
+     "world-parts",
+     "Parts and components"
+    ],
+    [
+     "world-faults",
+     "Fourteen kinds of fault"
+    ],
+    [
+     "machines-models",
+     "Turn a bearing and a gearbox in 3D"
+    ],
+    [
+     "machines-bearing",
+     "Rolling bearings and BPFO, BPFI, BSF, FTF"
+    ],
+    [
+     "machines-gear",
+     "Gear pairs and sidebands"
+    ],
+    [
+     "machines-planetary",
+     "Planetary gearboxes"
+    ],
+    [
+     "machines-rotor",
+     "Shafts and rotors"
+    ],
+    [
+     "machines-wind-turbine",
+     "Wind turbines"
+    ],
+    [
+     "machines-aero-engine",
+     "Aircraft engines"
+    ]
+   ],
+   "task": "Take a machine from the hangar. Write down three parts, their speeds, and one fault frequency for each."
+  },
+  {
+   "name": "Level 2. Signals",
+   "text": "Turn a wavy line into evidence.",
+   "steps": [
+    [
+     "signals-fourier",
+     "Fourier and sampling"
+    ],
+    [
+     "signals-envelope",
+     "Envelope analysis"
+    ],
+    [
+     "signals-time-frequency",
+     "Time-frequency maps"
+    ],
+    [
+     "signals-order-tracking",
+     "Order tracking"
+    ],
+    [
+     "signals-wavelet",
+     "Wavelets"
+    ],
+    [
+     "signals-decomposition",
+     "Mode decomposition"
+    ],
+    [
+     "code-signals",
+     "The same in code"
+    ]
+   ],
+   "task": "Simulate an inner race fault with the code. Find its band with the kurtogram and its frequency with the envelope, without looking at the settings."
+  },
+  {
+   "name": "Level 3. Features and entropy",
+   "text": "Describe a window with a few honest numbers.",
+   "steps": [
+    [
+     "features-statistical",
+     "Time and frequency features"
+    ],
+    [
+     "features-entropy",
+     "Entropy, step by step"
+    ],
+    [
+     "features-multiscale",
+     "Multiscale, hierarchical, multivariate"
+    ],
+    [
+     "code-entropy",
+     "Entropy in code"
+    ],
+    [
+     "code-entropyhub",
+     "EntropyHub, function by function"
+    ],
+    [
+     "code-features",
+     "Selection, from Fisher score to reinforcement learning"
+    ]
+   ],
+   "task": "Compute three entropies for ten windows of a healthy and a damaged bearing. Is the difference larger than the scatter?"
+  },
+  {
+   "name": "Level 4. Learning",
+   "text": "Let a model decide, then check whether it deserves trust.",
+   "steps": [
+    [
+     "learning-machine-learning",
+     "Machine learning"
+    ],
+    [
+     "learning-deep-learning",
+     "Deep learning"
+    ],
+    [
+     "learning-transfer",
+     "Transfer and generalisation"
+    ],
+    [
+     "learning-federated",
+     "Federated learning"
+    ],
+    [
+     "learning-foundation-models",
+     "Foundation models"
+    ],
+    [
+     "learning-evaluation",
+     "Honest evaluation"
+    ],
+    [
+     "code-evaluation",
+     "Fair testing in code"
+    ]
+   ],
+   "task": "Test one model twice, with random windows and with unseen recordings. Explain the gap in two sentences."
+  },
+  {
+   "name": "Level 5. Prognosis and maintenance",
+   "text": "Look ahead, with a range, and act in time.",
+   "steps": [
+    [
+     "prognosis-overview",
+     "What prognosis is"
+    ],
+    [
+     "prognosis-indicator",
+     "Health indicators"
+    ],
+    [
+     "prognosis-rul",
+     "Remaining useful life, five models"
+    ],
+    [
+     "prognosis-uncertainty",
+     "Judging a forecast"
+    ],
+    [
+     "prognosis-maintenance",
+     "From forecast to decision"
+    ]
+   ],
+   "task": "Run the forecasting code with another noise level. Which model breaks first, and does its range tell you?"
+  },
+  {
+   "name": "Level 6. Research",
+   "text": "Ask a new question and answer it so that others can check.",
+   "steps": [
+    [
+     "research-start",
+     "Where to start reading"
+    ],
+    [
+     "research-frontiers",
+     "State of the art"
+    ],
+    [
+     "datasets-choose",
+     "Choose a dataset"
+    ],
+    [
+     "datasets-heterogeneous",
+     "Heterogeneous data"
+    ],
+    [
+     "university-resources",
+     "Resources worldwide"
+    ],
+    [
+     "research-library",
+     "Paper library"
+    ],
+    [
+     "university-cite",
+     "Cite and check"
+    ]
+   ],
+   "task": "Repeat one published result with open data and an honest split. Publish the code, also when the number is lower."
+  }
+ ]
+}
