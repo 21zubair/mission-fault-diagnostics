@@ -32,7 +32,7 @@ A paper teaches one idea, a book teaches the field. These are well-known works, 
 | T. Hastie, R. Tibshirani and J. Friedman, [The Elements of Statistical Learning](https://doi.org/10.1007/978-0-387-84858-7), Springer 2009 | Almost all classical methods. The authors offer a free PDF. | advanced |
 | C. M. Bishop, [Pattern Recognition and Machine Learning](https://doi.org/10.1007/978-0-387-45528-0), Springer 2006 | Probabilities first, then methods. | advanced |
 
-Two books by Yaguo Lei's group connect machine learning with machinery: *Intelligent Fault Diagnosis and Remaining Useful Life Prediction of Rotating Machinery* (2016) and a later book on big data and intelligent diagnosis (2022). [His page](https://gr.xjtu.edu.cn/web/yaguolei/english) lists both.
+Two books by Yaguo Lei's group connect machine learning with machinery: *Intelligent Fault Diagnosis and Remaining Useful Life Prediction of Rotating Machinery* (2016) and a later book on big data and intelligent diagnosis (2022). [His page](https://gr.xjtu.edu.cn/yaguolei/) lists both.
 
 ## Standards worth knowing
 

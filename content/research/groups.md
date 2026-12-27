@@ -16,7 +16,7 @@ These people and groups have shaped the field. Follow their pages to see new wor
 
 | Who | Where | Known for |
 |---|---|---|
-| [Yaguo Lei](https://gr.xjtu.edu.cn/web/yaguolei/english) | Xi'an Jiaotong University, China | intelligent diagnosis, remaining life, XJTU-SY data |
+| [Yaguo Lei](https://gr.xjtu.edu.cn/yaguolei/) | Xi'an Jiaotong University, China | intelligent diagnosis, remaining life, XJTU-SY data |
 | [Ruqiang Yan](https://ieee-ims.org/contact/ruqiang-yan) | Xi'an Jiaotong University, China | deep and transfer learning, wavelets |
 | [Xiang Li](https://gr.xjtu.edu.cn/lixiang/en/index.htm) | Xi'an Jiaotong University, China | deep learning for diagnosis and remaining life |
 | [Yongbo Li](https://ieee-ims.org/contact/prof-dr-yongbo-li) | Northwestern Polytechnical University, China | entropy features, aircraft and rotating machinery |
@@ -29,7 +29,7 @@ These people and groups have shaped the field. Follow their pages to see new wor
 |---|---|---|
 | [Prognostics Center of Excellence](https://www.nasa.gov/ames/intelligent-systems/pcoe/) | NASA Ames, USA | C-MAPSS, metrics, [data repository](https://www.nasa.gov/ames/intelligent-systems/pcoe-2/pcoe-data-set-repository/) |
 | [Jay Lee, Industrial AI Center](https://me.umd.edu/clark/faculty/1772) | University of Maryland, USA | industrial AI, IMS bearing data |
-| [Michael Pecht, CALCE](https://web.calce.umd.edu/general/faculty/bios/pecht.html) | University of Maryland, USA | reliability of electronics, prognosis |
+| [Michael Pecht, CALCE](https://eng.umd.edu/clark/faculty/574/Michael-Pecht) | University of Maryland, USA | reliability of electronics, prognosis |
 | [Enrico Zio](https://www.energia.polimi.it/en/people/zio-enrico-2/) | Politecnico di Milano, Italy | risk, reliability, uncertainty |
 
 ## Models and control

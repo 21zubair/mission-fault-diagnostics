@@ -661,7 +661,7 @@
    "fs": 97.656,
    "licence": "",
    "licClass": "check",
-   "url": "https://www.mfpt.org/fault-data-sets/",
+   "url": "https://github.com/mathworks/RollingElementBearingFaultDiagnosis-Data",
    "paper": null,
    "citesPerYear": null,
    "citesProxy": false,
@@ -669,7 +669,7 @@
    "split": "partial",
    "pkg": "mfpt",
    "size": "0.06 GB",
-   "note": "A small rig set plus three real machines, one of them a wind turbine. Good for teaching envelope analysis.",
+   "note": "A small rig set plus three real machines, one of them a wind turbine. Good for teaching envelope analysis. The society's own page has moved; the link leads to the copy by MathWorks, which holds the rig recordings only.",
    "star": true,
    "src": "bauler",
    "channels": 1,
@@ -3521,7 +3521,7 @@
     "gas-path sensors",
     "flight conditions"
    ],
-   "url": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/pcoe-2/pcoe-data-set-repository/",
    "full": "N-CMAPSS turbofan",
    "vary": [
     "conditions"

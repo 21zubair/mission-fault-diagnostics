@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KINDS = {".md", ".json", ".js", ".html", ".cff"}
 SKIP = re.compile(r"/vendor/|/node_modules/|/\.git/|/tests/|/__pycache__/")
-NOT_PAGES = re.compile(r"https?://(www\.w3\.org/(2000|1999)|localhost|127\.0\.0\.1|api\.|21zubair\.github\.io)|[${}]|/$^")
+NOT_PAGES = re.compile(r"https?://(www\.w3\.org/(2000|1999)|localhost|127\.0\.0\.1|api\.|21zubair\.github\.io)|[${}]|^https://(doi\.org|en\.wikipedia\.org/wiki)/$")
 AGENT = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36", "Accept": "text/html,application/xhtml+xml,*/*;q=0.8", "Accept-Language": "en"}
 
 
@@ -55,7 +55,20 @@ def doi(url):
         return ("DEAD", "unknown DOI") if e.code == 404 else ("UNSURE", f"doi.org answered {e.code}")
 
 
+def via_doi(url):
+    """Nature and Springer often refuse robots, but the DOI is part of their addresses."""
+    m = re.match(r"https://www\.nature\.com/articles/([\w-]+)", url)
+    n = re.match(r"https://link\.springer\.com/(?:article|chapter|book)/(10\.\S+)", url)
+    return "10.1038/" + m[1] if m else n[1] if n else None
+
+
+GATE = re.compile(r"login|captcha|error|consent|signature=|x-amz|/unsupported", re.I)   # a gate or a download server, not a new home
+
+
 def same(a, b):
+    b = b.replace(":443/", "/")
+    if re.fullmatch(re.escape(a.rstrip("/")) + r"/(\d+|en/latest/)", b):
+        return True
     f = lambda u: re.sub(r"^www\.|/$|/index\.html?$", "", re.sub(r"^https?://", "", urllib.parse.unquote(u).split("#")[0].split("?")[0]).lower())
     return f(a) == f(b)
 
@@ -69,7 +82,7 @@ def look(url):
                 last = doi(url)
             else:
                 _, end, _ = ask(url)
-                last = ("OK", "") if same(url, end) else ("MOVED", end)
+                last = ("OK", "") if same(url, end) or "signature=" in end.lower() else ("UNSURE", "leads to " + end[:90]) if GATE.search(end) else ("MOVED", end)
         except urllib.error.HTTPError as e:
             last = ("DEAD", str(e.code)) if e.code in (404, 410) else ("UNSURE", f"answered {e.code}")
         except urllib.error.URLError as e:
@@ -78,6 +91,8 @@ def look(url):
             last = ("UNSURE", type(e).__name__ + " " + str(e)[:80])
         if last[0] in ("OK", "MOVED") or "403" in last[1]:
             break
+    if last[0] == "UNSURE" and via_doi(url) and doi("https://doi.org/" + via_doi(url))[0] == "OK":
+        last = ("OK", "")
     return url, *last
 
 
