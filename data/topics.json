@@ -230,6 +230,12 @@
      "related": {}
     },
     {
+     "id": "catalogue",
+     "title": "All kinds of sensors",
+     "words": "sensors list accelerometer MEMS proximity acoustic emission microphone thermocouple infrared current flux torque strain fibre Bragg oil debris encoder pressure flow radar camera",
+     "related": {}
+    },
+    {
      "id": "mounting",
      "title": "Place and mounting",
      "words": "stud glue magnet hand held resonance position direction load zone ISO 5348",
@@ -1030,6 +1036,13 @@
      }
     },
     {
+     "id": "borrowed",
+     "title": "From other sciences",
+     "words": "neuroscience EEG brain heart rate variability speech jitter shimmer chemistry spectroscopy baseline materials rainflow Weibull earthquake STA LTA b-value finance ecology diversity genetics topology persistence chaos Lyapunov",
+     "related": {},
+     "group": "Use the features"
+    },
+    {
      "id": "selection",
      "title": "Feature selection",
      "group": "Use the features",
@@ -1822,6 +1835,12 @@
    "icon": "tools-signal",
    "blurb": "Load your own recording, find a method, check a dataset, compare features and classifiers, fly a mission.",
    "topics": [
+    {
+     "id": "workbench",
+     "title": "Workbench: your data, all steps",
+     "words": "workbench upload own data univariate multivariate automatic detection sampling rate preprocessing pipeline time domain frequency domain ablation study supervised semi-supervised unsupervised self-supervised anomaly CNN LSTM GRU GCN",
+     "related": {}
+    },
     {
      "id": "signal",
      "title": "Analyse your own signal",

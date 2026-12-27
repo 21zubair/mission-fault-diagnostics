@@ -20,12 +20,12 @@
   function kick() { if (!raf) raf = requestAnimationFrame(loop); }
   function loop(now) {
     raf = 0; const dt = Math.min(.05, (now - last) / 1000 || 0); last = now; let again = false;
-    live.forEach(l => { if (!l.host.isConnected) { l.io.disconnect(); l.ro.disconnect(); live.delete(l); return; } if (!l.seen) return; if (l.playing) { l.t += dt; again = true; } if (l.playing || l.dirty) { l.dirty = false; l.draw(l.t, dt); } });
+    live.forEach(l => { if (!l.host.isConnected) { if (l.owner && l.owner.isConnected) return; l.io.disconnect(); l.ro.disconnect(); live.delete(l); return; } if (!l.seen) return; if (l.playing) { l.t += dt; again = true; } if (l.playing || l.dirty) { l.dirty = false; l.draw(l.t, dt); } });
     if (again) kick();
   }
 
   function build(host, opt) {
-    const hero = opt.hero, L = { host, t: opt.t0 || 0, playing: !still && opt.animate !== false, dirty: true, seen: false, v: {}, draw() { } };
+    const hero = opt.hero, L = { host, owner: opt.owner, t: opt.t0 || 0, playing: !still && opt.animate !== false, dirty: true, seen: false, v: {}, draw() { } };
     host.classList.add('lab'); if (hero) host.classList.add('hero'); host.textContent = '';
     L.canvas = (h, label, cls) => {
       const c = el('canvas', { role: 'img', 'aria-label': label }); c._h = h; c._p = null;

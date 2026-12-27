@@ -3,7 +3,7 @@
    Checked against SciPy and NumPy in tests/readers.test.js. */
 (function (root) {
   'use strict';
-  const MAX_CH = 64, bad = m => { throw new Error(m); };
+  const MAX_CH = 600, bad = m => { throw new Error(m); };
 
   /* ---------- text ---------- */
   function text(buf) {

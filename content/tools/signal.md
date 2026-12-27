@@ -4,6 +4,8 @@ Load a recording and look at it from five sides. The file is read and calculated
 
 [lab:ownsignal]
 
+**No shaft speed?** Leave the field empty. Only the fault lines need it. For classes, channels, networks and an ablation study use the [workbench](#tools-workbench).
+
 ## What can be loaded
 
 - **CSV, TXT and files without an ending**, with commas, semicolons, tabs or spaces, and with decimal points or commas. A time column gives the sampling rate.
