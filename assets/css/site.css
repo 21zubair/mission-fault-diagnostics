@@ -6,30 +6,30 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#fff,#1a2238);--ink:light-dark(#26304f,#eef3ff);--muted:light-dark(#5b6685,#b4bfdb);--line:light-dark(#dde5f1,#38445f);--soft:light-dark(#f3f7fd,#232d47);
 --fault:light-dark(#d8321f,#ff8a7c);--c1:light-dark(#257de0,#4d9bf0);--c2:light-dark(#f47230,#ee7a3c);--c3:light-dark(#00a383,#17b79b);--c4:light-dark(#b03a9b,#c95fb8);--grid:light-dark(#e6ecf5,#33405c);
---field:#dff0ff;--tint:light-dark(#e6f3ff,#20304e);--accent:light-dark(#1b6ac9,#8fc3ff);--link:var(--accent)}
+--field:light-dark(#dff0ff,#20304e);--tint:light-dark(#e6f3ff,#20304e);--accent:light-dark(#1b6ac9,#8fc3ff);--link:var(--accent)}
 [data-s]{--link:var(--accent)}
-[data-s=world]{--field:#dff0ff;--tint:light-dark(#e6f3ff,#20304e);--accent:light-dark(#1b6ac9,#8fc3ff)}
-[data-s=anatomy]{--field:#dfe9ff;--tint:light-dark(#e8efff,#262f5a);--accent:light-dark(#3a55c4,#a9bcff)}
-[data-s=machines]{--field:#ddf7ec;--tint:light-dark(#e2f8ef,#1c3a3b);--accent:light-dark(#0c7a58,#7fe0bd)}
-[data-s=signals]{--field:#ebe6ff;--tint:light-dark(#efebff,#2c2c55);--accent:light-dark(#6246d6,#bcaeff)}
-[data-s=features]{--field:#fff1c4;--tint:light-dark(#fff5d6,#3b3733);--accent:light-dark(#8f5a00,#ffd36b)}
-[data-s=learning]{--field:#ffe3ed;--tint:light-dark(#ffeaf1,#432c45);--accent:light-dark(#c02a68,#ff9dc0)}
-[data-s=university]{--field:#e4e9ff;--tint:light-dark(#e9edff,#242f58);--accent:light-dark(#3b52c4,#aebcff)}
-[data-s=prognosis]{--field:#ffe6d9;--tint:light-dark(#fdeee4,#40312f);--accent:light-dark(#a8480c,#ffb68a)}
-[data-s=code]{--field:#dff3ee;--tint:light-dark(#e4f6f1,#1d3a3c);--accent:light-dark(#0b7566,#7fdccb)}
-[data-s=datasets]{--field:#ffe8da;--tint:light-dark(#ffeee3,#42313a);--accent:light-dark(#b0480f,#ffb48a)}
-[data-s=intro]{--field:#e0f3ff;--tint:light-dark(#e4f4ff,#1c3650);--accent:light-dark(#0b6fae,#86cfff)}
-[data-s=types]{--field:#e6f6d8;--tint:light-dark(#eaf7df,#2a3b2f);--accent:light-dark(#3f7a12,#b4e38a)}
-[data-s=ai]{--field:#f6e2ff;--tint:light-dark(#f7e9ff,#3b2a52);--accent:light-dark(#9432c4,#dda6ff)}
-[data-s=prognosis]{--field:#ffe6d6;--tint:light-dark(#ffece0,#42303a);--accent:light-dark(#b4470c,#ffb58c)}
-[data-s=real]{--field:#d9f6e4;--tint:light-dark(#e1f8ea,#1b3b36);--accent:light-dark(#0b7a48,#86e2b0)}
-[data-s=multi]{--field:#e3e8ff;--tint:light-dark(#e9edff,#29305a);--accent:light-dark(#4650d0,#b1b9ff)}
-[data-s=graphs]{--field:#dcf3ee;--tint:light-dark(#e4f7f2,#1b3a3c);--accent:light-dark(#0a7566,#7fe0cd)}
-[data-s=flow]{--field:#e2f5e4;--tint:light-dark(#e7f8e9,#1f3a34);--accent:light-dark(#1b7a3d,#8fe3a6)}
-[data-s=language]{--field:#e9e4ff;--tint:light-dark(#f0ecff,#2e2a55);--accent:light-dark(#5b3fc4,#c3b5fd)}
-[data-s=measure]{--field:#d9f6f7;--tint:light-dark(#e0f7f8,#19394a);--accent:light-dark(#0a6f7c,#7edbe6)}
-[data-s=tools]{--field:#e6edff;--tint:light-dark(#ecf1ff,#253157);--accent:light-dark(#3357c8,#a8c0ff)}
-[data-s=research]{--field:#d8f5f7;--tint:light-dark(#e0f7f9,#1c3a49);--accent:light-dark(#0a737e,#7fdde6)}
+[data-s=world]{--field:light-dark(#dff0ff,#20304e);--tint:light-dark(#e6f3ff,#20304e);--accent:light-dark(#1b6ac9,#8fc3ff)}
+[data-s=anatomy]{--field:light-dark(#dfe9ff,#262f5a);--tint:light-dark(#e8efff,#262f5a);--accent:light-dark(#3a55c4,#a9bcff)}
+[data-s=machines]{--field:light-dark(#ddf7ec,#1c3a3b);--tint:light-dark(#e2f8ef,#1c3a3b);--accent:light-dark(#0c7a58,#7fe0bd)}
+[data-s=signals]{--field:light-dark(#ebe6ff,#2c2c55);--tint:light-dark(#efebff,#2c2c55);--accent:light-dark(#6246d6,#bcaeff)}
+[data-s=features]{--field:light-dark(#fff1c4,#3b3733);--tint:light-dark(#fff5d6,#3b3733);--accent:light-dark(#8f5a00,#ffd36b)}
+[data-s=learning]{--field:light-dark(#ffe3ed,#432c45);--tint:light-dark(#ffeaf1,#432c45);--accent:light-dark(#c02a68,#ff9dc0)}
+[data-s=university]{--field:light-dark(#e4e9ff,#242f58);--tint:light-dark(#e9edff,#242f58);--accent:light-dark(#3b52c4,#aebcff)}
+[data-s=prognosis]{--field:light-dark(#ffe6d9,#40312f);--tint:light-dark(#fdeee4,#40312f);--accent:light-dark(#a8480c,#ffb68a)}
+[data-s=code]{--field:light-dark(#dff3ee,#1d3a3c);--tint:light-dark(#e4f6f1,#1d3a3c);--accent:light-dark(#0b7566,#7fdccb)}
+[data-s=datasets]{--field:light-dark(#ffe8da,#42313a);--tint:light-dark(#ffeee3,#42313a);--accent:light-dark(#b0480f,#ffb48a)}
+[data-s=intro]{--field:light-dark(#e0f3ff,#1c3650);--tint:light-dark(#e4f4ff,#1c3650);--accent:light-dark(#0b6fae,#86cfff)}
+[data-s=types]{--field:light-dark(#e6f6d8,#2a3b2f);--tint:light-dark(#eaf7df,#2a3b2f);--accent:light-dark(#3f7a12,#b4e38a)}
+[data-s=ai]{--field:light-dark(#f6e2ff,#3b2a52);--tint:light-dark(#f7e9ff,#3b2a52);--accent:light-dark(#9432c4,#dda6ff)}
+[data-s=prognosis]{--field:light-dark(#ffe6d6,#42303a);--tint:light-dark(#ffece0,#42303a);--accent:light-dark(#b4470c,#ffb58c)}
+[data-s=real]{--field:light-dark(#d9f6e4,#1b3b36);--tint:light-dark(#e1f8ea,#1b3b36);--accent:light-dark(#0b7a48,#86e2b0)}
+[data-s=multi]{--field:light-dark(#e3e8ff,#29305a);--tint:light-dark(#e9edff,#29305a);--accent:light-dark(#4650d0,#b1b9ff)}
+[data-s=graphs]{--field:light-dark(#dcf3ee,#1b3a3c);--tint:light-dark(#e4f7f2,#1b3a3c);--accent:light-dark(#0a7566,#7fe0cd)}
+[data-s=flow]{--field:light-dark(#e2f5e4,#1f3a34);--tint:light-dark(#e7f8e9,#1f3a34);--accent:light-dark(#1b7a3d,#8fe3a6)}
+[data-s=language]{--field:light-dark(#e9e4ff,#2e2a55);--tint:light-dark(#f0ecff,#2e2a55);--accent:light-dark(#5b3fc4,#c3b5fd)}
+[data-s=measure]{--field:light-dark(#d9f6f7,#19394a);--tint:light-dark(#e0f7f8,#19394a);--accent:light-dark(#0a6f7c,#7edbe6)}
+[data-s=tools]{--field:light-dark(#e6edff,#253157);--tint:light-dark(#ecf1ff,#253157);--accent:light-dark(#3357c8,#a8c0ff)}
+[data-s=research]{--field:light-dark(#d8f5f7,#1c3a49);--tint:light-dark(#e0f7f9,#1c3a49);--accent:light-dark(#0a737e,#7fdde6)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
@@ -138,7 +138,7 @@ pre{overflow-x:auto;background:var(--soft);padding:16px 18px;border-radius:6px}.
 .side .art[viewBox="0 0 240 160"]{width:54px;stroke-width:3.6px}.size .art{stroke-width:2.8px}.results .art{width:50px;stroke-width:3.6px}.results .ti{padding:5px 0}
 
 /* 3D anatomy */
-.ana .stage{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 50% 30%,#fff,var(--field) 78%);min-height:330px}.ana .stage canvas{display:block;cursor:grab}.ana .stage canvas:active{cursor:grabbing}
+.ana .stage{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 50% 30%,light-dark(#fff,#34456f),var(--field) 78%);min-height:330px}.ana .stage canvas{display:block;cursor:grab}.ana .stage canvas:active{cursor:grabbing}
 .ana .stage>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:#4a5f8f;stroke-width:1.3}.ana .stage>svg circle{fill:#fff;stroke-width:2}
 .ana .tags button{position:absolute;left:0;top:0;border:0;border-radius:99px;background:#fff;color:#26304f;font-weight:600;font-size:15.5px;line-height:1.2;padding:8px 14px;cursor:pointer;box-shadow:0 1px 5px #26304f33;white-space:nowrap}.ana .tags button[hidden]{display:none}.ana .tags button:hover{outline:2px solid #4a5f8f}.ana .tags button[aria-pressed=true]{background:#26304f;color:#fff}
 .ana .tags.flow{position:absolute;left:8px;right:52px;bottom:8px;display:flex;flex-wrap:wrap;gap:6px}.ana .tags.flow button{position:static;font-size:14.5px;padding:7px 11px}

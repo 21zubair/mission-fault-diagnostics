@@ -16,7 +16,10 @@
   const load = () => window.Music ? Promise.resolve() : load.p ||= new Promise((ok, no) => { const x = document.createElement('script'); x.src = base + 'music.js'; x.onload = ok; x.onerror = no; document.head.append(x); });
   function sing(v) { music = v; put('mfd-music', v ? 'on' : 'off'); if (v) load().then(() => { if (!music) return; Music.volume(vol / 100); Music.play(); }).catch(() => { }); else window.Music?.pause(); }
   if (music) document.addEventListener('pointerdown', () => { if (music && !window.Music?.on) sing(true); }, { once: true });
+  /* the turning bearing in the top left corner */
+  const logo = () => { const P = (R, d) => [32 + R * Math.sin(d * Math.PI / 180), 32 - R * Math.cos(d * Math.PI / 180)].map(v => v.toFixed(1)); return `<svg class="logo" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="var(--accent)" stroke-width="2.4"><circle cx="32" cy="32" r="29.5"/><circle cx="32" cy="32" r="24.5" stroke-width="1.4"/><g class="t1"><circle cx="32" cy="32" r="19.5" stroke-width="1" stroke-dasharray="4 3" opacity=".7"/>${[0, 45, 90, 135, 180, 225, 270, 315].map(d => { const [x, y] = P(19.5, d); return `<circle cx="${x}" cy="${y}" r="4.3" stroke-width="1.6" fill="${d ? 'var(--bg)' : 'var(--fault)'}"${d ? '' : ' stroke="var(--fault)"'}/>`; }).join('')}</g><circle cx="32" cy="32" r="14.5" stroke-width="1.4" fill="var(--bg)"/><g class="t2"><circle cx="32" cy="32" r="9"/><path d="M29.4 23.8V28H34.6V23.8M32 41V36M${P(9, 120).join(' ')}L${P(4, 120).join(' ')}M${P(9, 240).join(' ')}L${P(4, 240).join(' ')}"/><circle cx="32" cy="32" r="3.4" fill="var(--accent)"/></g></svg>`; };
   function mount() {
+    document.querySelectorAll('a.home > svg:not(.logo)').forEach(s => s.insertAdjacentHTML('afterend', logo()));
     document.querySelectorAll('[data-themes]').forEach(host => {
       const b = document.createElement('button'), m = document.createElement('div'); b.type = 'button'; b.className = 'tbtn'; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'Choose a look'); b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.6 0 2-1 1.6-2.1-.6-1.5.3-2.9 1.9-2.9H18a3 3 0 0 0 3-3C21 7 17 3 12 3Z"/><circle cx="7.5" cy="11.5" r="1.3"/><circle cx="11" cy="7.5" r="1.3"/><circle cx="16" cy="9" r="1.3"/></svg><span>Look</span>'; m.className = 'themes'; m.hidden = true; m.setAttribute('role', 'radiogroup'); m.setAttribute('aria-label', 'Look of the site');
       T.forEach(([id, n, d, bg, ac]) => { const x = document.createElement('button'); x.type = 'button'; x.dataset.id = id; x.setAttribute('role', 'radio'); x.setAttribute('aria-checked', id === now); x.innerHTML = `<i style="background:linear-gradient(135deg,${bg} 55%,${ac} 55%)"></i><span><b>${n}</b>${d}</span>`; x.onclick = () => { set(id); put('mfd-theme', id); }; m.append(x); });
@@ -26,5 +29,5 @@
     });
   }
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', mount) : mount();
-  window.Look = { set, get now() { return now; } };
+  window.Look = { set, logo, get now() { return now; } };
 })();

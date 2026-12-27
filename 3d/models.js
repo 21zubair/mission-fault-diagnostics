@@ -2,7 +2,7 @@
 import { THREE, B, metal, red, mesh, turned, shaft, tube, patch, outerRing, innerRing, racePit, ballPit, cage, gear, ringGear, flankPits, ringPits, crack, stump } from './parts.js';
 import { TAU, mate, bearing, gearPair, planetary, train } from './kin.js';
 const V = (x, y, z) => new THREE.Vector3(x, y, z), G = (...c) => { const g = new THREE.Group(); if (c.length) g.add(...c); return g; };
-const C = { steel: '#c4cfdd', dark: '#77869c', blue: '#6fa3e0', mint: '#58b893', brass: '#e5ae3d', lilac: '#9d8ddd', orange: '#e99258', pale: '#e9eef5' };
+const C = { steel: '#c4cfdd', dark: '#77869c', blue: '#5f7c9c', mint: '#5c8a82', brass: '#d8a84a', lilac: '#827e9c', orange: '#d08a52', pale: '#e9eef5' };
 const part = (id, name, obj, explode, does, fails, shows, more) => ({ id, name, obj, holder: G(obj), explode: V(...explode), does, fails, shows, ...more });
 const marks = (all, f) => { for (const k in all) all[k].visible = k === f; };
 /* small sensor with its cable, standing on a surface */
@@ -82,7 +82,7 @@ export function planetaryModel() {
 }
 
 export function trainModel() {
-  const k = train(), m = { sun: metal(C.orange), planet: metal(C.mint), ring: metal(C.lilac), carrier: metal(C.steel, .42), pin: metal(C.steel, .3), dark: metal(C.dark, .42), low: metal(C.steel, .42), blade: metal(C.pale, .55, .05), blue: metal(C.blue), brass: metal(C.brass, .4), gen: metal('#5f86c9', .5, .35), bed: metal('#8f9bb0', .7, .3), brake: metal(C.steel, .25) };
+  const k = train(), m = { sun: metal(C.orange), planet: metal(C.mint), ring: metal(C.lilac), carrier: metal(C.steel, .42), pin: metal(C.steel, .3), dark: metal(C.dark, .42), low: metal(C.steel, .42), blade: metal(C.pale, .55, .05), blue: metal(C.blue), brass: metal(C.brass, .4), gen: metal('#56708f', .5, .35), bed: metal('#8f9bb0', .7, .3), brake: metal(C.steel, .25) };
   const X = o => { const g = G(o); g.rotation.y = Math.PI / 2; return g; };      // z axis of a part laid along the drivetrain
   const move = (o, x, y = 0, z = 0) => { o.position.set(x, y, z); return o; };
   // rotor

@@ -64,8 +64,8 @@
 .pick,.fc i{background:var(--soft);color:var(--ink)}.pick button{background:var(--bg);color:var(--ink)}.pick button[aria-pressed=true]{background:var(--tint);box-shadow:0 0 0 2px var(--fault)}.fc i{border:1px solid color-mix(in srgb,var(--fault) 45%,var(--bg))}.scene button::before{background:var(--bg);border-color:var(--accent);color:var(--ink)}
 .inside img{background:radial-gradient(circle at 50% 45%,var(--w-bg2),var(--w-bg) 75%)!important}
 /* the bearing in the top left corner: always turning */
-.brand svg{width:44px;overflow:visible}.brand .t1,.brand .t2{transform-origin:32px 32px;animation:sp 9s linear infinite}.brand .t2{animation-duration:3.6s}
-@media(prefers-reduced-motion:reduce){.brand .t1{animation:sp 36s linear infinite!important}.brand .t2{animation:sp 15s linear infinite!important}}
+.brand svg{width:44px;overflow:visible}.logo .t1,.logo .t2{transform-origin:32px 32px;animation:sp 9s linear infinite}.logo .t2{animation-duration:3.6s}@keyframes sp{to{transform:rotate(360deg)}}.home svg.logo{width:38px;flex:none;stroke:var(--accent);overflow:visible}
+@media(prefers-reduced-motion:reduce){.logo .t1{animation:sp 36s linear infinite!important}.logo .t2{animation:sp 15s linear infinite!important}}
 .lab .machine,.size a,.ins>div>svg{background:var(--w-bg)}.size a{border:1px solid var(--line);box-shadow:none}
 .chips button[aria-pressed=true] .art{--il:currentColor;--ih:currentColor;--i0:transparent;--i1:transparent;--i2:transparent}
 :root[data-theme=stealth],:root[data-theme=stealth] [data-s],:root[data-theme=stealth] [data-g],:root[data-theme=gh-dark],:root[data-theme=gh-dark] [data-s],:root[data-theme=gh-dark] [data-g]{--field:var(--w-bg2)!important}
@@ -98,3 +98,4 @@
 @media(max-width:900px){.hang{grid-template-columns:minmax(0,1fr)}.hang .wv-box{height:340px}.level ul{columns:1}.wv-box{height:380px}}
 
 .ana .stage>svg{stroke:var(--il)}.ana .stage>svg circle{fill:var(--bg)}.ana .hint{color:var(--muted)}.ana .tags button,.ana .zoom button{background:var(--bg);color:var(--ink);border:1px solid color-mix(in srgb,var(--il) 45%,var(--bg));box-shadow:none}.ana .tags button:hover{outline-color:var(--il)}.ana .tags button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:root[data-theme=stealth] :is(.start .btn,.end .btn.main){background:var(--accent);color:var(--bg)}
