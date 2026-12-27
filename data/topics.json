@@ -2002,6 +2002,12 @@
    "blurb": "Load your own recording, find a method, check a dataset, compare features and classifiers, fly a mission.",
    "topics": [
     {
+     "id": "game",
+     "title": "Mission game: machine down",
+     "words": "game mission commander team experts specialists time limit troubleshoot play quiz condition monitoring infrared ultrasound oil endoscope motor current which measurement",
+     "related": {}
+    },
+    {
      "id": "workbench",
      "title": "Workbench: your data, all steps",
      "words": "workbench upload own data univariate multivariate automatic detection sampling rate preprocessing pipeline time domain frequency domain ablation study supervised semi-supervised unsupervised self-supervised anomaly CNN LSTM GRU GCN",
