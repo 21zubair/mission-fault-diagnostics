@@ -6,7 +6,8 @@
    "sections": [
     "intro",
     "university",
-    "measure"
+    "measure",
+    "physics"
    ]
   },
   {
@@ -16,7 +17,8 @@
     "world",
     "anatomy",
     "types",
-    "machines"
+    "machines",
+    "materials"
    ]
   },
   {
@@ -253,6 +255,49 @@
      "title": "Exercises",
      "words": "practice problems numericals calculation solutions",
      "related": {}
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "title": "Physics",
+   "icon": "physics-rotation",
+   "blurb": "Forces, strength, flow and real-life obstacles: 20 solved problems with numbers and moving pictures, and a live flow simulation.",
+   "topics": [
+    {
+     "id": "rotation",
+     "title": "Rotation and force",
+     "words": "centrifugal force unbalance tip speed angular velocity torque power flywheel energy gear ratio solved example numerical",
+     "related": {},
+     "group": "Solved problems"
+    },
+    {
+     "id": "strength",
+     "title": "Strength, fatigue and heat",
+     "words": "stress strain bending shaft critical speed bearing life L10 fatigue Wohler S-N thermal expansion solved example numerical",
+     "related": {},
+     "group": "Solved problems"
+    },
+    {
+     "id": "flow",
+     "title": "Flow around blades (CFD)",
+     "words": "CFD computational fluid dynamics simulation lattice Boltzmann lift drag stall vortex Karman Strouhal Reynolds cavitation Betz wind power airfoil ice erosion",
+     "related": {},
+     "group": "Solved problems"
+    },
+    {
+     "id": "obstacles",
+     "title": "Real-life obstacles",
+     "words": "bird strike hail ice sand dust rain erosion tower shadow foreign object damage FOD bolt lightning solved example",
+     "related": {},
+     "group": "Solved problems"
+    },
+    {
+     "id": "exercises",
+     "title": "Exercises",
+     "words": "practice problems homework calculate physics solution",
+     "related": {},
+     "group": "Your turn"
     }
    ]
   },
@@ -532,6 +577,49 @@
     }
    ],
    "icon": "gear"
+  },
+  {
+   "id": "materials",
+   "title": "Materials",
+   "icon": "materials-map",
+   "blurb": "Seven families and 31 materials: their numbers, where they work, how they fail, and what each piece of a component is made of.",
+   "topics": [
+    {
+     "id": "map",
+     "title": "Types of materials",
+     "words": "steel titanium aluminium nickel superalloy Inconel composite carbon fibre glass fibre ceramic silicon nitride bronze cast iron magnesium polymer types properties",
+     "related": {},
+     "group": "The materials"
+    },
+    {
+     "id": "where",
+     "title": "What each piece is made of",
+     "words": "bearing gear blade shaft cage ring material component piece made of",
+     "related": {},
+     "group": "The materials"
+    },
+    {
+     "id": "test",
+     "title": "Pull test",
+     "words": "tensile test stress strain curve yield strength modulus elongation toughness brittle ductile",
+     "related": {},
+     "group": "Compare them"
+    },
+    {
+     "id": "rank",
+     "title": "Strong, light or heat-proof?",
+     "words": "specific strength stiffness density temperature limit thermal expansion burst speed ranking compare",
+     "related": {},
+     "group": "Compare them"
+    },
+    {
+     "id": "damage",
+     "title": "How materials fail",
+     "words": "fatigue creep corrosion wear cavitation hydrogen embrittlement fracture toughness critical crack beach marks",
+     "related": {},
+     "group": "Failure"
+    }
+   ]
   },
   {
    "id": "flow",

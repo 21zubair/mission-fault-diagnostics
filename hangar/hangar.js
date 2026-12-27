@@ -85,6 +85,21 @@ $('split').onclick = () => split(!view.openTo); $('spin').onclick = () => { view
 $('names2').onclick = () => { view.setLabels(view.labels ? '' : 'all'); $('names2').setAttribute('aria-pressed', !!view.labels); }; $('reset').onclick = () => { view.chosen = view.hover = null; view.reset(); view.paint(); mark(null); split(false); stage(); };
 addEventListener('keydown', e => { if (e.key === 'Escape' && view?.chosen) { view.chosen = view.hover = null; view.goTo(null); mark(null); stage(); } });
 
+/* ---------- film: the camera flies around the model, names its parts or faults, and takes it apart ---------- */
+let reel = 0; const cap = (a, b) => { const c = $('caption'); c.classList.remove('in'); setTimeout(() => { if (!reel) return; c.replaceChildren(el('b', { text: a }), el('span', { text: b || '' })); c.classList.add('in'); }, 220); };
+function cut() { if (!reel) return; clearTimeout(reel); reel = 0; view.film = 0; view.ease = 1; document.body.classList.remove('film'); $('film').textContent = 'Film'; $('film').setAttribute('aria-pressed', 'false'); $('caption').classList.remove('in'); view.chosen = view.hover = null; view.setLabels(keep); view.reset(); mark(null); split(false); stage(); }
+let keep = '';
+function film() {
+  if (reel) return cut(); keep = view.labels; view.chosen = view.hover = null; view.goTo(null); split(false); stage(); view.setLabels(''); view.ease = .32; document.body.classList.add('film'); $('film').textContent = 'Stop film'; $('film').setAttribute('aria-pressed', 'true');
+  const first = t => t.split(/(?<=\.) /)[0], T = [], go = (s, f) => T.push([s, f]), side = [.9, -.7, 2.3, -.2, 1.6, -1.5, .4, 2.8];
+  go(4.6, () => { view.zoomNow = .5; view.shot(-.9, .1, 1.35, .16); cap(comp ? comp.name : cur.name, first(comp ? comp.text : cur.intro)); }); go(4, () => { view.shot(.5, .5, 1.05, .2); cap(comp ? `${comp.pieces.length} pieces` : `Mass ${cur.mass}`, comp ? `${comp.faults.length} places where it fails` : `Main rotor or shaft: about ${nice(cur.rpm)} rpm`); });
+  if (comp) comp.faults.slice(0, 7).forEach(f => go(5, () => { view.spot(f.id); view.film = .05; cap(f.name, f.what); }));
+  else cur.parts.slice(0, 7).forEach((p, k) => go(5, () => { const i = view.find('part' + p.id); view.chosen = i; view.goTo(i); view.zoomTo = Math.min(view.zoomTo, 7) * .8; view.shot(side[k % 8], .18 + .2 * (k % 3), 0, .13); mark(i); cap(`${p.name}, ${nice(p.rpm)} rpm`, 'Fails: ' + p.fails); }));
+  go(5.4, () => { view.chosen = view.hover = null; view.goTo(null); mark(null); view.setOpen(true); view.shot(.75, .42, comp ? .8 : .72, .22); cap('Taken apart', comp ? 'Every piece can suffer in its own way.' : 'Coloured: the parts that turn.'); }); go(4.4, () => { view.shot(-.5, .16, comp ? .75 : .62, .24); }); go(4.6, () => { view.setOpen(false); view.shot(.62, .36, 1, .1); cap(comp ? comp.name : cur.name, 'Choose a part to look closer.'); });
+  let n = 0; const next = () => { if (n >= T.length) return cut(); const [s, f] = T[n++]; reel = setTimeout(next, s * 1000); f(); }; reel = 1; next();
+}
+$('film').onclick = () => view && film(); addEventListener('hashchange', cut, true); $('stage').addEventListener('pointerdown', e => { if (reel && !e.target.closest('#tools')) cut(); });
+
 /* ---------- hands ---------- */
 const X = v => clamp((v - .12) / .76, 0, 1), Y = v => clamp((v - .1) / .7, 0, 1); let last = 0;
 const say = (t, bad) => { $('note').hidden = !t; $('note').textContent = t; };

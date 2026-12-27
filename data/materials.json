@@ -1,0 +1,730 @@
+{
+ "sources": {
+  "ti": [
+   "Data sheet, Allvac values",
+   "https://www.aerospacemetals.com/wp-content/uploads/2023/07/Titanium-Ti-6Al-4V-Grade-5-Annealed.pdf",
+   "Density and use"
+  ],
+  "in": [
+   "Special Metals data sheet",
+   "https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-718.pdf",
+   "Density and heat limit"
+  ],
+  "cam": [
+   "Study guide, University of Cambridge",
+   "https://www.phase-trans.msm.cam.ac.uk/2026/SG-bearings.html",
+   "Heat limit"
+  ],
+  "gmn": [
+   "GMN, balls for bearings",
+   "https://www.gmn.de/en/ball-bearings/design/balls/",
+   "Hardness and heat limit"
+  ],
+  "wind": [
+   "Mishnaevsky et al., 2017",
+   "https://doi.org/10.3390/ma10111285",
+   "Use"
+  ],
+  "gjs": [
+   "JARA Energy, cast iron for wind",
+   "https://www.jara.org/en/research/energy/news/detail/Cast-iron-for-wind-energy",
+   "Use"
+  ],
+  "gear": [
+   "Study on wind turbine gear steels",
+   "https://doi.org/10.3139/105.110377",
+   "Use"
+  ],
+  "skf": [
+   "SKF, hybrid bearings",
+   "https://prema.com.pl/wp-content/uploads/2022/06/SKF_-_ozyska_kulkowe_zwyke_hybrydowe.pdf",
+   "Density and stiffness"
+  ]
+ },
+ "tree": [
+  {
+   "id": "steel",
+   "title": "Steels",
+   "ask": "The normal choice for everything that carries load and turns.",
+   "groups": [
+    {
+     "title": "Bearing steels",
+     "what": "Very hard, very clean, so that no tiny inclusion starts a crack.",
+     "items": [
+      {
+       "id": "100cr6",
+       "name": "100Cr6 (SAE 52100)",
+       "what": "Hard through its whole section, 60 to 64 HRC.",
+       "rho": 7.8,
+       "E": 210,
+       "Rp": null,
+       "Rm": null,
+       "A": null,
+       "T": 150,
+       "al": 12,
+       "use": "Rings, balls and rollers of most rolling bearings",
+       "harm": "Spalls after many cycles; rusts; softens when hot",
+       "comp": [
+        "ball",
+        "roller"
+       ],
+       "src": "gmn"
+      },
+      {
+       "id": "m50",
+       "name": "M50",
+       "what": "Tool steel with molybdenum. Stays hard up to about 310 °C.",
+       "rho": 7.85,
+       "E": 203,
+       "Rp": null,
+       "Rm": null,
+       "A": null,
+       "T": 310,
+       "al": 12,
+       "use": "Main shaft bearings of aircraft engines",
+       "harm": "Expensive; a deep crack can run through the ring",
+       "comp": [
+        "ball"
+       ],
+       "src": "cam"
+      }
+     ]
+    },
+    {
+     "title": "Gear and shaft steels",
+     "what": "A hard skin against wear over a tough core against shock.",
+     "items": [
+      {
+       "id": "18cr",
+       "name": "18CrNiMo7-6, case-hardened",
+       "what": "Carbon goes into the skin: about 60 HRC outside, tough inside.",
+       "rho": 7.85,
+       "E": 210,
+       "Rp": 850,
+       "Rm": 1200,
+       "A": 8,
+       "T": 160,
+       "al": 12,
+       "use": "Gears of wind turbines, helicopters, trucks",
+       "harm": "Pitting, micropitting, tooth root cracks; grinding burn",
+       "comp": [
+        "gear",
+        "planetary",
+        "bevel"
+       ],
+       "src": "gear"
+      },
+      {
+       "id": "42cr",
+       "name": "42CrMo4, quenched and tempered",
+       "what": "Strong through the whole section, easy to machine.",
+       "rho": 7.85,
+       "E": 210,
+       "Rp": 750,
+       "Rm": 1000,
+       "A": 11,
+       "T": 400,
+       "al": 12,
+       "use": "Shafts, bolts, ring gears, slewing rings",
+       "harm": "Fatigue at notches, keyways and fretting marks",
+       "comp": [
+        "shaft",
+        "coupling"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Structural and stainless steels",
+     "what": "Welded frames, and parts that stand in water or steam.",
+     "items": [
+      {
+       "id": "s355",
+       "name": "S355",
+       "what": "Cheap, weldable, tough.",
+       "rho": 7.85,
+       "E": 210,
+       "Rp": 355,
+       "Rm": 510,
+       "A": 20,
+       "T": 300,
+       "al": 12,
+       "use": "Towers, frames, hulls",
+       "harm": "Cracks from welds; rust",
+       "comp": []
+      },
+      {
+       "id": "134",
+       "name": "X3CrNiMo13-4",
+       "what": "Stainless and strong. Resists cavitation better than normal steel.",
+       "rho": 7.7,
+       "E": 200,
+       "Rp": 650,
+       "Rm": 830,
+       "A": 15,
+       "T": 350,
+       "al": 11,
+       "use": "Water turbine runners, pump wheels, steam turbine blades",
+       "harm": "Cavitation pits, cracks where the blade meets the hub",
+       "comp": [
+        "impeller"
+       ]
+      },
+      {
+       "id": "304",
+       "name": "X5CrNi18-10 (304)",
+       "what": "The kitchen steel. Not very strong, but does not rust.",
+       "rho": 7.9,
+       "E": 200,
+       "Rp": 210,
+       "Rm": 600,
+       "A": 45,
+       "T": 600,
+       "al": 16,
+       "use": "Housings, food pumps, pipes",
+       "harm": "Cracks under stress in warm salt water",
+       "comp": []
+      }
+     ]
+    },
+    {
+     "title": "Electrical steel",
+     "what": "Thin sheets with silicon that carry magnetic fields.",
+     "items": [
+      {
+       "id": "fesi",
+       "name": "Silicon steel sheet",
+       "what": "Sheets of 0.2 to 0.5 mm, insulated from each other, so that few eddy currents flow.",
+       "rho": 7.65,
+       "E": 200,
+       "Rp": 350,
+       "Rm": 480,
+       "A": 20,
+       "T": 180,
+       "al": 12,
+       "use": "Core of motors, generators, transformers",
+       "harm": "A short between sheets makes a hot spot",
+       "comp": [
+        "emotor"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iron",
+   "title": "Cast irons",
+   "ask": "Poured into complicated shapes. Damps vibration well.",
+   "groups": [
+    {
+     "title": "Grey and ductile iron",
+     "what": "The form of the graphite decides: flakes are brittle, balls are tough.",
+     "items": [
+      {
+       "id": "gjl",
+       "name": "EN-GJL-250, grey iron",
+       "what": "Graphite flakes: brittle, but swallows vibration.",
+       "rho": 7.2,
+       "E": 110,
+       "Rp": null,
+       "Rm": 250,
+       "A": 0.5,
+       "T": 400,
+       "al": 11,
+       "use": "Machine beds, pump casings, brake discs",
+       "harm": "Breaks without warning; graphite rots in sea water",
+       "comp": [
+        "brake"
+       ]
+      },
+      {
+       "id": "gjs4",
+       "name": "EN-GJS-400-18-LT, ductile iron",
+       "what": "Graphite balls: bends before it breaks, even in frost.",
+       "rho": 7.1,
+       "E": 169,
+       "Rp": 240,
+       "Rm": 400,
+       "A": 18,
+       "T": 350,
+       "al": 12,
+       "use": "Hub, main frame and main shaft of wind turbines",
+       "harm": "Fatigue from casting defects in thick walls",
+       "comp": [],
+       "src": "gjs"
+      },
+      {
+       "id": "gjs7",
+       "name": "EN-GJS-700-2, ductile iron",
+       "what": "Stronger, but less tough.",
+       "rho": 7.2,
+       "E": 176,
+       "Rp": 420,
+       "Rm": 700,
+       "A": 2,
+       "T": 350,
+       "al": 12,
+       "use": "Planet carriers of large gearboxes",
+       "harm": "Cracks at the pin holes",
+       "comp": [
+        "planetary"
+       ],
+       "src": "gjs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "title": "Light metals",
+   "ask": "When the part has to fly, or turns so fast that its own weight pulls it apart.",
+   "groups": [
+    {
+     "title": "Aluminium alloys",
+     "what": "A third of the weight of steel, a third of its stiffness.",
+     "items": [
+      {
+       "id": "2024",
+       "name": "2024-T3",
+       "what": "Grows cracks slowly, so it is used where cracks are inspected.",
+       "rho": 2.78,
+       "E": 73,
+       "Rp": 345,
+       "Rm": 485,
+       "A": 18,
+       "T": 120,
+       "al": 23,
+       "use": "Skin of fuselages, propeller blades",
+       "harm": "Corrosion; no endurance limit: every cycle counts",
+       "comp": [
+        "prop"
+       ]
+      },
+      {
+       "id": "7075",
+       "name": "7075-T6",
+       "what": "One of the strongest aluminium alloys.",
+       "rho": 2.81,
+       "E": 72,
+       "Rp": 503,
+       "Rm": 572,
+       "A": 11,
+       "T": 100,
+       "al": 23,
+       "use": "Wing spars, helicopter parts, drone arms",
+       "harm": "Stress corrosion, fast crack growth",
+       "comp": []
+      }
+     ]
+    },
+    {
+     "title": "Titanium alloys",
+     "what": "As strong as good steel at 57% of its weight, and it does not rust.",
+     "items": [
+      {
+       "id": "ti64",
+       "name": "Ti-6Al-4V",
+       "what": "The titanium of aviation.",
+       "rho": 4.43,
+       "E": 114,
+       "Rp": 880,
+       "Rm": 950,
+       "A": 14,
+       "T": 350,
+       "al": 8.6,
+       "use": "Fan blades, compressor discs and blades, rotor heads",
+       "harm": "Hard inclusions, dwell fatigue, fire when it rubs",
+       "comp": [
+        "blisk"
+       ],
+       "src": "ti"
+      }
+     ]
+    },
+    {
+     "title": "Magnesium alloys",
+     "what": "The lightest metal in machines.",
+     "items": [
+      {
+       "id": "az91",
+       "name": "AZ91",
+       "what": "A quarter lighter than aluminium, and easy to cast.",
+       "rho": 1.81,
+       "E": 45,
+       "Rp": 150,
+       "Rm": 240,
+       "A": 3,
+       "T": 120,
+       "al": 26,
+       "use": "Gearbox housings of helicopters and cars",
+       "harm": "Corrodes quickly next to steel",
+       "comp": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nickel",
+   "title": "Nickel superalloys",
+   "ask": "The metals of the hot section. Strong when steel already glows.",
+   "groups": [
+    {
+     "title": "Forged and cast superalloys",
+     "what": "Tiny hard particles inside stop the metal from creeping.",
+     "items": [
+      {
+       "id": "718",
+       "name": "Inconel 718",
+       "what": "Strong up to about 650 °C.",
+       "rho": 8.19,
+       "E": 200,
+       "Rp": 1034,
+       "Rm": 1276,
+       "A": 12,
+       "T": 650,
+       "al": 13,
+       "use": "Turbine and compressor discs, shafts, bolts, turbopumps",
+       "harm": "Fatigue at bolt holes; hydrogen makes it brittle",
+       "comp": [
+        "blisk",
+        "turbine"
+       ],
+       "src": "in"
+      },
+      {
+       "id": "cmsx",
+       "name": "CMSX-4, single crystal",
+       "what": "The whole blade is one crystal: no grain boundaries that could slide.",
+       "rho": 8.7,
+       "E": 130,
+       "Rp": 900,
+       "Rm": 950,
+       "A": 10,
+       "T": 1100,
+       "al": 14,
+       "use": "High-pressure turbine blades, cooled from inside",
+       "harm": "Creep, thermal fatigue, sulphur attack, lost coating",
+       "comp": [
+        "turbine"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comp",
+   "title": "Composites",
+   "ask": "Fibres carry the load, a matrix holds them together. You design the material together with the part.",
+   "groups": [
+    {
+     "title": "Fibres in plastic",
+     "what": "Strong along the fibres, weak across them.",
+     "items": [
+      {
+       "id": "gfrp",
+       "name": "Glass fibre and epoxy",
+       "what": "Bends a lot without damage. Values along the fibres.",
+       "rho": 1.95,
+       "E": 42,
+       "Rp": null,
+       "Rm": 1000,
+       "A": 2.5,
+       "T": 80,
+       "al": 7,
+       "use": "Blades of wind turbines, boat hulls, radomes",
+       "harm": "Layers come apart, bond lines open, rain wears the edge",
+       "comp": [
+        "windblade"
+       ],
+       "src": "wind"
+      },
+      {
+       "id": "cfrp",
+       "name": "Carbon fibre and epoxy",
+       "what": "Three times stiffer than glass fibre and lighter. Values along the fibres.",
+       "rho": 1.58,
+       "E": 135,
+       "Rp": null,
+       "Rm": 2000,
+       "A": 1.5,
+       "T": 120,
+       "al": 0,
+       "use": "Fan blades, wings, rotor blades, spar caps of long blades",
+       "harm": "An impact can hide a delamination inside",
+       "comp": [
+        "prop",
+        "windblade"
+       ],
+       "src": "wind"
+      }
+     ]
+    },
+    {
+     "title": "Fibres in ceramic",
+     "what": "For heat that no metal survives.",
+     "items": [
+      {
+       "id": "cmc",
+       "name": "Silicon carbide in silicon carbide",
+       "what": "A third of the weight of nickel, needs little cooling.",
+       "rho": 2.8,
+       "E": 230,
+       "Rp": null,
+       "Rm": 300,
+       "A": 0.6,
+       "T": 1300,
+       "al": 4,
+       "use": "Shrouds and liners of new aircraft engines",
+       "harm": "Steam eats it when its coating is lost",
+       "comp": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ceramic",
+   "title": "Ceramics",
+   "ask": "Hard, light, hot, and brittle.",
+   "groups": [
+    {
+     "title": "Solid ceramics",
+     "what": "No warning before they break, so they are tested piece by piece.",
+     "items": [
+      {
+       "id": "si3n4",
+       "name": "Silicon nitride",
+       "what": "60% lighter than steel, half as stiff again, and it insulates.",
+       "rho": 3.2,
+       "E": 310,
+       "Rp": null,
+       "Rm": 800,
+       "A": 0.2,
+       "T": 1000,
+       "al": 3.2,
+       "use": "Balls of hybrid bearings in spindles, electric cars, wind generators",
+       "harm": "C-shaped cracks from impacts during mounting",
+       "comp": [
+        "ball"
+       ],
+       "src": "skf"
+      }
+     ]
+    },
+    {
+     "title": "Coatings",
+     "what": "A thin layer that protects the metal below.",
+     "items": [
+      {
+       "id": "tbc",
+       "name": "Zirconia, thermal barrier",
+       "what": "A layer of 0.1 to 0.5 mm keeps the metal 100 K cooler or more.",
+       "rho": 6,
+       "E": 40,
+       "Rp": null,
+       "Rm": 50,
+       "A": 0.1,
+       "T": 1200,
+       "al": 11,
+       "use": "Hot side of turbine blades and combustion chambers",
+       "harm": "Flakes off; dust melts into it",
+       "comp": [
+        "turbine"
+       ]
+      },
+      {
+       "id": "wccoat",
+       "name": "Tungsten carbide with cobalt",
+       "what": "Sprayed on against wear.",
+       "rho": 13.5,
+       "E": 250,
+       "Rp": null,
+       "Rm": null,
+       "A": null,
+       "T": 500,
+       "al": 6,
+       "use": "Shaft seals, landing gear, propeller edges",
+       "harm": "Cracks and peels",
+       "comp": [
+        "seal"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": "Special helpers",
+   "ask": "Small parts and layers without which nothing turns.",
+   "groups": [
+    {
+     "title": "Copper alloys",
+     "what": "Conduct, slide, resist sea water.",
+     "items": [
+      {
+       "id": "cu",
+       "name": "Copper",
+       "what": "Best normal conductor of electricity and heat.",
+       "rho": 8.96,
+       "E": 120,
+       "Rp": 70,
+       "Rm": 220,
+       "A": 45,
+       "T": 180,
+       "al": 17,
+       "use": "Windings of motors and generators",
+       "harm": "Insulation burns; soldered joints open",
+       "comp": [
+        "emotor"
+       ]
+      },
+      {
+       "id": "nab",
+       "name": "Nickel aluminium bronze",
+       "what": "Does not corrode in sea water, resists cavitation.",
+       "rho": 7.6,
+       "E": 120,
+       "Rp": 260,
+       "Rm": 660,
+       "A": 18,
+       "T": 250,
+       "al": 16,
+       "use": "Ship propellers, pump wheels",
+       "harm": "Cavitation, cracks near the root of the blade",
+       "comp": [
+        "prop",
+        "impeller"
+       ]
+      },
+      {
+       "id": "brass",
+       "name": "Brass",
+       "what": "Slides well, does not spark.",
+       "rho": 8.4,
+       "E": 105,
+       "Rp": 200,
+       "Rm": 400,
+       "A": 25,
+       "T": 200,
+       "al": 19,
+       "use": "Cages of large bearings",
+       "harm": "Ammonia cracks it",
+       "comp": [
+        "roller"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Soft bearing metal",
+     "what": "Soft on purpose: dirt sinks in and does not scratch the shaft.",
+     "items": [
+      {
+       "id": "wm",
+       "name": "White metal (Babbitt)",
+       "what": "Tin with antimony and copper, a layer of a few millimetres.",
+       "rho": 7.4,
+       "E": 55,
+       "Rp": 45,
+       "Rm": 80,
+       "A": 5,
+       "T": 130,
+       "al": 22,
+       "use": "Journal bearings of steam and water turbines, ships",
+       "harm": "Wipes when the oil film breaks; fatigue; electrical erosion",
+       "comp": [
+        "journal"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Plastics and rubber",
+     "what": "Light, quiet, cheap, and afraid of heat.",
+     "items": [
+      {
+       "id": "pa66",
+       "name": "PA66 with glass fibre",
+       "what": "Runs a short time even without oil.",
+       "rho": 1.3,
+       "E": 8,
+       "Rp": null,
+       "Rm": 120,
+       "A": 4,
+       "T": 120,
+       "al": 30,
+       "use": "Cages of small bearings, fans",
+       "harm": "Turns brittle in hot oil",
+       "comp": [
+        "ball"
+       ]
+      },
+      {
+       "id": "peek",
+       "name": "PEEK",
+       "what": "The plastic for hard cases.",
+       "rho": 1.3,
+       "E": 3.7,
+       "Rp": 95,
+       "Rm": 100,
+       "A": 30,
+       "T": 250,
+       "al": 47,
+       "use": "Cages, seals and valve plates in pumps and compressors",
+       "harm": "Creeps under steady load",
+       "comp": [
+        "seal"
+       ]
+      },
+      {
+       "id": "nbr",
+       "name": "Nitrile rubber",
+       "what": "Presses gently against the shaft.",
+       "rho": 1.2,
+       "E": 0.01,
+       "Rp": null,
+       "Rm": 15,
+       "A": 300,
+       "T": 100,
+       "al": 180,
+       "use": "Lip seals, O-rings",
+       "harm": "Hardens with heat and age, then leaks",
+       "comp": [
+        "ball",
+        "seal"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Magnets",
+     "what": "Make a field without current.",
+     "items": [
+      {
+       "id": "nd",
+       "name": "Neodymium iron boron",
+       "what": "The strongest magnets. Heat weakens them.",
+       "rho": 7.5,
+       "E": 160,
+       "Rp": null,
+       "Rm": 80,
+       "A": 0.05,
+       "T": 150,
+       "al": 5,
+       "use": "Direct-drive generators, electric cars, drones",
+       "harm": "Loses its field when hot; chips; rusts",
+       "comp": [
+        "emotor"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

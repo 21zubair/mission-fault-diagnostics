@@ -36,6 +36,9 @@ for kind, g in types.items():
     for x in g["types"]:
         need(re.search(rf"^  {x['id']}\(\) {{", models, re.M), f"types {kind}/{x['id']}: no 3D model")
         need(all(len(r) == 4 for r in x["faults"]), f"types {kind}/{x['id']}: a fault needs four texts")
+mats = json.loads((root / "data/materials.json").read_text(encoding="utf-8")); mat_items = [i for t in mats["tree"] for g in t["groups"] for i in g["items"]]; comp_ids = {c["id"] for c in json.loads((root / "data/components.json").read_text(encoding="utf-8"))["components"]}
+need(len({i["id"] for i in mat_items}) == len(mat_items), "materials.json: an id is used twice")
+for i in mat_items: need(set(i["comp"]) <= comp_ids and i.get("src", "ti") in mats["sources"] and i["rho"] > 0, f"materials.json: {i['id']}: unknown component or source")
 listed = [i for g in topics["groups"] for i in g["sections"]]
 need(sorted(listed) == sorted(s["id"] for s in topics["sections"]), "topics.json: groups and sections do not match")
 known = {p['id'] for p in papers['papers']}

@@ -139,6 +139,7 @@ ejor
 ejust
 elec
 elif
+embrittlement
 emotor
 endian
 endif
@@ -147,6 +148,7 @@ engappai
 enginerul
 entropies
 entropyhub
+envread
 epicyclic
 ercmvmde
 estogu
@@ -156,7 +158,9 @@ facewear
 fadlallah
 faultlab
 faulttree
+fchips
 featcalc
+featmap
 fedanchor
 fedavg
 femto
@@ -350,6 +354,7 @@ muszynska
 mvde
 mvfe
 mvhmfde
+mvlink
 mvmde
 mvmfe
 mvmse
@@ -542,6 +547,7 @@ spalling
 spalls
 spatio
 specgram
+specread
 springbreak
 spurgear
 sqrt

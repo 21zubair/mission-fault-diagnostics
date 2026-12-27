@@ -120,6 +120,16 @@
      i0 = panel in front, i1 = body, i2 = lit part, ih = fault. */
   /* the features: thin technical drawings that show what the page is about */
   const two = 'style="stroke-width:2.4px"'; Object.assign(topic, {
+    'physics-rotation': () => c(24, 24, 18, W) + c(24, 24, 4, B) + l('M24 24L37 11', two) + c(37, 11, 4.4, H, `stroke="${H}"`) + l('M37 11L46 2M46 2H39M46 2V9', `stroke="${H}" ${two}`) + l('M11 36A18 18 0 0 0 24 42M24 42L19 38M24 42L19 45', two),
+    'physics-strength': () => l('M4 16V30M44 16V30', hs) + p('M4 20Q24 34 44 20V26Q24 40 4 26Z', Y) + l('M24 4V24M18 18L24 25L30 18', `stroke="${H}" ${two}`) + p('M1 34H9L5 28ZM39 34H47L43 28Z', W),
+    'physics-flow': () => p('M9 26Q14 16 25 18Q36 20 45 28Q30 31 18 30Q10 30 9 26Z', Y) + l('M2 12Q14 6 24 9T46 16', two) + l('M2 19Q8 10 22 12T46 21') + l('M2 36Q16 36 26 36T46 34', two) + l('M2 42H46'),
+    'physics-obstacles': () => p('M30 4L36 22L46 40L30 30L18 44L22 24Z', W) + p('M3 12L9 7L16 9L17 16L11 20L4 18Z', H, `stroke="${H}"`) + l('M18 18L25 22M14 24L20 28', `stroke="${H}" ${two}`),
+    'physics-exercises': () => r(5, 4, 30, 40, W) + l('M11 13H29M11 21H24M11 29H20') + p('M28 36L41 14L47 18L34 40L27 43Z', Y) + l('M10 38L14 42L21 34', `stroke="${H}" ${two}`),
+    'materials-map': () => p('M3 12L14 6L25 12L14 18Z', Y) + p('M3 12V26L14 32V18Z', B) + p('M25 12V26L14 32V18Z', W) + p('M23 28L34 22L45 28L34 34Z', H, `stroke="${H}"`) + p('M23 28V38L34 44V34Z', B) + p('M45 28V38L34 44V34Z', W),
+    'materials-where': () => p('M4 20L14 14V30L4 36Z', W) + p('M18 12L30 6V34L18 40Z', Y) + p('M34 16L44 10V26L34 32Z', H, `stroke="${H}"`) + l('M9 42H39', 'stroke-dasharray="3 3"') + l('M9 38V42M24 40V46M39 32V42'),
+    'materials-test': () => l('M5 4V43H45') + l('M5 43L14 16Q22 8 32 9T43 16', two) + l('M39 12L47 20M47 12L39 20', `stroke="${H}" ${two}`) + r(20, 24, 6, 14, Y),
+    'materials-rank': () => [[4, 38], [13, 30], [22, 24], [31, 15], [40, 9]].map(([y, w], i) => r(4, y, w, 5.6, i === 0 ? H : i % 2 ? W : Y)).join('') + l('M4 2V46'),
+    'materials-damage': () => r(4, 9, 40, 30, Y) + l('M20 9L25 17L19 23L27 30L22 39', `stroke="${H}" ${two}`) + l('M25 17L33 14M27 30L36 33', `stroke="${H}"`) + l('M8 15H14M8 21H12M34 21H40'),
     statistical: () => l('M5 4V43H45') + l('M5 13H45', 'stroke-dasharray="3 3"') + l('M7 26H12L15 19L18 32L21 24H25L29 7L33 40L36 22L38 27H44', two) + p('M29 3L32 8H26Z', H, `stroke="${H}"`) + l('M25 13H33', `stroke="${H}" ${two}`),
     entropy: () => [0, 1, 2, 3].map(i => [0, 1, 2, 3].map(j => { const q = [0, 0, 1, 1][i], dx = q * [1, -2, 1, -1][(j + i) % 4], dy = q * [-1, 1.6, 1, -1.6][(j * 2 + i) % 4] * (j === 0 || j === 3 ? .4 : 1), k = i * 4 + j; return `<g transform="translate(${7 + i * 11.4 + dx} ${7 + j * 11.4 + dy}) rotate(${q * (18 + 23 * k) % 90})">${r(-3.2, -3.2, 6.4, 6.4, k === 13 ? H : i < 2 ? Y : W)}</g>`; }).join('')).join(''),
     'features-map': () => r(3, 4, 42, 9, Y) + r(3, 17, 12, 8, W) + r(18, 17, 12, 8, W) + r(33, 17, 12, 8, H) + [3, 18, 33].map(x => [0, 1, 2].map(i => l(`M${x} ${30 + i * 6}h${[12, 8, 10][(i + x) % 3]}`, i || x !== 33 ? '' : `stroke="${H}"`)).join('')).join(''),
