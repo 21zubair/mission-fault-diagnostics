@@ -17,8 +17,10 @@ agbbrg
 agbf
 agbgears
 agbhouse
+agentic
 aithe
 ajpheart
+alternans
 aluminide
 aluminium
 antialias
@@ -320,6 +322,7 @@ generalizability
 genflute
 genh
 geom
+geophone
 getattr
 gfan
 gfeet
@@ -340,6 +343,7 @@ grassberger
 gromov
 groovewear
 grotor
+groupby
 gsup
 gudhi
 guet
@@ -363,6 +367,7 @@ hgnn
 hier
 hifz
 higuchi
+hist
 hjorth
 hmfe
 hmvu
@@ -538,6 +543,7 @@ learnable
 lempel
 lenze
 librosa
+lidar
 lifefeat
 liftfan
 lightgbm
@@ -687,6 +693,7 @@ nowrap
 nrel
 numericals
 numpy
+nunique
 nust
 nwpu
 nwvj
@@ -748,6 +755,7 @@ periodized
 peti
 petrobras
 pgmpy
+phasor
 phen
 phmap
 phmconf
@@ -911,6 +919,7 @@ selcuk
 selfball
 sensorfault
 sensorline
+sensorlist
 settrace
 severities
 shao

@@ -30,7 +30,9 @@
     "signals",
     "features",
     "learning",
+    "nets",
     "ai",
+    "agents",
     "language",
     "graphs"
    ]
@@ -1276,6 +1278,126 @@
    "icon": "deep-learning"
   },
   {
+   "id": "nets",
+   "title": "Neural networks",
+   "icon": "nets-map",
+   "blurb": "CNN, RNN, LSTM, GRU, TCN, transformer, Mamba, GCN, GAT, autoencoder, GAN, diffusion, KAN: moving pictures, solved examples, code, and all of them trained live on real recordings.",
+   "topics": [
+    {
+     "id": "map",
+     "title": "Which network for what?",
+     "words": "neural networks overview CNN RNN LSTM GRU GCN GNN transformer Mamba KAN choose",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "race",
+     "title": "Train them all",
+     "words": "train networks live compare accuracy browser",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "cnn",
+     "title": "CNN",
+     "words": "CNN convolutional neural network 1D 2D WDCNN ResNet residual shrinkage inception pooling",
+     "related": {},
+     "group": "Patterns"
+    },
+    {
+     "id": "rnn",
+     "title": "RNN",
+     "words": "RNN recurrent neural network vanishing gradient",
+     "related": {},
+     "group": "Sequences"
+    },
+    {
+     "id": "lstm",
+     "title": "LSTM and BiLSTM",
+     "words": "LSTM long short-term memory BiLSTM forget gate",
+     "related": {},
+     "group": "Sequences"
+    },
+    {
+     "id": "gru",
+     "title": "GRU and BiGRU",
+     "words": "GRU gated recurrent unit BiGRU CNN-GRU",
+     "related": {},
+     "group": "Sequences"
+    },
+    {
+     "id": "tcn",
+     "title": "TCN",
+     "words": "TCN temporal convolutional network dilated causal",
+     "related": {},
+     "group": "Sequences"
+    },
+    {
+     "id": "transformer",
+     "title": "Transformer",
+     "words": "transformer attention ViT Swin PatchTST iTransformer Informer",
+     "related": {},
+     "group": "Sequences"
+    },
+    {
+     "id": "mamba",
+     "title": "Mamba, state space",
+     "words": "Mamba S4 state space model selective",
+     "related": {},
+     "group": "Sequences"
+    },
+    {
+     "id": "gcn",
+     "title": "GCN",
+     "words": "GCN graph convolutional network sensors adjacency",
+     "related": {},
+     "group": "Graphs"
+    },
+    {
+     "id": "gat",
+     "title": "GNN family: GAT, SAGE, GIN",
+     "words": "GNN graph neural network GAT attention GraphSAGE GIN heterogeneous hypergraph",
+     "related": {},
+     "group": "Graphs"
+    },
+    {
+     "id": "autoencoder",
+     "title": "Autoencoder, VAE",
+     "words": "autoencoder variational VAE anomaly detection reconstruction",
+     "related": {},
+     "group": "Without labels"
+    },
+    {
+     "id": "self",
+     "title": "Self-supervised",
+     "words": "self-supervised contrastive SimCLR BYOL masked autoencoder pretraining",
+     "related": {},
+     "group": "Without labels"
+    },
+    {
+     "id": "generative",
+     "title": "GAN and diffusion",
+     "words": "GAN generative adversarial diffusion model data augmentation",
+     "related": {},
+     "group": "New data and new ideas"
+    },
+    {
+     "id": "kan",
+     "title": "KAN",
+     "words": "KAN Kolmogorov-Arnold network splines interpretable",
+     "related": {},
+     "group": "New data and new ideas"
+    },
+    {
+     "id": "more",
+     "title": "Spiking, capsule, DBN, mixed",
+     "words": "spiking neural network capsule deep belief network hybrid CNN-LSTM mixture of experts lightweight",
+     "related": {},
+     "group": "New data and new ideas"
+    }
+   ]
+  },
+  {
    "id": "ai",
    "title": "Advanced AI",
    "icon": "explainable",
@@ -1369,6 +1491,44 @@
        "zhao-2019"
       ]
      }
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "Agentic AI",
+   "icon": "agents-idea",
+   "blurb": "Assistants that plan, call signal tools, check themselves and report. Watch one at work on real recordings.",
+   "topics": [
+    {
+     "id": "idea",
+     "title": "What is agentic AI?",
+     "words": "agentic AI agent LLM tool calling ReAct plan act observe",
+     "related": {}
+    },
+    {
+     "id": "team",
+     "title": "Teams of agents",
+     "words": "multi-agent system coordinator critic debate MCP",
+     "related": {}
+    },
+    {
+     "id": "build",
+     "title": "Build a small agent",
+     "words": "build agent Python code tools",
+     "related": {}
+    },
+    {
+     "id": "newest",
+     "title": "Newest methods, 2025 to 2027",
+     "words": "latest newest methods 2026 2027 LLM foundation model Mamba diffusion zero-shot state of the art",
+     "related": {}
+    },
+    {
+     "id": "trust",
+     "title": "Can you trust an agent?",
+     "words": "trust safety evaluation hallucination prompt injection responsibility",
+     "related": {}
     }
    ]
   },
@@ -1669,6 +1829,12 @@
      "id": "choose",
      "title": "Which one should I use?",
      "words": "recommend choose benchmark",
+     "related": {}
+    },
+    {
+     "id": "match",
+     "title": "Which dataset for which method?",
+     "words": "dataset suitable method CNN LSTM GCN transformer transfer federated remaining useful life match table",
      "related": {}
     },
     {
@@ -2005,6 +2171,18 @@
      "id": "library",
      "title": "Paper library",
      "words": "articles journals recent",
+     "related": {}
+    },
+    {
+     "id": "refs",
+     "title": "References by method",
+     "words": "references papers bibliography BibTeX CNN LSTM GRU transformer GCN GNN agentic LLM entropy wavelet bearing gear latest 2026 most cited",
+     "related": {}
+    },
+    {
+     "id": "people",
+     "title": "Leading researchers",
+     "words": "researchers authors Isermann Randall Antoni Lei Yongbo Li Khandaker Noman Zubair Ahmed Gertler Frank Ding Jardine Zio Pecht legends pioneers",
      "related": {}
     },
     {
