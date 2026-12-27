@@ -275,6 +275,22 @@
      "related": {}
     },
     {
+     "id": "missions",
+     "title": "Space missions by name",
+     "words": "spacecraft mission Voyager Apollo Artemis Hubble Webb Mars rover Chang e Tianwen Chandrayaan Moon telescope satellite reaction wheel gyroscope failure NASA ESA JAXA ISRO CNSA SUPARCO",
+     "related": {}
+    },
+    {
+     "id": "care",
+     "title": "How they stay healthy",
+     "words": "aircraft health monitoring HUMS engine trend EGT margin oil debris borescope MSG-3 on condition FDIR safe mode telemetry redundancy reaction wheel ICAO type designator name code NATO reporting name",
+     "related": {
+      "topics": [
+       "mechanism"
+      ]
+     }
+    },
+    {
      "id": "size",
      "title": "Size and speed",
      "words": "mass rpm small large tip speed",

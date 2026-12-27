@@ -328,6 +328,33 @@
      "url": "https://www.nrc.gov/docs/ML1722/ML17228A546.pdf"
     }
    ]
+  },
+  {
+   "id": "kepler",
+   "title": "Two of four wheels stop, and a telescope finds a new job",
+   "year": 2013,
+   "place": "Kepler space telescope, NASA",
+   "machines": [
+    "satellite",
+    "station"
+   ],
+   "parts": [
+    "bearing"
+   ],
+   "what": "Reaction wheels turn the telescope and hold it still. One stopped in July 2012, a second in May 2013. With two wheels left it could no longer point exactly enough.",
+   "cause": "Friction in the wheel bearings grew too high. Wheels of the same kind had failed on other spacecraft before.",
+   "signs": "Friction rose before the loss. The failed wheels could still turn, but with too much resistance.",
+   "after": "Engineers used the pressure of sunlight as a third support. The mission went on as K2 until the fuel ran out in 2018.",
+   "sources": [
+    {
+     "title": "Nature, May 2013",
+     "url": "https://www.nature.com/articles/497417a"
+    },
+    {
+     "title": "Fault model of wheels and gyroscopes, 2019",
+     "url": "https://arxiv.org/abs/1907.06751"
+    }
+   ]
   }
  ]
 }

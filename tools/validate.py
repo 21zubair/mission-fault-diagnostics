@@ -100,6 +100,20 @@ for c in anatomy["components"]:
         need(f["part"] in parts, f"anatomy {c['id']}/{f['id']}: unknown part {f['part']}")
         need(f["group"] in groups, f"anatomy {c['id']}/{f['id']}: unknown group {f['group']}")
 
+import re
+register, missions, known = read("data/register.json")["items"], read("data/missions.json"), {m["id"] for m in fleet["machines"]}
+for name, items in (("register", register), ("missions", missions["items"])):
+    need(len({i[0] for i in items}) == len(items), f"{name}: a name appears twice")
+for i in register:
+    need(i[5] in known, f"register {i[0]}: unknown machine {i[5]}")
+    need(not i[7] or re.fullmatch(r"[A-Z0-9]{2,4}/[LSAHGT][1-9C][JTPER]/(L|M|H|J|L/M)", i[7]), f"register {i[0]}: strange code {i[7]}")
+for i in missions["items"]:
+    need(i[4] in missions["moves"] and i[5] in {g[0] for g in missions["groups"]}, f"mission {i[0]}: unknown group")
+    need(1957 <= i[2] <= 2030, f"mission {i[0]}: year {i[2]}")
+    need(len(i) < 7 or i[6][2].startswith("https://"), f"mission {i[0]}: no source")
+for m in missions["moves"].values():
+    need(m[2].removeprefix("machine-") in known, f"missions: unknown machine {m[2]}")
+
 if "--links" in sys.argv:
     for x in papers["papers"] + data["datasets"]:
         try:
@@ -109,5 +123,5 @@ if "--links" in sys.argv:
             if getattr(e, "code", 0) in (404, 410) or not hasattr(e, "code"):  # 403 usually means "no robots", not a dead link
                 print("CHECK LINK", x["id"], x["url"], e)
 
-print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(latest)} new papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults, {sum(len(g['types']) for g in types.values())} component types, {len(methods['methods'])} methods, {len(cases)} real failures")
+print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(latest)} new papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults, {sum(len(g['types']) for g in types.values())} component types, {len(methods['methods'])} methods, {len(cases)} real failures, {len(register)} names, {len(missions['items'])} missions")
 sys.exit(bool(errors))

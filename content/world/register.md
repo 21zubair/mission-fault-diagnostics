@@ -1,8 +1,33 @@
 # Aircraft and ships by name
 
-Machine health is easier to understand with real names. Here are 380 aircraft, drones, rockets, spacecraft, ships and submarines from all over the world, with their engines, and what a health monitoring system watches on each kind.
+Machine health is easier to understand with real names. Here are 628 aircraft, drones, rockets, spacecraft, ships and submarines from all over the world, with their official names and engines, and what a health monitoring system watches on each kind.
 
 [view:register]
+
+The small sign after a name, such as **A20N**, is the official type designator of the International Civil Aviation Organization (ICAO). Space missions have [their own list](#world-missions).
+
+## What four signs tell you
+
+ICAO gives each aircraft type a short code and describes it with three more signs: kind of aircraft, number of engines, kind of engine. That is enough for a first monitoring plan.
+
+[lab:decode]
+
+The complete official list has 2,614 designators (edition of November 2026). By engine: 1,779 with piston engines, 417 with jets, 404 with turboprops or turboshafts, 13 electric, 1 with a rocket. You can [search it at ICAO](https://www.icao.int/operational-safety/doc-8643-aircraft-type-designators/search).
+
+## How aircraft get their names
+
+| Where | Rule | Example |
+|---|---|---|
+| USA, military | Letters for the job, number, letter for the version. A attack, B bomber, C cargo, E electronics, F fighter, H helicopter, K tanker, P patrol, Q unmanned, T trainer, V vertical takeoff | **KC-46A**: tanker and cargo, number 46, first version |
+| Soviet Union, Russia | Short name of the design office and a number | **Su-27** Sukhoi, **Tu-95** Tupolev, **Mi-8** Mil, **Ka-52** Kamov |
+| NATO names for these | First letter: B bomber, C cargo, F fighter, H helicopter, M other. For aeroplanes, one syllable means propellers, two mean jets | **Bear** Tu-95 with propellers, **Backfire** Tu-22M with jets |
+| China | J fighter, H bomber, Y transport, Z helicopter, JH fighter-bomber, KJ early warning, WZ reconnaissance drone | **Y-20**: yùn, transport |
+| Airliners | The maker's own number and version | **Boeing 777-300ER**: longer body, extended range |
+| Air traffic control | ICAO designator with up to four signs | **B77W** for the 777-300ER |
+
+> **Worked example.** *MQ-9*: M for several jobs, Q for unmanned, number 9. ICAO: Q9, class L1T: landplane, one engine, turboprop. So look at one propeller, one reduction gearbox and one turbine, and there is no second engine to compare with.
+
+One aircraft can have many names. The Black Hawk is S-70 for its maker, UH-60 for the army, SH-60 Seahawk for the navy, and H60 for traffic control. **Write down the exact version when you collect data**, because a new version may have another gearbox.
 
 ## Read it like an engineer
 
@@ -25,7 +50,8 @@ Three questions turn a name into a monitoring plan:
 
 ## Limits
 
+- Names and designators of 340 aircraft were compared with the ICAO list by a program, together with number and kind of engines. The other entries have no designator: ships, rockets, spacecraft, most drones, many military and most retired types.
+- Years, engine names and all ships were written from general knowledge and **not checked entry by entry**. If you need a value for your work, look it up with the maker or operator. Please [report mistakes](https://github.com/21zubair/mission-fault-diagnostics/issues).
 - Years are the first flight or launch for aircraft and rockets, the landing or first use for rovers and engines, and the first service for ships.
-- The list was written from general knowledge and was **not checked entry by entry**. If you need a value for your work, look it up with the maker or operator. Please [report mistakes](https://github.com/21zubair/mission-fault-diagnostics/issues).
-- It is not complete. Thousands of types exist.
+- It is not complete, and never will be.
 - "What is watched" describes the kind of drive in general, not the actual system on board.

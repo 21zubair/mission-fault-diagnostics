@@ -30,7 +30,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Measurement | `content/measure/`, `assets/js/course.js` | first course chapter: 13 animated sensors, mounting, converter, 12 exercises with fresh numbers |
 | University | `content/university/`, `data/programme.json` | course path in seven levels, resources worldwide with a Chinese part, how to cite |
 | Real failures | `data/cases.json` | accidents and breakdowns with their causes, each with a public source |
-| Register by name | `data/register.json` | 380 real aircraft, rockets, spacecraft, ships and submarines from 36 countries, with their engines and what is watched on them |
+| Register by name | `data/register.json`, `data/missions.json`, `assets/js/labs/aerospace.js` | 628 aircraft, rockets, spacecraft, ships and submarines by official name, 340 with their ICAO designator; 215 space missions with sourced failures of mechanisms; how they are kept healthy |
 | Machine atlas | `content/world/`, `data/machines.json` | 64 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
 | Machine hangar | `hangar/`, `data/components.json` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; click a part to fly to it, then look inside one of 28 components with 167 pieces and 203 marked fault places |
 | 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults and their graphs |
