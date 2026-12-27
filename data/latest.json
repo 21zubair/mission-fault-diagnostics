@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "title": "Surrogate assisted neural architecture search for remaining useful life prediction with an offshore gearbox case study",
+   "authors": "X. Yang, C. Qu, C. Zhang, T. Qin, C. Chen, X. Liu, J. Yang",
+   "year": 2026,
+   "venue": "Journal of Engineering Research",
+   "url": "https://doi.org/10.1016/j.jer.2026.12.053",
+   "date": "2026-12-26",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "prognostics",
+    "deep"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "found": "2026-12-27"
+  },
+  {
+   "title": "Sampling-Rate Reduction and Generalization Across Operating Loads and Fault-Size Groups in Machine-Learning-Based Bearing Fault Diagnosis: A Recording-Separated Study on the Case Western Reserve University Bearing Dataset",
+   "authors": "S. A. Khaleed, K. R. Rakholia, N. Y. Adam, A. S. Ibrahim, Y. M. Umar, M. Umar",
+   "year": 2026,
+   "venue": "Asian Journal of Research in Computer Science 19(12), 142-151",
+   "url": "https://doi.org/10.9734/ajrcos/2026/v19i12951",
+   "date": "2026-12-26",
+   "source": "journal",
+   "kind": "dataset",
+   "topics": [
+    "transfer",
+    "data"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-27"
+  },
   {
    "title": "Research on Fault Diagnosis and Condition-Based Maintenance of Rolling Bearings in Rotating Machinery Based on Vibration Feature Analysis",
    "authors": "X. Liu",
@@ -17,6 +53,55 @@
     "bearing"
    ],
    "found": "2026-12-26"
+  },
+  {
+   "title": "PHASE-REFERENCED SPECTRAL FEATURES FOR AI-BASED SWITCH FAULT DIAGNOSIS IN CASCADED H-BRIDGE MOTOR DRIVES",
+   "authors": "A. Adam, A. A. K. Alhijazi, H. Ibrahim",
+   "year": 2026,
+   "venue": "Proceedings on Engineering Sciences 8(4), 3221-3232",
+   "url": "https://doi.org/10.24874/pes08.04b.016",
+   "date": "2026-12-26",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "motor"
+   ],
+   "found": "2026-12-27"
+  },
+  {
+   "title": "Identifikasi dan Analisis Yarn Fault pada Proses Open-End Rotor Spinning Berbasis Fuzzy-FMEA",
+   "authors": "H. Khairunnisa, E. Aprilia, W. Isnaini, S. Parmawati",
+   "year": 2026,
+   "venue": "Tekinfo: Jurnal Ilmiah Teknik Industri dan Informasi 15(1), 103-120",
+   "url": "https://doi.org/10.31001/tekinfo.v15i1.3219",
+   "date": "2026-12-26",
+   "source": "journal",
+   "kind": "method",
+   "topics": [],
+   "machines": [
+    "rotor"
+   ],
+   "found": "2026-12-27"
+  },
+  {
+   "title": "Bump-foil augmented fault-tolerant active magnetic bearing design",
+   "authors": "N. Singh, P. K. Agarwal",
+   "year": 2026,
+   "venue": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science, 09544062261520135",
+   "url": "https://doi.org/10.1177/09544062261520135",
+   "date": "2026-12-26",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "generative"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-27"
   },
   {
    "title": "AI-Driven Predictive Maintenance and Machinery Health Monitoring for Improving Equipment Reliability in Saudi Arabia's Smart Oil and Gas Industry under Vision 2030",
