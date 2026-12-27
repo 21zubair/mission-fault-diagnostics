@@ -34,9 +34,8 @@
 [data-theme=stealth] :is(.btn,.chips button,.head,.tbtn){clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px))}
 [data-theme=stealth] .btn:not(.main){border-color:transparent;background:var(--tint)}[data-theme=stealth] .btn:not(.main):hover{background:var(--accent)}
 [data-theme=stealth] .head{background:linear-gradient(100deg,#2b3338,#1f2529 70%)}
-[data-theme=stealth] :is(.card .pic,.scene,.pick,.ins>div>svg,.head>svg,.size a,.side .art,.top nav svg,.ti svg,.links svg,.side a>svg,.brand svg){filter:saturate(.3) brightness(.86)}
 [data-theme=stealth] .world{background:linear-gradient(#20272b,#2c363b 34%,#1b2124)}[data-theme=stealth] .pan{display:none}[data-theme=stealth] .world .intro{padding-bottom:34px}
-:root[data-theme=gh-dark] .world{background:linear-gradient(#0d1117,#16253c 34%,#0d1117)}:root[data-theme=gh-dark] .pan{filter:brightness(.78) saturate(.8)}
+:root[data-theme=gh-dark] .world{background:linear-gradient(#0d1117,#16253c 34%,#0d1117)}
 :root[data-theme=gh-light] .world{background:#f6f8fa}
 
 /* Pointing at a title or a link: a bar slides in behind the words, like the marked line in a game menu */
@@ -60,8 +59,18 @@
 
 /* wireframe pictures and viewers */
 .wf{display:block;aspect-ratio:3/2;background:var(--w-part);-webkit-mask:var(--t) center/contain no-repeat;mask:var(--t) center/contain no-repeat}
-.side .wf{width:54px;flex:none}.results .wf{width:50px;flex:none}.card .pic svg~.wf{display:none}.card .pic:has(.wf:first-child){background:var(--w-bg)}
-[data-theme=stealth] .card .pic:has(.wf){background:radial-gradient(circle at 50% 45%,var(--w-bg2),var(--w-bg) 75%);filter:none}[data-theme=stealth] .card .pic svg:has(~.wf){display:none}[data-theme=stealth] .card .pic svg~.wf{display:block}[data-theme=stealth] .card .pic .wf{background:var(--w-line);transition:background .2s}[data-theme=stealth] .card:hover .pic .wf{background:var(--accent)}
+.side .wf{width:54px;flex:none}.results .wf{width:50px;flex:none}
+.card .pic,.card.sm.f .pic,.scene{background:radial-gradient(circle at 50% 45%,var(--w-bg2),var(--w-bg) 75%)}.card .pic svg:has(~.wf){display:none}.card .pic .wf{background:var(--w-line);transition:background .2s}.card:hover .pic .wf{background:var(--accent)}
+.pick,.fc i{background:var(--soft);color:var(--ink)}.pick button{background:var(--bg);color:var(--ink)}.pick button[aria-pressed=true]{background:var(--tint);box-shadow:0 0 0 2px var(--fault)}.fc i{border:1px solid color-mix(in srgb,var(--fault) 45%,var(--bg))}.scene button::before{background:var(--bg);border-color:var(--accent);color:var(--ink)}
+.inside img{background:radial-gradient(circle at 50% 45%,var(--w-bg2),var(--w-bg) 75%)!important}
+/* the bearing in the top left corner: always turning */
+.brand svg{width:44px;overflow:visible}.brand .t1,.brand .t2{transform-origin:32px 32px;animation:sp 9s linear infinite}.brand .t2{animation-duration:3.6s}
+@media(prefers-reduced-motion:reduce){.brand .t1{animation:sp 36s linear infinite!important}.brand .t2{animation:sp 15s linear infinite!important}}
+.lab .machine,.size a,.ins>div>svg{background:var(--w-bg)}.size a{border:1px solid var(--line);box-shadow:none}
+.chips button[aria-pressed=true] .art{--il:currentColor;--ih:currentColor;--i0:transparent;--i1:transparent;--i2:transparent}
+:root[data-theme=stealth],:root[data-theme=stealth] [data-s],:root[data-theme=stealth] [data-g],:root[data-theme=gh-dark],:root[data-theme=gh-dark] [data-s],:root[data-theme=gh-dark] [data-g]{--field:var(--w-bg2)!important}
+:is([data-theme=stealth],[data-theme=gh-dark]) .ana .stage{background:radial-gradient(120% 90% at 50% 30%,color-mix(in srgb,var(--accent) 22%,var(--w-bg2)),var(--w-bg) 78%)}
+.world{--accent:var(--link)}.pan .sky{fill:var(--i2)}.pan .deep{fill:color-mix(in srgb,var(--link) 22%,var(--bg))}.pan .water{fill:color-mix(in srgb,var(--link) 15%,var(--bg))}.pan .bed{fill:color-mix(in srgb,var(--link) 34%,var(--bg))}.pan .hill{fill:color-mix(in srgb,var(--link) 9%,var(--bg))}.pan .front{fill:color-mix(in srgb,var(--link) 13%,var(--bg))}.pan .hill,.pan .front,.pan .bed{stroke:color-mix(in srgb,var(--link) 40%,var(--bg));stroke-width:1.4px}
 .wv{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}.wv.drag{cursor:grabbing}.wv:focus-visible{outline-offset:-4px}
 .wv-stage{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,var(--w-bg2),var(--w-bg) 72%)}
 .wv-tags{position:absolute;inset:0;pointer-events:none;overflow:hidden}.wv-tags svg{position:absolute;inset:0}.wv-tags path{fill:none;stroke:var(--w-line);stroke-width:1;opacity:.42}.wv-tags path.part{stroke:var(--w-part);opacity:.75}.wv-tags path.on{stroke:var(--w-hot);stroke-width:2;opacity:1}
@@ -87,3 +96,5 @@
 @media(max-width:1330px){.top nav svg{display:none}.top nav a{padding:7px 9px;font-size:15.5px}}@media(min-width:1331px) and (max-width:1620px){.top nav svg{display:none}}
 @media(max-width:1200px){.top{flex-wrap:wrap;padding:8px 16px;position:relative}.menu{display:block}.top nav{display:none;justify-content:flex-start;flex-basis:100%;flex-wrap:wrap;order:5}.top nav.open{display:flex}}
 @media(max-width:900px){.hang{grid-template-columns:minmax(0,1fr)}.hang .wv-box{height:340px}.level ul{columns:1}.wv-box{height:380px}}
+
+.ana .stage>svg{stroke:var(--il)}.ana .stage>svg circle{fill:var(--bg)}.ana .hint{color:var(--muted)}.ana .tags button,.ana .zoom button{background:var(--bg);color:var(--ink);border:1px solid color-mix(in srgb,var(--il) 45%,var(--bg));box-shadow:none}.ana .tags button:hover{outline-color:var(--il)}.ana .tags button[aria-pressed=true]{background:var(--ink);color:var(--bg)}

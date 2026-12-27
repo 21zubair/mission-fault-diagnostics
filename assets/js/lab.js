@@ -7,10 +7,15 @@
   let cache = {};
   const probe = el('i', { hidden: '' });
   function color(name) { if (cache[name]) return cache[name]; if (!probe.isConnected) document.body.append(probe); probe.style.color = 'var(--' + name + ')'; return cache[name] = getComputedStyle(probe).color; }
+  /* Moving pictures: the drawing code names a few fixed colours; here they become the tones of the chosen look. */
+  const TONE = { '#3f5c8f': 'il', '#4a6ca3': 'il', '#4a5f8f': 'il', '#2f4a7d': 'ink', '#26304f': 'ink', '#8fb3dc': 'im', '#8a97b3': 'im', '#ffffff': 'i0', '#eef2fb': 'i0', '#fffbe9': 'i0', '#a4d4fb': 'i1', '#a9d6fa': 'i1', '#b9d2ec': 'i1', '#a4e6cd': 'i1', '#8fe0c4': 'i1', '#ffe08f': 'i1', '#ffd98a': 'i1', '#c9d3e6': 'i1', '#c9bdff': 'i2', '#c3b5fd': 'i2', '#6fbcf7': 'i1', '#7fbdf2': 'i2', '#b9a7f5': 'i2', '#ff9fbd': 'i2', '#ffc24d': 'i2', '#ffc48f': 'i2', '#ffb48f': 'i2', '#5aa9f0': 'accent', '#2f86e8': 'accent', '#ff4d40': 'fault', '#ff8a5c': 'fault', '#ffb3a8': 'iw', '#ffc2b8': 'iw', '#ff8f84': 'iw' };
+  const tone = c => { if (typeof c !== 'string' || c[0] !== '#') return c; if (TONE[c]) return color(TONE[c]); const b = c.length === 9 && TONE[c.slice(0, 7)]; return b ? `color-mix(in srgb, ${color(b)} ${Math.round(parseInt(c.slice(7), 16) / 2.55)}%, transparent)` : c; }, P2 = CanvasRenderingContext2D.prototype;
+  const toned = g => { if (g._toned) return; g._toned = true; for (const k of ['fillStyle', 'strokeStyle']) { const d = Object.getOwnPropertyDescriptor(P2, k); Object.defineProperty(g, k, { get() { return d.get.call(g); }, set(v) { d.set.call(g, tone(v)); } }); } const fd = Object.getOwnPropertyDescriptor(P2, 'font'); Object.defineProperty(g, 'font', { get() { return fd.get.call(g); }, set(v) { fd.set.call(g, /Barlow$/.test(v) ? v + ', sans-serif' : v); } }); const rad = g.createRadialGradient; g.createRadialGradient = (...a) => { const s = rad.apply(g, a), add = s.addColorStop; s.addColorStop = (o, c) => add.call(s, o, tone(c)); return s; }; };
   function repaint() { cache = {}; live.forEach(l => l.dirty = true); kick(); }
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', repaint);
-  new MutationObserver(repaint).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  new MutationObserver(repaint).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'data-tone'] });
 
+  if (document.fonts) Promise.all(['14px', '600 14px'].map(s => document.fonts.load(s + ' Barlow'))).then(() => repaint(), () => { });
   let raf = 0, last = 0;
   function kick() { if (!raf) raf = requestAnimationFrame(loop); }
   function loop(now) {
@@ -29,7 +34,7 @@
       L.ro.observe(c); if (cls) c.className = cls; return c;
     };
     L.ro = new ResizeObserver(() => { L.dirty = true; kick(); });
-    L.begin = c => { const w = c.clientWidth || 300, h = typeof c._h === 'function' ? c._h(w) : c._h, r = Math.min(2, devicePixelRatio || 1); if (c.width !== Math.round(w * r) || c.height !== Math.round(h * r)) { c.width = Math.round(w * r); c.height = Math.round(h * r); c.style.height = h + 'px'; } const g = c.getContext('2d'); g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h); g.w = w; g.h = h; g.p = c._p; g.font = '14px Barlow, sans-serif'; g.lineJoin = 'round'; return g; };
+    L.begin = c => { const w = c.clientWidth || 300, h = typeof c._h === 'function' ? c._h(w) : c._h, r = Math.min(2, devicePixelRatio || 1); if (c.width !== Math.round(w * r) || c.height !== Math.round(h * r)) { c.width = Math.round(w * r); c.height = Math.round(h * r); c.style.height = h + 'px'; } const g = c.getContext('2d'); toned(g); g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h); g.w = w; g.h = h; g.p = c._p; g.font = '14px Barlow, sans-serif'; g.lineJoin = 'round'; return g; };
     const bar = el('div', { class: 'controls' });
     const changed = id => { L.onchange && L.onchange(id); L.dirty = true; kick(); };
     (opt.controls || []).forEach(c => {

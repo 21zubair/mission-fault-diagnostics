@@ -1,5 +1,6 @@
 /* Animated drawings. Speeds can be scaled with --k (bigger = slower). */
-.art{display:block;overflow:hidden;stroke:#4b6493;stroke-width:1.6px;stroke-linejoin:round}
+:root,[data-s],.art,.world{--im:color-mix(in srgb,var(--accent) 48%,var(--bg));--iw:color-mix(in srgb,var(--fault) 30%,var(--bg));--i0:color-mix(in srgb,var(--accent) 5%,var(--bg));--i1:color-mix(in srgb,var(--accent) 17%,var(--bg));--i2:color-mix(in srgb,var(--accent) 46%,var(--bg));--il:color-mix(in srgb,var(--accent) 84%,var(--ink));--ih:var(--fault)}
+.art{display:block;overflow:hidden;stroke:var(--il);stroke-width:1.5px;stroke-linejoin:miter;stroke-miterlimit:3}.art [stroke-linecap]{stroke-linecap:butt}
 .sp{animation:sp calc(var(--d,2s)*var(--k,1)) linear infinite}.rv{animation-direction:reverse}
 .fl{animation:fl calc(var(--d,1s)*var(--k,1)) linear infinite}
 .tw{animation:tw calc(var(--d,1s)*var(--k,1)) steps(4) infinite}

@@ -57,7 +57,7 @@ let grain; const grainMap = () => grain ??= (() => { const N = 256, c = document
 const std = (color, metalness, roughness, more) => new T.MeshPhysicalMaterial(Object.assign({ color, metalness, roughness, side: T.DoubleSide }, more));
 export const mats = () => ({
   polished: std(0xd9dee6, 1, .16), ground: std(0xcbd2dc, 1, .46, { roughnessMap: grainMap() }), dark: std(0x9aa7ba, 1, .5, { roughnessMap: grainMap() }), blued: std(0x8ea6cc, 1, .42, { roughnessMap: grainMap() }),
-  brass: std(0xeac26b, 1, .3), copper: std(0xe08a55, 1, .32), alu: std(0xe6ebf2, 1, .4), paint: std(0x7fbdf2, .05, .42, { clearcoat: .6, clearcoatRoughness: .25 }), mint: std(0x74c4a6, .05, .45, { clearcoat: .5, clearcoatRoughness: .3 }), lilac: std(0xb9a7f5, .05, .45, { clearcoat: .5, clearcoatRoughness: .3 }), rubber: std(0x4f6ea8, 0, .62), poly: std(0xffa86b, 0, .5, { clearcoat: .2 }), cut: std(0xffd98a, 0, .75), coat: std(0xf0e6cf, 0, .72), nickel: std(0xb9bfc9, 1, .4), lam: std(0xa3afc2, .85, .5), broken: std(0x8b9099, .8, .85), mass: std(0xff5b4d, .1, .45, { clearcoat: .4 })
+  brass: std(0xeac26b, 1, .3), copper: std(0xe08a55, 1, .32), alu: std(0xe6ebf2, 1, .4), paint: std(0x5f7c9c, .55, .4, { clearcoat: .6, clearcoatRoughness: .25 }), mint: std(0x5c8a82, .55, .42, { clearcoat: .5, clearcoatRoughness: .3 }), lilac: std(0x827e9c, .55, .42, { clearcoat: .5, clearcoatRoughness: .3 }), rubber: std(0x3f4b60, 0, .62), poly: std(0xd08a52, .35, .45, { clearcoat: .2 }), cut: std(0xd8b06a, .2, .6), coat: std(0xcfc8b8, .3, .6), nickel: std(0xb9bfc9, 1, .4), lam: std(0xa3afc2, .85, .5), broken: std(0x8b9099, .8, .85), mass: std(0xf0503f, .3, .45, { clearcoat: .4 })
 });
 
 /* ---------- shapes; the turning axis is always z ---------- */
