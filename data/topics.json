@@ -7,6 +7,7 @@
     "intro",
     "university",
     "measure",
+    "engineering",
     "physics"
    ]
   },
@@ -255,6 +256,84 @@
      "title": "Exercises",
      "words": "practice problems numericals calculation solutions",
      "related": {}
+    }
+   ]
+  },
+  {
+   "id": "engineering",
+   "title": "Engineering",
+   "icon": "engineering-map",
+   "blurb": "The subjects behind fault diagnosis: mechanics, heat, fluids, aerodynamics, CFD, electrical, electronics, mechatronics and computer science. Each page has a moving picture and solved examples.",
+   "topics": [
+    {
+     "id": "map",
+     "title": "Which subjects do you need?",
+     "words": "engineering subjects overview map curriculum mechanical electrical aerospace",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "mechanics",
+     "title": "Mechanical engineering",
+     "words": "mechanical engineering vibration mass spring damper resonance natural frequency machine elements tolerance fit",
+     "related": {},
+     "group": "Machines and flow"
+    },
+    {
+     "id": "heat",
+     "title": "Heat engines",
+     "words": "thermodynamics Brayton cycle gas turbine efficiency entropy exhaust gas temperature EGT margin",
+     "related": {},
+     "group": "Machines and flow"
+    },
+    {
+     "id": "fluids",
+     "title": "Fluid mechanics",
+     "words": "fluid dynamics Bernoulli continuity Reynolds turbulence boundary layer pump cavitation NPSH water hammer",
+     "related": {},
+     "group": "Machines and flow"
+    },
+    {
+     "id": "aero",
+     "title": "Aerodynamics",
+     "words": "aerodynamic lift drag angle of attack stall Mach shock Betz tip speed ratio flutter surge velocity triangle",
+     "related": {},
+     "group": "Machines and flow"
+    },
+    {
+     "id": "cfd",
+     "title": "CFD",
+     "words": "computational fluid dynamics Navier Stokes mesh finite volume turbulence RANS LES DNS Courant y+ verification validation",
+     "related": {},
+     "group": "Machines and flow"
+    },
+    {
+     "id": "electrical",
+     "title": "Electrical engineering",
+     "words": "electrical motor three phase rotating field slip current signature converter power induction",
+     "related": {},
+     "group": "Electricity and computers"
+    },
+    {
+     "id": "electronics",
+     "title": "Electronics",
+     "words": "electronic circuit resistor capacitor filter amplifier converter microcontroller FPGA DSP noise",
+     "related": {},
+     "group": "Electricity and computers"
+    },
+    {
+     "id": "control",
+     "title": "Mechatronics and control",
+     "words": "mechatronic PID controller loop residual actuator robot fault tolerant control",
+     "related": {},
+     "group": "Electricity and computers"
+    },
+    {
+     "id": "computing",
+     "title": "Computer science",
+     "words": "computer science algorithm complexity FFT data structure git database edge cloud",
+     "related": {},
+     "group": "Electricity and computers"
     }
    ]
   },
@@ -685,6 +764,12 @@
    "title": "Signals",
    "blurb": "Tools that turn a noisy trace into evidence you can point to.",
    "topics": [
+    {
+     "id": "map",
+     "title": "All steps, all kinds",
+     "words": "signal acquisition processing pipeline workflow overview kinds types steps preprocessing used not yet open",
+     "related": {}
+    },
     {
      "id": "fourier",
      "title": "Fourier and sampling",

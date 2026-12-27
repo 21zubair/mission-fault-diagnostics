@@ -120,6 +120,17 @@
      i0 = panel in front, i1 = body, i2 = lit part, ih = fault. */
   /* the features: thin technical drawings that show what the page is about */
   const two = 'style="stroke-width:2.4px"'; Object.assign(topic, {
+    'engineering-map': () => l('M24 24L9 10M24 24L39 10M24 24L7 30M24 24L41 30M24 24V42') + c(24, 24, 7, Y) + c(9, 10, 5, W) + c(39, 10, 5, W) + c(7, 30, 5, W) + c(41, 30, 5, W) + c(24, 42, 5, H),
+    'engineering-mechanics': () => r(10, 4, 28, 15, Y) + l('M14 19V23L10 25L18 29L10 33L18 37L14 39V43', two) + l('M33 19V29M28 29H38V38M28 29V38M33 34V43', two) + r(30, 32, 6, 3, W) + l('M4 43H44', hs) + l('M43 6V17M43 6L40 9M43 6L46 9', `stroke="${H}" ${two}`),
+    'engineering-heat': () => l('M5 4V43H45') + p('M12 37L14 24Q24 20 34 7L38 20Q28 28 12 37Z', Y) + l('M14 24Q24 20 34 7', `stroke="${H}" ${two}`) + l('M12 37Q28 28 38 20', two),
+    'engineering-fluids': () => p('M2 10H14Q20 10 22 17H28Q30 10 38 10H46V38H38Q30 38 28 31H22Q20 38 14 38H2Z', Y) + l('M4 24H18M16 21L20 24L16 27M24 24H44M41 21L45 24L41 27', two) + l('M25 13V4', `stroke="${H}" ${two}`),
+    'engineering-aero': () => p('M7 27Q12 17 24 19Q36 21 45 30Q30 32 17 31Q8 31 7 27Z', Y) + l('M20 18V4M16 8L20 4L24 8', `stroke="${H}" ${two}`) + l('M2 40L14 36M20 42L34 40M3 14L10 13'),
+    'engineering-cfd': () => r(3, 5, 42, 38, W) + l('M3 14H45M3 23H45M3 32H45M13 5V43M23 5V43M33 5V43') + p('M9 25Q14 16 26 20L38 27Q22 31 11 29Z', H, `stroke="${H}"`),
+    'engineering-electrical': () => c(24, 24, 20, W) + c(24, 24, 9, Y) + r(21, 3, 6, 9, B) + `<g transform="rotate(120 24 24)">${r(21, 3, 6, 9, B)}</g><g transform="rotate(240 24 24)">${r(21, 3, 6, 9, B)}</g>` + l('M24 24L32 16', `stroke="${H}" ${two}`),
+    'engineering-electronics': () => l('M2 16H8L10 10L14 22L18 10L22 22L24 16H34', two) + l('M34 16H46M34 16V26M28 26H40M28 31H40M34 31V42M28 42H40', two) + c(34, 16, 2.6, H, `stroke="${H}"`),
+    'engineering-control': () => r(17, 5, 15, 11, Y) + r(33, 26, 12, 10, W) + c(8, 10.5, 5, W) + l('M13 10.5H17M32 10.5H39V26M33 31H8V15.5', two) + l('M5.5 10.5H10.5M8 8V13', `stroke="${H}" ${two}`) + l('M5 20L8 15.5L11 20', two),
+    'engineering-computing': () => r(4, 5, 40, 27, W) + l('M10 13L15 18L10 23M18 24H26', two) + r(30, 11, 9, 4, Y) + r(30, 18, 9, 4, H) + p('M18 32H30L33 42H15Z', Y),
+    'signals-map': () => [0, 1, 2, 3].map(i => r(3 + i * 11, 4 + i * 9.4, 10, 9, i === 3 ? H : i % 2 ? W : Y)).join('') + l('M13 8.6H19V13.4M24 18H30V22.8M35 27.4H41V32.2', two),
     'anatomy-tree': () => r(17, 3, 14, 9, Y) + l('M24 12V17M9 22V17H39V22M24 17V22') + r(3, 22, 12, 8, W) + r(18, 22, 12, 8, W) + r(33, 22, 12, 8, W) + l('M9 30V34M4 38V34H14V38M39 30V34M34 38V34H44V38') + r(1.5, 38, 5, 6, W) + r(11.5, 38, 5, 6, W) + r(31.5, 38, 5, 6, W) + r(41.5, 38, 5, 6, H),
     'tools-status': () => r(4, 5, 40, 38, W) + l('M4 17H44M4 30H44M24 5V43M34 5V43') + l('M26 11L28.5 14L32 8', two) + l('M36.5 8L41.5 14M41.5 8L36.5 14', `stroke="${H}" ${two}`) + l('M36 23.5L38.5 26.5L42 20.5', two) + l('M26.5 20.5L31.5 26.5M31.5 20.5L26.5 26.5', `stroke="${H}" ${two}`) + l('M8 11H19M8 23.5H17M8 36.5H20'),
     'code-public': () => r(3, 6, 42, 30, W) + l('M3 14H45') + l('M16 20L10 25L16 30M32 20L38 25L32 30M27 18L21 32', two) + p('M18 36H30L32 43H16Z', Y) + r(6, 8.6, 3, 3, H) + r(11, 8.6, 3, 3, Y),

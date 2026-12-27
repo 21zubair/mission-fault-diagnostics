@@ -1,0 +1,10 @@
+const test = require('node:test'), assert = require('node:assert'), near = (a, b, e = 4e-3) => assert.ok(Math.abs(a - b) <= Math.abs(b) * e, `${a} is not ${b}`);
+global.window = global; global.Course = require('../assets/js/course.js'); global.Lab = { define() { } }; require('../assets/js/labs/engineer.js'); const E = window.Eng;
+test('engineering formulas give the numbers of the pages', () => {
+  const v = E.vib(50, 7e5, .06, .01, 1500); near(v.f0, 18.83); near(v.n0, 1130); near(v.r, 1.3276); near(E.vib(50, 7e5, .06, .01, v.n0).X, .01 / 50 / .12); /* at resonance: 1 / (2 zeta) */
+  const w = E.venturi(.025, .1, .06, 25e4); near(w.v1, 3.183); near(w.v2, 8.842); near(25e4 - w.p2, 34024);
+  const b = E.brayton(20, 1500); near(b.T2s, 677.9); near(b.T2, 736.1); near(E.brayton(20, 1500, 288, .8).T2, 775.4); near(E.brayton(20, 1500, 288, 1, 1).eta, 1 - 20 ** -(2 / 7), 1e-9); assert.ok(b.eta < b.ideal && b.w > 0);
+  const t = E.tri(10, 12, 40, 2); near(t.u, 50.27); near(t.W, 50.7); near(t.phi, 7.55, .01); near(E.motor(50, 2, .03).n, 1455); near(E.rc(1e4, 22e-9, 50).fc, 723.4); near(E.rc(1e4, 22e-9, 723.4).g, Math.SQRT1_2);
+  near(Math.sqrt(3) * 400 * 20 * .85, 11778); near(Math.sqrt(4 * 1.38e-23 * 300 * 1e5 * 1e4), 4.07e-6, .01); near((25600 * 60) ** 2 / 2 / 1e9 / 60, 19.7, .01); near(.8 * .002 / 60, 2.667e-5); });
+test('advection: exact at Courant number 1, smeared below, unstable above', () => { const sum = a => a.reduce((s, x) => s + x, 0), top = a => Math.max(...a.map(Math.abs)); for (const k of ['up', 'lw']) { near(sum(E.advect(100, .5, 60, k)), sum(E.advect(100, .5, 0, k)), 1e-9); near(E.advect(100, 1, 40, k)[60], 1); } assert.ok(top(E.advect(100, .5, 80, 'up')) <= 1 + 1e-9); assert.ok(top(E.advect(100, 1.2, 150, 'up')) > 3); });
+test('controller: P alone leaves an error, I removes it, a lying sensor drives the speed up', () => { near(E.pid(1.5, 0, 0).Y[590], 2.1 / 3.1, .01); near(E.pid(1.5, 1, 0).Y[1199], 1, .02); near(E.pid(2, 2, 0, { gain: .8 }).Y[1199], 1.25, .03); });
