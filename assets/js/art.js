@@ -120,6 +120,9 @@
      i0 = panel in front, i1 = body, i2 = lit part, ih = fault. */
   /* the features: thin technical drawings that show what the page is about */
   const two = 'style="stroke-width:2.4px"'; Object.assign(topic, {
+    'anatomy-tree': () => r(17, 3, 14, 9, Y) + l('M24 12V17M9 22V17H39V22M24 17V22') + r(3, 22, 12, 8, W) + r(18, 22, 12, 8, W) + r(33, 22, 12, 8, W) + l('M9 30V34M4 38V34H14V38M39 30V34M34 38V34H44V38') + r(1.5, 38, 5, 6, W) + r(11.5, 38, 5, 6, W) + r(31.5, 38, 5, 6, W) + r(41.5, 38, 5, 6, H),
+    'tools-status': () => r(4, 5, 40, 38, W) + l('M4 17H44M4 30H44M24 5V43M34 5V43') + l('M26 11L28.5 14L32 8', two) + l('M36.5 8L41.5 14M41.5 8L36.5 14', `stroke="${H}" ${two}`) + l('M36 23.5L38.5 26.5L42 20.5', two) + l('M26.5 20.5L31.5 26.5M31.5 20.5L26.5 26.5', `stroke="${H}" ${two}`) + l('M8 11H19M8 23.5H17M8 36.5H20'),
+    'code-public': () => r(3, 6, 42, 30, W) + l('M3 14H45') + l('M16 20L10 25L16 30M32 20L38 25L32 30M27 18L21 32', two) + p('M18 36H30L32 43H16Z', Y) + r(6, 8.6, 3, 3, H) + r(11, 8.6, 3, 3, Y),
     'physics-rotation': () => c(24, 24, 18, W) + c(24, 24, 4, B) + l('M24 24L37 11', two) + c(37, 11, 4.4, H, `stroke="${H}"`) + l('M37 11L46 2M46 2H39M46 2V9', `stroke="${H}" ${two}`) + l('M11 36A18 18 0 0 0 24 42M24 42L19 38M24 42L19 45', two),
     'physics-strength': () => l('M4 16V30M44 16V30', hs) + p('M4 20Q24 34 44 20V26Q24 40 4 26Z', Y) + l('M24 4V24M18 18L24 25L30 18', `stroke="${H}" ${two}`) + p('M1 34H9L5 28ZM39 34H47L43 28Z', W),
     'physics-flow': () => p('M9 26Q14 16 25 18Q36 20 45 28Q30 31 18 30Q10 30 9 26Z', Y) + l('M2 12Q14 6 24 9T46 16', two) + l('M2 19Q8 10 22 12T46 21') + l('M2 36Q16 36 26 36T46 34', two) + l('M2 42H46'),

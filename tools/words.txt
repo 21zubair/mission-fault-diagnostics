@@ -37,12 +37,18 @@ bandpass
 bandt
 baraniuk
 bauler
+beamform
+beamforming
 bearng
 beforeend
 bently
 bibtex
+bicoheren
+bicoherence
 bidimensional
 bigend
+binar
+bispectrum
 bizjet
 bjtu
 bjut
@@ -69,24 +75,29 @@ camwear
 cardoso
 carriercrack
 cavitate
+cavitates
 cbear
 ceemdan
 centred
 cepi
 cepo
 cepstrum
+cfrp
 checkbox
 chirplet
 cingulate
 cjme
+classif
 cmapss
 cmpb
 cmse
+cmsx
 cobot
 cobotops
 coderun
 comp
 compind
+comput
 compwheel
 concat
 conengprac
@@ -119,6 +130,8 @@ datasets
 dateutil
 dcase
 dcmu
+decentrali
+decomp
 deconvolution
 delam
 denoising
@@ -150,6 +163,8 @@ entropies
 entropyhub
 envread
 epicyclic
+equivarian
+equivariant
 ercmvmde
 estogu
 eswa
@@ -163,14 +178,17 @@ featcalc
 featmap
 fedanchor
 fedavg
+federat
 femto
 feng
+fesi
 fibre
 fibres
 figsize
 filelist
 filename
 firtree
+flowlab
 fmea
 fmed
 fract
@@ -189,6 +207,7 @@ gebraeel
 gelu
 geom
 getattr
+gfrp
 gini
 github
 gradcam
@@ -199,6 +218,7 @@ graphkinds
 graphpass
 graphtest
 grassberger
+gromov
 groovewear
 guet
 gyrodynes
@@ -221,6 +241,7 @@ hifz
 higuchi
 hjorth
 hmfe
+hologr
 hosking
 hotbrake
 hotcorr
@@ -233,6 +254,7 @@ hudgins
 hust
 hustbearing
 hustgear
+hyperdimensional
 hyperedge
 hyperflatness
 hypergraph
@@ -246,6 +268,7 @@ iemdc
 ifdef
 ifsp
 ijmf
+imag
 imfe
 imfent
 impe
@@ -257,11 +280,13 @@ inffus
 infogram
 intershaft
 intro
+invarian
 isac
 isatra
 ised
 isermann
 isinstance
+ized
 jardine
 jdmd
 jiang
@@ -279,6 +304,7 @@ katex
 katz
 kelmarsh
 keydown
+keyways
 kgmax
 kgraph
 khaleghi
@@ -288,6 +314,7 @@ kiwisolver
 knccez
 knosys
 kolmogorov
+koopman
 kurtogram
 kvejxbg
 lacasa
@@ -311,6 +338,7 @@ luque
 machineries
 macropit
 mafaulda
+magnif
 mahalanobis
 mainbrg
 manis
@@ -321,7 +349,10 @@ marsquakes
 marwan
 maths
 matlab
+matmap
 matplotlib
+matrank
+matwhere
 mcsa
 mech
 mechatronics
@@ -340,6 +371,7 @@ minimax
 minmax
 misalign
 morabito
+morpholog
 motorfault
 mrmr
 multi
@@ -375,6 +407,7 @@ nist
 nonconvex
 nonstationary
 noopener
+normali
 noverlap
 novic
 nowrap
@@ -448,6 +481,7 @@ programme
 progressbar
 propfans
 proprotor
+prototyp
 pyodide
 pyparsing
 pyplot
@@ -500,6 +534,7 @@ runout
 rzef
 sadm
 sampen
+sampl
 sarj
 sawalhi
 saxena
@@ -522,6 +557,7 @@ settrace
 severities
 shao
 shap
+shapelet
 sharma
 shellcrack
 shen
@@ -529,6 +565,7 @@ shroudwear
 sidx
 sigkinds
 sigpro
+simplicial
 sizespeed
 sklearn
 skmax
@@ -548,6 +585,7 @@ spalls
 spatio
 specgram
 specread
+spect
 springbreak
 spurgear
 sqrt
@@ -566,10 +604,12 @@ subf
 subsynchronous
 sunpit
 superalloy
+superalloys
 susu
 symplectic
 synrel
 tabindex
+tabpfn
 tacholess
 tase
 tcyb
@@ -592,6 +632,7 @@ threadpoolctl
 thresholding
 tiltrotor
 timefreq
+timesnet
 tipdamage
 tiprub
 tmech
@@ -606,6 +647,7 @@ trans
 trendability
 triangularis
 triboint
+trispect
 tsfm
 tsfresh
 tsmc
@@ -643,6 +685,7 @@ vocab
 voraus
 wamp
 wasserstein
+wccoat
 wdcnn
 webcam
 wheelset

@@ -1,0 +1,4099 @@
+{
+ "components": [
+  {
+   "id": "windgear",
+   "unit": true,
+   "machines": [
+    "wind",
+    "floating"
+   ],
+   "name": "Wind turbine gearbox, complete",
+   "text": "From 15 turns per minute at the blades to 1,500 at the generator, in one planetary and two helical stages. Every ring, roller, screw and pipe has its name.",
+   "route": "machines-planetary",
+   "pieces": [
+    {
+     "id": "shrink",
+     "name": "Shrink disc",
+     "text": "Two cones squeeze the hollow shaft onto the main shaft. It carries the whole torque by friction.",
+     "made": "Heat-treated steel",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Connection to the main shaft"
+    },
+    {
+     "id": "shrinkscrews",
+     "name": "Shrink disc screws",
+     "text": "Pull the cones together. They are tightened in several rounds.",
+     "made": "Steel 10.9",
+     "n": 20,
+     "group": "Input from the rotor",
+     "of": "Connection to the main shaft"
+    },
+    {
+     "id": "lss",
+     "name": "Low-speed hollow shaft",
+     "text": "Brings the torque of the rotor into the planet carrier.",
+     "made": "Ductile iron or steel",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Connection to the main shaft"
+    },
+    {
+     "id": "carrierf",
+     "name": "Carrier plate, rotor side",
+     "text": "Holds the front ends of the three planet pins.",
+     "made": "Ductile iron EN-GJS-700-2",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Planet carrier"
+    },
+    {
+     "id": "carrierr",
+     "name": "Carrier plate, generator side",
+     "text": "Holds the rear ends of the pins.",
+     "made": "Ductile iron EN-GJS-700-2",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Planet carrier"
+    },
+    {
+     "id": "webs",
+     "name": "Carrier webs",
+     "text": "Join both plates. They must not twist, or the planets run askew.",
+     "made": "One casting with the plates",
+     "n": 3,
+     "group": "Input from the rotor",
+     "of": "Planet carrier"
+    },
+    {
+     "id": "cbfo",
+     "name": "Front carrier bearing: outer ring",
+     "text": "Carries the weight of the carrier and part of the rotor loads. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Front carrier bearing"
+    },
+    {
+     "id": "cbfi",
+     "name": "Front carrier bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Front carrier bearing"
+    },
+    {
+     "id": "cbfr",
+     "name": "Front carrier bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 24,
+     "group": "Input from the rotor",
+     "of": "Front carrier bearing"
+    },
+    {
+     "id": "cbfc",
+     "name": "Front carrier bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Front carrier bearing"
+    },
+    {
+     "id": "cbro",
+     "name": "Rear carrier bearing: outer ring",
+     "text": "Second support of the carrier. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Rear carrier bearing"
+    },
+    {
+     "id": "cbri",
+     "name": "Rear carrier bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Rear carrier bearing"
+    },
+    {
+     "id": "cbrr",
+     "name": "Rear carrier bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 22,
+     "group": "Input from the rotor",
+     "of": "Rear carrier bearing"
+    },
+    {
+     "id": "cbrc",
+     "name": "Rear carrier bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Input from the rotor",
+     "of": "Rear carrier bearing"
+    },
+    {
+     "id": "sealf",
+     "name": "Labyrinth seal",
+     "text": "Keeps oil in and dust out without touching the shaft, so it does not wear.",
+     "made": "Steel",
+     "n": 2,
+     "group": "Input from the rotor",
+     "of": "Planet carrier"
+    },
+    {
+     "id": "ringgear",
+     "name": "Ring gear",
+     "text": "99 teeth inside, fixed to the housing. The planets roll in it.",
+     "made": "Heat-treated or nitrided steel",
+     "n": 1,
+     "group": "Planetary stage",
+     "of": "Gears"
+    },
+    {
+     "id": "planets",
+     "name": "Planet gears",
+     "text": "39 teeth each. Every tooth bends in both directions, at the sun and at the ring.",
+     "made": "Case-hardened 18CrNiMo7-6",
+     "n": 3,
+     "group": "Planetary stage",
+     "of": "Gears"
+    },
+    {
+     "id": "sun",
+     "name": "Sun gear",
+     "text": "21 teeth. Meets three planets at once, so it collects the most load cycles.",
+     "made": "Case-hardened 18CrNiMo7-6",
+     "n": 1,
+     "group": "Planetary stage",
+     "of": "Gears"
+    },
+    {
+     "id": "ringscrews",
+     "name": "Ring gear screws",
+     "text": "Clamp housing, ring and rear housing together.",
+     "made": "Steel 10.9",
+     "n": 36,
+     "group": "Planetary stage",
+     "of": "Fixing"
+    },
+    {
+     "id": "pins",
+     "name": "Planet pins",
+     "text": "Axles of the planets. They bend a little under load.",
+     "made": "Case-hardened steel",
+     "n": 3,
+     "group": "Planetary stage",
+     "of": "Fixing"
+    },
+    {
+     "id": "pinlock",
+     "name": "Pin locks",
+     "text": "Stop the pins from turning or moving out.",
+     "made": "Steel",
+     "n": 3,
+     "group": "Planetary stage",
+     "of": "Fixing"
+    },
+    {
+     "id": "pbi",
+     "name": "Planet bearing: inner rings",
+     "text": "Sit on the pins. The load always presses on the same side.",
+     "made": "Hardened bearing steel",
+     "n": 3,
+     "group": "Planetary stage",
+     "of": "Planet bearings"
+    },
+    {
+     "id": "pbr",
+     "name": "Planet bearing: rollers",
+     "text": "Two rows of 18 in every planet. The planet itself is the outer ring.",
+     "made": "Hardened bearing steel",
+     "n": 108,
+     "group": "Planetary stage",
+     "of": "Planet bearings"
+    },
+    {
+     "id": "pbc",
+     "name": "Planet bearing: cages",
+     "text": "Guide the rollers while the whole bearing circles around the sun.",
+     "made": "Steel or brass",
+     "n": 9,
+     "group": "Planetary stage",
+     "of": "Planet bearings"
+    },
+    {
+     "id": "sunshaft",
+     "name": "Sun shaft",
+     "text": "Long and slim, so that the sun can centre itself between the planets.",
+     "made": "Alloy steel",
+     "n": 1,
+     "group": "Planetary stage",
+     "of": "Output of the stage"
+    },
+    {
+     "id": "spline",
+     "name": "Splined coupling",
+     "text": "30 small teeth join the sun shaft and the next stage and allow a small tilt.",
+     "made": "Hardened steel",
+     "n": 1,
+     "group": "Planetary stage",
+     "of": "Output of the stage"
+    },
+    {
+     "id": "pitchtube",
+     "name": "Pitch tube",
+     "text": "Runs through the whole gearbox. Cables or oil for the blade angle go through it.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Planetary stage",
+     "of": "Output of the stage"
+    },
+    {
+     "id": "hollow",
+     "name": "Hollow shaft",
+     "text": "Carries the large wheel and lets the pitch tube through.",
+     "made": "Alloy steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft"
+    },
+    {
+     "id": "wheel2",
+     "name": "Large wheel, stage 2",
+     "text": "82 helical teeth.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft"
+    },
+    {
+     "id": "key2",
+     "name": "Key or shrink fit",
+     "text": "Stops the wheel from slipping on its shaft.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft"
+    },
+    {
+     "id": "w2ao",
+     "name": "Hollow shaft bearing, rotor side: outer ring",
+     "text": "Holds the large wheel. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft bearing, rotor side"
+    },
+    {
+     "id": "w2ai",
+     "name": "Hollow shaft bearing, rotor side: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft bearing, rotor side"
+    },
+    {
+     "id": "w2ar",
+     "name": "Hollow shaft bearing, rotor side: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 18,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft bearing, rotor side"
+    },
+    {
+     "id": "w2ac",
+     "name": "Hollow shaft bearing, rotor side: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft bearing, rotor side"
+    },
+    {
+     "id": "w2bo",
+     "name": "Hollow shaft bearing, generator side: outer ring",
+     "text": "Second support, also takes the push of the helical teeth. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft bearing, generator side"
+    },
+    {
+     "id": "w2bi",
+     "name": "Hollow shaft bearing, generator side: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft bearing, generator side"
+    },
+    {
+     "id": "w2br",
+     "name": "Hollow shaft bearing, generator side: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 18,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft bearing, generator side"
+    },
+    {
+     "id": "w2bc",
+     "name": "Hollow shaft bearing, generator side: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Hollow shaft bearing, generator side"
+    },
+    {
+     "id": "ims",
+     "name": "Intermediate shaft",
+     "text": "Turns about 14 times faster than the rotor in this drawing.",
+     "made": "Alloy steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Intermediate shaft"
+    },
+    {
+     "id": "pinion2",
+     "name": "Pinion, stage 2",
+     "text": "23 teeth, cut into the shaft.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Intermediate shaft"
+    },
+    {
+     "id": "imao",
+     "name": "Intermediate bearing, rotor side: outer ring",
+     "text": "Holds the intermediate shaft. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Intermediate bearing, rotor side"
+    },
+    {
+     "id": "imai",
+     "name": "Intermediate bearing, rotor side: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Intermediate bearing, rotor side"
+    },
+    {
+     "id": "imar",
+     "name": "Intermediate bearing, rotor side: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 14,
+     "group": "Intermediate stage",
+     "of": "Intermediate bearing, rotor side"
+    },
+    {
+     "id": "imac",
+     "name": "Intermediate bearing, rotor side: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Intermediate bearing, rotor side"
+    },
+    {
+     "id": "imbo",
+     "name": "Intermediate bearing, generator side: outer ring",
+     "text": "Holds the intermediate shaft and its axial push. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Intermediate bearing, generator side"
+    },
+    {
+     "id": "imbi",
+     "name": "Intermediate bearing, generator side: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Intermediate bearing, generator side"
+    },
+    {
+     "id": "imbr",
+     "name": "Intermediate bearing, generator side: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 14,
+     "group": "Intermediate stage",
+     "of": "Intermediate bearing, generator side"
+    },
+    {
+     "id": "imbc",
+     "name": "Intermediate bearing, generator side: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Intermediate stage",
+     "of": "Intermediate bearing, generator side"
+    },
+    {
+     "id": "wheel3",
+     "name": "Large wheel, stage 3",
+     "text": "78 helical teeth on the intermediate shaft.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "Gears"
+    },
+    {
+     "id": "hss",
+     "name": "High-speed shaft",
+     "text": "Drives the generator, 1,000 to 1,800 turns per minute.",
+     "made": "Alloy steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "Gears"
+    },
+    {
+     "id": "pinion3",
+     "name": "High-speed pinion",
+     "text": "25 teeth. The fastest teeth in the box, sensitive to scuffing.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "Gears"
+    },
+    {
+     "id": "hsao",
+     "name": "High-speed bearing, rotor side: outer ring",
+     "text": "Light load and high speed: the rollers may skid. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "High-speed bearing, rotor side"
+    },
+    {
+     "id": "hsai",
+     "name": "High-speed bearing, rotor side: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "High-speed bearing, rotor side"
+    },
+    {
+     "id": "hsar",
+     "name": "High-speed bearing, rotor side: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 13,
+     "group": "High-speed stage",
+     "of": "High-speed bearing, rotor side"
+    },
+    {
+     "id": "hsac",
+     "name": "High-speed bearing, rotor side: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "High-speed bearing, rotor side"
+    },
+    {
+     "id": "hsbo",
+     "name": "High-speed bearing, generator side: outer ring",
+     "text": "Carries the pull of the last mesh. Often the first bearing to fail. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "High-speed bearing, generator side"
+    },
+    {
+     "id": "hsbi",
+     "name": "High-speed bearing, generator side: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "High-speed bearing, generator side"
+    },
+    {
+     "id": "hsbr",
+     "name": "High-speed bearing, generator side: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 13,
+     "group": "High-speed stage",
+     "of": "High-speed bearing, generator side"
+    },
+    {
+     "id": "hsbc",
+     "name": "High-speed bearing, generator side: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "High-speed bearing, generator side"
+    },
+    {
+     "id": "hsco",
+     "name": "Locating ball bearing: outer ring",
+     "text": "Takes the axial push of the helical teeth. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "Locating ball bearing"
+    },
+    {
+     "id": "hsci",
+     "name": "Locating ball bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "Locating ball bearing"
+    },
+    {
+     "id": "hscr",
+     "name": "Locating ball bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 11,
+     "group": "High-speed stage",
+     "of": "Locating ball bearing"
+    },
+    {
+     "id": "hscc",
+     "name": "Locating ball bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "Locating ball bearing"
+    },
+    {
+     "id": "hsseal",
+     "name": "Shaft seal, high-speed side",
+     "text": "Holds the oil at the fast end.",
+     "made": "Steel labyrinth or rubber lip",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "Output"
+    },
+    {
+     "id": "brake",
+     "name": "Brake disc",
+     "text": "Stops the rotor for service. On the fast side a small brake is enough.",
+     "made": "Steel",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "Output"
+    },
+    {
+     "id": "caliper",
+     "name": "Brake caliper",
+     "text": "Oil or springs press the pads against the disc.",
+     "made": "Cast iron, sinter pads",
+     "n": 1,
+     "group": "High-speed stage",
+     "of": "Output"
+    },
+    {
+     "id": "flange",
+     "name": "Coupling flange with screws",
+     "text": "Joins the gearbox to the elastic coupling of the generator.",
+     "made": "Steel",
+     "n": 9,
+     "group": "High-speed stage",
+     "of": "Output"
+    },
+    {
+     "id": "housef",
+     "name": "Front housing",
+     "text": "Carries the front bearing and closes the planetary stage.",
+     "made": "Ductile iron EN-GJS-400",
+     "n": 1,
+     "group": "Housing"
+    },
+    {
+     "id": "houser",
+     "name": "Rear housing",
+     "text": "Holds all shafts of the helical stages exactly in place.",
+     "made": "Ductile iron EN-GJS-400",
+     "n": 1,
+     "group": "Housing"
+    },
+    {
+     "id": "hscrews",
+     "name": "Housing screws",
+     "text": "Clamp the parts of the housing.",
+     "made": "Steel 8.8",
+     "n": 24,
+     "group": "Housing"
+    },
+    {
+     "id": "hscover",
+     "name": "Bearing cover with screws",
+     "text": "Closes the high-speed end and holds the bearing.",
+     "made": "Cast iron",
+     "n": 9,
+     "group": "Housing"
+    },
+    {
+     "id": "arms",
+     "name": "Torque arms",
+     "text": "Stop the whole gearbox from turning with the rotor.",
+     "made": "Ductile iron",
+     "n": 2,
+     "group": "Housing"
+    },
+    {
+     "id": "bushings",
+     "name": "Rubber bushings",
+     "text": "Let the gearbox move a little and swallow vibration.",
+     "made": "Rubber and steel",
+     "n": 2,
+     "group": "Housing"
+    },
+    {
+     "id": "inspect",
+     "name": "Inspection cover with screws",
+     "text": "Open it, and a camera can look at the teeth.",
+     "made": "Steel sheet",
+     "n": 7,
+     "group": "Housing"
+    },
+    {
+     "id": "breather",
+     "name": "Breather with dryer",
+     "text": "Warm oil needs air exchange. The dryer keeps water out.",
+     "made": "Plastic, silica gel",
+     "n": 2,
+     "group": "Housing"
+    },
+    {
+     "id": "lugs",
+     "name": "Lifting lugs",
+     "text": "A crane lifts the box of 10 to 20 tonnes here.",
+     "made": "Steel",
+     "n": 2,
+     "group": "Housing"
+    },
+    {
+     "id": "sump",
+     "name": "Oil sump",
+     "text": "Holds some hundred litres.",
+     "made": "Part of the housing",
+     "n": 1,
+     "group": "Oil system"
+    },
+    {
+     "id": "pump",
+     "name": "Oil pump",
+     "text": "Driven by a shaft or by a motor.",
+     "made": "Steel gears in cast iron",
+     "n": 1,
+     "group": "Oil system"
+    },
+    {
+     "id": "filter",
+     "name": "Oil filter",
+     "text": "Catches particles down to a few thousandths of a millimetre.",
+     "made": "Steel, glass-fibre paper",
+     "n": 2,
+     "group": "Oil system"
+    },
+    {
+     "id": "pipes",
+     "name": "Oil pipes",
+     "text": "Bring oil to the filter and to every mesh.",
+     "made": "Steel",
+     "n": 2,
+     "group": "Oil system"
+    },
+    {
+     "id": "nozzles",
+     "name": "Spray nozzles",
+     "text": "Spray oil straight into the teeth and bearings.",
+     "made": "Brass or steel",
+     "n": 6,
+     "group": "Oil system"
+    },
+    {
+     "id": "glass",
+     "name": "Oil level glass",
+     "text": "Shows the level and the colour of the oil.",
+     "made": "Glass",
+     "n": 1,
+     "group": "Oil system"
+    },
+    {
+     "id": "magnet",
+     "name": "Magnetic drain plug",
+     "text": "Collects steel flakes. A quick look tells a lot.",
+     "made": "Steel with a magnet",
+     "n": 1,
+     "group": "Oil system"
+    },
+    {
+     "id": "counter",
+     "name": "Particle counter",
+     "text": "Counts metal particles and their size while the machine runs.",
+     "made": "Sensor in the oil line",
+     "n": 1,
+     "group": "Oil system"
+    },
+    {
+     "id": "cooler",
+     "name": "Oil cooler",
+     "text": "Takes away the heat of the losses, 1 to 3% of the power.",
+     "made": "Aluminium fins",
+     "n": 10,
+     "group": "Oil system"
+    },
+    {
+     "id": "acc",
+     "name": "Acceleration sensors",
+     "text": "One near each important bearing and mesh.",
+     "made": "Piezo ceramic in steel",
+     "n": 6,
+     "group": "Sensors"
+    },
+    {
+     "id": "temp",
+     "name": "Temperature probes",
+     "text": "Stand close to the outer rings of the fast bearings.",
+     "made": "Pt100 in steel",
+     "n": 3,
+     "group": "Sensors"
+    },
+    {
+     "id": "speed",
+     "name": "Speed sensor",
+     "text": "Gives one or more pulses per turn, needed for order tracking.",
+     "made": "Magnetic sensor",
+     "n": 1,
+     "group": "Sensors"
+    },
+    {
+     "id": "cable",
+     "name": "Sensor cable",
+     "text": "Must be fixed well: a swinging cable makes its own signal.",
+     "made": "Shielded copper",
+     "n": 1,
+     "group": "Sensors"
+    }
+   ],
+   "faults": [
+    {
+     "id": "wec",
+     "piece": "hsai",
+     "name": "White etching cracks",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Cracks below the surface of the inner ring that open early in life.",
+     "why": "Still discussed: slip, short overloads, current and hydrogen from the oil.",
+     "see": "Envelope lines of the inner ring, particles in the oil."
+    },
+    {
+     "id": "hskid",
+     "piece": "hsbr",
+     "name": "Skidding of rollers",
+     "kind": "lube",
+     "first": true,
+     "what": "Rollers slide at low load and smear the raceway.",
+     "why": "High speed, little load, cold oil.",
+     "see": "High-frequency noise at start and at low power."
+    },
+    {
+     "id": "planetb",
+     "piece": "pbr",
+     "name": "Planet bearing damage",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Flakes break out on the loaded side of the pin.",
+     "why": "High load, little space, load that never changes its side.",
+     "see": "Hard to hear outside. Particle counter, planet averaging, envelope."
+    },
+    {
+     "id": "sunmp",
+     "piece": "sun",
+     "name": "Micropitting of the sun",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A grey, dull band on the flanks.",
+     "why": "Thin oil film at low speed.",
+     "see": "Slow growth of the mesh lines; seen by camera."
+    },
+    {
+     "id": "ringpit",
+     "piece": "ringgear",
+     "name": "Broken tooth of the ring",
+     "kind": "overload",
+     "first": false,
+     "what": "A tooth breaks and falls into the mesh.",
+     "why": "Overload in storms or a hard inclusion.",
+     "see": "Pulse at the planet pass rate."
+    },
+    {
+     "id": "scuff",
+     "piece": "pinion3",
+     "name": "Scuffing of the fast pinion",
+     "kind": "lube",
+     "first": false,
+     "what": "The film breaks and the teeth weld and tear for a moment.",
+     "why": "Hot or wrong oil, a blocked nozzle.",
+     "see": "Higher mesh lines, higher oil temperature."
+    },
+    {
+     "id": "leak",
+     "piece": "hsseal",
+     "name": "Oil leak",
+     "kind": "wear",
+     "first": false,
+     "what": "Oil leaves at the fast end and can reach the brake.",
+     "why": "Worn or hard seal, blocked breather.",
+     "see": "Level glass, oil on the floor."
+    },
+    {
+     "id": "fclog",
+     "piece": "filter",
+     "name": "Blocked filter",
+     "kind": "wear",
+     "first": false,
+     "what": "The bypass opens, dirty oil goes to the bearings.",
+     "why": "Water, old oil, much wear.",
+     "see": "Pressure across the filter."
+    },
+    {
+     "id": "bush",
+     "piece": "bushings",
+     "name": "Worn bushings",
+     "kind": "wear",
+     "first": false,
+     "what": "The box moves too far and pulls the coupling out of line.",
+     "why": "Age, heat, ozone.",
+     "see": "Low-frequency movement grows; lines at 1× and 2× of the fast shaft."
+    }
+   ]
+  },
+  {
+   "id": "turbofan",
+   "unit": true,
+   "machines": [
+    "airliner",
+    "cargo",
+    "bizjet",
+    "awacs"
+   ],
+   "name": "Turbofan engine, complete",
+   "text": "The engine of an airliner. A slow rotor with fan and low-pressure turbine turns inside a fast rotor with compressor and high-pressure turbine. Two rotors, five bearings, more than a thousand blades.",
+   "route": "machines-aero-engine",
+   "pieces": [
+    {
+     "id": "spinner",
+     "name": "Spinner",
+     "text": "Leads the air into the fan. Its rubber tip or spin throws off ice.",
+     "made": "Aluminium or composite",
+     "n": 1,
+     "group": "Fan",
+     "of": "Fan rotor"
+    },
+    {
+     "id": "fanblades",
+     "name": "Fan blades",
+     "text": "Make most of the thrust. Each one pulls at its root like a loaded truck.",
+     "made": "Titanium or carbon fibre",
+     "n": 20,
+     "group": "Fan",
+     "of": "Fan rotor"
+    },
+    {
+     "id": "fandisc",
+     "name": "Fan disc",
+     "text": "Holds all blades. If it bursts, no casing can stop it.",
+     "made": "Titanium Ti-6Al-4V",
+     "n": 1,
+     "group": "Fan",
+     "of": "Fan rotor"
+    },
+    {
+     "id": "fanbolts",
+     "name": "Fan disc bolts",
+     "text": "Join the disc and the slow shaft.",
+     "made": "Nickel alloy",
+     "n": 16,
+     "group": "Fan",
+     "of": "Fan rotor"
+    },
+    {
+     "id": "fancase",
+     "name": "Fan case",
+     "text": "Must catch a lost blade.",
+     "made": "Aluminium with aramid or composite",
+     "n": 1,
+     "group": "Fan",
+     "of": "Fan stator"
+    },
+    {
+     "id": "abrad",
+     "name": "Rub strip",
+     "text": "The blades may cut into it. So the gap stays small.",
+     "made": "Soft filled resin",
+     "n": 1,
+     "group": "Fan",
+     "of": "Fan stator"
+    },
+    {
+     "id": "ogv",
+     "name": "Outlet guide vanes",
+     "text": "Take the spin out of the cold air.",
+     "made": "Aluminium or composite",
+     "n": 40,
+     "group": "Fan",
+     "of": "Fan stator"
+    },
+    {
+     "id": "splitter",
+     "name": "Splitter ring",
+     "text": "Divides the air: about nine tenths go around the core.",
+     "made": "Titanium",
+     "n": 1,
+     "group": "Fan",
+     "of": "Fan stator"
+    },
+    {
+     "id": "struts",
+     "name": "Frame struts",
+     "text": "Carry the loads of the front bearings outwards.",
+     "made": "Titanium",
+     "n": 8,
+     "group": "Fan",
+     "of": "Fan stator"
+    },
+    {
+     "id": "lpcr",
+     "name": "Rotor blades",
+     "text": "Three rows on the slow shaft lift the pressure a little.",
+     "made": "Titanium",
+     "n": 90,
+     "group": "Low-pressure compressor"
+    },
+    {
+     "id": "lpcs",
+     "name": "Stator vanes",
+     "text": "Turn the air back before the next row.",
+     "made": "Titanium or aluminium",
+     "n": 96,
+     "group": "Low-pressure compressor"
+    },
+    {
+     "id": "lpcd",
+     "name": "Drum",
+     "text": "Carries the three rows.",
+     "made": "Titanium",
+     "n": 1,
+     "group": "Low-pressure compressor"
+    },
+    {
+     "id": "igv",
+     "name": "Inlet guide vanes",
+     "text": "Turn to match the air to the speed of the engine.",
+     "made": "Titanium",
+     "n": 28,
+     "group": "High-pressure compressor"
+    },
+    {
+     "id": "hpcr",
+     "name": "Rotor blades",
+     "text": "Nine rows. The air gets above 500 °C here.",
+     "made": "Titanium in front, nickel at the back",
+     "n": 324,
+     "group": "High-pressure compressor"
+    },
+    {
+     "id": "hpcs",
+     "name": "Stator vanes",
+     "text": "Eight rows between the rotor rows.",
+     "made": "Steel or nickel alloy",
+     "n": 296,
+     "group": "High-pressure compressor"
+    },
+    {
+     "id": "hpcd",
+     "name": "Drum of discs",
+     "text": "Turns with 10,000 rpm or more.",
+     "made": "Titanium and nickel, welded",
+     "n": 1,
+     "group": "High-pressure compressor"
+    },
+    {
+     "id": "vsv",
+     "name": "Rings of the variable vanes",
+     "text": "Move the front vanes. A stuck ring brings the engine near a surge.",
+     "made": "Steel",
+     "n": 60,
+     "group": "High-pressure compressor"
+    },
+    {
+     "id": "hpccase",
+     "name": "Compressor case",
+     "text": "Keeps the gap at the blade tips small.",
+     "made": "Titanium and nickel alloy",
+     "n": 1,
+     "group": "High-pressure compressor"
+    },
+    {
+     "id": "bleed",
+     "name": "Bleed air rings and duct",
+     "text": "Take air for the cabin and against ice.",
+     "made": "Titanium",
+     "n": 3,
+     "group": "High-pressure compressor"
+    },
+    {
+     "id": "diffuser",
+     "name": "Diffuser",
+     "text": "Slows the air down before the flame.",
+     "made": "Nickel alloy",
+     "n": 1,
+     "group": "Combustor"
+    },
+    {
+     "id": "linero",
+     "name": "Outer liner",
+     "text": "Flame inside, cooling air through thousands of tiny holes.",
+     "made": "Cobalt or nickel alloy, ceramic coat",
+     "n": 1,
+     "group": "Combustor"
+    },
+    {
+     "id": "lineri",
+     "name": "Inner liner",
+     "text": "The other wall of the ring-shaped fire.",
+     "made": "Cobalt or nickel alloy, ceramic coat",
+     "n": 1,
+     "group": "Combustor"
+    },
+    {
+     "id": "nozzles",
+     "name": "Fuel nozzles",
+     "text": "Spray the fuel. A blocked one makes a cold streak and its neighbours hot ones.",
+     "made": "Steel and nickel alloy",
+     "n": 36,
+     "group": "Combustor"
+    },
+    {
+     "id": "manifold",
+     "name": "Fuel ring",
+     "text": "Feeds all nozzles alike.",
+     "made": "Steel tube",
+     "n": 1,
+     "group": "Combustor"
+    },
+    {
+     "id": "igniter",
+     "name": "Igniters",
+     "text": "Spark at the start, and in heavy rain.",
+     "made": "Nickel alloy, ceramic",
+     "n": 2,
+     "group": "Combustor"
+    },
+    {
+     "id": "combcase",
+     "name": "Combustor case",
+     "text": "Holds up to 40 times the pressure outside.",
+     "made": "Nickel alloy 718",
+     "n": 1,
+     "group": "Combustor"
+    },
+    {
+     "id": "ngv",
+     "name": "Nozzle guide vanes",
+     "text": "Meet the hottest gas, hotter than the melting point of their metal.",
+     "made": "Nickel or ceramic composite, cooled",
+     "n": 34,
+     "group": "High-pressure turbine"
+    },
+    {
+     "id": "hptb",
+     "name": "Turbine blades",
+     "text": "Drive the compressor. Air flows through channels inside.",
+     "made": "Single crystal nickel, ceramic coat",
+     "n": 46,
+     "group": "High-pressure turbine"
+    },
+    {
+     "id": "hptd",
+     "name": "Turbine disc",
+     "text": "Has a life limit in flights. Then it goes, even if it looks new.",
+     "made": "Nickel alloy from powder",
+     "n": 1,
+     "group": "High-pressure turbine"
+    },
+    {
+     "id": "shroud",
+     "name": "Shroud segments",
+     "text": "Form the ring around the blade tips.",
+     "made": "Nickel or ceramic composite",
+     "n": 20,
+     "group": "High-pressure turbine"
+    },
+    {
+     "id": "lptr",
+     "name": "Rotor blades",
+     "text": "Four rows take the rest of the energy for the fan.",
+     "made": "Nickel alloy or titanium aluminide",
+     "n": 160,
+     "group": "Low-pressure turbine"
+    },
+    {
+     "id": "lpts",
+     "name": "Stator vanes",
+     "text": "Turn the gas before each row.",
+     "made": "Nickel alloy",
+     "n": 144,
+     "group": "Low-pressure turbine"
+    },
+    {
+     "id": "lptd",
+     "name": "Discs",
+     "text": "Drive the slow shaft.",
+     "made": "Nickel alloy 718",
+     "n": 4,
+     "group": "Low-pressure turbine"
+    },
+    {
+     "id": "lptcase",
+     "name": "Turbine case",
+     "text": "Must also catch a broken blade.",
+     "made": "Nickel alloy",
+     "n": 1,
+     "group": "Low-pressure turbine"
+    },
+    {
+     "id": "trf",
+     "name": "Rear frame",
+     "text": "Holds the rear bearing with ten struts.",
+     "made": "Nickel alloy",
+     "n": 11,
+     "group": "Low-pressure turbine"
+    },
+    {
+     "id": "cone",
+     "name": "Exhaust cone",
+     "text": "Lets the gas come together smoothly.",
+     "made": "Nickel or titanium",
+     "n": 1,
+     "group": "Low-pressure turbine"
+    },
+    {
+     "id": "nozzle",
+     "name": "Core nozzle",
+     "text": "Turns the last pressure into speed.",
+     "made": "Titanium or nickel",
+     "n": 1,
+     "group": "Low-pressure turbine"
+    },
+    {
+     "id": "lpshaft",
+     "name": "Low-pressure shaft",
+     "text": "Long and slim, runs through the whole engine.",
+     "made": "High-strength steel",
+     "n": 1,
+     "group": "Shafts and bearings"
+    },
+    {
+     "id": "hpshaft",
+     "name": "High-pressure shaft",
+     "text": "Short and wide, turns two to four times faster.",
+     "made": "Nickel alloy",
+     "n": 1,
+     "group": "Shafts and bearings"
+    },
+    {
+     "id": "b1o",
+     "name": "Bearing 1, ball: outer ring",
+     "text": "Takes the thrust of the fan rotor. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 1, ball"
+    },
+    {
+     "id": "b1i",
+     "name": "Bearing 1, ball: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 1, ball"
+    },
+    {
+     "id": "b1r",
+     "name": "Bearing 1, ball: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 13,
+     "group": "Shafts and bearings",
+     "of": "Bearing 1, ball"
+    },
+    {
+     "id": "b1c",
+     "name": "Bearing 1, ball: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 1, ball"
+    },
+    {
+     "id": "b2o",
+     "name": "Bearing 2, roller: outer ring",
+     "text": "Supports the slow shaft at the front. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 2, roller"
+    },
+    {
+     "id": "b2i",
+     "name": "Bearing 2, roller: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 2, roller"
+    },
+    {
+     "id": "b2r",
+     "name": "Bearing 2, roller: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 16,
+     "group": "Shafts and bearings",
+     "of": "Bearing 2, roller"
+    },
+    {
+     "id": "b2c",
+     "name": "Bearing 2, roller: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 2, roller"
+    },
+    {
+     "id": "b3o",
+     "name": "Bearing 3, ball: outer ring",
+     "text": "Takes the thrust of the fast rotor. Fast, hot, highly loaded. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 3, ball"
+    },
+    {
+     "id": "b3i",
+     "name": "Bearing 3, ball: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 3, ball"
+    },
+    {
+     "id": "b3r",
+     "name": "Bearing 3, ball: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 15,
+     "group": "Shafts and bearings",
+     "of": "Bearing 3, ball"
+    },
+    {
+     "id": "b3c",
+     "name": "Bearing 3, ball: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 3, ball"
+    },
+    {
+     "id": "b4o",
+     "name": "Bearing 4, roller: outer ring",
+     "text": "Sits below the combustor and the turbine, in the hottest place. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 4, roller"
+    },
+    {
+     "id": "b4i",
+     "name": "Bearing 4, roller: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 4, roller"
+    },
+    {
+     "id": "b4r",
+     "name": "Bearing 4, roller: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 18,
+     "group": "Shafts and bearings",
+     "of": "Bearing 4, roller"
+    },
+    {
+     "id": "b4c",
+     "name": "Bearing 4, roller: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 4, roller"
+    },
+    {
+     "id": "b5o",
+     "name": "Bearing 5, roller: outer ring",
+     "text": "Supports the slow shaft at the rear. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 5, roller"
+    },
+    {
+     "id": "b5i",
+     "name": "Bearing 5, roller: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 5, roller"
+    },
+    {
+     "id": "b5r",
+     "name": "Bearing 5, roller: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 16,
+     "group": "Shafts and bearings",
+     "of": "Bearing 5, roller"
+    },
+    {
+     "id": "b5c",
+     "name": "Bearing 5, roller: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Shafts and bearings",
+     "of": "Bearing 5, roller"
+    },
+    {
+     "id": "seals",
+     "name": "Carbon and labyrinth seals",
+     "text": "Keep the oil in its chambers with a little air pressure.",
+     "made": "Carbon, steel",
+     "n": 5,
+     "group": "Shafts and bearings"
+    },
+    {
+     "id": "igb",
+     "name": "Inlet gearbox",
+     "text": "Two bevel gears take power from the fast shaft.",
+     "made": "Case-hardened steel",
+     "n": 2,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "radial",
+     "name": "Radial shaft",
+     "text": "Brings the power down. The starter turns the engine through it.",
+     "made": "Alloy steel",
+     "n": 1,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "agbgears",
+     "name": "Gears of the accessory gearbox",
+     "text": "One gear for each device.",
+     "made": "Case-hardened steel",
+     "n": 6,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "agbbrg",
+     "name": "Bearings of the accessory gearbox",
+     "text": "Small and fast.",
+     "made": "Bearing steel",
+     "n": 12,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "agbhouse",
+     "name": "Housing",
+     "text": "Carries all devices.",
+     "made": "Aluminium or magnesium",
+     "n": 1,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "starter",
+     "name": "Air starter",
+     "text": "Compressed air brings the engine to about a quarter of its speed.",
+     "made": "Steel, small turbine",
+     "n": 1,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "fuelpump",
+     "name": "Fuel pump with metering unit",
+     "text": "Pressure and dose of the fuel.",
+     "made": "Aluminium, steel",
+     "n": 1,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "oilpump",
+     "name": "Oil pump",
+     "text": "Feeds the bearings and sucks the oil back.",
+     "made": "Steel gears",
+     "n": 1,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "hydpump",
+     "name": "Hydraulic pump",
+     "text": "Power for flaps and landing gear.",
+     "made": "Steel, nine pistons",
+     "n": 1,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "gen",
+     "name": "Generator",
+     "text": "Electric power for the aircraft, about 90 kW and more.",
+     "made": "Copper, steel, magnets",
+     "n": 1,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "pma",
+     "name": "Small generator for the control",
+     "text": "Keeps the engine computer alive even when all else fails.",
+     "made": "Permanent magnets",
+     "n": 1,
+     "group": "Accessory drive"
+    },
+    {
+     "id": "oiltank",
+     "name": "Oil tank",
+     "text": "About 20 litres for a whole flight.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Oil, control and sensors"
+    },
+    {
+     "id": "oilfilter",
+     "name": "Oil filter",
+     "text": "Its pressure drop is watched.",
+     "made": "Glass fibre",
+     "n": 1,
+     "group": "Oil, control and sensors"
+    },
+    {
+     "id": "hx",
+     "name": "Fuel and oil heat exchanger",
+     "text": "Fuel cools the oil, the oil keeps the fuel from freezing.",
+     "made": "Aluminium",
+     "n": 1,
+     "group": "Oil, control and sensors"
+    },
+    {
+     "id": "chip",
+     "name": "Magnetic chip detectors",
+     "text": "Collect flakes from bearings and gears.",
+     "made": "Magnet in steel",
+     "n": 3,
+     "group": "Oil, control and sensors"
+    },
+    {
+     "id": "eec",
+     "name": "Engine computer",
+     "text": "Controls everything and stores the data.",
+     "made": "Electronics, two channels",
+     "n": 1,
+     "group": "Oil, control and sensors"
+    },
+    {
+     "id": "harness",
+     "name": "Cable harness",
+     "text": "A chafed cable is a common cause of false alarms.",
+     "made": "Copper, heat-proof",
+     "n": 1,
+     "group": "Oil, control and sensors"
+    },
+    {
+     "id": "vib",
+     "name": "Vibration sensors",
+     "text": "One in front, one at the turbine.",
+     "made": "Piezo ceramic",
+     "n": 2,
+     "group": "Oil, control and sensors"
+    },
+    {
+     "id": "egt",
+     "name": "Exhaust gas temperature probes",
+     "text": "Their mean value shows how healthy the engine is.",
+     "made": "Thermocouples",
+     "n": 8,
+     "group": "Oil, control and sensors"
+    },
+    {
+     "id": "speedp",
+     "name": "Speed sensors",
+     "text": "One for each rotor: N1 and N2.",
+     "made": "Magnetic sensors",
+     "n": 2,
+     "group": "Oil, control and sensors"
+    },
+    {
+     "id": "mounts",
+     "name": "Engine mounts",
+     "text": "Bring the thrust into the wing.",
+     "made": "Titanium, steel",
+     "n": 2,
+     "group": "Oil, control and sensors"
+    }
+   ],
+   "faults": [
+    {
+     "id": "bird",
+     "piece": "fanblades",
+     "name": "Bird or ice strike",
+     "kind": "overload",
+     "first": true,
+     "what": "A blade is bent or notched.",
+     "why": "Birds at take-off, ice from the spinner.",
+     "see": "Jump of N1 vibration, eyes and camera."
+    },
+    {
+     "id": "hpcfod",
+     "piece": "hpcr",
+     "name": "Damage by small stones",
+     "kind": "overload",
+     "first": false,
+     "what": "Notches at the front edges, later cracks.",
+     "why": "Dust, stones, a lost screw.",
+     "see": "Borescope, less efficiency, surge."
+    },
+    {
+     "id": "b3spall",
+     "piece": "b3o",
+     "name": "Spall in bearing 3",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Flakes from the raceway.",
+     "why": "High load and speed, dirt in the oil.",
+     "see": "Chip detectors, envelope at N2, oil analysis."
+    },
+    {
+     "id": "hptburn",
+     "piece": "hptb",
+     "name": "Burned turbine blade",
+     "kind": "heat",
+     "first": true,
+     "what": "Coating flakes off, holes are blocked, the tip oxidises.",
+     "why": "Dust, hot streaks, many starts.",
+     "see": "Higher exhaust temperature, borescope."
+    },
+    {
+     "id": "disc",
+     "piece": "hptd",
+     "name": "Crack in a turbine disc",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A crack at a bolt hole or in the bore.",
+     "why": "Load cycles at every flight, a flaw from casting.",
+     "see": "Life limit, ultrasound and eddy current at overhaul."
+    },
+    {
+     "id": "coke",
+     "piece": "nozzles",
+     "name": "Coked fuel nozzle",
+     "kind": "heat",
+     "first": false,
+     "what": "Burned fuel changes the spray.",
+     "why": "Heat after shutdown.",
+     "see": "Uneven temperatures around the exhaust."
+    },
+    {
+     "id": "linercrack",
+     "piece": "linero",
+     "name": "Cracked liner",
+     "kind": "heat",
+     "first": false,
+     "what": "Cracks between cooling holes.",
+     "why": "Heating and cooling at every flight.",
+     "see": "Borescope."
+    },
+    {
+     "id": "sealleak",
+     "piece": "seals",
+     "name": "Oil leak at a seal",
+     "kind": "wear",
+     "first": false,
+     "what": "Oil burns in the engine or smells in the cabin.",
+     "why": "Worn carbon.",
+     "see": "Oil consumption, smell."
+    },
+    {
+     "id": "agbf",
+     "piece": "agbgears",
+     "name": "Damaged accessory gear",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A tooth breaks, one device stops.",
+     "why": "Resonance of a thin wheel.",
+     "see": "Chips, mesh frequency."
+    },
+    {
+     "id": "rub",
+     "piece": "abrad",
+     "name": "Fan rubs the case",
+     "kind": "assembly",
+     "first": false,
+     "what": "The strip is worn, the gap grows.",
+     "why": "Hard landing, unbalance.",
+     "see": "Vibration, thrust gets worse."
+    },
+    {
+     "id": "lptflutter",
+     "piece": "lptr",
+     "name": "Vibrating turbine blades",
+     "kind": "flow",
+     "first": false,
+     "what": "A row of thin blades swings and cracks.",
+     "why": "The gas excites a natural frequency.",
+     "see": "Blade tip timing."
+    }
+   ]
+  },
+  {
+   "id": "helidrive",
+   "unit": true,
+   "machines": [
+    "heli"
+   ],
+   "name": "Helicopter drive train, complete",
+   "text": "Two engines drive one main rotor and one tail rotor through three gearboxes. No part of this chain has a spare, so no other drive is watched so closely.",
+   "route": "machines-planetary",
+   "pieces": [
+    {
+     "id": "inshaft",
+     "name": "Engine shafts",
+     "text": "Bring about 6,000 to 20,000 turns per minute into the main gearbox.",
+     "made": "Steel",
+     "n": 2,
+     "group": "Input from the engines"
+    },
+    {
+     "id": "disccoup",
+     "name": "Disc couplings",
+     "text": "Bend a little at every turn, because engine and gearbox are never exactly in line.",
+     "made": "Stainless steel sheets",
+     "n": 4,
+     "group": "Input from the engines"
+    },
+    {
+     "id": "freewheel",
+     "name": "Freewheels",
+     "text": "Let the rotor turn on when an engine stops. Without them no safe landing without power.",
+     "made": "Hardened steel",
+     "n": 2,
+     "group": "Input from the engines"
+    },
+    {
+     "id": "inpinion",
+     "name": "Input bevel pinions",
+     "text": "Turn the direction from flat to upright.",
+     "made": "Case-hardened steel",
+     "n": 2,
+     "group": "Input from the engines"
+    },
+    {
+     "id": "inbo",
+     "name": "Input pinion bearing: outer ring",
+     "text": "Fast bearing with thrust from the bevel gear. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 2,
+     "group": "Input from the engines",
+     "of": "Input pinion bearing"
+    },
+    {
+     "id": "inbi",
+     "name": "Input pinion bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 2,
+     "group": "Input from the engines",
+     "of": "Input pinion bearing"
+    },
+    {
+     "id": "inbr",
+     "name": "Input pinion bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 11,
+     "group": "Input from the engines",
+     "of": "Input pinion bearing"
+    },
+    {
+     "id": "inbc",
+     "name": "Input pinion bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 2,
+     "group": "Input from the engines",
+     "of": "Input pinion bearing"
+    },
+    {
+     "id": "bull",
+     "name": "Large bevel wheel",
+     "text": "Joins the power of both engines.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Bevel stage"
+    },
+    {
+     "id": "sunh2",
+     "name": "Sun shaft",
+     "text": "Hollow shaft from the bevel wheel to the sun.",
+     "made": "Alloy steel",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Bevel stage"
+    },
+    {
+     "id": "lbo",
+     "name": "Lower shaft bearing: outer ring",
+     "text": "Holds the sun shaft. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Lower shaft bearing"
+    },
+    {
+     "id": "lbi",
+     "name": "Lower shaft bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Lower shaft bearing"
+    },
+    {
+     "id": "lbr",
+     "name": "Lower shaft bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 14,
+     "group": "Main gearbox",
+     "of": "Lower shaft bearing"
+    },
+    {
+     "id": "lbc",
+     "name": "Lower shaft bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Lower shaft bearing"
+    },
+    {
+     "id": "sunh",
+     "name": "Sun gear",
+     "text": "28 teeth, meets five planets.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Planetary stage"
+    },
+    {
+     "id": "planh",
+     "name": "Planet gears",
+     "text": "Thin rims, because every gram flies.",
+     "made": "Case-hardened steel",
+     "n": 5,
+     "group": "Main gearbox",
+     "of": "Planetary stage"
+    },
+    {
+     "id": "planb",
+     "name": "Planet bearings",
+     "text": "Balls or rollers inside the planets.",
+     "made": "Bearing steel",
+     "n": 120,
+     "group": "Main gearbox",
+     "of": "Planetary stage"
+    },
+    {
+     "id": "planp",
+     "name": "Planet pins",
+     "text": "Fixed in the carrier plate.",
+     "made": "Steel",
+     "n": 5,
+     "group": "Main gearbox",
+     "of": "Planetary stage"
+    },
+    {
+     "id": "ringh",
+     "name": "Ring gear",
+     "text": "Part of the housing.",
+     "made": "Case-hardened or nitrided steel",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Planetary stage"
+    },
+    {
+     "id": "carh",
+     "name": "Planet carrier",
+     "text": "A plate that turns with the rotor. Cracks here have led to accidents.",
+     "made": "Titanium or steel",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Planetary stage"
+    },
+    {
+     "id": "mast",
+     "name": "Rotor mast",
+     "text": "Carries the whole helicopter and the full torque.",
+     "made": "Steel or titanium",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Rotor mast"
+    },
+    {
+     "id": "mbo",
+     "name": "Mast bearing: outer ring",
+     "text": "Carries the lift of the rotor. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Mast bearing"
+    },
+    {
+     "id": "mbi",
+     "name": "Mast bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Mast bearing"
+    },
+    {
+     "id": "mbr",
+     "name": "Mast bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 16,
+     "group": "Main gearbox",
+     "of": "Mast bearing"
+    },
+    {
+     "id": "mbc",
+     "name": "Mast bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Mast bearing"
+    },
+    {
+     "id": "mgbh",
+     "name": "Housing",
+     "text": "Light, but sensitive to corrosion.",
+     "made": "Magnesium or aluminium",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Housing and mounts"
+    },
+    {
+     "id": "feet",
+     "name": "Struts to the airframe",
+     "text": "The helicopter hangs on these four rods.",
+     "made": "Titanium",
+     "n": 4,
+     "group": "Main gearbox",
+     "of": "Housing and mounts"
+    },
+    {
+     "id": "sumph",
+     "name": "Oil sump",
+     "text": "Some gearboxes must run 30 minutes without oil.",
+     "made": "Magnesium",
+     "n": 1,
+     "group": "Main gearbox",
+     "of": "Housing and mounts"
+    },
+    {
+     "id": "oph",
+     "name": "Oil pump",
+     "text": "Often two pumps, for safety.",
+     "made": "Steel gears",
+     "n": 1,
+     "group": "Devices of the main gearbox"
+    },
+    {
+     "id": "hyh",
+     "name": "Hydraulic pumps",
+     "text": "Power for the controls. Two separate systems.",
+     "made": "Steel",
+     "n": 2,
+     "group": "Devices of the main gearbox"
+    },
+    {
+     "id": "genh",
+     "name": "Generator",
+     "text": "Electric power.",
+     "made": "Copper and steel",
+     "n": 1,
+     "group": "Devices of the main gearbox"
+    },
+    {
+     "id": "fanh",
+     "name": "Oil cooler with fan",
+     "text": "Blows air through the cooler.",
+     "made": "Aluminium",
+     "n": 2,
+     "group": "Devices of the main gearbox"
+    },
+    {
+     "id": "swf",
+     "name": "Fixed ring with rods",
+     "text": "The pilot tilts and lifts it with three rods.",
+     "made": "Aluminium, steel",
+     "n": 4,
+     "group": "Rotor head",
+     "of": "Swashplate"
+    },
+    {
+     "id": "swb",
+     "name": "Swashplate bearing",
+     "text": "Joins the fixed and the turning ring.",
+     "made": "Bearing steel, grease",
+     "n": 24,
+     "group": "Rotor head",
+     "of": "Swashplate"
+    },
+    {
+     "id": "swr",
+     "name": "Turning ring",
+     "text": "Turns with the rotor and passes the tilt on.",
+     "made": "Aluminium",
+     "n": 1,
+     "group": "Rotor head",
+     "of": "Swashplate"
+    },
+    {
+     "id": "sciss",
+     "name": "Scissors",
+     "text": "Force the ring to turn with the mast.",
+     "made": "Steel",
+     "n": 3,
+     "group": "Rotor head",
+     "of": "Swashplate"
+    },
+    {
+     "id": "links",
+     "name": "Pitch links",
+     "text": "Turn each blade once per revolution up and down. Loose ends rattle.",
+     "made": "Steel or titanium",
+     "n": 4,
+     "group": "Rotor head",
+     "of": "Swashplate"
+    },
+    {
+     "id": "horn",
+     "name": "Pitch horns",
+     "text": "Levers at the blade grips.",
+     "made": "Titanium",
+     "n": 4,
+     "group": "Rotor head",
+     "of": "Swashplate"
+    },
+    {
+     "id": "hubh",
+     "name": "Hub",
+     "text": "Holds the blades against 20 to 40 tonnes each.",
+     "made": "Titanium or fibre composite",
+     "n": 5,
+     "group": "Rotor head",
+     "of": "Hub"
+    },
+    {
+     "id": "elasto",
+     "name": "Elastomeric bearings",
+     "text": "Let the blade move without oil. They age visibly.",
+     "made": "Rubber and steel in layers",
+     "n": 20,
+     "group": "Rotor head",
+     "of": "Hub"
+    },
+    {
+     "id": "grips",
+     "name": "Blade grips",
+     "text": "Clamp the blade roots.",
+     "made": "Titanium",
+     "n": 4,
+     "group": "Rotor head",
+     "of": "Hub"
+    },
+    {
+     "id": "damp",
+     "name": "Lead-lag dampers",
+     "text": "Stop the blades from swinging in the plane, which could shake the helicopter to pieces on the ground.",
+     "made": "Oil or rubber",
+     "n": 4,
+     "group": "Rotor head",
+     "of": "Hub"
+    },
+    {
+     "id": "mblade",
+     "name": "Roots of the main blades",
+     "text": "The full blades are much longer.",
+     "made": "Glass and carbon fibre, metal edge",
+     "n": 4,
+     "group": "Rotor head",
+     "of": "Hub"
+    },
+    {
+     "id": "tko",
+     "name": "Output bevel gear",
+     "text": "Takes power for the tail rotor.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "First part"
+    },
+    {
+     "id": "rbrake",
+     "name": "Rotor brake",
+     "text": "Stops the rotor on the ground.",
+     "made": "Steel",
+     "n": 2,
+     "group": "Tail drive",
+     "of": "First part"
+    },
+    {
+     "id": "tshaft",
+     "name": "Drive shafts",
+     "text": "Long, light and fast.",
+     "made": "Aluminium tubes",
+     "n": 3,
+     "group": "Tail drive",
+     "of": "First part"
+    },
+    {
+     "id": "tcoup",
+     "name": "Flexible couplings",
+     "text": "The tail boom bends in flight. The couplings follow.",
+     "made": "Stainless steel sheets",
+     "n": 12,
+     "group": "Tail drive",
+     "of": "First part"
+    },
+    {
+     "id": "hbo",
+     "name": "Hanger bearing: outer ring",
+     "text": "Holds the long shaft under the boom. Greased for life. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Hanger bearing"
+    },
+    {
+     "id": "hbi",
+     "name": "Hanger bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Hanger bearing"
+    },
+    {
+     "id": "hbr",
+     "name": "Hanger bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 9,
+     "group": "Tail drive",
+     "of": "Hanger bearing"
+    },
+    {
+     "id": "hbc",
+     "name": "Hanger bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Hanger bearing"
+    },
+    {
+     "id": "hang",
+     "name": "Bearing bracket",
+     "text": "Fixes the bearing to the boom.",
+     "made": "Aluminium",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "First part"
+    },
+    {
+     "id": "damper",
+     "name": "Damper ring",
+     "text": "Touches the shaft only when it swings at its critical speed.",
+     "made": "Soft material",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "First part"
+    },
+    {
+     "id": "igp",
+     "name": "Pair of bevel gears",
+     "text": "Turns the drive up along the fin.",
+     "made": "Case-hardened steel",
+     "n": 2,
+     "group": "Tail drive",
+     "of": "Intermediate gearbox"
+    },
+    {
+     "id": "igh",
+     "name": "Housing",
+     "text": "Splash oil, a small magnet plug.",
+     "made": "Magnesium",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Intermediate gearbox"
+    },
+    {
+     "id": "ishaft",
+     "name": "Inclined shaft",
+     "text": "Leads up to the tail gearbox.",
+     "made": "Aluminium tube",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Intermediate gearbox"
+    },
+    {
+     "id": "ibo",
+     "name": "Bearing of the inclined shaft: outer ring",
+     "text": "Holds the shaft in the fin. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Bearing of the inclined shaft"
+    },
+    {
+     "id": "ibi",
+     "name": "Bearing of the inclined shaft: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Bearing of the inclined shaft"
+    },
+    {
+     "id": "ibr",
+     "name": "Bearing of the inclined shaft: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 9,
+     "group": "Tail drive",
+     "of": "Bearing of the inclined shaft"
+    },
+    {
+     "id": "ibc",
+     "name": "Bearing of the inclined shaft: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Bearing of the inclined shaft"
+    },
+    {
+     "id": "tgp",
+     "name": "Pair of bevel gears",
+     "text": "Turns by 90 degrees and slows down.",
+     "made": "Case-hardened steel",
+     "n": 2,
+     "group": "Tail drive",
+     "of": "Tail gearbox"
+    },
+    {
+     "id": "tgh",
+     "name": "Housing",
+     "text": "Small, hot, far from the crew.",
+     "made": "Magnesium",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Tail gearbox"
+    },
+    {
+     "id": "tbo",
+     "name": "Tail rotor bearing: outer ring",
+     "text": "Carries the thrust of the tail rotor. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Tail rotor bearing"
+    },
+    {
+     "id": "tbi",
+     "name": "Tail rotor bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Tail rotor bearing"
+    },
+    {
+     "id": "tbr",
+     "name": "Tail rotor bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 11,
+     "group": "Tail drive",
+     "of": "Tail rotor bearing"
+    },
+    {
+     "id": "tbc",
+     "name": "Tail rotor bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Tail rotor bearing"
+    },
+    {
+     "id": "tmast",
+     "name": "Tail rotor shaft",
+     "text": "Hollow, the control rod runs inside.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Tail rotor"
+    },
+    {
+     "id": "thub",
+     "name": "Tail rotor hub",
+     "text": "Holds four blades.",
+     "made": "Titanium",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Tail rotor"
+    },
+    {
+     "id": "tblade",
+     "name": "Tail rotor blades",
+     "text": "Balance the torque of the main rotor.",
+     "made": "Glass and carbon fibre",
+     "n": 4,
+     "group": "Tail drive",
+     "of": "Tail rotor"
+    },
+    {
+     "id": "tspider",
+     "name": "Pitch spider",
+     "text": "Changes the angle of all blades together: this is how the pilot steers.",
+     "made": "Steel",
+     "n": 3,
+     "group": "Tail drive",
+     "of": "Tail rotor"
+    },
+    {
+     "id": "tail",
+     "name": "Line of the tail boom",
+     "text": "Shows where the boom lies.",
+     "made": "Drawn only as a line",
+     "n": 1,
+     "group": "Tail drive",
+     "of": "Tail rotor"
+    },
+    {
+     "id": "chiph",
+     "name": "Chip detectors",
+     "text": "A warning light comes on in the cockpit.",
+     "made": "Magnet with electric contact",
+     "n": 3,
+     "group": "Sensors"
+    },
+    {
+     "id": "acch",
+     "name": "Acceleration sensors",
+     "text": "Part of the health and usage monitoring system, HUMS.",
+     "made": "Piezo ceramic",
+     "n": 5,
+     "group": "Sensors"
+    }
+   ],
+   "faults": [
+    {
+     "id": "carcrack",
+     "piece": "carh",
+     "name": "Crack in the planet carrier",
+     "kind": "fatigue",
+     "first": true,
+     "what": "A crack starts at the edge of a pin hole.",
+     "why": "Notch, bending in every turn.",
+     "see": "Uneven sidebands of the planet mesh; hard to see otherwise."
+    },
+    {
+     "id": "planspall",
+     "piece": "planb",
+     "name": "Spall of a planet bearing",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Flakes break off; the planet can break too.",
+     "why": "High load in a thin rim.",
+     "see": "Chip detectors, separation methods, planet averaging."
+    },
+    {
+     "id": "bevelc",
+     "piece": "inpinion",
+     "name": "Crack of the bevel pinion",
+     "kind": "fatigue",
+     "first": false,
+     "what": "A crack runs through the thin web.",
+     "why": "Residual stress, corrosion pit.",
+     "see": "Time synchronous average, FM4."
+    },
+    {
+     "id": "mastb",
+     "piece": "mbo",
+     "name": "Mast bearing damage",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Slow bearing with high load spalls.",
+     "why": "Water in the grease or oil.",
+     "see": "Envelope at low speed, particles."
+    },
+    {
+     "id": "hangb",
+     "piece": "hbo",
+     "name": "Worn hanger bearing",
+     "kind": "lube",
+     "first": true,
+     "what": "Grease is gone, the bearing gets hot.",
+     "why": "Age, water.",
+     "see": "Temperature, 1× and 2× of the tail shaft."
+    },
+    {
+     "id": "coupf",
+     "piece": "tcoup",
+     "name": "Cracked coupling sheets",
+     "kind": "fatigue",
+     "first": false,
+     "what": "One sheet after the other breaks.",
+     "why": "Bad alignment.",
+     "see": "1× and 2× of the shaft, eyes."
+    },
+    {
+     "id": "tailb",
+     "piece": "tbo",
+     "name": "Tail gearbox bearing",
+     "kind": "overload",
+     "first": false,
+     "what": "The bearing fails and the control rod with it.",
+     "why": "Too much thrust, lost grease.",
+     "see": "Vibration trend, temperature."
+    },
+    {
+     "id": "swbf",
+     "piece": "swb",
+     "name": "Swashplate bearing",
+     "kind": "lube",
+     "first": false,
+     "what": "Rough running, wear.",
+     "why": "Water, missing grease.",
+     "see": "Force on the controls, vibration at 1P."
+    },
+    {
+     "id": "elf",
+     "piece": "elasto",
+     "name": "Aged rubber bearing",
+     "kind": "wear",
+     "first": false,
+     "what": "Rubber crumbs, cracks between the layers.",
+     "why": "Sun, oil, cold.",
+     "see": "Eyes."
+    },
+    {
+     "id": "dampf",
+     "piece": "damp",
+     "name": "Weak damper",
+     "kind": "wear",
+     "first": false,
+     "what": "One blade swings more than the others.",
+     "why": "Leak, aged rubber.",
+     "see": "1P sideways, danger of ground resonance."
+    },
+    {
+     "id": "oill",
+     "piece": "mgbh",
+     "name": "Loss of oil",
+     "kind": "lube",
+     "first": false,
+     "what": "The gears run dry within minutes.",
+     "why": "Broken stud, leaking cooler.",
+     "see": "Pressure and temperature."
+    }
+   ]
+  },
+  {
+   "id": "cardrive",
+   "unit": true,
+   "machines": [
+    "piston"
+   ],
+   "name": "Car drive line, complete",
+   "text": "Clutch, five-speed gearbox, propeller shaft and rear axle of a car with rear-wheel drive. The complete way of the torque from the engine to the wheels.",
+   "route": "machines-gear",
+   "pieces": [
+    {
+     "id": "flywheel",
+     "name": "Flywheel with starter ring",
+     "text": "Smooths the engine. The starter grips its teeth.",
+     "made": "Cast iron, steel",
+     "n": 2,
+     "group": "Clutch"
+    },
+    {
+     "id": "clutchdisc",
+     "name": "Clutch disc",
+     "text": "Pressed between flywheel and plate, it carries the torque by friction.",
+     "made": "Steel with friction lining",
+     "n": 2,
+     "group": "Clutch"
+    },
+    {
+     "id": "springsc",
+     "name": "Torsion springs",
+     "text": "Swallow the shaking of the engine.",
+     "made": "Spring steel",
+     "n": 6,
+     "group": "Clutch"
+    },
+    {
+     "id": "pressure",
+     "name": "Pressure plate",
+     "text": "Presses on the disc.",
+     "made": "Cast iron",
+     "n": 1,
+     "group": "Clutch"
+    },
+    {
+     "id": "diaphragm",
+     "name": "Diaphragm spring",
+     "text": "Eighteen fingers. Press the middle, and the edge lets go.",
+     "made": "Spring steel",
+     "n": 18,
+     "group": "Clutch"
+    },
+    {
+     "id": "cover",
+     "name": "Clutch cover",
+     "text": "Holds plate and spring, screwed to the flywheel.",
+     "made": "Steel sheet",
+     "n": 1,
+     "group": "Clutch"
+    },
+    {
+     "id": "relo",
+     "name": "Release bearing: outer ring",
+     "text": "Pushes on the turning fingers when you press the pedal. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Clutch",
+     "of": "Release bearing"
+    },
+    {
+     "id": "reli",
+     "name": "Release bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Clutch",
+     "of": "Release bearing"
+    },
+    {
+     "id": "relr",
+     "name": "Release bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 12,
+     "group": "Clutch",
+     "of": "Release bearing"
+    },
+    {
+     "id": "relc",
+     "name": "Release bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Clutch",
+     "of": "Release bearing"
+    },
+    {
+     "id": "fork",
+     "name": "Release fork",
+     "text": "Moves the release bearing.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Clutch"
+    },
+    {
+     "id": "input",
+     "name": "Input shaft",
+     "text": "Brings the engine speed into the box.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Input"
+    },
+    {
+     "id": "constant",
+     "name": "Constant gear pair",
+     "text": "Always in mesh, drives the layshaft.",
+     "made": "Case-hardened steel",
+     "n": 2,
+     "group": "Gearbox",
+     "of": "Input"
+    },
+    {
+     "id": "inbgo",
+     "name": "Input bearing: outer ring",
+     "text": "Holds the input shaft in the housing. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Input bearing"
+    },
+    {
+     "id": "inbgi",
+     "name": "Input bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Input bearing"
+    },
+    {
+     "id": "inbgr",
+     "name": "Input bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 9,
+     "group": "Gearbox",
+     "of": "Input bearing"
+    },
+    {
+     "id": "inbgc",
+     "name": "Input bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Input bearing"
+    },
+    {
+     "id": "layshaft",
+     "name": "Layshaft",
+     "text": "Carries the small wheels of all gears.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft"
+    },
+    {
+     "id": "g1l",
+     "name": "First gear, wheel on the layshaft",
+     "text": "17 teeth.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft"
+    },
+    {
+     "id": "g2l",
+     "name": "Second gear, wheel on the layshaft",
+     "text": "22 teeth.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft"
+    },
+    {
+     "id": "g3l",
+     "name": "Third gear, wheel on the layshaft",
+     "text": "28 teeth.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft"
+    },
+    {
+     "id": "g4l",
+     "name": "Fourth gear, wheel on the layshaft",
+     "text": "35 teeth.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft"
+    },
+    {
+     "id": "lyao",
+     "name": "Layshaft bearing, front: outer ring",
+     "text": "Holds the layshaft. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft bearing, front"
+    },
+    {
+     "id": "lyai",
+     "name": "Layshaft bearing, front: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft bearing, front"
+    },
+    {
+     "id": "lyar",
+     "name": "Layshaft bearing, front: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 10,
+     "group": "Gearbox",
+     "of": "Layshaft bearing, front"
+    },
+    {
+     "id": "lyac",
+     "name": "Layshaft bearing, front: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft bearing, front"
+    },
+    {
+     "id": "lybo",
+     "name": "Layshaft bearing, rear: outer ring",
+     "text": "Carries most load in first and second gear. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft bearing, rear"
+    },
+    {
+     "id": "lybi",
+     "name": "Layshaft bearing, rear: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft bearing, rear"
+    },
+    {
+     "id": "lybr",
+     "name": "Layshaft bearing, rear: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 10,
+     "group": "Gearbox",
+     "of": "Layshaft bearing, rear"
+    },
+    {
+     "id": "lybc",
+     "name": "Layshaft bearing, rear: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Layshaft bearing, rear"
+    },
+    {
+     "id": "output",
+     "name": "Output shaft",
+     "text": "The loose wheels turn on it until one is locked.",
+     "made": "Alloy steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Output shaft"
+    },
+    {
+     "id": "g1",
+     "name": "First gear, loose wheel",
+     "text": "46 teeth: slow and strong.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Output shaft"
+    },
+    {
+     "id": "g2",
+     "name": "Second gear, loose wheel",
+     "text": "41 teeth.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Output shaft"
+    },
+    {
+     "id": "g3",
+     "name": "Third gear, loose wheel",
+     "text": "35 teeth.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Output shaft"
+    },
+    {
+     "id": "g4",
+     "name": "Fourth gear, loose wheel",
+     "text": "28 teeth.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Output shaft"
+    },
+    {
+     "id": "needles",
+     "name": "Needle bearings",
+     "text": "Thin rollers between the loose wheels and the shaft.",
+     "made": "Bearing steel",
+     "n": 64,
+     "group": "Gearbox",
+     "of": "Output shaft"
+    },
+    {
+     "id": "oubo",
+     "name": "Output bearing: outer ring",
+     "text": "Holds the shaft at the rear. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Output bearing"
+    },
+    {
+     "id": "oubi",
+     "name": "Output bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Output bearing"
+    },
+    {
+     "id": "oubr",
+     "name": "Output bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 9,
+     "group": "Gearbox",
+     "of": "Output bearing"
+    },
+    {
+     "id": "oubc",
+     "name": "Output bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Output bearing"
+    },
+    {
+     "id": "synh",
+     "name": "Hubs",
+     "text": "Sit fixed on the shaft.",
+     "made": "Steel",
+     "n": 3,
+     "group": "Gearbox",
+     "of": "Synchronisers"
+    },
+    {
+     "id": "synr",
+     "name": "Synchroniser rings",
+     "text": "Small cone brakes that bring the wheel to the speed of the shaft.",
+     "made": "Brass or steel with carbon",
+     "n": 6,
+     "group": "Gearbox",
+     "of": "Synchronisers"
+    },
+    {
+     "id": "sleeve",
+     "name": "Shift sleeves",
+     "text": "Slide over the teeth and lock wheel and shaft.",
+     "made": "Steel",
+     "n": 3,
+     "group": "Gearbox",
+     "of": "Synchronisers"
+    },
+    {
+     "id": "detent",
+     "name": "Detent balls",
+     "text": "Hold the sleeve in the middle.",
+     "made": "Bearing steel",
+     "n": 9,
+     "group": "Gearbox",
+     "of": "Synchronisers"
+    },
+    {
+     "id": "forks",
+     "name": "Shift forks",
+     "text": "Move the sleeves.",
+     "made": "Steel or aluminium",
+     "n": 3,
+     "group": "Gearbox",
+     "of": "Shifting"
+    },
+    {
+     "id": "rails",
+     "name": "Shift rails",
+     "text": "Carry the forks.",
+     "made": "Steel",
+     "n": 3,
+     "group": "Gearbox",
+     "of": "Shifting"
+    },
+    {
+     "id": "lever",
+     "name": "Gear lever",
+     "text": "In your hand.",
+     "made": "Steel, plastic knob",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Shifting"
+    },
+    {
+     "id": "bell",
+     "name": "Clutch housing",
+     "text": "Joins engine and gearbox.",
+     "made": "Aluminium",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Housing"
+    },
+    {
+     "id": "case",
+     "name": "Gearbox housing",
+     "text": "Holds the shafts in line.",
+     "made": "Aluminium",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Housing"
+    },
+    {
+     "id": "bolts",
+     "name": "Housing bolts",
+     "text": "Join the box to the engine.",
+     "made": "Steel 8.8",
+     "n": 10,
+     "group": "Gearbox",
+     "of": "Housing"
+    },
+    {
+     "id": "gboil",
+     "name": "Oil filling",
+     "text": "The lower wheels carry it up by splashing.",
+     "made": "Gear oil",
+     "n": 1,
+     "group": "Gearbox",
+     "of": "Housing"
+    },
+    {
+     "id": "yoke",
+     "name": "Output yoke",
+     "text": "Joins gearbox and first joint.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Propeller shaft"
+    },
+    {
+     "id": "ujoint",
+     "name": "Universal joints",
+     "text": "Pass the torque around a bend. The speed trembles twice per turn.",
+     "made": "Steel crosses",
+     "n": 3,
+     "group": "Propeller shaft"
+    },
+    {
+     "id": "ujneed",
+     "name": "Needle caps",
+     "text": "Only swing a little, so the grease is pressed out.",
+     "made": "Bearing steel",
+     "n": 12,
+     "group": "Propeller shaft"
+    },
+    {
+     "id": "pshaft",
+     "name": "Shaft tubes",
+     "text": "Turn as fast as the gearbox output.",
+     "made": "Steel or carbon fibre",
+     "n": 2,
+     "group": "Propeller shaft"
+    },
+    {
+     "id": "slip",
+     "name": "Sliding splines",
+     "text": "Change the length when the axle moves up and down.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Propeller shaft"
+    },
+    {
+     "id": "ceno",
+     "name": "Centre bearing: outer ring",
+     "text": "Holds the two-part shaft in the middle. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Propeller shaft",
+     "of": "Centre bearing"
+    },
+    {
+     "id": "ceni",
+     "name": "Centre bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Propeller shaft",
+     "of": "Centre bearing"
+    },
+    {
+     "id": "cenr",
+     "name": "Centre bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 9,
+     "group": "Propeller shaft",
+     "of": "Centre bearing"
+    },
+    {
+     "id": "cenc",
+     "name": "Centre bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Propeller shaft",
+     "of": "Centre bearing"
+    },
+    {
+     "id": "rubber",
+     "name": "Rubber ring of the centre bearing",
+     "text": "Keeps vibration away from the car body.",
+     "made": "Rubber",
+     "n": 1,
+     "group": "Propeller shaft"
+    },
+    {
+     "id": "weights",
+     "name": "Balance weights",
+     "text": "Welded on in the balancing machine.",
+     "made": "Steel",
+     "n": 2,
+     "group": "Propeller shaft"
+    },
+    {
+     "id": "dpinion",
+     "name": "Drive pinion",
+     "text": "11 teeth, turns the direction by 90 degrees.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Rear axle",
+     "of": "Differential"
+    },
+    {
+     "id": "dpbo",
+     "name": "Pinion bearing: outer ring",
+     "text": "Preloaded taper roller bearing in real axles. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Rear axle",
+     "of": "Pinion bearing"
+    },
+    {
+     "id": "dpbi",
+     "name": "Pinion bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Rear axle",
+     "of": "Pinion bearing"
+    },
+    {
+     "id": "dpbr",
+     "name": "Pinion bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 13,
+     "group": "Rear axle",
+     "of": "Pinion bearing"
+    },
+    {
+     "id": "dpbc",
+     "name": "Pinion bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Rear axle",
+     "of": "Pinion bearing"
+    },
+    {
+     "id": "crown",
+     "name": "Crown wheel",
+     "text": "41 teeth, the last reduction.",
+     "made": "Case-hardened steel",
+     "n": 1,
+     "group": "Rear axle",
+     "of": "Differential"
+    },
+    {
+     "id": "dcase",
+     "name": "Differential case",
+     "text": "Turns with the crown wheel and carries the small gears.",
+     "made": "Ductile iron",
+     "n": 1,
+     "group": "Rear axle",
+     "of": "Differential"
+    },
+    {
+     "id": "dpin",
+     "name": "Cross pin",
+     "text": "Axle of the small bevel gears.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Rear axle",
+     "of": "Differential"
+    },
+    {
+     "id": "spider",
+     "name": "Differential pinions",
+     "text": "Stand still when driving straight, turn in a bend.",
+     "made": "Case-hardened steel",
+     "n": 2,
+     "group": "Rear axle",
+     "of": "Differential"
+    },
+    {
+     "id": "sideg",
+     "name": "Side gears",
+     "text": "Drive the two half shafts.",
+     "made": "Case-hardened steel",
+     "n": 2,
+     "group": "Rear axle",
+     "of": "Differential"
+    },
+    {
+     "id": "half",
+     "name": "Half shafts",
+     "text": "To the left and the right wheel.",
+     "made": "Alloy steel",
+     "n": 2,
+     "group": "Rear axle",
+     "of": "Half shafts"
+    },
+    {
+     "id": "cv",
+     "name": "Constant velocity joints",
+     "text": "Six balls each. They bend without trembling.",
+     "made": "Hardened steel",
+     "n": 28,
+     "group": "Rear axle",
+     "of": "Half shafts"
+    },
+    {
+     "id": "boots",
+     "name": "Rubber boots",
+     "text": "A small tear lets the grease out and the dirt in.",
+     "made": "Rubber or plastic",
+     "n": 4,
+     "group": "Rear axle",
+     "of": "Half shafts"
+    },
+    {
+     "id": "wbro",
+     "name": "Wheel bearing: outer ring",
+     "text": "Two rows of balls carry the car. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 2,
+     "group": "Rear axle",
+     "of": "Wheel bearing"
+    },
+    {
+     "id": "wbri",
+     "name": "Wheel bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 2,
+     "group": "Rear axle",
+     "of": "Wheel bearing"
+    },
+    {
+     "id": "wbrr",
+     "name": "Wheel bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 24,
+     "group": "Rear axle",
+     "of": "Wheel bearing"
+    },
+    {
+     "id": "wbrc",
+     "name": "Wheel bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 2,
+     "group": "Rear axle",
+     "of": "Wheel bearing"
+    },
+    {
+     "id": "wheelh",
+     "name": "Wheel hubs with studs",
+     "text": "The wheels are screwed on here.",
+     "made": "Steel",
+     "n": 12,
+     "group": "Rear axle",
+     "of": "Wheels"
+    },
+    {
+     "id": "bdisc",
+     "name": "Brake discs",
+     "text": "Turn heat into air.",
+     "made": "Grey cast iron",
+     "n": 2,
+     "group": "Rear axle",
+     "of": "Wheels"
+    },
+    {
+     "id": "bcal",
+     "name": "Brake calipers",
+     "text": "Press the pads against the disc.",
+     "made": "Cast iron or aluminium",
+     "n": 2,
+     "group": "Rear axle",
+     "of": "Wheels"
+    },
+    {
+     "id": "abs",
+     "name": "Toothed rings for the wheel sensors",
+     "text": "36 teeth give 36 pulses per turn: a free speed signal for diagnosis.",
+     "made": "Steel",
+     "n": 2,
+     "group": "Rear axle",
+     "of": "Wheels"
+    },
+    {
+     "id": "axleh",
+     "name": "Axle housing",
+     "text": "Holds everything and the oil.",
+     "made": "Cast iron, steel tubes",
+     "n": 1,
+     "group": "Rear axle",
+     "of": "Wheels"
+    }
+   ],
+   "faults": [
+    {
+     "id": "clutchslip",
+     "piece": "clutchdisc",
+     "name": "Slipping clutch",
+     "kind": "wear",
+     "first": true,
+     "what": "The lining is thin or oily, engine speed runs away.",
+     "why": "Many starts, oil leak.",
+     "see": "Engine speed against car speed."
+    },
+    {
+     "id": "relb",
+     "piece": "relo",
+     "name": "Noisy release bearing",
+     "kind": "lube",
+     "first": false,
+     "what": "Whistles when the pedal is pressed.",
+     "why": "Grease lost.",
+     "see": "Noise only with the pedal down."
+    },
+    {
+     "id": "syncw",
+     "piece": "synr",
+     "name": "Worn synchroniser ring",
+     "kind": "wear",
+     "first": true,
+     "what": "Gears scrape when shifting.",
+     "why": "Quick shifting, wrong oil.",
+     "see": "Time needed for a shift."
+    },
+    {
+     "id": "jump",
+     "piece": "sleeve",
+     "name": "Gear jumps out",
+     "kind": "wear",
+     "first": false,
+     "what": "The teeth of the sleeve are rounded.",
+     "why": "Half-engaged gears.",
+     "see": "Sudden loss of drive."
+    },
+    {
+     "id": "g2pit",
+     "piece": "g2",
+     "name": "Pitting on second gear",
+     "kind": "fatigue",
+     "first": false,
+     "what": "Craters on the flanks.",
+     "why": "High torque, thin oil.",
+     "see": "Howling only in this gear, mesh frequency."
+    },
+    {
+     "id": "layb",
+     "piece": "lybo",
+     "name": "Layshaft bearing",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Rough running in all gears but the direct one.",
+     "why": "Load of the low gears.",
+     "see": "Envelope, noise in neutral with the clutch closed."
+    },
+    {
+     "id": "ujw",
+     "piece": "ujneed",
+     "name": "Worn universal joint",
+     "kind": "lube",
+     "first": true,
+     "what": "Clicks when the load changes.",
+     "why": "Water and lost grease.",
+     "see": "2× of the propeller shaft, a knock at starting."
+    },
+    {
+     "id": "unb",
+     "piece": "weights",
+     "name": "Unbalance of the shaft",
+     "kind": "assembly",
+     "first": false,
+     "what": "The car hums at one speed.",
+     "why": "A lost weight, a dent.",
+     "see": "1× of the propeller shaft."
+    },
+    {
+     "id": "hyp",
+     "piece": "crown",
+     "name": "Worn crown wheel",
+     "kind": "wear",
+     "first": false,
+     "what": "Howls when pulling or when rolling.",
+     "why": "Wrong setting, old oil.",
+     "see": "Mesh frequency of the axle, changes with load."
+    },
+    {
+     "id": "bootc",
+     "piece": "boots",
+     "name": "Torn boot",
+     "kind": "wear",
+     "first": true,
+     "what": "The joint clicks in tight bends.",
+     "why": "Age, stones.",
+     "see": "Eyes."
+    },
+    {
+     "id": "whb",
+     "piece": "wbro",
+     "name": "Wheel bearing",
+     "kind": "fatigue",
+     "first": true,
+     "what": "Hums louder with speed, changes in bends.",
+     "why": "Water, kerb hits.",
+     "see": "Wheel speed signal, vibration at the hub."
+    }
+   ]
+  },
+  {
+   "id": "nacelle",
+   "unit": true,
+   "machines": [
+    "wind",
+    "floating"
+   ],
+   "name": "Wind turbine nacelle, complete",
+   "text": "Everything on top of the tower: hub, blade angle drives, main shaft, gearbox, generator, converter, yaw drive. The whole house turns with the wind.",
+   "route": "machines-wind-turbine",
+   "pieces": [
+    {
+     "id": "spin",
+     "name": "Spinner",
+     "text": "Weather cover of the hub.",
+     "made": "Glass fibre",
+     "n": 1,
+     "group": "Hub",
+     "of": "Rotor"
+    },
+    {
+     "id": "hub",
+     "name": "Hub",
+     "text": "Up to 60 tonnes. Joins three blades and the shaft.",
+     "made": "Ductile iron EN-GJS-400-18-LT",
+     "n": 4,
+     "group": "Hub",
+     "of": "Rotor"
+    },
+    {
+     "id": "roots",
+     "name": "Blade roots",
+     "text": "The first metres of the blades.",
+     "made": "Glass fibre and epoxy",
+     "n": 3,
+     "group": "Hub",
+     "of": "Rotor"
+    },
+    {
+     "id": "tbolts",
+     "name": "Blade bolts",
+     "text": "Hold the blades. Their tension must be checked.",
+     "made": "Steel 10.9",
+     "n": 84,
+     "group": "Hub",
+     "of": "Rotor"
+    },
+    {
+     "id": "pbo",
+     "name": "Pitch bearings: outer rings",
+     "text": "Fixed to the hub.",
+     "made": "Steel, hardened tracks",
+     "n": 3,
+     "group": "Hub",
+     "of": "Blade angle drive (pitch)"
+    },
+    {
+     "id": "pballs",
+     "name": "Pitch bearings: balls",
+     "text": "Move only a few degrees back and forth, which is hard for the grease film.",
+     "made": "Bearing steel",
+     "n": 78,
+     "group": "Hub",
+     "of": "Blade angle drive (pitch)"
+    },
+    {
+     "id": "pbin",
+     "name": "Pitch bearings: inner rings with teeth",
+     "text": "The blade is bolted to them.",
+     "made": "Steel",
+     "n": 3,
+     "group": "Hub",
+     "of": "Blade angle drive (pitch)"
+    },
+    {
+     "id": "pmot",
+     "name": "Pitch motors",
+     "text": "Turn the blades. Each one can stop the turbine alone.",
+     "made": "Copper, steel",
+     "n": 3,
+     "group": "Hub",
+     "of": "Blade angle drive (pitch)"
+    },
+    {
+     "id": "pgb",
+     "name": "Pitch gearboxes",
+     "text": "Slow the motors down more than a hundred times.",
+     "made": "Steel",
+     "n": 3,
+     "group": "Hub",
+     "of": "Blade angle drive (pitch)"
+    },
+    {
+     "id": "ppin",
+     "name": "Pitch pinions",
+     "text": "Always work at the same few teeth.",
+     "made": "Case-hardened steel",
+     "n": 3,
+     "group": "Hub",
+     "of": "Blade angle drive (pitch)"
+    },
+    {
+     "id": "pbat",
+     "name": "Batteries for the pitch drives",
+     "text": "Turn the blades out of the wind when the grid fails.",
+     "made": "Lithium, lead or capacitors",
+     "n": 3,
+     "group": "Hub",
+     "of": "Blade angle drive (pitch)"
+    },
+    {
+     "id": "hubc",
+     "name": "Hub control box",
+     "text": "Speaks with the nacelle through slip rings.",
+     "made": "Electronics",
+     "n": 1,
+     "group": "Hub",
+     "of": "Blade angle drive (pitch)"
+    },
+    {
+     "id": "lim",
+     "name": "Limit switches",
+     "text": "Know the end positions.",
+     "made": "Steel, plastic",
+     "n": 3,
+     "group": "Hub",
+     "of": "Blade angle drive (pitch)"
+    },
+    {
+     "id": "mshaft",
+     "name": "Main shaft",
+     "text": "Carries the weight of the rotor and the torque.",
+     "made": "Forged steel or ductile iron",
+     "n": 1,
+     "group": "Main shaft"
+    },
+    {
+     "id": "mbolts",
+     "name": "Hub bolts",
+     "text": "Join hub and shaft.",
+     "made": "Steel 10.9",
+     "n": 28,
+     "group": "Main shaft"
+    },
+    {
+     "id": "mbo",
+     "name": "Main bearing: outer ring",
+     "text": "Carries rotor and gusts at 5 to 20 rpm. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Main shaft",
+     "of": "Main bearing"
+    },
+    {
+     "id": "mbi",
+     "name": "Main bearing: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Main shaft",
+     "of": "Main bearing"
+    },
+    {
+     "id": "mbr",
+     "name": "Main bearing: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 44,
+     "group": "Main shaft",
+     "of": "Main bearing"
+    },
+    {
+     "id": "mbc",
+     "name": "Main bearing: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Main shaft",
+     "of": "Main bearing"
+    },
+    {
+     "id": "mhouse",
+     "name": "Bearing housing",
+     "text": "Brings the loads into the frame.",
+     "made": "Ductile iron",
+     "n": 3,
+     "group": "Main shaft"
+    },
+    {
+     "id": "mseal",
+     "name": "Seals",
+     "text": "Keep the grease in.",
+     "made": "Rubber",
+     "n": 2,
+     "group": "Main shaft"
+    },
+    {
+     "id": "lock",
+     "name": "Rotor lock disc",
+     "text": "Holes for a pin: nobody enters the hub while the rotor can turn.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Main shaft"
+    },
+    {
+     "id": "grease",
+     "name": "Automatic greaser",
+     "text": "Presses in fresh grease every day.",
+     "made": "Plastic, steel pipe",
+     "n": 2,
+     "group": "Main shaft"
+    },
+    {
+     "id": "ltng",
+     "name": "Lightning brushes",
+     "text": "Lead lightning past the bearing.",
+     "made": "Carbon",
+     "n": 2,
+     "group": "Main shaft"
+    },
+    {
+     "id": "shr",
+     "name": "Shrink disc",
+     "text": "Joins main shaft and gearbox.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "gb1",
+     "name": "Planetary part of the gearbox",
+     "text": "Opened up in the model of the complete gearbox.",
+     "made": "Ductile iron",
+     "n": 1,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "gb2",
+     "name": "Helical part of the gearbox",
+     "text": "Raises the speed to 1,000 to 1,800 rpm.",
+     "made": "Ductile iron",
+     "n": 1,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "garm",
+     "name": "Torque arms",
+     "text": "Hold the gearbox against the torque.",
+     "made": "Ductile iron",
+     "n": 2,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "gsup",
+     "name": "Rubber supports",
+     "text": "Keep noise out of the tower.",
+     "made": "Rubber and steel",
+     "n": 2,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "hsh",
+     "name": "High-speed shaft end",
+     "text": "Drives the generator.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "bdisk",
+     "name": "Brake disc",
+     "text": "For parking and emergencies.",
+     "made": "Steel",
+     "n": 1,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "bcalp",
+     "name": "Brake caliper",
+     "text": "Closed by springs, opened by oil.",
+     "made": "Cast iron",
+     "n": 1,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "coup",
+     "name": "Coupling with elastic links",
+     "text": "Follows small shifts and blocks stray currents.",
+     "made": "Steel, rubber, glass fibre",
+     "n": 14,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "spacer",
+     "name": "Spacer tube",
+     "text": "An insulating tube between gearbox and generator.",
+     "made": "Glass fibre",
+     "n": 1,
+     "group": "Gearbox and coupling"
+    },
+    {
+     "id": "gframe",
+     "name": "Frame with fins",
+     "text": "Holds the core and gives off heat.",
+     "made": "Cast iron or steel",
+     "n": 13,
+     "group": "Generator",
+     "of": "Electrical part"
+    },
+    {
+     "id": "score",
+     "name": "Stator core sheets",
+     "text": "Thousands of thin sheets in a real machine.",
+     "made": "Silicon steel",
+     "n": 7,
+     "group": "Generator",
+     "of": "Electrical part"
+    },
+    {
+     "id": "swind",
+     "name": "Stator winding ends",
+     "text": "The coils come out of the core and turn back here.",
+     "made": "Copper, mica, resin",
+     "n": 2,
+     "group": "Generator",
+     "of": "Electrical part"
+    },
+    {
+     "id": "grotor",
+     "name": "Rotor with shaft",
+     "text": "Its field turns past the coils.",
+     "made": "Steel, copper or magnets",
+     "n": 2,
+     "group": "Generator",
+     "of": "Electrical part"
+    },
+    {
+     "id": "slipr",
+     "name": "Slip rings",
+     "text": "Lead current into the rotor.",
+     "made": "Steel or bronze",
+     "n": 3,
+     "group": "Generator",
+     "of": "Electrical part"
+    },
+    {
+     "id": "brush",
+     "name": "Brushes",
+     "text": "Wear away and make conducting dust.",
+     "made": "Carbon",
+     "n": 9,
+     "group": "Generator",
+     "of": "Electrical part"
+    },
+    {
+     "id": "gbao",
+     "name": "Generator bearing, drive side: outer ring",
+     "text": "Insulated in many machines. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Generator",
+     "of": "Generator bearing, drive side"
+    },
+    {
+     "id": "gbai",
+     "name": "Generator bearing, drive side: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Generator",
+     "of": "Generator bearing, drive side"
+    },
+    {
+     "id": "gbar",
+     "name": "Generator bearing, drive side: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 9,
+     "group": "Generator",
+     "of": "Generator bearing, drive side"
+    },
+    {
+     "id": "gbac",
+     "name": "Generator bearing, drive side: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Generator",
+     "of": "Generator bearing, drive side"
+    },
+    {
+     "id": "gbbo",
+     "name": "Generator bearing, other side: outer ring",
+     "text": "Often suffers from stray currents. Raceway in the housing. The loaded side tires first.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Generator",
+     "of": "Generator bearing, other side"
+    },
+    {
+     "id": "gbbi",
+     "name": "Generator bearing, other side: inner ring",
+     "text": "Sits tight on the shaft. Every point passes the load once per turn.",
+     "made": "Hardened bearing steel",
+     "n": 1,
+     "group": "Generator",
+     "of": "Generator bearing, other side"
+    },
+    {
+     "id": "gbbr",
+     "name": "Generator bearing, other side: rolling elements",
+     "text": "Carry the load from ring to ring.",
+     "made": "Hardened bearing steel",
+     "n": 9,
+     "group": "Generator",
+     "of": "Generator bearing, other side"
+    },
+    {
+     "id": "gbbc",
+     "name": "Generator bearing, other side: cage",
+     "text": "Keeps the rolling elements apart.",
+     "made": "Brass, steel or plastic",
+     "n": 1,
+     "group": "Generator",
+     "of": "Generator bearing, other side"
+    },
+    {
+     "id": "gfan",
+     "name": "Fan",
+     "text": "Blows air through the machine.",
+     "made": "Plastic or steel",
+     "n": 9,
+     "group": "Generator",
+     "of": "Mechanical part"
+    },
+    {
+     "id": "enc",
+     "name": "Speed encoder",
+     "text": "Tells the converter where the rotor is.",
+     "made": "Electronics",
+     "n": 1,
+     "group": "Generator",
+     "of": "Mechanical part"
+    },
+    {
+     "id": "earth",
+     "name": "Earthing brush",
+     "text": "Leads shaft currents away from the bearings.",
+     "made": "Carbon or silver",
+     "n": 1,
+     "group": "Generator",
+     "of": "Mechanical part"
+    },
+    {
+     "id": "gfeet",
+     "name": "Generator feet",
+     "text": "Alignment is set here with thin sheets.",
+     "made": "Steel, rubber",
+     "n": 4,
+     "group": "Generator",
+     "of": "Mechanical part"
+    },
+    {
+     "id": "conv",
+     "name": "Converter",
+     "text": "Turns current of any frequency into 50 or 60 Hz.",
+     "made": "Power transistors",
+     "n": 1,
+     "group": "Electrics"
+    },
+    {
+     "id": "trafo",
+     "name": "Transformer",
+     "text": "Lifts the voltage to 20 to 66 kV.",
+     "made": "Copper, steel, resin",
+     "n": 5,
+     "group": "Electrics"
+    },
+    {
+     "id": "ctrl",
+     "name": "Control cabinet",
+     "text": "Decides every second about blade angle, power and direction.",
+     "made": "Electronics",
+     "n": 1,
+     "group": "Electrics"
+    },
+    {
+     "id": "cables",
+     "name": "Power cables",
+     "text": "Twist when the nacelle turns. After three turns it winds back.",
+     "made": "Copper or aluminium",
+     "n": 1,
+     "group": "Electrics"
+    },
+    {
+     "id": "cool",
+     "name": "Cooler on the roof",
+     "text": "Gives the heat of gearbox and generator to the wind.",
+     "made": "Aluminium",
+     "n": 13,
+     "group": "Electrics"
+    },
+    {
+     "id": "hyd",
+     "name": "Hydraulic unit",
+     "text": "Pressure for the brakes.",
+     "made": "Steel",
+     "n": 2,
+     "group": "Electrics"
+    },
+    {
+     "id": "bed",
+     "name": "Main frame",
+     "text": "Everything stands on it.",
+     "made": "Ductile iron and welded steel",
+     "n": 3,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "ybo",
+     "name": "Yaw bearing",
+     "text": "Lets the nacelle turn on the tower.",
+     "made": "Steel, or plastic pads",
+     "n": 1,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "yring",
+     "name": "Yaw ring with teeth",
+     "text": "120 teeth, fixed to the tower.",
+     "made": "Hardened steel",
+     "n": 2,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "ymot",
+     "name": "Yaw motors",
+     "text": "Turn the house slowly into the wind.",
+     "made": "Copper, steel",
+     "n": 4,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "ygb",
+     "name": "Yaw gearboxes",
+     "text": "Reduce the speed about a thousand times.",
+     "made": "Steel",
+     "n": 4,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "ypin",
+     "name": "Yaw pinions",
+     "text": "Wear most in the main wind direction.",
+     "made": "Case-hardened steel",
+     "n": 4,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "ybrk",
+     "name": "Yaw brakes",
+     "text": "Hold the nacelle still.",
+     "made": "Cast iron, pads",
+     "n": 6,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "ycnt",
+     "name": "Cable twist counter",
+     "text": "Counts the turns.",
+     "made": "Plastic",
+     "n": 1,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "tower",
+     "name": "Tower top",
+     "text": "Conical tube of rolled plates.",
+     "made": "Steel S355",
+     "n": 1,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "ladder",
+     "name": "Ladder",
+     "text": "The last metres of a long way up.",
+     "made": "Aluminium",
+     "n": 9,
+     "group": "Frame and yaw drive"
+    },
+    {
+     "id": "cover",
+     "name": "Nacelle cover",
+     "text": "Protects from rain, salt and noise.",
+     "made": "Glass fibre",
+     "n": 1,
+     "group": "Nacelle cover and service"
+    },
+    {
+     "id": "hatch",
+     "name": "Roof hatch",
+     "text": "Way to the wind sensors, always with a harness.",
+     "made": "Glass fibre",
+     "n": 1,
+     "group": "Nacelle cover and service"
+    },
+    {
+     "id": "crane",
+     "name": "Service crane",
+     "text": "Lifts tools and small parts from the ground.",
+     "made": "Steel",
+     "n": 3,
+     "group": "Nacelle cover and service"
+    },
+    {
+     "id": "vane",
+     "name": "Wind vane and anemometer",
+     "text": "Direction and speed of the wind.",
+     "made": "Plastic, aluminium, heated",
+     "n": 6,
+     "group": "Sensors"
+    },
+    {
+     "id": "light",
+     "name": "Warning light",
+     "text": "For aircraft.",
+     "made": "LED",
+     "n": 1,
+     "group": "Sensors"
+    },
+    {
+     "id": "vibs",
+     "name": "Acceleration sensors",
+     "text": "Main bearing, gearbox, generator, frame.",
+     "made": "Piezo ceramic",
+     "n": 6,
+     "group": "Sensors"
+    },
+    {
+     "id": "smoke",
+     "name": "Smoke detectors",
+     "text": "A fire up there can hardly be reached.",
+     "made": "Plastic",
+     "n": 2,
+     "group": "Sensors"
+    }
+   ],
+   "faults": [
+    {
+     "id": "mbs",
+     "piece": "mbo",
+     "name": "Worn main bearing",
+     "kind": "lube",
+     "first": true,
+     "what": "Grey, worn tracks instead of flakes.",
+     "why": "Slow turning gives no full grease film.",
+     "see": "Temperature, grease samples, very low frequencies."
+    },
+    {
+     "id": "mbs2",
+     "piece": "mbi",
+     "name": "Ring creeps on the shaft",
+     "kind": "assembly",
+     "first": false,
+     "what": "The inner ring slides and wears its seat.",
+     "why": "Fit too loose.",
+     "see": "Marks on ring and shaft, noise."
+    },
+    {
+     "id": "pitchb",
+     "piece": "pballs",
+     "name": "False brinelling in the pitch bearing",
+     "kind": "wear",
+     "first": true,
+     "what": "Dents where the balls rock.",
+     "why": "Tiny movements at the same place.",
+     "see": "Motor current of the pitch drive."
+    },
+    {
+     "id": "pitchbat",
+     "piece": "pbat",
+     "name": "Weak pitch battery",
+     "kind": "electric",
+     "first": true,
+     "what": "The blade cannot feather at grid loss.",
+     "why": "Age, cold, heat.",
+     "see": "Regular load test."
+    },
+    {
+     "id": "yawt",
+     "piece": "yring",
+     "name": "Broken yaw teeth",
+     "kind": "overload",
+     "first": false,
+     "what": "A few teeth carry all gusts.",
+     "why": "Brakes let go in strong wind.",
+     "see": "Motor current, noise."
+    },
+    {
+     "id": "genflute",
+     "piece": "gbbo",
+     "name": "Washboard pattern by current",
+     "kind": "electric",
+     "first": true,
+     "what": "Fine grooves across the raceway.",
+     "why": "Converter voltage leaks through the bearing.",
+     "see": "High-frequency band, shaft voltage."
+    },
+    {
+     "id": "slipw",
+     "piece": "brush",
+     "name": "Worn brushes",
+     "kind": "wear",
+     "first": true,
+     "what": "Sparks, carbon dust, short circuit.",
+     "why": "Normal wear, damp air.",
+     "see": "Length sensor, eyes."
+    },
+    {
+     "id": "coupm",
+     "piece": "coup",
+     "name": "Bad alignment",
+     "kind": "assembly",
+     "first": false,
+     "what": "The links tire.",
+     "why": "Rubber supports settle with the years.",
+     "see": "2× of the generator speed, laser."
+    },
+    {
+     "id": "convf",
+     "piece": "conv",
+     "name": "Converter failure",
+     "kind": "heat",
+     "first": true,
+     "what": "A power module burns out.",
+     "why": "Heating and cooling with every gust.",
+     "see": "Temperature, switching times."
+    },
+    {
+     "id": "icev",
+     "piece": "vane",
+     "name": "Iced wind sensor",
+     "kind": "flow",
+     "first": false,
+     "what": "The turbine sees wrong wind.",
+     "why": "Frost, broken heating.",
+     "see": "Compare power and wind with neighbours."
+    },
+    {
+     "id": "boltl",
+     "piece": "tbolts",
+     "name": "Broken blade bolt",
+     "kind": "fatigue",
+     "first": false,
+     "what": "One bolt after the other cracks.",
+     "why": "Lost preload.",
+     "see": "Ultrasound, tightening check."
+    },
+    {
+     "id": "hydl",
+     "piece": "hyd",
+     "name": "Oil leak",
+     "kind": "wear",
+     "first": false,
+     "what": "Pressure falls, the pump runs more often.",
+     "why": "Old hoses.",
+     "see": "Pump run time."
+    }
+   ]
+  }
+ ]
+}

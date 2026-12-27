@@ -19,6 +19,7 @@ const blade = ({ r0, r1, c0, c1, w0, w1, tc = .12, u0 = 0, u1 = 1, v0 = 0, v1 = 
 const around = (n, f, a = 'z') => arr(n, (i, q) => at(f(i), 0, 0, 0, a === 'x' ? q * TAU : 0, a === 'y' ? q * TAU : 0, a === 'z' ? q * TAU : 0));
 const bearing = (s, z, a = 'z', w = W) => { const g = (o, k) => rot(o, a, k); return a === 'z' ? at([pipe('z', s * .82, s, -s * .28, s * .28, { lines: 12 }), g(pipe('z', s * .42, s * .56, -s * .28, s * .28, { lines: 8 }), w), g(arr(9, (i, q) => at(ball(s * .15, { n: 6, seg: 12, lu: 3, lv: 3 }), ...pol(s * .69, q * TAU))), w * .4)], 0, 0, z) : at([pipe('x', s * .82, s, -s * .28, s * .28, { lines: 12 }), g(pipe('x', s * .42, s * .56, -s * .28, s * .28, { lines: 8 }), w), g(arr(9, (i, q) => at(ball(s * .15, { n: 6, seg: 12, lu: 3, lv: 3 }), 0, ...pol(s * .69, q * TAU).slice(0, 2))), w * .4)], z); };
 
+export { ring, tubeCut, cut, teeth, bevel, blade, around };
 export const components = {
   ball(m) {
     const wc = W * .341; m.p('outer', ring('z', [[-.32, 1], [.32, 1], [.32, .8], [.17, .8], [.12, .845], [0, .87], [-.12, .845], [-.17, .8], [-.32, .8]]));

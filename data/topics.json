@@ -368,6 +368,12 @@
    "icon": "anatomy",
    "topics": [
     {
+     "id": "tree",
+     "title": "All parts, step by step",
+     "words": "parts list sub-parts tree complete gearbox transmission turbofan helicopter nacelle car drive line components names roller cage seal screw exploded view",
+     "related": {}
+    },
+    {
      "id": "bearing",
      "title": "Rolling bearing",
      "words": "3d anatomy spall fluting brinelling fretting smearing cage iso 15243",
@@ -1748,6 +1754,12 @@
      "related": {}
     },
     {
+     "id": "status",
+     "title": "Used or still open?",
+     "words": "table tick cross methods algorithms used not yet done gap novelty research idea papers count new algorithm entropy signal processing",
+     "related": {}
+    },
+    {
      "id": "checker",
      "title": "Check a dataset",
      "words": "dataset compatibility multivariate transfer prognosis licence split",
@@ -1800,6 +1812,12 @@
    "blurb": "Every algorithm of this site as tested Python with the maths beside it, and a small library in Python and MATLAB.",
    "icon": "code",
    "topics": [
+    {
+     "id": "public",
+     "title": "Public codes",
+     "words": "github repository open source library toolbox python matlab code implementation",
+     "related": {}
+    },
     {
      "id": "start",
      "title": "Code library",

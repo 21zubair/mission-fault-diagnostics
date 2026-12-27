@@ -32,6 +32,8 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Real failures | `data/cases.json` | accidents and breakdowns with their causes, each with a public source |
 | Register by name | `data/register.json`, `data/missions.json`, `assets/js/labs/aerospace.js` | 628 aircraft, rockets, spacecraft, ships and submarines by official name, 340 with their ICAO designator; 215 space missions with sourced failures of mechanisms; how they are kept healthy |
 | Machine atlas | `content/world/`, `data/machines.json` | 64 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
+| Complete assemblies | `hangar/units.js`, `tools/units_text.py` → `data/units.json` | gearbox, engine, helicopter and car drive line, nacelle: 402 named sub-parts, 3,266 single pieces |
+| Physics and materials | `content/physics/`, `content/materials/`, `assets/js/labs/physics.js`, `assets/js/flow.js`, `data/materials.json` | 20 solved problems, a live flow simulation, 31 materials |
 | Machine hangar | `hangar/`, `data/components.json` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; click a part to fly to it, then look inside one of 28 components with 167 pieces and 203 marked fault places |
 | 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults and their graphs |
 | Types | `content/types/`, `data/types.json` | 33 kinds of bearings, gears, motors and bladed wheels in 3D: use, faults, causes, how fast |
@@ -46,7 +48,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Graph networks | `content/graphs/` | sensors as a network: messages, five ways to build the graph, kinds of graphs, and a test on real drone flights |
 | Prognosis | `content/prognosis/` | life calculation, reliability, health indicators, five models of remaining useful life with code, uncertainty, metrics, maintenance decisions |
 | Datasets, real data, multivariate | `content/datasets/`, `content/real/`, `content/multi/` | catalogue of 122, effect of load, T² and SPE, fusion, satellites and robots |
-| Tools | `content/tools/`, `data/methods.json` | analyse your own recording in the browser, 342 methods to search, dataset checker, benchmark, mission profiles |
+| Tools | `content/tools/`, `data/methods.json` | analyse your own recording in the browser, 389 methods to search, a table of what is used and what is still open (`tools/count_methods.py`), 153 public codes (`tools/build_codes.py`), dataset checker, benchmark, mission profiles |
 | Code | `code/`, `content/code/`, `code/examples/` | write and run Python in the browser with 20 teaching programs, step-through and a helper; Python files for every topic, one small library in Python and MATLAB with the same results, a guide to EntropyHub |
 | Research | `content/research/`, `data/papers.json`, `data/latest.json` | 158 papers, new papers every day, books, groups, journals, how to cite |
 | Trainer app | `app/` | 21 short lessons with labs and quizzes, a review mode and a toolbox; installs on phones and laptops and works offline |

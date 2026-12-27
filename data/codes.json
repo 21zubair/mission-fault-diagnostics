@@ -1,0 +1,2044 @@
+{
+ "updated": "2026-12-28",
+ "codes": [
+  {
+   "repo": "ZhaoZhibin/UDTL",
+   "what": "Transfer learning compared fairly on several public sets, from a review paper",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [
+    "Matching statistics (MMD, CORAL)",
+    "Domain adversarial network (DANN)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 551,
+   "last": "2022-03-01"
+  },
+  {
+   "repo": "Feaxure-fresh/TL-Fault-Diagnosis-Library",
+   "what": "Many domain adaptation and generalisation methods in one library",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [
+    "Domain adversarial network (DANN)",
+    "Domain generalisation",
+    "Matching statistics (MMD, CORAL)"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 611,
+   "last": "2024-10-10"
+  },
+  {
+   "repo": "xiaoyiming1999/DG-for-RMFD",
+   "what": "Domain generalisation methods from a survey, on rotating machines",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [
+    "Domain generalisation"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 77,
+   "last": "2025-01-02"
+  },
+  {
+   "repo": "zhanghuanwang1/UDTL_multi_domain",
+   "what": "Transfer from several source machines at once",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [
+    "Matching statistics (MMD, CORAL)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 56,
+   "last": "2021-09-20"
+  },
+  {
+   "repo": "liguge/Journals-of-Prognostics-and-Health-Management",
+   "what": "Which journals publish fault diagnosis",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [],
+   "lang": "",
+   "lic": "",
+   "own": false,
+   "stars": 505,
+   "last": "2026-12-09"
+  },
+  {
+   "repo": "hustcxl/Deep-learning-in-PHM",
+   "what": "Reading list on deep learning for diagnosis and remaining life",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [],
+   "lang": "",
+   "lic": "MIT",
+   "own": false,
+   "stars": 491,
+   "last": "2021-03-24"
+  },
+  {
+   "repo": "liguge/Awesome-large-language-model-for-Prognostics-and-health-management",
+   "what": "Reading list on language models for diagnosis",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [
+    "Language model as assistant"
+   ],
+   "lang": "",
+   "lic": "",
+   "own": false,
+   "stars": 145,
+   "last": "2026-10-29"
+  },
+  {
+   "repo": "Charlie5DH/PredictiveMaintenance-and-Vibration-Resources",
+   "what": "Papers and data on vibration analysis",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [],
+   "lang": "Jupyter Notebook",
+   "lic": "",
+   "own": false,
+   "stars": 241,
+   "last": "2025-02-02"
+  },
+  {
+   "repo": "EPFL-IMOS/picid",
+   "what": "Test bench for prognostics and health management methods",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 8,
+   "last": "2026-10-23"
+  },
+  {
+   "repo": "M73ACat/IFD-Preprocessing-Experiment",
+   "what": "Does preprocessing help? A small experiment on CWRU",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [
+    "Standardising and scaling"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 28,
+   "last": "2024-02-26"
+  },
+  {
+   "repo": "nagdevAmruthnath/Predictive-Maintenance",
+   "what": "Tutorials on predictive maintenance",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [],
+   "lang": "Jupyter Notebook",
+   "lic": "MIT",
+   "own": false,
+   "stars": 158,
+   "last": "2020-06-23"
+  },
+  {
+   "repo": "biswajitsahoo1111/rul_codes_open",
+   "what": "Remaining life notebooks, step by step",
+   "group": "Fault diagnosis: comparisons and collections",
+   "methods": [
+    "Network for remaining life"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "MIT",
+   "own": false,
+   "stars": 222,
+   "last": "2025-01-05"
+  },
+  {
+   "repo": "ChenQian0618/TFN",
+   "what": "Network whose first layer is a time-frequency transform you can read",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Learnable filters (SincNet, wavelet kernels)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 172,
+   "last": "2025-03-28"
+  },
+  {
+   "repo": "liguge/EWSNet",
+   "what": "Wavelet weights that start from physics",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Learnable filters (SincNet, wavelet kernels)",
+    "Physics-guided features"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 110,
+   "last": "2026-05-25"
+  },
+  {
+   "repo": "liguge/WIDAN",
+   "what": "Transfer between machines with physics inside",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Physics-guided features",
+    "Domain adversarial network (DANN)"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 53,
+   "last": "2026-05-25"
+  },
+  {
+   "repo": "liguge/Deep-Residual-Shrinkage-Networks-for-intelligent-fault-diagnosis-DRSN-",
+   "what": "Residual shrinkage network for noisy signals",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Residual shrinkage network"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 257,
+   "last": "2023-03-10"
+  },
+  {
+   "repo": "liguge/1D-Grad-CAM-for-interpretable-intelligent-fault-diagnosis",
+   "what": "Shows which part of a signal a 1D network used",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Grad-CAM"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 120,
+   "last": "2023-05-16"
+  },
+  {
+   "repo": "liguge/xLSTM-for-intelligent-fault-diagnosis-of-rolling-bearings",
+   "what": "xLSTM on bearing data",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "xLSTM"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 38,
+   "last": "2024-05-16"
+  },
+  {
+   "repo": "zhiqan/MIXCNN",
+   "what": "Convolution with mixed information",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "1D CNN"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 45,
+   "last": "2023-07-27"
+  },
+  {
+   "repo": "Xiaohan-Chen/bear_fault_diagnosis",
+   "what": "Convolution with LSTM on bearings",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "CNN with LSTM or transformer"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "",
+   "own": false,
+   "stars": 456,
+   "last": "2026-07-24"
+  },
+  {
+   "repo": "Xiaohan-Chen/few-shot-fault-diagnosis",
+   "what": "Learning from a few examples",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Siamese and prototype networks",
+    "Meta-learning (MAML)"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 124,
+   "last": "2023-08-03"
+  },
+  {
+   "repo": "Xiaohan-Chen/TFPred",
+   "what": "Learns from recordings without labels, then from a few labels",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Contrastive learning (SimCLR, MoCo)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 81,
+   "last": "2026-09-08"
+  },
+  {
+   "repo": "SNBQT/Limited-Data-Rolling-Bearing-Fault-Diagnosis-with-Few-shot-Learning",
+   "what": "Siamese network for few examples",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Siamese and prototype networks"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "",
+   "own": false,
+   "stars": 390,
+   "last": "2022-10-10"
+  },
+  {
+   "repo": "yeefaydu/Few-shot-Fault-Diagnosis-MAML",
+   "what": "Meta-learning on CWRU",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Meta-learning (MAML)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 113,
+   "last": "2025-02-14"
+  },
+  {
+   "repo": "hmvu-nv/Few-shot-via-ensembling-Transformer-with-Mahalanobis-distance",
+   "what": "Few examples, transformer and Mahalanobis distance",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Vision transformer",
+    "Mahalanobis distance"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 152,
+   "last": "2025-01-15"
+  },
+  {
+   "repo": "a1018680161/Few-shot-Transfer-Learning",
+   "what": "Few examples across machines",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Siamese and prototype networks"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 137,
+   "last": "2020-07-13"
+  },
+  {
+   "repo": "CHAOZHAO-1/SDAGN",
+   "what": "Domain generalisation when classes are unequal",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Domain generalisation"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 35,
+   "last": "2024-07-10"
+  },
+  {
+   "repo": "GuoweiaaZhang/DDDG",
+   "what": "Separates machine information from fault information",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Domain generalisation"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 45,
+   "last": "2025-07-06"
+  },
+  {
+   "repo": "BdLab405/SDALR",
+   "what": "Adaptation without the source data",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Source-free adaptation"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 44,
+   "last": "2025-09-30"
+  },
+  {
+   "repo": "SongYanSDU/GCT-OSDA",
+   "what": "Adaptation when new faults appear",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Open-set recognition"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 12,
+   "last": "2025-02-19"
+  },
+  {
+   "repo": "JiahongChen/FRAN",
+   "what": "Unsupervised adaptation across machines",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Domain adversarial network (DANN)"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 43,
+   "last": "2020-12-25"
+  },
+  {
+   "repo": "qinenergy/syn2real",
+   "what": "From simulated bearing faults to real ones",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Training on simulated faults"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "",
+   "own": false,
+   "stars": 47,
+   "last": "2022-11-07"
+  },
+  {
+   "repo": "emadeldeen24/CoTMix",
+   "what": "Contrastive adaptation for time series",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Contrastive learning for time series (TS2Vec, TNC)",
+    "Mixup"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 34,
+   "last": "2024-04-17"
+  },
+  {
+   "repo": "he-zh/vibration_gan",
+   "what": "GANs that make vibration signals for rare faults",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "GAN",
+    "Conditional and Wasserstein GAN"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 89,
+   "last": "2021-11-18"
+  },
+  {
+   "repo": "CQU-ZixuChen/BS-STN",
+   "what": "Graph network in space and time with few examples",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Spatio-temporal graph network"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 18,
+   "last": "2026-05-12"
+  },
+  {
+   "repo": "kavianpour/DSAGCN-Bearing-Fault-Diagnosis",
+   "what": "Graph convolution with adaptation",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Graph convolution (GCN)"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 8,
+   "last": "2026-06-05"
+  },
+  {
+   "repo": "youngpy996/FD-MVLLM",
+   "what": "Vibration and a large language model for bearings",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Language model as assistant"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 97,
+   "last": "2026-08-28"
+  },
+  {
+   "repo": "LGDiMaggio/predictive-maintenance-mcp",
+   "what": "Tools that let a language model analyse vibration",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Agents with diagnosis tools"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 135,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "Ninemilo/OpenVigil",
+   "what": "Several agents for wind turbine alarms",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Agents with diagnosis tools"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 168,
+   "last": "2026-12-25"
+  },
+  {
+   "repo": "tinglixie/msf-rescnn-fd",
+   "what": "Joins several sensors in a residual network",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Feature-level fusion",
+    "ResNet"
+   ],
+   "lang": "MATLAB",
+   "lic": "MIT",
+   "own": false,
+   "stars": 40,
+   "last": "2022-09-07"
+  },
+  {
+   "repo": "aresmiki/A-case-of-the-intelligent-bearing-fault-diagnosis",
+   "what": "A complete MATLAB case with classical steps",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Support vector machine (SVM)"
+   ],
+   "lang": "HTML",
+   "lic": "MIT",
+   "own": false,
+   "stars": 53,
+   "last": "2021-04-05"
+  },
+  {
+   "repo": "wargod797/Fault_diagnosis_ballbearing_wavelet",
+   "what": "Bearing faults with wavelets in MATLAB",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Discrete wavelet transform"
+   ],
+   "lang": "MATLAB",
+   "lic": "",
+   "own": false,
+   "stars": 107,
+   "last": "2020-07-14"
+  },
+  {
+   "repo": "LGDiMaggio/CWRU-bearing-fault-classification-ML",
+   "what": "CWRU with classical learning",
+   "group": "Fault diagnosis: one method, one repository",
+   "methods": [
+    "Random forest"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "GPL-3.0",
+   "own": false,
+   "stars": 17,
+   "last": "2025-07-07"
+  },
+  {
+   "repo": "nasa/progpy",
+   "what": "NASA's prognosis library: models, filters, prediction with uncertainty",
+   "group": "Remaining useful life",
+   "methods": [
+    "Particle filter",
+    "Extended and unscented Kalman filters"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 141,
+   "last": "2026-10-23"
+  },
+  {
+   "repo": "jiaxiang-cheng/PyTorch-Transformer-for-RUL-Prediction",
+   "what": "Transformer on C-MAPSS",
+   "group": "Remaining useful life",
+   "methods": [
+    "Network for remaining life",
+    "Transformer"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 316,
+   "last": "2021-10-26"
+  },
+  {
+   "repo": "jiaxiang-cheng/PyTorch-LSTM-for-RUL-Prediction",
+   "what": "LSTM on C-MAPSS",
+   "group": "Remaining useful life",
+   "methods": [
+    "Network for remaining life",
+    "LSTM"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 189,
+   "last": "2021-07-05"
+  },
+  {
+   "repo": "XinyuanLiao/AttnPINN-for-RUL-Estimation",
+   "what": "Attention and physics together",
+   "group": "Remaining useful life",
+   "methods": [
+    "Physics-informed network (PINN)"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 163,
+   "last": "2024-01-28"
+  },
+  {
+   "repo": "TL-UESTC/Domain-Adaptive-Remaining-Useful-Life-Prediction-with-Transformer",
+   "what": "Remaining life on another machine",
+   "group": "Remaining useful life",
+   "methods": [
+    "Network for remaining life"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 95,
+   "last": "2023-06-19"
+  },
+  {
+   "repo": "kpeters/exploring-nasas-turbofan-dataset",
+   "what": "C-MAPSS explained with many models",
+   "group": "Remaining useful life",
+   "methods": [
+    "Network for remaining life"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "GPL-3.0",
+   "own": false,
+   "stars": 153,
+   "last": "2021-01-24"
+  },
+  {
+   "repo": "lucadellalib/bdl-rul-svgd",
+   "what": "Remaining life with Bayesian uncertainty",
+   "group": "Remaining useful life",
+   "methods": [
+    "Bayesian neural network"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 31,
+   "last": "2024-02-05"
+  },
+  {
+   "repo": "mohyunho/ENAS-PdM",
+   "what": "Searches the network by evolution",
+   "group": "Remaining useful life",
+   "methods": [
+    "Neural architecture search"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 28,
+   "last": "2023-04-13"
+  },
+  {
+   "repo": "kidozh/prognostic_and_rul_prediction_of_bearing_data",
+   "what": "Fault and remaining life on XJTU-SY",
+   "group": "Remaining useful life",
+   "methods": [
+    "Network for remaining life"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 103,
+   "last": "2019-08-13",
+   "archived": true
+  },
+  {
+   "repo": "CamDavidsonPilon/lifelines",
+   "what": "Survival analysis in Python",
+   "group": "Remaining useful life",
+   "methods": [
+    "Survival analysis",
+    "Cox model and DeepSurv",
+    "Weibull analysis"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 2637,
+   "last": "2026-03-07"
+  },
+  {
+   "repo": "MatthewReid854/reliability",
+   "what": "Reliability engineering: Weibull, tests, repairable systems",
+   "group": "Remaining useful life",
+   "methods": [
+    "Weibull analysis"
+   ],
+   "lang": "Python",
+   "lic": "LGPL-3.0",
+   "own": false,
+   "stars": 443,
+   "last": "2025-03-07"
+  },
+  {
+   "repo": "rlabbe/filterpy",
+   "what": "Kalman and particle filters, with a book",
+   "group": "Remaining useful life",
+   "methods": [
+    "Kalman filter",
+    "Extended and unscented Kalman filters",
+    "Particle filter"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 3918,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "scipy/scipy",
+   "what": "Filters, spectra, Hilbert transform, statistics",
+   "group": "Signal processing",
+   "methods": [
+    "Fourier transform (FFT)",
+    "Digital filters (FIR, IIR)",
+    "Hilbert transform",
+    "Power spectral density"
+   ],
+   "lang": "Python",
+   "lic": "BSD-3-Clause",
+   "own": false,
+   "stars": 15369,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "PyWavelets/pywt",
+   "what": "All wavelet transforms",
+   "group": "Signal processing",
+   "methods": [
+    "Continuous wavelet transform",
+    "Discrete wavelet transform",
+    "Wavelet packet transform",
+    "Wavelet thresholding"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 2420,
+   "last": "2026-12-23"
+  },
+  {
+   "repo": "OverLordGoldDragon/ssqueezepy",
+   "what": "Synchrosqueezing and wavelets",
+   "group": "Signal processing",
+   "methods": [
+    "Synchrosqueezing",
+    "Reassigned spectrogram"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 810,
+   "last": "2025-08-23"
+  },
+  {
+   "repo": "kymatio/kymatio",
+   "what": "Wavelet scattering for signals and pictures",
+   "group": "Signal processing",
+   "methods": [
+    "Wavelet scattering"
+   ],
+   "lang": "Python",
+   "lic": "BSD-3-Clause",
+   "own": false,
+   "stars": 858,
+   "last": "2026-06-09"
+  },
+  {
+   "repo": "vrcarva/vmdpy",
+   "what": "Variational mode decomposition",
+   "group": "Signal processing",
+   "methods": [
+    "Variational mode decomposition (VMD)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 431,
+   "last": "2024-06-04",
+   "archived": true
+  },
+  {
+   "repo": "DodgeHo/VMD_cpp",
+   "what": "Variational mode decomposition in C++",
+   "group": "Signal processing",
+   "methods": [
+    "Variational mode decomposition (VMD)"
+   ],
+   "lang": "C++",
+   "lic": "LGPL-2.1",
+   "own": false,
+   "stars": 35,
+   "last": "2026-08-09"
+  },
+  {
+   "repo": "yunyueye/MVMD",
+   "what": "Multivariate variational mode decomposition",
+   "group": "Signal processing",
+   "methods": [
+    "Multivariate VMD"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": false,
+   "stars": 32,
+   "last": "2023-10-05"
+  },
+  {
+   "repo": "ZimoLiao/rvmd",
+   "what": "Variational modes for whole fields",
+   "group": "Signal processing",
+   "methods": [
+    "Multivariate VMD"
+   ],
+   "lang": "MATLAB",
+   "lic": "",
+   "own": true,
+   "stars": 32,
+   "last": "2026-08-25"
+  },
+  {
+   "repo": "HauLiang/AVNCMD",
+   "what": "Adaptive chirp mode decomposition",
+   "group": "Signal processing",
+   "methods": [
+    "Adaptive chirp mode decomposition"
+   ],
+   "lang": "MATLAB",
+   "lic": "MIT",
+   "own": false,
+   "stars": 29,
+   "last": "2022-12-09"
+  },
+  {
+   "repo": "laszukdawid/PyEMD",
+   "what": "EMD, EEMD, CEEMDAN",
+   "group": "Signal processing",
+   "methods": [
+    "Empirical mode decomposition (EMD)",
+    "Ensemble EMD",
+    "CEEMDAN"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 990,
+   "last": "2026-11-29"
+  },
+  {
+   "repo": "ZhenxianLi/rota-order",
+   "what": "Order tracking for rotating machines",
+   "group": "Signal processing",
+   "methods": [
+    "Order tracking"
+   ],
+   "lang": "Python",
+   "lic": "GPL-3.0",
+   "own": false,
+   "stars": 44,
+   "last": "2026-10-28"
+  },
+  {
+   "repo": "dfourer/ASTRES_toolbox",
+   "what": "Finds modes in changing signals (MATLAB)",
+   "group": "Signal processing",
+   "methods": [
+    "Reassigned spectrogram",
+    "Synchrosqueezing"
+   ],
+   "lang": "Matlab",
+   "lic": "GPL-3.0",
+   "own": false,
+   "stars": 41,
+   "last": "2017-07-31"
+  },
+  {
+   "repo": "MVRonkin/dsatools",
+   "what": "Many tools for signals in one library",
+   "group": "Signal processing",
+   "methods": [],
+   "lang": "Jupyter Notebook",
+   "lic": "MIT",
+   "own": false,
+   "stars": 145,
+   "last": "2023-03-15"
+  },
+  {
+   "repo": "librosa/librosa",
+   "what": "Sound analysis",
+   "group": "Signal processing",
+   "methods": [
+    "Short-time Fourier transform",
+    "Cepstrum"
+   ],
+   "lang": "Python",
+   "lic": "ISC",
+   "own": false,
+   "stars": 10558,
+   "last": "2026-12-22"
+  },
+  {
+   "repo": "speechbrain/speechbrain",
+   "what": "Learning with sound, including noise removal",
+   "group": "Signal processing",
+   "methods": [],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 12007,
+   "last": "2026-11-25"
+  },
+  {
+   "repo": "PyDMD/PyDMD",
+   "what": "Dynamic mode decomposition, many versions",
+   "group": "Signal processing",
+   "methods": [
+    "Dynamic mode decomposition"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 1277,
+   "last": "2026-10-03"
+  },
+  {
+   "repo": "dynamicslab/pykoopman",
+   "what": "Koopman operators from data",
+   "group": "Signal processing",
+   "methods": [
+    "Koopman operator"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 463,
+   "last": "2026-12-26"
+  },
+  {
+   "repo": "dynamicslab/pysindy",
+   "what": "Finds equations from data",
+   "group": "Signal processing",
+   "methods": [
+    "Symbolic regression"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 1942,
+   "last": "2026-10-15"
+  },
+  {
+   "repo": "sdypy/sdypy",
+   "what": "Structural dynamics: modes, frequency response, video",
+   "group": "Signal processing",
+   "methods": [
+    "Modal and bump tests",
+    "Video-based vibration (motion magnification)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 69,
+   "last": "2026-12-22"
+  },
+  {
+   "repo": "MattWillFlood/EntropyHub",
+   "what": "The largest entropy toolbox: Python, MATLAB, Julia",
+   "group": "Entropy, complexity, shape",
+   "methods": [
+    "Sample entropy",
+    "Fuzzy entropy",
+    "Permutation entropy",
+    "Dispersion entropy",
+    "Slope entropy",
+    "Bubble entropy",
+    "Increment entropy",
+    "Phase entropy",
+    "Attention entropy",
+    "Distribution entropy",
+    "Multiscale entropy",
+    "Refined composite multiscale entropy",
+    "Composite multiscale entropy",
+    "Hierarchical entropy",
+    "Multivariate multiscale entropy",
+    "Approximate entropy"
+   ],
+   "lang": "TeX",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 190,
+   "last": "2026-12-02"
+  },
+  {
+   "repo": "raphaelvallat/antropy",
+   "what": "Quick entropy and fractal measures",
+   "group": "Entropy, complexity, shape",
+   "methods": [
+    "Approximate entropy",
+    "Spectral entropy",
+    "Lempel–Ziv complexity",
+    "Hurst exponent and detrended fluctuation",
+    "Fractal dimension"
+   ],
+   "lang": "Python",
+   "lic": "BSD-3-Clause",
+   "own": false,
+   "stars": 389,
+   "last": "2026-12-06"
+  },
+  {
+   "repo": "notsebastiano/transfer_entropy",
+   "what": "Transfer entropy between two signals",
+   "group": "Entropy, complexity, shape",
+   "methods": [
+    "Transfer entropy"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "MIT",
+   "own": false,
+   "stars": 59,
+   "last": "2025-02-28"
+  },
+  {
+   "repo": "arthurpessa/ordpy",
+   "what": "Ordinal patterns and networks",
+   "group": "Entropy, complexity, shape",
+   "methods": [
+    "Permutation entropy",
+    "Ordinal transition network"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 118,
+   "last": "2026-12-02"
+  },
+  {
+   "repo": "CSchoel/nolds",
+   "what": "Lyapunov exponent, Hurst, correlation dimension",
+   "group": "Entropy, complexity, shape",
+   "methods": [
+    "Lyapunov exponent",
+    "Correlation dimension",
+    "Hurst exponent and detrended fluctuation"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 312,
+   "last": "2025-11-30"
+  },
+  {
+   "repo": "GUDHI/gudhi-devel",
+   "what": "Topological data analysis",
+   "group": "Entropy, complexity, shape",
+   "methods": [
+    "Persistent homology"
+   ],
+   "lang": "C++",
+   "lic": "MIT",
+   "own": false,
+   "stars": 336,
+   "last": "2026-12-18"
+  },
+  {
+   "repo": "giotto-ai/giotto-tda",
+   "what": "Topology with a simple Python interface",
+   "group": "Entropy, complexity, shape",
+   "methods": [
+    "Persistent homology"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 1011,
+   "last": "2024-06-18"
+  },
+  {
+   "repo": "blue-yonder/tsfresh",
+   "what": "Hundreds of features from time series, with a test for each",
+   "group": "Features and time series",
+   "methods": [],
+   "lang": "Jupyter Notebook",
+   "lic": "MIT",
+   "own": false,
+   "stars": 9513,
+   "last": "2026-12-20"
+  },
+  {
+   "repo": "dmbee/seglearn",
+   "what": "Windows, features and pipelines for sensors",
+   "group": "Features and time series",
+   "methods": [
+    "Windowing and overlap"
+   ],
+   "lang": "Python",
+   "lic": "BSD-3-Clause",
+   "own": false,
+   "stars": 574,
+   "last": "2022-08-27"
+  },
+  {
+   "repo": "sktime/sktime",
+   "what": "One interface for time series learning",
+   "group": "Features and time series",
+   "methods": [
+    "Shapelets",
+    "Dynamic time warping"
+   ],
+   "lang": "Python",
+   "lic": "BSD-3-Clause",
+   "own": false,
+   "stars": 10169,
+   "last": "2026-12-26"
+  },
+  {
+   "repo": "tslearn-team/tslearn",
+   "what": "Clustering and warping of time series",
+   "group": "Features and time series",
+   "methods": [
+    "Dynamic time warping",
+    "Shapelets"
+   ],
+   "lang": "Python",
+   "lic": "BSD-2-Clause",
+   "own": false,
+   "stars": 3210,
+   "last": "2026-12-22"
+  },
+  {
+   "repo": "stumpy-dev/stumpy",
+   "what": "Matrix profile: finds unusual and repeated pieces",
+   "group": "Features and time series",
+   "methods": [
+    "Matrix profile"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 4201,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "angus924/minirocket",
+   "what": "Very quick time series classification",
+   "group": "Features and time series",
+   "methods": [
+    "Kernel networks with random filters (ROCKET, MiniRocket)"
+   ],
+   "lang": "Python",
+   "lic": "GPL-3.0",
+   "own": false,
+   "stars": 360,
+   "last": "2022-04-10"
+  },
+  {
+   "repo": "thuml/Time-Series-Library",
+   "what": "Many deep networks for time series in one frame",
+   "group": "Features and time series",
+   "methods": [
+    "TimesNet",
+    "Informer and Autoformer",
+    "Patch transformer (PatchTST)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 13194,
+   "last": "2026-04-18"
+  },
+  {
+   "repo": "tensorly/tensorly",
+   "what": "Tensor decomposition",
+   "group": "Features and time series",
+   "methods": [
+    "Tensor decomposition"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 1697,
+   "last": "2026-12-24"
+  },
+  {
+   "repo": "scikit-learn/scikit-learn",
+   "what": "Classical machine learning",
+   "group": "Learning",
+   "methods": [
+    "Support vector machine (SVM)",
+    "Random forest",
+    "Principal component analysis (PCA)",
+    "k-means",
+    "Isolation forest",
+    "Gaussian process",
+    "Logistic regression",
+    "Decision tree",
+    "Extra trees",
+    "k nearest neighbours",
+    "Naive Bayes"
+   ],
+   "lang": "Python",
+   "lic": "BSD-3-Clause",
+   "own": false,
+   "stars": 68763,
+   "last": "2026-12-24"
+  },
+  {
+   "repo": "dmlc/xgboost",
+   "what": "Gradient boosting",
+   "group": "Learning",
+   "methods": [
+    "Gradient boosting (XGBoost, LightGBM, CatBoost)"
+   ],
+   "lang": "C++",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 29260,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "lightgbm-org/LightGBM",
+   "what": "Gradient boosting, very quick",
+   "group": "Learning",
+   "methods": [
+    "Gradient boosting (XGBoost, LightGBM, CatBoost)"
+   ],
+   "lang": "C++",
+   "lic": "MIT",
+   "own": false,
+   "stars": 19130,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "PriorLabs/TabPFN",
+   "what": "Foundation model for small tables",
+   "group": "Learning",
+   "methods": [
+    "Table foundation model (TabPFN)"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 8677,
+   "last": "2026-12-22"
+  },
+  {
+   "repo": "yzhao062/pyod",
+   "what": "Many methods for outliers",
+   "group": "Learning",
+   "methods": [
+    "Local outlier factor",
+    "Isolation forest",
+    "One-class SVM"
+   ],
+   "lang": "Python",
+   "lic": "BSD-2-Clause",
+   "own": false,
+   "stars": 10146,
+   "last": "2026-12-19"
+  },
+  {
+   "repo": "pytorch/pytorch",
+   "what": "Deep learning",
+   "group": "Learning",
+   "methods": [
+    "1D CNN",
+    "LSTM",
+    "Autoencoder"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 106470,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "pyg-team/pytorch_geometric",
+   "what": "Graph networks",
+   "group": "Learning",
+   "methods": [
+    "Graph convolution (GCN)",
+    "GraphSAGE",
+    "Graph attention (GAT, GATv2)",
+    "Graph isomorphism network (GIN)",
+    "Hypergraph network",
+    "GNNExplainer"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 24200,
+   "last": "2026-12-19"
+  },
+  {
+   "repo": "state-spaces/mamba",
+   "what": "Mamba, the state space network",
+   "group": "Learning",
+   "methods": [
+    "State space models (S4, Mamba)"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 19068,
+   "last": "2026-11-08"
+  },
+  {
+   "repo": "NX-AI/xlstm",
+   "what": "Official xLSTM",
+   "group": "Learning",
+   "methods": [
+    "xLSTM"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 2223,
+   "last": "2026-12-14"
+  },
+  {
+   "repo": "BlinkDL/RWKV-LM",
+   "what": "RWKV language model",
+   "group": "Learning",
+   "methods": [
+    "RWKV and linear attention"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 14820,
+   "last": "2026-12-25"
+  },
+  {
+   "repo": "raminmh/liquid_time_constant_networks",
+   "what": "Liquid networks from their authors",
+   "group": "Learning",
+   "methods": [
+    "Liquid neural network"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 1873,
+   "last": "2024-06-03"
+  },
+  {
+   "repo": "KindXiaoming/pykan",
+   "what": "Kolmogorov-Arnold networks from their authors",
+   "group": "Learning",
+   "methods": [
+    "Kolmogorov–Arnold network (KAN)"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "MIT",
+   "own": false,
+   "stars": 16350,
+   "last": "2025-01-19"
+  },
+  {
+   "repo": "fangwei123456/spikingjelly",
+   "what": "Spiking networks",
+   "group": "Learning",
+   "methods": [
+    "Spiking network"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 2207,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "jeshraghian/snntorch",
+   "what": "Spiking networks with PyTorch",
+   "group": "Learning",
+   "methods": [
+    "Spiking network"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 2121,
+   "last": "2026-12-10"
+  },
+  {
+   "repo": "hyperdimensional-computing/torchhd",
+   "what": "Computing with very long vectors",
+   "group": "Learning",
+   "methods": [
+    "Hyperdimensional computing"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 395,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "reservoirpy/reservoirpy",
+   "what": "Reservoir computing",
+   "group": "Learning",
+   "methods": [
+    "Reservoir computing"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 667,
+   "last": "2026-12-14"
+  },
+  {
+   "repo": "yuqinie98/PatchTST",
+   "what": "Patch transformer from its authors",
+   "group": "Learning",
+   "methods": [
+    "Patch transformer (PatchTST)"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 2765,
+   "last": "2024-08-12"
+  },
+  {
+   "repo": "facebookresearch/flow_matching",
+   "what": "Flow matching",
+   "group": "Learning",
+   "methods": [
+    "Flow matching"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 4892,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "lucidrains/denoising-diffusion-pytorch",
+   "what": "Diffusion models, also for 1D signals",
+   "group": "Learning",
+   "methods": [
+    "Diffusion model"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 10733,
+   "last": "2026-09-29"
+  },
+  {
+   "repo": "QUVA-Lab/escnn",
+   "what": "Networks with built-in symmetry",
+   "group": "Learning",
+   "methods": [
+    "Networks with built-in symmetry"
+   ],
+   "lang": "Python",
+   "lic": "",
+   "own": true,
+   "stars": 552,
+   "last": "2024-10-31"
+  },
+  {
+   "repo": "amazon-science/chronos-forecasting",
+   "what": "Chronos: forecasts without training",
+   "group": "Large models for time series",
+   "methods": [
+    "Time-series foundation model"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 6636,
+   "last": "2026-12-22"
+  },
+  {
+   "repo": "google-research/timesfm",
+   "what": "TimesFM from Google",
+   "group": "Large models for time series",
+   "methods": [
+    "Time-series foundation model"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 36707,
+   "last": "2026-12-17"
+  },
+  {
+   "repo": "moment-timeseries-foundation-model/moment",
+   "what": "MOMENT: forecasting, classification, anomalies",
+   "group": "Large models for time series",
+   "methods": [
+    "Time-series foundation model"
+   ],
+   "lang": "TypeScript",
+   "lic": "MIT",
+   "own": false,
+   "stars": 898,
+   "last": "2026-02-10"
+  },
+  {
+   "repo": "SalesforceAIResearch/uni2ts",
+   "what": "Moirai",
+   "group": "Large models for time series",
+   "methods": [
+    "Time-series foundation model"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 1644,
+   "last": "2026-06-02"
+  },
+  {
+   "repo": "huggingface/peft",
+   "what": "LoRA and other small adaptations",
+   "group": "Large models for time series",
+   "methods": [
+    "Low-rank adaptation (LoRA)"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 22076,
+   "last": "2026-12-23"
+  },
+  {
+   "repo": "microsoft/graphrag",
+   "what": "Knowledge graph with a language model",
+   "group": "Large models for time series",
+   "methods": [
+    "Knowledge graph with language model (GraphRAG)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 37532,
+   "last": "2026-12-21"
+  },
+  {
+   "repo": "shap/shap",
+   "what": "SHAP",
+   "group": "Explaining, uncertainty, causes",
+   "methods": [
+    "SHAP"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "MIT",
+   "own": false,
+   "stars": 25955,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "marcotcr/lime",
+   "what": "LIME",
+   "group": "Explaining, uncertainty, causes",
+   "methods": [
+    "LIME"
+   ],
+   "lang": "JavaScript",
+   "lic": "BSD-2-Clause",
+   "own": false,
+   "stars": 12179,
+   "last": "2024-07-25"
+  },
+  {
+   "repo": "meta-pytorch/captum",
+   "what": "Explanations for PyTorch networks",
+   "group": "Explaining, uncertainty, causes",
+   "methods": [
+    "Integrated gradients",
+    "Layer-wise relevance",
+    "Grad-CAM"
+   ],
+   "lang": "Python",
+   "lic": "BSD-3-Clause",
+   "own": false,
+   "stars": 5736,
+   "last": "2026-12-17"
+  },
+  {
+   "repo": "scikit-learn-contrib/MAPIE",
+   "what": "Conformal prediction",
+   "group": "Explaining, uncertainty, causes",
+   "methods": [
+    "Conformal prediction"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "BSD-3-Clause",
+   "own": false,
+   "stars": 1734,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "interpretml/DiCE",
+   "what": "Counterfactual explanations",
+   "group": "Explaining, uncertainty, causes",
+   "methods": [
+    "Counterfactuals"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 1537,
+   "last": "2025-07-13"
+  },
+  {
+   "repo": "py-why/dowhy",
+   "what": "Causal inference",
+   "group": "Explaining, uncertainty, causes",
+   "methods": [
+    "Causal inference"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 8463,
+   "last": "2026-12-26"
+  },
+  {
+   "repo": "py-why/causal-learn",
+   "what": "Causal discovery",
+   "group": "Explaining, uncertainty, causes",
+   "methods": [
+    "Causal discovery (PC, NOTEARS)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 1751,
+   "last": "2026-12-23"
+  },
+  {
+   "repo": "jakobrunge/tigramite",
+   "what": "Causes in time series",
+   "group": "Explaining, uncertainty, causes",
+   "methods": [
+    "Causal discovery (PC, NOTEARS)",
+    "Granger causality"
+   ],
+   "lang": "Jupyter Notebook",
+   "lic": "GPL-3.0",
+   "own": false,
+   "stars": 1754,
+   "last": "2026-12-25"
+  },
+  {
+   "repo": "pgmpy/pgmpy",
+   "what": "Bayesian networks",
+   "group": "Explaining, uncertainty, causes",
+   "methods": [
+    "Bayesian network"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 3418,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "petrobras/ross",
+   "what": "Rotordynamics: critical speeds, unbalance, cracks, bearings",
+   "group": "Physics, flow, strength",
+   "methods": [
+    "Bearing and gear dynamic models",
+    "Orbit and full spectrum"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 228,
+   "last": "2026-12-23"
+  },
+  {
+   "repo": "Kazi-Sher/VibronRotor",
+   "what": "Finite elements for rotors in MATLAB",
+   "group": "Physics, flow, strength",
+   "methods": [
+    "Finite element model"
+   ],
+   "lang": "MATLAB",
+   "lic": "GPL-3.0",
+   "own": false,
+   "stars": 31,
+   "last": "2026-06-17"
+  },
+  {
+   "repo": "OpenFAST/openfast",
+   "what": "Whole wind turbines under wind and waves",
+   "group": "Physics, flow, strength",
+   "methods": [
+    "Digital twin"
+   ],
+   "lang": "Fortran",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 1006,
+   "last": "2026-12-24"
+  },
+  {
+   "repo": "OpenFOAM/OpenFOAM-dev",
+   "what": "Flow simulation (CFD) used in industry and research",
+   "group": "Physics, flow, strength",
+   "methods": [],
+   "lang": "C++",
+   "lic": "",
+   "own": true,
+   "stars": 2407,
+   "last": "2026-12-24"
+  },
+  {
+   "repo": "su2code/SU2",
+   "what": "Flow and shape optimisation for aircraft",
+   "group": "Physics, flow, strength",
+   "methods": [],
+   "lang": "C++",
+   "lic": "",
+   "own": true,
+   "stars": 1906,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "FEniCS/dolfinx",
+   "what": "Finite elements from equations",
+   "group": "Physics, flow, strength",
+   "methods": [
+    "Finite element model"
+   ],
+   "lang": "C++",
+   "lic": "LGPL-3.0",
+   "own": false,
+   "stars": 1297,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "lululxvi/deepxde",
+   "what": "Physics-informed networks and operators",
+   "group": "Physics, flow, strength",
+   "methods": [
+    "Physics-informed network (PINN)",
+    "Neural operator"
+   ],
+   "lang": "Python",
+   "lic": "LGPL-2.1",
+   "own": false,
+   "stars": 4539,
+   "last": "2026-11-16"
+  },
+  {
+   "repo": "neuraloperator/neuraloperator",
+   "what": "Neural operators",
+   "group": "Physics, flow, strength",
+   "methods": [
+    "Neural operator"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 4046,
+   "last": "2026-10-17"
+  },
+  {
+   "repo": "NVIDIA/physicsnemo",
+   "what": "Physics and learning, also for flow",
+   "group": "Physics, flow, strength",
+   "methods": [
+    "Physics-informed network (PINN)",
+    "Neural operator"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 4461,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "rtqichen/torchdiffeq",
+   "what": "Neural differential equations",
+   "group": "Physics, flow, strength",
+   "methods": [
+    "Neural differential equation"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 6515,
+   "last": "2025-04-04"
+  },
+  {
+   "repo": "flwrlabs/flower",
+   "what": "Federated learning",
+   "group": "Decisions, sharing, small computers",
+   "methods": [
+    "Federated averaging",
+    "FedProx"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 7255,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "OpenMined/PySyft",
+   "what": "Learning on data you cannot see",
+   "group": "Decisions, sharing, small computers",
+   "methods": [
+    "Differential privacy",
+    "Secure aggregation"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 10073,
+   "last": "2026-12-23"
+  },
+  {
+   "repo": "DLR-RM/stable-baselines3",
+   "what": "Reinforcement learning",
+   "group": "Decisions, sharing, small computers",
+   "methods": [
+    "Q-learning and deep Q-networks",
+    "Policy gradient and actor-critic (PPO, SAC)"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 14162,
+   "last": "2026-12-11"
+  },
+  {
+   "repo": "takuseno/d3rlpy",
+   "what": "Learning decisions from records only",
+   "group": "Decisions, sharing, small computers",
+   "methods": [
+    "Offline reinforcement learning",
+    "Decision transformer"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 1690,
+   "last": "2025-09-10"
+  },
+  {
+   "repo": "optuna/optuna",
+   "what": "Search for good settings",
+   "group": "Decisions, sharing, small computers",
+   "methods": [
+    "Bayesian optimisation",
+    "Grid and random search"
+   ],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 15312,
+   "last": "2026-12-11"
+  },
+  {
+   "repo": "the-dual-space/pymoo",
+   "what": "Several goals at once",
+   "group": "Decisions, sharing, small computers",
+   "methods": [
+    "Several goals at once (NSGA-II)",
+    "Genetic algorithm",
+    "Particle swarm"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 3028,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "tensorflow/tflite-micro",
+   "what": "Networks on microcontrollers",
+   "group": "Decisions, sharing, small computers",
+   "methods": [
+    "TinyML and FPGA"
+   ],
+   "lang": "C++",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 3192,
+   "last": "2026-12-24"
+  },
+  {
+   "repo": "Xilinx/finn",
+   "what": "Few-bit networks on FPGA",
+   "group": "Decisions, sharing, small computers",
+   "methods": [
+    "TinyML and FPGA",
+    "Post-training quantisation to 1 to 4 bits"
+   ],
+   "lang": "Python",
+   "lic": "BSD-3-Clause",
+   "own": false,
+   "stars": 1117,
+   "last": "2026-12-22"
+  },
+  {
+   "repo": "PennyLaneAI/pennylane",
+   "what": "Quantum machine learning",
+   "group": "Decisions, sharing, small computers",
+   "methods": [
+    "Quantum kernels and circuits"
+   ],
+   "lang": "Python",
+   "lic": "Apache-2.0",
+   "own": false,
+   "stars": 3572,
+   "last": "2026-12-27"
+  },
+  {
+   "repo": "CHAOZHAO-1/HUSTbearing-dataset",
+   "what": "HUST bearing data",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "",
+   "lic": "",
+   "own": false,
+   "stars": 132,
+   "last": "2026-10-29"
+  },
+  {
+   "repo": "CHAOZHAO-1/HUSTgearbox-dataset",
+   "what": "HUST gearbox data",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "",
+   "lic": "",
+   "own": false,
+   "stars": 42,
+   "last": "2026-03-22"
+  },
+  {
+   "repo": "liuzy0708/MCC5-THU-Gearbox-Benchmark-Datasets",
+   "what": "Gearbox data with changing speed and load",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "MATLAB",
+   "lic": "",
+   "own": false,
+   "stars": 117,
+   "last": "2026-04-07"
+  },
+  {
+   "repo": "liuzy0708/CFD-Datasets",
+   "what": "Compound faults of rotating machines",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "Python",
+   "lic": "MIT",
+   "own": false,
+   "stars": 47,
+   "last": "2026-12-24"
+  },
+  {
+   "repo": "HouLeiHIT/HIT-dataset",
+   "what": "Bearing between two shafts of an engine rig",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "",
+   "lic": "",
+   "own": false,
+   "stars": 108,
+   "last": "2024-04-08"
+  },
+  {
+   "repo": "ClarkGableWang/JNU-Bearing-Dataset",
+   "what": "Jiangnan University bearing data",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "",
+   "lic": "",
+   "own": false,
+   "stars": 54,
+   "last": "2023-04-04"
+  },
+  {
+   "repo": "WangBiaoXJTU/xjtu-sy-bearing-datasets",
+   "what": "XJTU-SY run-to-failure bearings",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "",
+   "lic": "",
+   "own": false,
+   "stars": 85,
+   "last": "2020-05-28"
+  },
+  {
+   "repo": "VictorBauler/awesome-bearing-dataset",
+   "what": "List of bearing data",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "",
+   "lic": "MIT",
+   "own": false,
+   "stars": 122,
+   "last": "2026-09-30"
+  },
+  {
+   "repo": "phoenixdyf/Opensource_Dataset_Compilation_for_PHM",
+   "what": "List of data for prognostics",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "",
+   "lic": "",
+   "own": false,
+   "stars": 302,
+   "last": "2024-06-12"
+  },
+  {
+   "repo": "srigas/CWRU_Bearing_NumPy",
+   "what": "CWRU, cleaned and corrected",
+   "group": "Data on GitHub",
+   "methods": [],
+   "lang": "",
+   "lic": "",
+   "own": false,
+   "stars": 32,
+   "last": "2025-02-04"
+  }
+ ]
+}

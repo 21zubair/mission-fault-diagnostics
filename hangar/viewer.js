@@ -5,10 +5,13 @@ import * as A from './air.js';
 import * as B from './sea-land-energy.js';
 import * as C from './industry-home.js';
 import * as P from './components.js';
+import { units } from './units.js';
 export const MODELS = { ...A.models, ...B.models, ...C.models };
 for (const k in P.components) MODELS['part-' + k] = P.components[k];     // close-ups of single components
+for (const k in units) MODELS['part-' + k] = units[k];                   // complete assemblies from single pieces
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v)), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const X = new THREE.Vector3(1, 0, 0), Y = new THREE.Vector3(0, 1, 0), Z = new THREE.Vector3(0, 0, 1), Q = new THREE.Quaternion(), HOME = new THREE.Quaternion().setFromEuler(new THREE.Euler(.36, .62, 0));
+const SIDE = new THREE.Quaternion().setFromEuler(new THREE.Euler(.34, .3, 0));
 const NS = 'http://www.w3.org/2000/svg';
 
 export class Viewer {
@@ -28,15 +31,22 @@ export class Viewer {
   theme() { const e = document.createElement('i'); this.stage.append(e); const get = v => { e.style.color = ''; e.style.color = v; return new THREE.Color(getComputedStyle(e).color.replace(/^color\(srgb ([\d.e-]+) ([\d.e-]+) ([\d.e-]+).*$/, (_, r, g, b) => `rgb(${[r, g, b].map(v => Math.round(v * 255)).join(',')})`)); }; this.col = { line: get('var(--w-line,var(--muted))'), part: get('var(--w-part,var(--accent))'), hot: get('var(--w-hot,#ff8a1f)'), bg: get('var(--w-bg,var(--bg))') }; this.col.key = this.col.bg.getHexString() + this.col.part.getHexString(); e.remove(); this.paint(); this.kick(); }
   load(id) {
     if (this.m) { this.rig.remove(this.m.root); this.m.root.traverse(o => { o.userData.grid?.dispose(); o.userData.grid?.userData.smooth?.dispose(); o.geometry?.dispose(); }); this.m.items.forEach(i => { i.line.dispose(); i.fill.dispose(); i.real?.m.dispose(); i.holo?.dispose(); }); }
-    const m = this.m = new Machine(); MODELS[id](m); this.id = id; this.hover = this.chosen = null; this.open = this.openTo = 0; this.zoomTo = 1; this.zoomNow = .82; this.v = [0, 0]; this.q.copy(HOME); this.face = null; this.goal.set(0, 0, 0); this.now.set(0, 0, 0); this.near = this.spotOn = null; this.movers = []; m.root.traverse(o => { if (o.userData.move) { this.movers.push(o); o.userData.move(o, 0); } });
+    const m = this.m = new Machine(); MODELS[id](m); this.id = id; this.hover = this.chosen = null; this.open = this.openTo = 0; this.zoomTo = 1; this.zoomNow = .82; this.v = [0, 0]; this.q.copy(id.slice(5) in units ? SIDE : HOME); this.face = null; this.goal.set(0, 0, 0); this.now.set(0, 0, 0); this.near = this.spotOn = null; this.movers = []; m.root.traverse(o => { if (o.userData.move) { this.movers.push(o); o.userData.move(o, 0); } });
     m.root.updateMatrixWorld(true); const box = new THREE.Box3().setFromObject(m.root), mid = box.getCenter(new THREE.Vector3()); this.half = box.getSize(new THREE.Vector3()).multiplyScalar(.5); this.mid = mid; m.root.position.copy(mid).negate(); this.spins = [];
     for (const i of m.items.values()) {
       i.line = new THREE.LineBasicMaterial({ transparent: true }); i.fill = new THREE.MeshLambertMaterial({ side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1.5, polygonOffsetUnits: 1.5 }); i.anchor = null;
       for (const h of i.objs) { const b = new THREE.Box3().setFromObject(h), c = b.getCenter(new THREE.Vector3()); h.userData.out = c.clone().sub(mid); h.userData.home = h.position.clone(); if (!i.anchor || c.z > i.anchor.z + 1e-3) { i.anchor = c.clone(); i.lead = h; } h.traverse(o => { if (o.isMesh) o.material = i.fill; else if (o.isLineSegments) o.material = i.line; if (o.userData.spin) this.spins.push(o); }); }
     }
-    if (id.startsWith('part-')) { let k = 0; const v = new THREE.Vector3(), B = m.items.size, d = new THREE.Vector3(); for (const i of m.items.values()) { const t = (k++ + .5) / B * 2 * Math.PI; d.set(Math.cos(t) / this.half.x, Math.sin(t) / this.half.y, .7 / this.half.z); let best = -1e9; for (const h of i.objs) h.traverse(o => { if (!o.isMesh) return; const p = o.geometry.attributes.position; for (let j = 0; j < p.count; j += 1 + (p.count >> 8)) { v.fromBufferAttribute(p, j).applyMatrix4(o.matrixWorld); const q = v.dot(d); if (q > best) { best = q; i.anchor.copy(v); i.lead = h; } } }); } }
+    this.unit = id.startsWith('part-') && id.slice(5) in units; if (this.unit) this.spread();
+    if (id.startsWith('part-') && !this.unit) { let k = 0; const v = new THREE.Vector3(), B = m.items.size, d = new THREE.Vector3(); for (const i of m.items.values()) { const t = (k++ + .5) / B * 2 * Math.PI; d.set(Math.cos(t) / this.half.x, Math.sin(t) / this.half.y, .7 / this.half.z); let best = -1e9; for (const h of i.objs) h.traverse(o => { if (!o.isMesh) return; const p = o.geometry.attributes.position; for (let j = 0; j < p.count; j += 1 + (p.count >> 8)) { v.fromBufferAttribute(p, j).applyMatrix4(o.matrixWorld); const q = v.dot(d); if (q > best) { best = q; i.anchor.copy(v); i.lead = h; } } }); } }
     this.spotList = (m.spots || []).map((s, k) => { const i = m.items.get(s.key), h = new THREE.Group(), g = new THREE.Group(), o = new THREE.Object3D(), t = s.t; g.position.set(...(t?.o || [0, 0, 0])); if (t) { g.userData.spin = [t.a, t.w]; this.spins.push(g); } o.position.set(...s.p); g.add(o); h.add(g); m.root.add(h); const w = new THREE.Vector3(...s.p).add(g.position), c = new THREE.Vector3(); let near = i.objs[0], best = 1e9; for (const q of i.objs) { new THREE.Box3().setFromObject(q).clampPoint(w, c); const d = c.distanceTo(w); if (d < best - 1e-4) { best = d; near = q; } } return { id: s.id, n: k + 1, i, h, o, near }; });
     this.rig.add(m.root); if (!this.ground) { this.ground = floor(); this.rig.add(this.ground); } this.ground.position.y = -this.half.y * 1.12; this.ground.scale.setScalar(Math.hypot(this.half.x, this.half.z) * 1.5); this.ground.material.uniforms.el.value.set(this.half.x / Math.hypot(this.half.x, this.half.z) * .75, this.half.z / Math.hypot(this.half.x, this.half.z) * .75); this.makeTags(); this.paint(); this.time = 0; this.kick();
+  }
+  /* an assembly comes apart along its shafts: pieces of one shaft line up behind each other, covers go up */
+  spread() {
+    const L = [], lanes = new Map(), v = new THREE.Vector3(); for (const i of this.m.items.values()) for (const h of i.objs) { const b = new THREE.Box3().setFromObject(h), c = b.getCenter(new THREE.Vector3()), s = b.getSize(v).x; L.push({ i, h, c, s }); }
+    for (const q of L) { const k = `${Math.round(q.c.y / .35)}/${Math.round(q.c.z / .35)}`; (lanes.get(k) || lanes.set(k, []).get(k)).push(q); }
+    for (const l of lanes.values()) { l.sort((a, b) => a.c.x - b.c.x || a.i.key.localeCompare(b.i.key)); const gap = .05 * this.half.x, need = l.reduce((n, q) => n + q.s + gap, 0), room = Math.min(need, this.half.x * 5.2), f = room / need; let x = this.mid.x - room / 2 + (l.reduce((n, q) => n + q.c.x - this.mid.x, 0) / l.length); for (const q of l) { const to = l.length > 1 ? x + (q.s + gap) * f / 2 : q.c.x + (q.c.x - this.mid.x) * .8; x += (q.s + gap) * f; q.h.userData.out = new THREE.Vector3(to - q.c.x, (q.i.ghost ? this.half.y * 1.5 : 0) + (q.c.y - this.mid.y) * 1.3, (q.c.z - this.mid.z) * 1.3).divideScalar(1.25); } }
   }
   items() { return [...this.m.items.values()]; }
   find(key) { return this.m.items.get(key) || null; }
@@ -48,13 +58,13 @@ export class Viewer {
       i.fill.color.copy(s ? c.clone().lerp(this.col.bg, hot ? .1 : .35) : this.col.bg); if (s) i.line.opacity *= .55; i.fill.emissive = s ? new THREE.Color(0) : this.col.bg; if (!s) i.fill.color.set(0);
       if (real) { const r = i.real ||= metal(i), m = r.m, g = dark ? .16 + .12 * r.shade : .55 + .22 * r.shade; r.glass ? m.color.setRGB(.02, .05, .07) : r.part ? m.color.copy(this.col.part).lerp(new THREE.Color('#c9ced6'), .45) : m.color.setRGB(g * .96, g, g * 1.05); m.emissive.copy(c); m.emissiveIntensity = hot ? .55 : r.part ? (dark ? .1 : .02) : 0; i.line.opacity = hot ? .9 : p ? .1 : on ? .03 : .07; i.line.color.copy(hot ? this.col.hot : dark ? this.col.line : this.col.bg.clone().multiplyScalar(.25)); }
       if (ho) { const h = i.holo ||= holo(); h.uniforms.c.value.copy(c); h.uniforms.k.value = hot ? 1.7 : (p ? 1.4 : 1.25) * (on ? .5 : 1); i.line.opacity = hot ? .9 : (p ? .5 : .2) * (on ? .6 : 1); }
-      if (away) i.line.opacity *= fancy ? .5 : this.spotList.length ? .3 : .16; for (const h of i.objs) h.traverse(o => { if (o.isMesh) { o.visible = !x && !away; const g = o.userData.grid ||= o.geometry; o.geometry = fancy ? smooth(g) : g; o.material = real ? i.real.m : ho ? i.holo : i.fill; } o.renderOrder = hot ? 2 : p ? 1 : 0; });
+      if (i.ghost && !hot) i.line.opacity *= .35; if (away) i.line.opacity *= fancy ? .5 : this.spotList.length ? .3 : .16; for (const h of i.objs) h.traverse(o => { if (o.isMesh) { o.visible = !x && !away && !i.ghost; const g = o.userData.grid ||= o.geometry; o.geometry = fancy ? smooth(g) : g; o.material = real ? i.real.m : ho ? i.holo : i.fill; } o.renderOrder = hot ? 2 : p ? 1 : 0; });
     }
     this.tags.querySelectorAll('button:not(.wv-spot)').forEach(b => b.classList.toggle('on', !!on && b.dataset.k === on.key)); this.lines.querySelectorAll('path').forEach(b => b.classList.toggle('on', !!on && b.dataset.k === on.key)); this.kick();
   }
   mark(i, chosen) { if (chosen) this.chosen = i; else if (this.hover === i) return; else this.hover = i; this.paint(); this.opt.on?.(this.hover || this.chosen, chosen); }
   setMode(v) { this.mode = v; this.paint(); }
-  setOpen(v) { this.openTo = v ? 1 : 0; this.kick(); }
+  setOpen(v) { this.openTo = v ? 1 : 0; if (v && this.unit && !this.film) this.face = new THREE.Quaternion().setFromEuler(new THREE.Euler(.42, .32, 0)); this.kick(); }
   setLabels(v) { this.labels = v; this.makeTags(); this.paint(); }
   /* fly to one item, or back to the whole machine */
   goTo(i) { this.spotOn = null; this.near = i; if (!i) { this.goal.set(0, 0, 0); this.zoomTo = 1; } else { this.place(); this.m.root.updateMatrixWorld(true); const b = this.boxOf(i.lead), c = b.getCenter(new THREE.Vector3()), r = Math.max(.02, b.getSize(new THREE.Vector3()).length() / 2); this.goal.copy(c); this.zoomTo = clamp(.6 * this.half.length() / r, 1, 40); } this.markSpots(); this.paint(); }
@@ -80,7 +90,7 @@ export class Viewer {
   }
   placeTags() {
     const { W, H } = this, P = new THREE.Vector3(); for (const s of this.spotList) { if (s.b.hidden) continue; s.o.getWorldPosition(P); const back = P.z < -.05 * this.half.length(); P.project(this.eye); s.b.style.transform = `translate(${((P.x + 1) / 2 * W).toFixed(1)}px,${((1 - P.y) / 2 * H).toFixed(1)}px)`; s.b.classList.toggle('back', back && !this.spotOn); }
-    if (!this.tagList?.length) return; for (const t of this.tagList) { const h = !!this.spotOn || (!!this.near && t.i !== this.near); if (t.b.hidden !== h) { t.b.hidden = h; t.p.style.display = h ? 'none' : ''; } }
+    if (!this.tagList?.length) return; for (const t of this.tagList) { const h = !!this.spotOn || (!!this.near && t.i !== this.near) || (this.unit && t.i !== (this.hover || this.chosen)); if (t.b.hidden !== h) { t.b.hidden = h; t.p.style.display = h ? 'none' : ''; } }
     const gap = 27, top = this.opt.top || 14, low = H - (this.opt.bottom || 14), side = [[], []];
     const seen = this.tagList.filter(t => !t.b.hidden); for (const t of seen) { P.copy(t.i.anchor).add(t.i.lead.position).sub(t.i.lead.userData.home).add(this.m.root.position).applyQuaternion(this.q).project(this.eye); t.x = (P.x + 1) / 2 * W; t.y = (1 - P.y) / 2 * H; }
     const s = [...seen].sort((a, b) => a.x - b.x), n = Math.ceil(s.length / 2); s.forEach((t, k) => side[k < n ? 0 : 1].push(t));
@@ -98,11 +108,11 @@ export class Viewer {
     const d = this.openTo - this.open; if (Math.abs(d) > .001) { this.open = calm ? this.openTo : this.open + d * Math.min(1, dt * 5 * (this.ease || 1)); again = true; } else this.open = this.openTo;
     if (Math.abs(this.zoomTo - this.zoomNow) > .001) { this.zoomNow += (this.zoomTo - this.zoomNow) * (calm ? 1 : Math.min(1, dt * 7 * (this.ease || 1))); again = true; }
     if (this.now.distanceTo(this.goal) > 1e-4) { this.now.lerp(this.goal, calm ? 1 : Math.min(1, dt * 6 * (this.ease || 1))); again = true; } if (this.film && !this.busy) { this.q.premultiply(Q.setFromAxisAngle(Y, dt * this.film)); again = true; } this.place(); this.m.root.position.copy(this.mid).add(this.now).negate();
-    this.rig.quaternion.copy(this.q); const asp = this.W / this.H, tan = Math.tan(this.eye.fov * Math.PI / 360), R = this.half, small = this.W < 560, wide = Math.hypot(R.x, R.z) * (1 + .75 * this.open), tall = (R.y + .38 * Math.hypot(R.x, R.z)) * (1 + .8 * this.open), part = this.id.startsWith('part-'), pad = part && !small ? 1.22 : this.opt.pad || (small ? 1.12 : this.labels ? 1.06 : 1.04), dist = Math.max(wide * pad / (tan * asp), tall * (part && !small ? 1.34 : 1.12) / tan) + Math.hypot(R.x, R.z) * .22;
+    this.rig.quaternion.copy(this.q); const asp = this.W / this.H, tan = Math.tan(this.eye.fov * Math.PI / 360), R = this.half, small = this.W < 560, wide = Math.hypot(R.x, R.z) * (1 + (this.unit ? 1.5 : .75) * this.open), tall = (R.y + .38 * Math.hypot(R.x, R.z)) * (1 + .8 * this.open), part = this.id.startsWith('part-'), pad = this.unit ? 1 - .12 * this.open : part && !small ? 1.22 : this.opt.pad || (small ? 1.12 : this.labels ? 1.06 : 1.04), dist = Math.max(wide * pad / (tan * asp), tall * (this.unit ? 1.08 : part && !small ? 1.34 : 1.12) / tan) + Math.hypot(R.x, R.z) * .22;
     this.eye.aspect = asp; this.eye.position.z = dist / this.zoomNow; this.eye.near = dist / 200 / Math.max(1, this.zoomNow); this.eye.far = dist * 8; this.eye.setViewOffset(this.W, this.H, 0, part && !small ? 14 : this.opt.shift || 0, this.W, this.H); this.eye.updateProjectionMatrix(); this.eye.updateMatrixWorld();
     if (this.mode === 'holo') for (const i of this.items()) if (i.holo) i.holo.uniforms.t.value = this.time; this.gl.render(this.scene, this.eye); this.placeTags(); if (this.seen !== false && !document.hidden && again) this.kick(); else this.last = 0;
   }
-  at(x, y) { const ray = this.ray ||= new THREE.Raycaster(), p = new THREE.Vector2(x * 2 - 1, 1 - y * 2); ray.setFromCamera(p, this.eye); const l = []; this.m.root.traverse(o => { if (o.isMesh) l.push(o); }); const h = ray.intersectObjects(l, false).map(h => h.object.userData.c); return (this.mode === 'xray' && h.find(c => c.kind === 'part')) || h[0] || null; }
+  at(x, y) { const ray = this.ray ||= new THREE.Raycaster(), p = new THREE.Vector2(x * 2 - 1, 1 - y * 2); ray.setFromCamera(p, this.eye); const l = []; this.m.root.traverse(o => { if (o.isMesh) l.push(o); }); const h = ray.intersectObjects(l, false).map(h => h.object.userData.c); return h.find(c => c.kind === 'part' && !c.ghost && (this.mode === 'xray' || this.unit)) || (this.mode === 'xray' && h.find(c => c.kind === 'part')) || h[0] || null; }
   choose(i) { this.chosen = this.chosen === i ? null : i; if (this.opt.fly) this.goTo(this.chosen); this.paint(); this.opt.on?.(this.chosen, true); this.opt.pick?.(this.chosen); }
   pointer() {
     const v = this.canvas, T = this.touch; let moved = 0, spread = 0; const local = e => { const r = v.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
