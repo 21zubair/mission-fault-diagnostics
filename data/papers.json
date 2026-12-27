@@ -32,7 +32,7 @@
   {
    "id": "physfd-2026",
    "title": "PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models",
-   "authors": "",
+   "authors": "Z. Li, M. Hu, L. He, L. Q. Fang, S. You, Z. Li, L. Cai, P. Zhu, L. Xu, W. Zhang, J. Ji, K. C. Wong",
    "year": 2026,
    "venue": "arXiv 2612.24409",
    "url": "https://arxiv.org/abs/2612.24409",
@@ -52,7 +52,7 @@
   {
    "id": "tfc-mmfd-2026",
    "title": "A Time-Frequency-Condition Multimodal Fusion Foundation Model for Universal Rotating-Machinery Fault Diagnosis under Multi-Element Heterogeneous Scenarios",
-   "authors": "",
+   "authors": "X. Zou, J. Ma, L. Ma, C. Lu, T. Peng, Y. Li",
    "year": 2026,
    "venue": "arXiv 2611.15051",
    "url": "https://arxiv.org/abs/2611.15051",
@@ -72,7 +72,7 @@
   {
    "id": "tsfm-load-2026",
    "title": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
-   "authors": "",
+   "authors": "P. H. O. Silva",
    "year": 2026,
    "venue": "arXiv 2611.39203",
    "url": "https://arxiv.org/abs/2611.39203",
@@ -91,7 +91,7 @@
   {
    "id": "unifault-2025",
    "title": "UniFault: A Fault Diagnosis Foundation Model from Bearing Data",
-   "authors": "",
+   "authors": "E. Eldele, M. Ragab, X. Qing, Edward, Z. Chen, M. Wu, X. Li, J. Lee",
    "year": 2025,
    "venue": "arXiv 2504.01373",
    "url": "https://arxiv.org/abs/2504.01373",
@@ -125,7 +125,7 @@
   {
    "id": "llm-explain-2026",
    "title": "Large language models for explainable fault diagnosis of machines",
-   "authors": "",
+   "authors": "H. A. Qaid, B. Zhang, S. Su, D. Li, S. K. Ng, W. Li",
    "year": 2026,
    "venue": "Engineering Applications of Artificial Intelligence 163",
    "url": "https://doi.org/10.1016/j.engappai.2025.113131",
@@ -161,7 +161,7 @@
   {
    "id": "esg-agent-2026",
    "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
-   "authors": "",
+   "authors": "S. Luo, W. Liu, Y. Wang, H. Dai, X. Long",
    "year": 2026,
    "venue": "arXiv 2612.13230",
    "url": "https://arxiv.org/abs/2612.13230",
@@ -180,7 +180,7 @@
   {
    "id": "agentic4pdm-2026",
    "title": "Agentic4PDM: Host-Governed Evidence Admissibility for Industrial Fault Diagnosis",
-   "authors": "",
+   "authors": "N. V. Nguyen, H. Van Truong, H. D. D., D. K. Nguyen, Q. Pham, T. Kieu",
    "year": 2026,
    "venue": "arXiv 2610.17786",
    "url": "https://arxiv.org/abs/2610.17786",
@@ -216,7 +216,7 @@
   {
    "id": "aerogpt-2025",
    "title": "AeroGPT: Leveraging Large-Scale Audio Model for Aero-Engine Bearing Fault Diagnosis",
-   "authors": "",
+   "authors": "J. Liu, D. Peng, H. Wang, C. Liu, Y. F. Li, M. Xie",
    "year": 2025,
    "venue": "arXiv 2506.16225",
    "url": "https://arxiv.org/abs/2506.16225",
@@ -270,7 +270,7 @@
   {
    "id": "osdg-2026",
    "title": "Prototype-driven open-set domain generalization for rotating machinery fault diagnosis via multiview adversarial purification",
-   "authors": "",
+   "authors": "Z. Wu, M. Chen, S. Zheng, Y. Guo, H. Shao",
    "year": 2026,
    "venue": "Knowledge-Based Systems 348",
    "url": "https://doi.org/10.1016/j.knosys.2026.116372",
@@ -303,7 +303,7 @@
   {
    "id": "xai-review-2026",
    "title": "Explainable Artificial Intelligence in Rotating Machinery Fault Diagnosis: A Comprehensive Review and Emerging Trends",
-   "authors": "",
+   "authors": "S. Tang, Z. Ren, L. Zheng, J. Wang",
    "year": 2026,
    "venue": "Sensors 26(17), 5379",
    "url": "https://doi.org/10.3390/s26175379",
@@ -450,7 +450,7 @@
   {
    "id": "fedanchor-2026",
    "title": "FedAnchor: Anchored and Adaptive Federated Learning for Fault Diagnosis in Resource-Constrained Industrial IoT",
-   "authors": "",
+   "authors": "Y. Hu, X. Liu, Z. Xie, J. Pang, C. Cheng",
    "year": 2026,
    "venue": "Machines 14(7), 809",
    "url": "https://doi.org/10.3390/machines14070809",
@@ -520,7 +520,7 @@
   {
    "id": "svsmfde-2026",
    "title": "A rolling bearing fault diagnosis method based on stacking variable step-size multiscale fuzzy dispersion entropy and MDSCNN-Transformer",
-   "authors": "",
+   "authors": "Z. Ouyang, Q. Wang, S. Zhou, R. Song, Y. Yin, H. Zhu, Z. Chen",
    "year": 2026,
    "venue": "Journal of Mechanical Science and Technology 40, 3347-3365",
    "url": "https://doi.org/10.1007/s12206-026-0413-8",
@@ -613,7 +613,7 @@
   {
    "id": "extrica-2026",
    "title": "A framework for automated vibration-based fault diagnostics of rotating machinery using supervised machine learning algorithms",
-   "authors": "",
+   "authors": "A. A. Ignjatovska, Z. Petreski, D. Shishkovski, S. D. Markovska, M. Anachkova, D. Pecioski",
    "year": 2026,
    "venue": "Journal of Vibroengineering",
    "url": "https://doi.org/10.21595/jve.2026.25912",
@@ -697,7 +697,7 @@
   {
    "id": "ercmvmde-2025",
    "title": "Fault Diagnosis of Wind Turbine Gearbox Based on Improved Multivariate Variational Mode Decomposition and Ensemble Refined Composite Multivariate Multiscale Dispersion Entropy",
-   "authors": "",
+   "authors": "X. Xia, X. Wang, W. Chen",
    "year": 2025,
    "venue": "Entropy 27(2), 192",
    "url": "https://doi.org/10.3390/e27020192",
@@ -718,7 +718,7 @@
   {
    "id": "ceemdan-2026",
    "title": "CEEMDAN-Based Multiscale CNN for Wind Turbine Gearbox Fault Detection",
-   "authors": "",
+   "authors": "N. Alagha, A. S. M. Khairuddin, O. Al-Khatib, A. Copiaco",
    "year": 2026,
    "venue": "arXiv 2601.06217",
    "url": "https://arxiv.org/abs/2601.06217",
@@ -738,7 +738,7 @@
   {
    "id": "xgb-wt-2025",
    "title": "Fault Diagnosis of Wind Turbine Drivetrains Using XGBoost-Assisted Discriminative Frequency Band Identification and a CNN-Transformer Network",
-   "authors": "",
+   "authors": "C. Huang, W. Yang, O. Graja, F. Duan, Z. Wei, L. Zhang",
    "year": 2025,
    "venue": "Applied Sciences 15(23), 12726",
    "url": "https://doi.org/10.3390/app152312726",
@@ -777,7 +777,7 @@
   {
    "id": "mcc5-2024",
    "title": "Multi-mode fault diagnosis datasets of gearbox under variable working conditions",
-   "authors": "",
+   "authors": "S. Chen, Z. Liu, X. He, D. Zou, D. Zhou",
    "year": 2024,
    "venue": "Data in Brief",
    "url": "https://doi.org/10.1016/j.dib.2024.110453",
@@ -1180,7 +1180,7 @@
   {
    "id": "uav-sead-2026",
    "title": "UAV-SEAD: State Estimation Anomaly Dataset for UAVs",
-   "authors": "",
+   "authors": "A. Kabaoglu, S. Sariel",
    "year": 2026,
    "venue": "arXiv 2602.13900",
    "url": "https://arxiv.org/abs/2602.13900",
@@ -1333,7 +1333,7 @@
   {
    "id": "hums-rul-2024",
    "title": "Anomaly Detection and Remaining Useful Life Estimation for the Health and Usage Monitoring Systems 2023 Data Challenge",
-   "authors": "",
+   "authors": "O. Matania, E. Bechhoefer, D. Blunt, W. Wang, J. Bortman",
    "year": 2024,
    "venue": "Sensors 24(13), 4258",
    "url": "https://doi.org/10.3390/s24134258",
@@ -1409,7 +1409,7 @@
   {
    "id": "marine-data-2026",
    "title": "Marine Engine Fault Dataset: Open-Access Data under Controlled Conditions",
-   "authors": "",
+   "authors": "A. BahooToroody, O. Bondarenko, M. M. Abaei, N. Yoichi, E. Zio",
    "year": 2026,
    "venue": "arXiv 2607.19444",
    "url": "https://arxiv.org/abs/2607.19444",
@@ -1427,7 +1427,7 @@
   {
    "id": "marine-survey-2024",
    "title": "A Survey on Data-Driven Fault Diagnostic Techniques for Marine Diesel Engines",
-   "authors": "",
+   "authors": "A. Youssef, H. Noura, A. E. Amrani, E. M. E. Adel, M. Ouladsine",
    "year": 2024,
    "venue": "arXiv 2404.10363",
    "url": "https://arxiv.org/abs/2404.10363",
@@ -1446,7 +1446,7 @@
   {
    "id": "marine-ml-2023",
    "title": "Ship Diesel Engine Fault Diagnosis Using Data Science and Machine Learning",
-   "authors": "",
+   "authors": "M. Pająk, M. Kluczyk, Ł. Muślewski, D. Lisjak, D. Kolar",
    "year": 2023,
    "venue": "Electronics 12(18), 3860",
    "url": "https://doi.org/10.3390/electronics12183860",
