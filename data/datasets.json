@@ -3521,7 +3521,7 @@
     "gas-path sensors",
     "flight conditions"
    ],
-   "url": "https://www.nasa.gov/ames/intelligent-systems/pcoe-2/pcoe-data-set-repository/",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/",
    "full": "N-CMAPSS turbofan",
    "vary": [
     "conditions"

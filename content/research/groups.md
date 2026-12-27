@@ -27,7 +27,7 @@ These people and groups have shaped the field. Follow their pages to see new wor
 
 | Who | Where | Known for |
 |---|---|---|
-| [Prognostics Center of Excellence](https://www.nasa.gov/ames/intelligent-systems/pcoe/) | NASA Ames, USA | C-MAPSS, metrics, [data repository](https://www.nasa.gov/ames/intelligent-systems/pcoe-2/pcoe-data-set-repository/) |
+| [Prognostics Center of Excellence](https://www.nasa.gov/ames/intelligent-systems/pcoe/) | NASA Ames, USA | C-MAPSS, metrics, [data repository](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/) |
 | [Jay Lee, Industrial AI Center](https://me.umd.edu/clark/faculty/1772) | University of Maryland, USA | industrial AI, IMS bearing data |
 | [Michael Pecht, CALCE](https://eng.umd.edu/clark/faculty/574/Michael-Pecht) | University of Maryland, USA | reliability of electronics, prognosis |
 | [Enrico Zio](https://www.energia.polimi.it/en/people/zio-enrico-2/) | Politecnico di Milano, Italy | risk, reliability, uncertainty |

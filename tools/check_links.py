@@ -82,7 +82,7 @@ def look(url):
                 last = doi(url)
             else:
                 _, end, _ = ask(url)
-                last = ("OK", "") if same(url, end) or "signature=" in end.lower() else ("UNSURE", "leads to " + end[:90]) if GATE.search(end) else ("MOVED", end)
+                last = ("OK", "") if same(url, end) or re.search("signature=|cloudfront", end, re.I) else ("UNSURE", "leads to " + end[:90]) if GATE.search(end) else ("MOVED", end)
         except urllib.error.HTTPError as e:
             last = ("DEAD", str(e.code)) if e.code in (404, 410) else ("UNSURE", f"answered {e.code}")
         except urllib.error.URLError as e:
