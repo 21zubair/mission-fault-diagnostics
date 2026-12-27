@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Check data files and pages. Run before you push: python tools/validate.py [--links]"""
-import json, re, sys, urllib.request
+import json, re, sys
 from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
@@ -115,13 +115,9 @@ for m in missions["moves"].values():
     need(m[2].removeprefix("machine-") in known, f"missions: unknown machine {m[2]}")
 
 if "--links" in sys.argv:
-    for x in papers["papers"] + data["datasets"]:
-        try:
-            req = urllib.request.Request(x["url"], headers={"User-Agent": "Mozilla/5.0 (link check)"})
-            urllib.request.urlopen(req, timeout=30).close()
-        except Exception as e:
-            if getattr(e, "code", 0) in (404, 410) or not hasattr(e, "code"):  # 403 usually means "no robots", not a dead link
-                print("CHECK LINK", x["id"], x["url"], e)
+    sys.path.insert(0, str(root / "tools"))
+    import check_links
+    check_links.main()
 
 print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(latest)} new papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults, {sum(len(g['types']) for g in types.values())} component types, {len(methods['methods'])} methods, {len(cases)} real failures, {len(register)} names, {len(missions['items'])} missions")
 sys.exit(bool(errors))
