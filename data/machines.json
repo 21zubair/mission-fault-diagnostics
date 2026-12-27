@@ -3368,6 +3368,150 @@
    ]
   },
   {
+   "id": "tank",
+   "name": "Tank, as in a museum",
+   "group": "land",
+   "drawn": false,
+   "kg": 55000,
+   "mass": "15 to 70 t",
+   "rpm": 2600,
+   "intro": "A big engine, a gearbox and two tracks move up to 70 tonnes through mud and dust. Everything that turns works close to its limit.",
+   "hard": "Speed and load change every second, and the tracks shake everything. A steady spectrum hardly exists, so order tracking and oil samples carry the diagnosis.",
+   "learn": [
+    "signals-order-tracking",
+    "machines-bearing",
+    "machines-planetary"
+   ],
+   "datasets": [],
+   "find": [
+    "tracked vehicle",
+    "track",
+    "diesel"
+   ],
+   "parts": [
+    {
+     "id": "engine",
+     "name": "Engine",
+     "icon": "crank",
+     "type": "piston",
+     "n": 12,
+     "rpm": 2600,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "wear",
+     "fails": "Dust that passes the air filter grinds rings and liners.",
+     "found": "Metals and silicon in the oil, compression, speed changes within one turn."
+    },
+    {
+     "id": "turbo",
+     "name": "Turbocharger",
+     "icon": "turbine",
+     "type": "impeller",
+     "n": 11,
+     "rpm": 70000,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "blade",
+     "fails": "Dust erodes the wheel; hot stops burn oil in the bearings.",
+     "found": "Boost pressure against load, vibration once per turn, free play by hand."
+    },
+    {
+     "id": "fan",
+     "name": "Cooling fan",
+     "icon": "fan",
+     "type": "impeller",
+     "n": 9,
+     "rpm": 4500,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "loose",
+     "fails": "Mud and leaves block the radiator, blades hit stones.",
+     "found": "Oil and water temperature against load, blade line in the sound."
+    },
+    {
+     "id": "gearbox",
+     "name": "Gearbox and steering",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 35,
+     "rpm": 2600,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "wear",
+     "fails": "Clutches slip and glaze, planet gears pit.",
+     "found": "Particles in the oil, shift time and pressure, tooth mesh at a steady speed."
+    },
+    {
+     "id": "finaldrive",
+     "name": "Final drive",
+     "icon": "planetary",
+     "type": "gear",
+     "n": 17,
+     "rpm": 600,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "pitting",
+     "fails": "Full torque plus shock from the ground; a lost seal lets in water and sand.",
+     "found": "Hand on the hub after a drive, better a temperature sensor; oil sample, tooth mesh."
+    },
+    {
+     "id": "sprocket",
+     "name": "Drive sprocket",
+     "icon": "gear",
+     "type": "gear",
+     "n": 11,
+     "rpm": 130,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "wear",
+     "fails": "Teeth become hooks, then the track jumps.",
+     "found": "Tooth gauge, strong line at teeth times turning speed."
+    },
+    {
+     "id": "roadwheel",
+     "name": "Road wheel bearing",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 16,
+     "rpm": 230,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "spall",
+     "fails": "Water passes the seal, grease turns grey, the hub runs hot.",
+     "found": "Infrared look at all hubs after a drive: the hot one stands out. Then envelope analysis on a stand."
+    },
+    {
+     "id": "ring",
+     "name": "Turret ring bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 120,
+     "rpm": 4,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "spall",
+     "fails": "Dents from shocks while standing still, then rough turning.",
+     "found": "Turning torque and motor current over one full turn, grease sample. Slow bearings need acoustic emission."
+    }
+   ]
+  },
+  {
    "id": "wind",
    "name": "Wind turbine",
    "group": "energy",

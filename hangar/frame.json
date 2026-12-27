@@ -106,7 +106,7 @@
  "Header": "Cuts the crop and feeds it in.",
  "Grain tank": "Stores the grain until a trailer comes.",
  "Unloading pipe": "An auger in a tube that empties the tank.",
- "Tracks": "Spread the weight on soft soil.",
+ "Tracks": "Two chains of steel links spread the weight on soft ground. Pins and bushes wear and make the track longer.",
  "Shield": "A steel tube that holds the ground until the lining is in place.",
  "Tunnel lining": "Rings of concrete segments that stay in the ground.",
  "Hydraulic jacks": "Push the machine forward from the last ring.",
@@ -212,5 +212,8 @@
  "missile:Wings": "Fold out after the start and make the lift.",
  "missile:Tail fins": "Steer up, down and to the side.",
  "missile:Air inlet": "Brings air to the engine.",
- "missile:Nozzle": "Lets the hot gas out."
+ "missile:Nozzle": "Lets the hot gas out.",
+ "Turret": "Turns on the large ring bearing.",
+ "Barrel": "Outline only.",
+ "Track guards": "Keep mud away from the deck."
 }

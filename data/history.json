@@ -258,5 +258,9 @@
  "missile": [
   "1944",
   "The V-1 of 1944 flew with a pulse jet. Small turbofans, developed in the USA and the Soviet Union in the 1970s, made modern types possible. The same kind of engine drives target drones."
+ ],
+ "tank": [
+  "1916",
+  "Many of the British Mark I tanks of 1916 stopped with mechanical trouble. In 1967 Sweden put a gas turbine beside a diesel, and the T-80 (1976) and M1 (1980) use a gas turbine as main engine."
  ]
 }

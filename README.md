@@ -30,12 +30,12 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Measurement | `content/measure/`, `assets/js/course.js` | first course chapter: 13 animated sensors, mounting, converter, 12 exercises with fresh numbers |
 | University | `content/university/`, `data/programme.json` | course path in seven levels, resources worldwide with a Chinese part, how to cite |
 | Real failures | `data/cases.json` | accidents and breakdowns with their causes, each with a public source |
-| Register by name | `data/register.json`, `data/missions.json`, `assets/js/labs/aerospace.js` | 744 aircraft, rockets, missiles, wind turbines, spacecraft, ships and submarines by official name, 340 with their ICAO designator; 215 space missions with sourced failures of mechanisms; how they are kept healthy |
+| Register by name | `data/register.json`, `data/missions.json`, `assets/js/labs/aerospace.js` | 799 aircraft, rockets, missiles, wind turbines, spacecraft, ships, submarines and tanks by official name, 340 with their ICAO designator; 215 space missions with sourced failures of mechanisms; how they are kept healthy |
 | Workbench | `assets/js/bench.js`, `benchworker.js`, `labs/workbench.js` | own data: detection, 17 steps, features, five kinds of learning, ablation |
 | Neural networks | `content/nets/`, `assets/js/nn.js`, `labs/nets.js` | 18 networks trained in the browser, engine with checked gradients |
 | Agentic AI | `content/agents/`, `labs/agent.js` | an agent on real recordings, team, code, newest methods |
 | References | `data/refs.json`, `tools/build_refs.py`, `labs/library.js` | 2,900 papers by method and by researcher, dataset matching |
-| Machine atlas | `content/world/`, `data/machines.json` | 65 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
+| Machine atlas | `content/world/`, `data/machines.json` | 66 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
 | Complete assemblies | `hangar/units.js`, `tools/units_text.py` → `data/units.json` | gearbox, engine, helicopter and car drive line, nacelle: 402 named sub-parts, 3,266 single pieces |
 | Physics and materials | `content/physics/`, `content/materials/`, `assets/js/labs/physics.js`, `assets/js/flow.js`, `data/materials.json` | 20 solved problems, a live flow simulation, 31 materials |
 | Machine hangar | `hangar/`, `data/components.json` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; click a part to fly to it, then look inside one of 28 components with 167 pieces and 203 marked fault places |

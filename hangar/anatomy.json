@@ -323,5 +323,10 @@
   "how": "A slim body like a small aircraft without a landing gear. Short wings fold out, fins at the tail steer. An air inlet feeds a small jet engine at the back, and fuel fills most of the body. The model shows only the outline and the turning parts, as a museum panel would.",
   "examples": "museum pieces and target drones with the same kind of engine",
   "wiki": "Cruise_missile"
+ },
+ "tank": {
+  "how": "The engine sits in the rear on most types, sometimes in the front. It drives a gearbox that also steers: it lets one track run faster than the other. Final drives reduce the speed once more, and toothed sprockets pull the tracks. The road wheels carry the weight on sprung arms, and the upper part turns on one very large ball bearing. The model shows only the outline and the turning parts, as a museum panel would.",
+  "examples": "museum tanks, armoured recovery vehicles, and civil relatives such as bulldozers",
+  "wiki": "Tank"
  }
 }

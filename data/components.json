@@ -3578,6 +3578,14 @@
   "missile:engine": "blisk",
   "missile:bearing": "ball",
   "missile:fuelpump": "gear",
-  "missile:servo": "screw"
+  "missile:servo": "screw",
+  "tank:engine": "crank",
+  "tank:turbo": "impeller",
+  "tank:fan": "fan",
+  "tank:gearbox": "planetary",
+  "tank:finaldrive": "planetary",
+  "tank:sprocket": "gear",
+  "tank:roadwheel": "roller",
+  "tank:ring": "ball"
  }
 }
