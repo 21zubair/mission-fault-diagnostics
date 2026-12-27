@@ -193,6 +193,90 @@
    ]
   },
   {
+   "id": "missile",
+   "name": "Cruise missile, as in a museum",
+   "group": "air",
+   "drawn": false,
+   "kg": 1300,
+   "mass": "0.4 to 2.5 t",
+   "rpm": 30000,
+   "intro": "A small jet engine that must start after years of rest and then runs only once, for an hour or two.",
+   "hard": "There is no running history. Only storage records, short tests and samples tell whether the machine would still work.",
+   "learn": [
+    "machines-aero-engine",
+    "prognosis-reliability",
+    "prognosis-life"
+   ],
+   "datasets": [],
+   "find": [
+    "turbojet",
+    "small jet engine",
+    "storage"
+   ],
+   "parts": [
+    {
+     "id": "engine",
+     "name": "Small jet engine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 23,
+     "rpm": 30000,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "blade",
+     "fails": "Dust, moisture and corrosion on tiny blades.",
+     "found": "Test run of samples: speed at start, exhaust temperature, vibration."
+    },
+    {
+     "id": "bearing",
+     "name": "Engine bearing",
+     "icon": "bearing",
+     "type": "bearing",
+     "n": 9,
+     "rpm": 30000,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "spall",
+     "fails": "Grease hardens and rings rust during years of rest.",
+     "found": "Turning torque by hand or motor, vibration at the first start."
+    },
+    {
+     "id": "fuelpump",
+     "name": "Fuel pump",
+     "icon": "gear",
+     "type": "gear",
+     "n": 11,
+     "rpm": 12000,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "wear",
+     "fails": "Seals dry out, fuel leaves gum.",
+     "found": "Pressure and flow in a bench test."
+    },
+    {
+     "id": "servo",
+     "name": "Fin drive",
+     "icon": "screw",
+     "type": "gear",
+     "n": 19,
+     "rpm": 300,
+     "at": [
+      120,
+      80
+     ],
+     "fault": "wear",
+     "fails": "Play and stiff grease in a small gear drive.",
+     "found": "Compare wished and measured angle, watch the motor current."
+    }
+   ]
+  },
+  {
    "id": "evtol",
    "name": "Electric air taxi",
    "group": "air",

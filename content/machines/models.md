@@ -4,7 +4,7 @@ Turn a machine, take it apart, add a fault and watch the vibration change while 
 
 <p><a class="btn main" href="3d/">Open the 3D models</a></p>
 
-For wireframe models of 64 whole machines, from drones to ships, go to the [machine hangar](hangar/).
+For wireframe models of 65 whole machines, from drones to ships, go to the [machine hangar](hangar/).
 
 ## What you can open
 

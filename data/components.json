@@ -3574,6 +3574,10 @@
   "centrifuge:rotor": "flywheel",
   "centrifuge:bearing": "ball",
   "centrifuge:motor": "emotor",
-  "dental:bearing": "ball"
+  "dental:bearing": "ball",
+  "missile:engine": "blisk",
+  "missile:bearing": "ball",
+  "missile:fuelpump": "gear",
+  "missile:servo": "screw"
  }
 }

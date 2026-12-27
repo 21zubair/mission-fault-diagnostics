@@ -1,6 +1,6 @@
-# Aircraft and ships by name
+# Machines by name
 
-Machine health is easier to understand with real names. Here are 628 aircraft, drones, rockets, spacecraft, ships and submarines from all over the world, with their official names and engines, and what a health monitoring system watches on each kind.
+Machine health is easier to understand with real names. Here are 744 aircraft, drones, missiles, rockets, spacecraft, ships, submarines, wind turbines and water turbines from all over the world, with their names and drives, and what a health monitoring system watches on each kind.
 
 [view:register]
 
@@ -50,8 +50,10 @@ Three questions turn a name into a monitoring plan:
 
 ## Limits
 
-- Names and designators of 340 aircraft were compared with the ICAO list by a program, together with number and kind of engines. The other entries have no designator: ships, rockets, spacecraft, most drones, many military and most retired types.
+- Names and designators of 340 aircraft were compared with the ICAO list by a program, together with number and kind of engines. The other entries have no designator: ships, rockets, spacecraft, missiles, turbines, most drones, many military and most retired types.
 - Years, engine names and all ships were written from general knowledge and **not checked entry by entry**. If you need a value for your work, look it up with the maker or operator. Please [report mistakes](https://github.com/21zubair/mission-fault-diagnostics/issues).
-- Years are the first flight or launch for aircraft and rockets, the landing or first use for rovers and engines, and the first service for ships.
+- Missiles appear as in a museum: name, country, year and kind of engine, nothing more.
+- Powers and rotor sizes of wind turbines are the makers' round numbers. The largest offshore models were compared with a [public list](https://en.wikipedia.org/wiki/List_of_most_powerful_wind_turbines).
+- Years are the first flight or launch for aircraft and rockets, the first prototype for wind turbines, the first service for missiles and power stations, the landing or first use for rovers and engines, and the first service for ships.
 - It is not complete, and never will be.
 - "What is watched" describes the kind of drive in general, not the actual system on board.

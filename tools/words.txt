@@ -89,6 +89,7 @@ borescope
 bozchalooi
 bpfi
 bpfo
+brayton
 brinell
 brinelling
 brito
@@ -1087,6 +1088,7 @@ valuenow
 vanecrack
 vawt
 vecer
+venturi
 vibr
 vibro
 vibrobox

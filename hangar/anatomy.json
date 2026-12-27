@@ -318,5 +318,10 @@
   "how": "It is a wind turbine for the sea. Water is about 800 times denser than air, so a short, strong rotor is enough. The current is known years ahead. The nacelle must stay sealed for years under water, where every visit needs a ship.",
   "examples": "tidal stream turbines in straits",
   "wiki": "Tidal_stream_generator"
+ },
+ "missile": {
+  "how": "A slim body like a small aircraft without a landing gear. Short wings fold out, fins at the tail steer. An air inlet feeds a small jet engine at the back, and fuel fills most of the body. The model shows only the outline and the turning parts, as a museum panel would.",
+  "examples": "museum pieces and target drones with the same kind of engine",
+  "wiki": "Cruise_missile"
  }
 }
