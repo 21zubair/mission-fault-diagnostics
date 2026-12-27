@@ -1,6 +1,6 @@
-# All 29 features, on real data
+# Test on real data
 
-A feature turns thousands of samples into one number. This table calculates 29 of them from real recordings and compares a healthy bearing with a damaged one.
+Which features really tell a healthy bearing from a damaged one? This table calculates a working set of 29 features, from four categories, on real recordings.
 
 [lab:featcalc]
 
@@ -14,23 +14,16 @@ Below 1 the two groups overlap a lot. Above 3 a single limit nearly separates th
 
 > The healthy bearing in this data set was recorded at one load only. Part of the separation can come from differences between the recordings, and not from the fault. Read the numbers as an example, not as a ranking for your machine.
 
-## The four families
+## Where the 29 come from
 
-**Time.** Fast and simple. Size features (RMS, peak) grow with damage, but also with load and speed. Ratios such as kurtosis and crest factor have no unit, so they react less to load. They rise early, and can fall again when damage spreads.
-
-**Frequency.** With power $P_k$ at frequency $f_k$ and $p_k=P_k/\sum P_k$, the features are moments of the spectrum: its centre, its width, its shape.
-
-**Entropy.** How unpredictable is the pattern? Entropy does not ask how large the vibration is. Lempel–Ziv complexity belongs here too: it counts how many new words appear when the signal is read as 0 and 1. [Entropy, step by step](#features-entropy) shows how each one is calculated.
-
-**Envelope.** The only family that knows the bearing. It reads the size of the line at a frequency that you calculated from the geometry.
-
-## Features for gears and motors
-
-| Machine | Feature | Page |
+| Category | Features here | Learn it |
 |---|---|---|
-| Gears | FM0, FM4, sideband ratio | [Gear types](#types-gears) |
-| Induction motor | size of the lines at $f_s(1\pm2ks)$ | [Motor types](#types-motors) |
-| Shafts | size and phase at 1×, 2×, 0.5× | [Shafts and rotors](#machines-rotor) |
+| Time domain | 14 | [size, shape, speed of change](#features-statistical) |
+| Frequency domain | 7 | [position, bands, shape](#features-frequency) |
+| Entropy and complexity | 4 | [basic entropies](#features-entropy) |
+| Envelope and fault lines | 4 | [the only group that knows the bearing](#features-envelope) |
+
+Size features grow with damage, but also with load and speed. Ratios such as kurtosis have no unit, so they react less to load; they rise early and can fall again when damage spreads.
 
 ## How the numbers are made
 

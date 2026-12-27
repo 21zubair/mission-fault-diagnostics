@@ -686,9 +686,21 @@
    "blurb": "Numbers that describe the state of a machine, from RMS to entropy.",
    "topics": [
     {
+     "id": "map",
+     "title": "Feature map",
+     "group": "Start here",
+     "words": "categories subcategories overview tree taxonomy all features",
+     "related": {
+      "topics": [
+       "features"
+      ]
+     }
+    },
+    {
      "id": "statistical",
-     "title": "Time and frequency features",
-     "words": "RMS kurtosis crest factor health indicator",
+     "title": "Time domain",
+     "group": "One signal, by domain",
+     "words": "time domain size shape waveform RMS kurtosis crest factor health indicator",
      "related": {
       "topics": [
        "ml",
@@ -702,9 +714,54 @@
      }
     },
     {
+     "id": "frequency",
+     "title": "Frequency domain",
+     "group": "One signal, by domain",
+     "words": "spectrum centre spread roll-off flatness bands cepstrum MFCC spectral entropy",
+     "related": {
+      "topics": [
+       "features",
+       "signal"
+      ],
+      "datasets": [
+       "mfpt"
+      ]
+     }
+    },
+    {
+     "id": "timefreq",
+     "title": "Time and frequency",
+     "group": "One signal, by domain",
+     "words": "time-frequency STFT wavelet packet energy Renyi entropy spectral kurtosis kurtogram flux centroid texture GLCM EMD VMD Wigner-Ville Hilbert-Huang instantaneous frequency",
+     "related": {
+      "topics": [
+       "features"
+      ],
+      "datasets": [
+       "mfpt"
+      ]
+     }
+    },
+    {
+     "id": "envelope",
+     "title": "Envelope and fault lines",
+     "group": "One signal, by domain",
+     "words": "BPFO BPFI envelope spectrum sidebands repetition autocorrelation sparsity Gini Hoyer cyclostationary",
+     "related": {
+      "topics": [
+       "features",
+       "signal"
+      ],
+      "datasets": [
+       "mfpt"
+      ]
+     }
+    },
+    {
      "id": "entropy",
-     "title": "Entropy, step by step",
-     "words": "Shannon permutation sample approximate fuzzy dispersion entropy",
+     "title": "Basic entropies",
+     "group": "Entropy and complexity",
+     "words": "one scale Shannon permutation sample approximate fuzzy dispersion entropy",
      "related": {
       "topics": [
        "entropy"
@@ -713,8 +770,37 @@
     },
     {
      "id": "multiscale",
-     "title": "Multiscale, hierarchical, multivariate",
-     "words": "coarse graining Haar tree multichannel entropy",
+     "title": "Multiscale entropy",
+     "group": "Entropy and complexity",
+     "words": "coarse graining multiscale composite refined scale sample fuzzy permutation dispersion entropy",
+     "related": {
+      "topics": [
+       "entropy"
+      ],
+      "datasets": [
+       "mfpt"
+      ]
+     }
+    },
+    {
+     "id": "hierarchical",
+     "title": "Hierarchical entropy",
+     "group": "Entropy and complexity",
+     "words": "hierarchical tree averages differences Haar low high band",
+     "related": {
+      "topics": [
+       "entropy"
+      ],
+      "datasets": [
+       "mfpt"
+      ]
+     }
+    },
+    {
+     "id": "multivariate",
+     "title": "Multivariate entropy",
+     "group": "Entropy and complexity",
+     "words": "multivariate multichannel several sensors joint patterns",
      "related": {
       "topics": [
        "entropy"
@@ -727,9 +813,66 @@
      }
     },
     {
+     "id": "fractal",
+     "title": "Fractals, chaos, networks",
+     "group": "Entropy and complexity",
+     "words": "Higuchi Katz Hurst DFA Lyapunov correlation dimension recurrence visibility graph topology",
+     "related": {
+      "topics": [
+       "entropy"
+      ]
+     }
+    },
+    {
+     "id": "machine",
+     "title": "Features by machine",
+     "group": "By machine",
+     "words": "gear FM0 FM4 NA4 motor current orbit acoustic emission oil temperature power",
+     "related": {
+      "topics": [
+       "features"
+      ]
+     }
+    },
+    {
+     "id": "engineering",
+     "title": "Feature engineering",
+     "group": "Use the features",
+     "words": "extraction construction normalise scaling window order domain knowledge",
+     "related": {
+      "topics": [
+       "features"
+      ],
+      "papers": [
+       "rauber-2015",
+       "lei-2020",
+       "zhao-2019"
+      ]
+     }
+    },
+    {
+     "id": "selection",
+     "title": "Feature selection",
+     "group": "Use the features",
+     "words": "Fisher score mutual information Relief mRMR wrapper LASSO PCA dimensionality",
+     "related": {
+      "topics": [
+       "features"
+      ],
+      "papers": [
+       "mrmr-2005",
+       "relieff-2003",
+       "rfe-2002",
+       "lasso-1996",
+       "rauber-2015"
+      ]
+     }
+    },
+    {
      "id": "list",
-     "title": "All 29 features",
-     "words": "feature table formula calculate skewness crest shape impulse margin spectral",
+     "title": "Test on real data",
+     "group": "Use the features",
+     "words": "compare 29 features feature table formula calculate skewness crest shape impulse margin spectral",
      "related": {
       "topics": [
        "features"
@@ -746,64 +889,20 @@
     },
     {
      "id": "atlas",
-     "title": "Feature atlas",
-     "words": "all features catalogue list search formula time frequency wavelet gear indicators FM4 NA4 sparsity Gini Hoyer fractal Lyapunov cyclostationary cepstrum MFCC motor current orbit acoustic emission catch22 tsfresh condition indicators",
+     "title": "Search all features",
+     "group": "Use the features",
+     "words": "atlas 208 all features catalogue list search formula time frequency wavelet gear indicators FM4 NA4 sparsity Gini Hoyer fractal Lyapunov cyclostationary cepstrum MFCC motor current orbit acoustic emission catch22 tsfresh condition indicators",
      "related": {
       "topics": [
        "features"
       ],
       "datasets": [
        "mfpt"
-      ]
-     }
-    },
-    {
-     "id": "timefreq",
-     "title": "Time-frequency features",
-     "words": "STFT wavelet packet energy Renyi entropy spectral kurtosis kurtogram flux centroid texture GLCM EMD VMD Wigner-Ville Hilbert-Huang instantaneous frequency",
-     "related": {
-      "topics": [
-       "features"
-      ],
-      "datasets": [
-       "mfpt"
-      ]
-     }
-    },
-    {
-     "id": "engineering",
-     "title": "Feature engineering",
-     "words": "extraction construction normalise scaling window order domain knowledge",
-     "related": {
-      "topics": [
-       "features"
-      ],
-      "papers": [
-       "rauber-2015",
-       "lei-2020",
-       "zhao-2019"
-      ]
-     }
-    },
-    {
-     "id": "selection",
-     "title": "Feature selection",
-     "words": "Fisher score mutual information Relief mRMR wrapper LASSO PCA dimensionality",
-     "related": {
-      "topics": [
-       "features"
-      ],
-      "papers": [
-       "mrmr-2005",
-       "relieff-2003",
-       "rfe-2002",
-       "lasso-1996",
-       "rauber-2015"
       ]
      }
     }
    ],
-   "icon": "statistical"
+   "icon": "features-map"
   },
   {
    "id": "learning",

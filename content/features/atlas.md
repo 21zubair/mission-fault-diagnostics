@@ -1,6 +1,6 @@
-# The feature atlas
+# Search all features
 
-People have invented hundreds of numbers to describe a signal. This page collects 197 of them, with formula, meaning and source. 121 are calculated here from the real MFPT bearing recordings, so you can see what they do and not only read about it.
+This page holds all 208 features of the [map](#features-map), with formula, meaning and source, to search and to sort. 121 are calculated here from the real MFPT bearing recordings, so you can see what they do and not only read about it.
 
 [lab:atlas]
 
@@ -24,7 +24,7 @@ No. Here every family has to work alone, on a load that it has not seen in train
 
 The family that uses the geometry of the bearing reaches 100 % with 13 numbers, in both directions and with all three classifiers. Adding a hundred others never helped, and in five of the six cases it made the result worse. **Knowledge first, quantity second.** Without speed and geometry you cannot calculate this family, and then sparsity and entropy are the next to try.
 
-## Which family for which problem?
+## Which category for which problem?
 
 | You want to… | Start with | Because |
 |---|---|---|

@@ -57,6 +57,7 @@ bpfo
 brinell
 brinelling
 brito
+bspc
 btype
 builtins
 butterworth
@@ -80,6 +81,7 @@ cingulate
 cjme
 cmapss
 cmpb
+cmse
 cobot
 cobotops
 coderun
@@ -174,6 +176,7 @@ frontbrg
 frrz
 fsqe
 fstf
+ftable
 fuzzify
 fuzzyen
 fwidth
@@ -196,6 +199,7 @@ groovewear
 guet
 gyrodynes
 gyroplanes
+haape
 hampel
 handpieces
 hann
@@ -209,8 +213,10 @@ hetgraph
 hexacopter
 hgnn
 hier
+hifz
 higuchi
 hjorth
+hmfe
 hosking
 hotbrake
 hotcorr
@@ -238,6 +244,7 @@ ifsp
 ijmf
 imfe
 imfent
+impe
 imul
 ince
 incr
@@ -286,6 +293,7 @@ laspi
 learnable
 lempel
 lenze
+lifefeat
 liftfan
 linecap
 linejoin
@@ -327,6 +335,7 @@ mimii
 minimax
 minmax
 misalign
+morabito
 motorfault
 mrmr
 multi
@@ -338,9 +347,14 @@ multisource
 multivariable
 multiwavelet
 muszynska
+mvde
+mvfe
 mvhmfde
 mvmde
+mvmfe
 mvmse
+mvpe
+mvse
 myoelectric
 nandi
 nano
@@ -401,6 +415,7 @@ penmanshiel
 perceptron
 phen
 phmconf
+physa
 physfd
 physrep
 piml
@@ -443,6 +458,7 @@ ratemap
 rauber
 rcim
 rcmde
+rcmfe
 rdet
 realload
 recp
@@ -551,6 +567,7 @@ tabindex
 tacholess
 tase
 tcyb
+tech
 tecnalia
 telecom
 tempd

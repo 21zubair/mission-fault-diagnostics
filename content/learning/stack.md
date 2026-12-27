@@ -23,4 +23,4 @@ Nobody needs all of them. A good system takes **one or two methods from each sta
 3. The split: which machines, bearings, loads and days are only in the test set?
 4. Mean and scatter over several seeds.
 
-The searchable list with filters is [here](#tools-methods), the 197 features are in the [feature atlas](#features-atlas).
+The searchable list with filters is [here](#tools-methods), the 208 features are in the [feature atlas](#features-atlas).

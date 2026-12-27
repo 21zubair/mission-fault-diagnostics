@@ -1,4 +1,4 @@
-# Entropy, step by step
+# Basic entropies
 
 Entropy measures how unpredictable something is. For a machine, a change in entropy means the signal has become more regular or more random than it used to be. Watch each method count its patterns.
 
@@ -42,6 +42,19 @@ $$y_i = \frac{1}{\sigma\sqrt{2\pi}}\int_{-\infty}^{x_i} e^{-(t-\mu)^2/2\sigma^2}
 
 It keeps amplitude **and** order, costs only $O(N)$, and works on short signals. Make sure the record is much longer than the number of patterns, $N \gg c^m$. With $m=3$ and $c=6$ that is 216 patterns.
 
+## Every entropy can be extended in three ways
+
+Dispersion entropy is only one of many. What you count, and how you look at the signal, are **two separate choices**. Every cell of this table is a published method:
+
+| What is counted | One scale | [Multiscale](#features-multiscale) | [Hierarchical](#features-hierarchical) | [Multivariate](#features-multivariate) |
+|---|---|---|---|---|
+| **Repetitions, hard limit:** sample entropy | [2000](https://doi.org/10.1152/ajpheart.2000.278.6.H2039) | [2002](https://doi.org/10.1103/PhysRevLett.89.068102) | [2011](https://doi.org/10.1016/j.cam.2011.06.007) | [2011](https://doi.org/10.1103/PhysRevE.84.061918) |
+| **Repetitions, soft limit:** fuzzy entropy | [2007](https://doi.org/10.1109/TNSRE.2007.897025) | [2017](https://doi.org/10.1007/s11517-017-1647-5) | [2021](https://doi.org/10.3390/e23091128) | [2017](https://doi.org/10.1016/j.physa.2016.07.077) |
+| **Order patterns:** permutation entropy | [2002](https://doi.org/10.1103/PhysRevLett.88.174102) | [2016](https://doi.org/10.1016/j.bspc.2015.08.004) | [2022](https://doi.org/10.3390/e24030310) | [2012](https://doi.org/10.3390/e14071186) |
+| **Classes of amplitude:** dispersion entropy | [2016](https://doi.org/10.1109/LSP.2016.2542881) | [2017](https://doi.org/10.1109/TBME.2017.2679136) | [2021](https://doi.org/10.1155/2021/8824901) | [2019](https://doi.org/10.3390/e21090913) |
+
+The year is the year of the linked paper. Some of these papers add a further idea of their own.
+
 ## Which one?
 
 | | Sees amplitude | Sees order | Cost | Watch out for |
@@ -55,3 +68,16 @@ It keeps amplitude **and** order, costs only $O(N)$, and works on short signals.
 ## Reading the value on a machine
 
 Higher does not mean worse. A healthy bearing often looks like noise and has **high** entropy. A single spall repeats and **lowers** it. Heavy, spread damage raises it again. So compare with the healthy state, look at the whole curve over [scales](#features-multiscale), and never write that "entropy increases with damage" without showing it.
+
+## A fair comparison of entropies
+
+1. Same windows, same splits, same classifier for every method.
+2. A similar number of features. Forty values usually beat three, whatever they are.
+3. Show how the result changes with $m$, $c$ or $r$, and with the record length.
+4. Add noise in steps and report the whole curve.
+5. Report the time per window.
+6. Split by [physical bearing or gearbox](#learning-evaluation), not by window.
+
+## All basic entropies
+
+[lab:ftable kind=entropy-one]

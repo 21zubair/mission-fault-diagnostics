@@ -39,7 +39,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Mechanisms | `content/machines/` | bearings, gears, planetary gearboxes, wind turbines, aircraft engines, rotors |
 | Signals | `content/signals/` | Fourier, envelope, time-frequency, order tracking, wavelets, decomposition |
 | From signal to features | `content/flow/`, `assets/js/labs/flow.js` | a real recording is sampled, cleaned, turned into numbers and reduced to the few that matter |
-| Features | `content/features/`, `data/features.json`, `assets/js/featx.js` | atlas of 197 features with formulas and sources, 121 calculated on real data; time-frequency features, entropy, multiscale, engineering, selection. After a change: `node tools/build_features.js` |
+| Features | `content/features/`, `data/features.json`, `assets/js/featx.js` | map and atlas of 208 features with formulas and sources, 121 calculated on real data; time-frequency features, entropy, multiscale, engineering, selection. After a change: `node tools/build_features.js` |
 | Machine learning | `content/learning/` | a network by hand, all methods in eight stages, pattern recognition, deep learning, transfer, federated, honest evaluation, published comparisons |
 | Language and knowledge | `content/language/`, `assets/js/tinylm.js`, `data/lm/` | texts, attention, BERT, language models and knowledge graphs, with two very small real models that were trained on the text of this site |
 | Advanced AI | `content/ai/` | explainable, reinforcement, physics-informed and quantum learning, digital twins, network designs |

@@ -1,36 +1,38 @@
-# Multiscale, hierarchical, multivariate
+# Multiscale entropy
 
-One entropy value looks at one time scale and one sensor. Machines act on many scales and are measured by several sensors. Three extensions address that.
+One entropy value looks at one time scale. Machines act on many: a tooth meshes a thousand times per second, a shaft turns twenty times. Multiscale entropy gives a **curve** instead of a number, and it works with **any** [basic entropy](#features-entropy).
 
 [lab:scales]
 
-## Multiscale
+## Two steps
 
-Average groups of $s$ neighbouring samples and compute the entropy of the shorter series, for $s = 1, 2, \dots, S$:
+**Step 1. Make the signal coarser.** Average groups of $s$ neighbouring samples, for $s=1,2,\dots,S$:
 
-$$y^{(s)}_j = \frac{1}{s}\sum_{i=(j-1)s+1}^{js} x_i$$
+$$ y^{(s)}_j=\frac1s\sum_{i=(j-1)s+1}^{js}x_i $$
 
-You get a curve instead of a number. Two weaknesses: averaging is a low-pass filter, so high-frequency detail is lost; and at scale $s$ only $N/s$ samples remain, so values start to scatter. **Composite** and **refined composite** versions reduce the scatter by using all $s$ starting points, averaging the pattern probabilities before taking the logarithm.
+**Step 2. Calculate your entropy** of every coarse signal, and draw it over $s$.
 
-## Hierarchical
+> **Worked example.** $x=4,2,6,8,1,3$. Scale 2 gives $3,7,2$; scale 3 gives $4,4$. From 4,096 samples only 409 are left at scale 10.
 
-Split the signal into averages and differences, then split both again:
+## Three ways to average
 
-$$Q_0(x)_j = \frac{x_{2j}+x_{2j+1}}{2} \qquad Q_1(x)_j = \frac{x_{2j}-x_{2j+1}}{2}$$
+| Name | Idea | Effect |
+|---|---|---|
+| Coarse-grained | blocks begin at the first sample | simple, but the curve scatters at large scales |
+| [Composite](https://doi.org/10.3390/e15031069) | use all $s$ possible beginnings, average the entropies | less scatter, $s$ times the work |
+| [Refined composite](https://doi.org/10.1109/TBME.2017.2679136) | use all beginnings, average the **counts**, then one logarithm | least scatter, almost never undefined |
 
-After $k$ levels there are $2^k$ nodes, each covering its own frequency band. High bands, where impacts ring, are kept. The record still halves at every level, so three or four levels are the usual limit.
+## Two weaknesses
 
-## Multivariate
+- Averaging is a low-pass filter. The high frequencies, where bearing impacts ring, are lost. [Hierarchical entropy](#features-hierarchical) keeps them.
+- Few samples remain at large scales. Sample entropy can then become undefined; fuzzy entropy stays calm.
 
-Several sensors on one gearbox are not independent. Multivariate entropies build patterns from **all channels together**, so a change in the relation between channels becomes visible even when each channel alone looks normal. The number of possible patterns grows fast with the number of channels, so most methods limit which combinations they count.
+## Settings used here
 
-Before computing: use the same sampling clock for all channels, normalise each channel, and state the order of the axes.
+Real recordings, 2,048 samples (84 ms), four windows each. Shannon 10 bins; permutation $m=4$; sample and fuzzy $m=2$, $r=0.2$ times the standard deviation of the **original** signal at every scale; dispersion $m=2$, $c=5$, each scale normalised by itself.
 
-## A fair comparison of entropy features
+## All multiscale features
 
-1. Same windows, same splits, same classifier for every method.
-2. Similar number of features. Forty values will usually beat three, whatever they are.
-3. Show sensitivity to $m$, $c$ or $r$, and record length.
-4. Add noise in steps and report the whole curve.
-5. Report time per window. Accuracy that costs a thousand times more is a different product.
-6. Split by [physical bearing or gearbox](#learning-evaluation), not by window.
+[lab:ftable kind=entropy-multiscale]
+
+Next: [hierarchical entropy](#features-hierarchical).

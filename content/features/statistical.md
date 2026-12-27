@@ -1,10 +1,10 @@
-# Time and frequency features
+# Time domain
 
-A feature compresses thousands of samples into one number that should change when the machine changes. No single one is enough. Drag through the life of a bearing to see why.
+The simplest features look at the waveform itself: how large is it, what shape has it, how fast does it change? No single one is enough. Drag through the life of a bearing to see why.
 
-[lab:life]
+[lab:lifefeat]
 
-## Time-domain features
+## The eight that everyone uses
 
 For samples $x_1 \dots x_N$ with mean $\mu$ and standard deviation $\sigma$:
 
@@ -21,9 +21,9 @@ For samples $x_1 \dots x_N$ with mean $\mu$ and standard deviation $\sigma$:
 
 The last four have no unit. They survive a change of sensor gain, which makes them easier to transfer between datasets.
 
-## Frequency-domain features
+## All features of this category
 
-Centroid, RMS frequency and spread of the spectrum; energy in fixed bands; and, best of all, **physics features**: height of the lines at BPFO, BPFI, BSF, mesh and sidebands, relative to the local noise floor. They need the geometry and the speed, and they reward you with results an engineer can check.
+[lab:ftable kind=time]
 
 ## What makes a good health indicator
 

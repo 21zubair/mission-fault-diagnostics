@@ -171,6 +171,24 @@
     };
     const b = phi(m), a = phi(m + 1); return a && b ? -Math.log(a / b) : NaN;
   }
+  /* ---------- several sensors at once; X is a list of channels ---------- */
+  const zscore = x => { const s = stats(x); return Float64Array.from(x, v => (v - s.mean) / (s.std || 1)); };
+  /* Ahmed and Mandic, 2011: pieces of m samples of every channel are joined; for m + 1, one channel at a time gets one sample more and all variants are compared with each other.
+     kind 'fuzzy' replaces the hard limit by exp(-(d/r)^2) after removing the local mean of each channel. */
+  function mvSample(X, m, r, kind) {
+    const Z = X.map(zscore), p = Z.length, n = Z[0].length - m, fuzzy = kind === 'fuzzy';
+    const vec = (i, k) => { const o = []; for (let c = 0; c < p; c++) { const len = m + (c === k ? 1 : 0); let b = 0; if (fuzzy) { for (let j = 0; j < len; j++) b += Z[c][i + j]; b /= len; } for (let j = 0; j < len; j++) o.push(Z[c][i + j] - b); } return Float64Array.from(o); };
+    const share = V => { let s = 0; const N = V.length, L = V[0].length; for (let i = 0; i < N - 1; i++) for (let j = i + 1; j < N; j++) { const a = V[i], b = V[j]; let d = 0; for (let k = 0; k < L; k++) { const e = Math.abs(a[k] - b[k]); if (e > d) { d = e; if (!fuzzy && d > r) break; } } s += fuzzy ? Math.exp(-((d / r) ** 2)) : d <= r ? 1 : 0; } return 2 * s / (N * (N - 1)); };
+    const B = share(Array.from({ length: n }, (_, i) => vec(i, -1))), A = share(Array.from({ length: p * n }, (_, i) => vec(i % n, Math.floor(i / n)))); return A && B ? -Math.log(A / B) : NaN;
+  }
+  /* Morabito et al., 2012: order patterns of each channel, pooled. */
+  function mvPermutation(X, m, tau) { const P = X.map(x => permutation(x, m, tau).p), q = P[0].map((_, i) => mean(P.map(p => p[i]))); return entropyOf(q) / Math.log(q.length); }
+  /* Azami et al., 2019, first variant: every choice of m values out of the joined classes of all channels is one pattern. */
+  function mvDispersion(X, m, c, tau) {
+    const Z = X.map(x => classes(x, c)), L = Z.length * m, pick = []; const go = (from, q) => { if (q.length === m) { pick.push(q); return; } for (let i = from; i < L; i++) go(i + 1, q.concat(i)); }; go(0, []);
+    const cnt = new Float64Array(c ** m), n = Z[0].length - (m - 1) * tau; for (let i = 0; i < n; i++) for (const q of pick) { let k = 0; for (const j of q) k = k * c + Z[Math.floor(j / m)][i + (j % m) * tau] - 1; cnt[k]++; }
+    const s = n * pick.length; return entropyOf(Array.from(cnt, v => v / s)) / Math.log(c ** m);
+  }
   const coarse = (x, s) => { const n = Math.floor(x.length / s), y = new Float64Array(n); for (let i = 0; i < n; i++) { let v = 0; for (let k = 0; k < s; k++) v += x[i * s + k]; y[i] = v / s; } return y; };
   /* One Haar level: local averages and local differences. */
   function haar(x) { const n = x.length >> 1, a = new Float64Array(n), d = new Float64Array(n); for (let i = 0; i < n; i++) { a[i] = (x[2 * i] + x[2 * i + 1]) / Math.SQRT2; d[i] = (x[2 * i] - x[2 * i + 1]) / Math.SQRT2; } return { a, d }; }
@@ -209,6 +227,6 @@
   }
   const softmaxPredict = W => r => { let b = 0, bv = -Infinity; W.forEach((w, c) => { const v = w[w.length - 1] + r.reduce((a, q, j) => a + q * w[j], 0); if (v > bv) { bv = v; b = c; } }); return b; };
 
-  root.DSP = { TAU, rng, fft, pow2, mean, spectrum, bandpass, envelope, stft, bearingFreqs, planetaryFreqs, bearingSignal, gearSignal, stats, ncdf, shannon, permutation, classes, dispersion, sampleEntropy, coarse, haar, vmd, perms, scaler, knn, accuracy, softmaxStep, softmaxPredict };
+  root.DSP = { TAU, rng, fft, pow2, mean, spectrum, bandpass, envelope, stft, bearingFreqs, planetaryFreqs, bearingSignal, gearSignal, stats, ncdf, shannon, permutation, classes, dispersion, sampleEntropy, mvSample, mvPermutation, mvDispersion, coarse, haar, vmd, perms, scaler, knn, accuracy, softmaxStep, softmaxPredict };
   if (typeof module !== 'undefined') module.exports = root.DSP;
 })(typeof window !== 'undefined' ? window : globalThis);

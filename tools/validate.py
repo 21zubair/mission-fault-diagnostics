@@ -43,6 +43,11 @@ methods = read("data/methods.json")
 for m in methods["methods"]:
     need(m["page"] in {f"{s['id']}-{t['id']}" for s in topics["sections"] for t in s["topics"]}, f"method {m['name']}: unknown page {m['page']}")
     need(m.get("paper") is None or m["paper"] in known, f"method {m['name']}: unknown paper")
+feats = read("data/features.json")
+in_tree = [i for c in feats["tree"] for g in c["subs"] for i in g["ids"]]
+need(sorted(in_tree) == sorted(f["id"] for f in feats["items"]), "features.json: every feature must stand in exactly one group of the tree")
+need(all(f.get("ref") is None or f["ref"] in feats["refs"] for f in feats["items"]), "features.json: unknown source")
+need(all(c["page"] in routes for c in feats["tree"]), "features.json: a category leads to an unknown page")
 cases = read("data/cases.json")["cases"]
 for c in cases:
     need(set(c["machines"]) <= machine_ids, f"case {c['id']}: unknown machine")

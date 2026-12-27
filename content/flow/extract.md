@@ -26,7 +26,7 @@ Rows are windows, columns are features. Every method of [machine learning](#lear
 
 ## Where to go from here
 
-- [The feature atlas](#features-atlas): 197 features from the literature, 121 of them calculated on real recordings
+- [The feature atlas](#features-atlas): 208 features from the literature, 121 of them calculated on real recordings
 - [Time-frequency features](#features-timefreq): how a map becomes numbers
 - [The 29 basic features in one table](#features-list)
 - [Entropy, step by step](#features-entropy) and [multiscale entropy](#features-multiscale)

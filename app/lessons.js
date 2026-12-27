@@ -134,7 +134,7 @@ window.LESSONS = [
     ['What must you choose before running VMD?', ['The number of modes K', 'The exact fault type', 'The colour of the plot', 'The number of machines'], 'VMD looks for exactly K bands, so a wrong K mixes or splits sources.'],
     ['You tune K on the test records. What is the problem?', ['The test result is no longer honest', 'The modes become too quiet', 'The modes no longer add up to the signal', 'There is no problem'], 'Tuning on test data is a form of leakage.'],
     ['What is mode mixing?', ['One mode holds parts of several sources', 'Two sensors were connected the wrong way', 'The machine changes its speed', 'A mode has zero energy'], 'It is the best-known weakness of plain EMD.']] },
-{ id: 'features-statistical', title: 'Time and frequency features', lab: 'life',
+{ id: 'features-statistical', title: 'Time and frequency features', lab: 'lifefeat',
   hook: 'A feature squeezes thousands of samples into one number. No single number tells the whole story of a bearing.',
   act: 'Drag from new to failed. See kurtosis rise early and then fall, while RMS wakes up late.',
   cards: [
@@ -158,7 +158,7 @@ window.LESSONS = [
     ['Which entropy cannot tell a big impact from a small ripple of the same order?', ['Permutation entropy', 'Dispersion entropy', 'Sample entropy', 'Shannon entropy of amplitude bins'], 'It keeps only the order of the neighbours and drops their size.'],
     ['What are the "outcomes" when you use Shannon entropy on a vibration signal?', ['Whatever bins or patterns you define', 'The names of the faults', 'The exact times at which you sample', 'The number of sensors'], 'A continuous signal has no natural outcomes, so the choice is yours and must be reported.'],
     ['A single early spall usually does what to entropy, compared with healthy?', ['Lowers it, because the impacts repeat', 'Raises it to the maximum', 'Makes it negative', 'Raises it, because every fault adds noise'], 'Repetition means the signal is more predictable.']] },
-{ id: 'features-multiscale', title: 'Multiscale, hierarchical, multivariate', lab: 'scales',
+{ id: 'features-multiscale', title: 'Multiscale and hierarchical entropy', lab: 'scalesim',
   hook: 'One entropy value looks at one time scale and one sensor. Machines act on many scales and are heard by several sensors.',
   act: 'Compare "growing scales" with the "tree of low and high bands". Only the tree keeps the high bands, where impacts ring.',
   cards: [
