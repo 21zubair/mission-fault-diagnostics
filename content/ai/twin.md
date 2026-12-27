@@ -2,9 +2,19 @@
 
 A digital twin is a model of **one particular** machine that is kept up to date by its sensors. A drawing is not a twin, and neither is a simulation that never hears from the real thing.
 
-[lab:twin]
+[lab:twin3d]
 
-A crack grows in the real shaft. The fixed model does not notice. The twin compares, corrects its stiffness, and so finds the damage.
+**Try this.** Leave "surprise me" and guess the fault from the curves before the twin names it. Then look inside the real machine. Run it gently and see how the time to the limit grows. Switch off "Twin listens" and the twin becomes a simulation.
+
+## What happens in the picture
+
+| | Real machine (left) | Twin (right) |
+|---|---|---|
+| What it knows | everything, but tells only six noisy sensors | the physics of this type, and the six sensors |
+| Hidden inside | wear of four parts | an estimate of the wear of each part |
+| At every step | wind, load or flight changes | predicts the sensors, compares, corrects |
+
+The eight machines are **simplified physical models**, made for learning: energy balance of a wind turbine, work balance of a jet engine, propeller law of a ship, curves of a pump. The numbers are typical, not those of a product. The faults grow much faster than in reality.
 
 ## Model, shadow, twin
 
@@ -26,7 +36,7 @@ At each step it corrects $\theta$ so that $\hat y$ comes closer to the sensor. T
 
 $$ \theta_{k+1}=\theta_k-\eta\,\frac{\partial}{\partial\theta}\tfrac12\|y_k-\hat y_k(\theta)\|^2 $$
 
-A better one treats $\theta$ as a slowly changing state, $\theta_{k+1}=\theta_k+w_k$, and uses a [Kalman filter](#intro-model) or a particle filter. If $\theta$ drifts, something in the machine has changed. **The changed parameter tells you what.**
+A better one treats $\theta$ as a slowly changing state, $\theta_{k+1}=\theta_k+w_k$, and uses a [Kalman filter](#intro-model) or a particle filter. The twins above do this: an extended Kalman filter estimates temperatures and the wear of four parts together. If $\theta$ drifts, something in the machine has changed. **The changed parameter tells you what.**
 
 ## What a twin is good for
 
@@ -50,3 +60,24 @@ For rotating machines see [Wang et al. 2018](https://doi.org/10.1080/00207543.20
 ## Take care
 
 If two parameters have the same effect on the sensors, no update rule can separate them. This is a problem of **identifiability**, not of computing power. And if the operating point changes and the model ignores it, the twin will invent a fault.
+
+## Solved example: why the twin finds the compressor and not the turbine
+
+A jet engine burns more fuel than its healthy model for the same thrust, and its exhaust gas is too hot. Two parts could be the reason.
+
+- Worn **compressor**: it needs more work, and the air behind it is hotter too.
+- Worn **turbine**: it takes less work out of the gas, but the air behind the compressor stays the same.
+
+So one more sensor decides, the temperature behind the compressor. In numbers, for take-off in our model with 30 percent wear:
+
+| | Exhaust gas | Behind the compressor |
+|---|---|---|
+| Healthy | 518 °C | 576 °C |
+| Compressor worn | 558 °C | 621 °C |
+| Turbine worn | 622 °C | 576 °C |
+
+This is the idea of **gas path analysis**, used on real engines since the 1970s.
+
+How a filter follows a hidden number is shown step by step in the [model-based chapter](#intro-model).
+
+[lab:refs kind=twin]
