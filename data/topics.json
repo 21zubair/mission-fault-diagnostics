@@ -39,6 +39,15 @@
    ]
   },
   {
+   "title": "Remote",
+   "icon": "radar-idea",
+   "sections": [
+    "radar",
+    "sensing",
+    "remote"
+   ]
+  },
+  {
    "title": "Prognosis",
    "icon": "rul",
    "sections": [
@@ -1773,6 +1782,265 @@
       "papers": [
        "padre-2024",
        "gnn-2022"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "radar",
+   "title": "Radar",
+   "icon": "radar-idea",
+   "blurb": "How radar works, how it measures vibration and sees blades, and how the radar itself fails.",
+   "topics": [
+    {
+     "id": "idea",
+     "title": "How radar works",
+     "words": "radar equation range echo cross section band pulse noise",
+     "related": {
+      "papers": [
+       "pieraccini-2013"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "doppler",
+     "title": "Doppler and FMCW",
+     "words": "Doppler FMCW chirp beat frequency range Doppler map millimetre wave",
+     "related": {
+      "papers": [
+       "stove-fmcw-1992",
+       "romeo-2025"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "vibration",
+     "title": "Vibration by radar",
+     "words": "radar vibration displacement phase interferometric non-contact I Q",
+     "related": {
+      "papers": [
+       "mmshm-2022",
+       "deepvib-2024",
+       "romeo-2025",
+       "acar-radar-2025"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "micro",
+     "title": "Micro-Doppler: blades",
+     "words": "micro-Doppler blade flash rotor wind turbine helicopter spectrogram",
+     "related": {
+      "papers": [
+       "chen-micro-2006",
+       "ochieng-radar-2018",
+       "streser-blade-2025"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "antenna",
+     "title": "Antennas and beams",
+     "words": "antenna phased array beamforming MIMO beam width grating lobe",
+     "related": {
+      "papers": [
+       "array-review-2019"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "machine",
+     "title": "The radar as a machine",
+     "words": "radar antenna drive slewing bearing rotary joint slip ring module faults maintenance",
+     "related": {
+      "topics": [
+       "remote"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sensing",
+   "title": "Remote sensing",
+   "icon": "sensing-map",
+   "blurb": "Laser, heat, video, sound and satellites: diagnosis without touching the machine.",
+   "topics": [
+    {
+     "id": "map",
+     "title": "Seeing without touching",
+     "words": "remote sensing non-contact comparison choose",
+     "related": {
+      "papers": [
+       "ldv-review-2017"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "laser",
+     "title": "Laser",
+     "words": "laser Doppler vibrometer tip timing interferometer lidar triangulation",
+     "related": {
+      "papers": [
+       "ldv-review-2017"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "heat",
+     "title": "Heat pictures",
+     "words": "thermography infrared thermal camera emissivity temperature",
+     "related": {
+      "papers": [
+       "thermo-review-2013"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "video",
+     "title": "Video that sees vibration",
+     "words": "video motion magnification camera optical flow event camera",
+     "related": {
+      "papers": [
+       "evm-2012",
+       "phase-video-2013",
+       "event-camera-2024"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "sound",
+     "title": "Acoustic camera",
+     "words": "acoustic camera microphone array beamforming ultrasound leak",
+     "related": {
+      "papers": [
+       "array-review-2019"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    },
+    {
+     "id": "satellite",
+     "title": "From space and from the air",
+     "words": "satellite InSAR SAR dam subsidence drone inspection",
+     "related": {
+      "papers": [
+       "pieraccini-2013",
+       "ps-insar-2001"
+      ],
+      "topics": [
+       "remote"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "remote",
+   "title": "Remote diagnosis",
+   "icon": "remote-chain",
+   "blurb": "From a machine far away to a decision: data, links, SCADA, lost packets, monitoring centres.",
+   "topics": [
+    {
+     "id": "chain",
+     "title": "From the machine to the decision",
+     "words": "remote monitoring edge gateway cloud centre ISO 13374 telemetry",
+     "related": {
+      "papers": [
+       "volponi-2014"
+      ],
+      "topics": [
+       "telemetry"
+      ]
+     }
+    },
+    {
+     "id": "data",
+     "title": "How much data, which data",
+     "words": "bandwidth compression features bits edge computing",
+     "related": {
+      "topics": [
+       "telemetry"
+      ]
+     }
+    },
+    {
+     "id": "link",
+     "title": "Links: radio, satellite, sea",
+     "words": "LoRa LoRaWAN satellite 5G link budget Shannon latency telemetry",
+     "related": {
+      "topics": [
+       "telemetry"
+      ]
+     }
+    },
+    {
+     "id": "scada",
+     "title": "Ten-minute data: SCADA",
+     "words": "SCADA wind farm power curve residual normal behaviour model",
+     "related": {
+      "papers": [
+       "scada-review-2017",
+       "scada-nbm-2023",
+       "zaher-2009"
+      ],
+      "topics": [
+       "telemetry"
+      ]
+     }
+    },
+    {
+     "id": "loss",
+     "title": "Gaps, clocks and strangers",
+     "words": "packet loss clock synchronisation cybersecurity missing data",
+     "related": {
+      "topics": [
+       "telemetry"
+      ]
+     }
+    },
+    {
+     "id": "centre",
+     "title": "The monitoring centre",
+     "words": "monitoring centre fleet false alarm HUMS ACARS cost decision",
+     "related": {
+      "papers": [
+       "zaher-2009",
+       "volponi-2014",
+       "samuel-2005"
+      ],
+      "topics": [
+       "telemetry"
       ]
      }
     }

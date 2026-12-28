@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "topics": {
   "signal": "Signal processing",
   "entropy": "Entropy features",
@@ -26,7 +26,9 @@
   "quantum": "Quantum learning",
   "graph": "Graph networks",
   "multi": "Multivariate data",
-  "space": "Space and robots"
+  "space": "Space and robots",
+  "remote": "Radar and remote sensing",
+  "telemetry": "Remote monitoring"
  },
  "papers": [
   {
@@ -2998,6 +3000,341 @@
    "summary": "Dispersion entropy over many scales, and an averaged form that is more stable for short signals.",
    "start": false,
    "added": "2026-12-25"
+  },
+  {
+   "id": "chen-micro-2006",
+   "title": "Micro-Doppler effect in radar: phenomenon, model, and simulation study",
+   "authors": "V.C. Chen, Fayin Li, Shen-Shyang Ho, H. Wechsler",
+   "year": 2006,
+   "venue": "IEEE Transactions on Aerospace and Electronic Systems 42(1), 2-21",
+   "url": "https://doi.org/10.1109/TAES.2006.1603402",
+   "kind": "foundation",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Introduces the micro-Doppler effect: what vibrating and rotating parts write into the radar echo, with models and simulations.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "stove-fmcw-1992",
+   "title": "Linear FMCW radar techniques",
+   "authors": "A.G. Stove",
+   "year": 1992,
+   "venue": "IEE Proceedings F Radar and Signal Processing 139(5), 343",
+   "url": "https://doi.org/10.1049/ip-f-2.1992.0048",
+   "kind": "foundation",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Classic paper on radars that sweep their frequency: how they work and what limits them.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "mmshm-2022",
+   "title": "Multi-scale and full-field vibration measurement via millimetre-wave sensing",
+   "authors": "Songxu Li, Yuyong Xiong, Xiangtian Shen, Zhike Peng",
+   "year": 2022,
+   "venue": "Mechanical Systems and Signal Processing 177, 109178",
+   "url": "https://doi.org/10.1016/j.ymssp.2022.109178",
+   "kind": "method",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Measures vibration of many points of a structure at once with a millimetre-wave radar.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "deepvib-2024",
+   "title": "Contactless Micron-Level Vibration Measurement with Millimeter Wave Radar",
+   "authors": "Renjie Wen, Dongheng Zhang, Jinbo Chen, Qibin Sun",
+   "year": 2024,
+   "venue": "APSIPA Transactions on Signal and Information Processing 13(4)",
+   "url": "https://doi.org/10.1561/116.00000073",
+   "kind": "method",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Contactless vibration measurement of some micrometres with a millimetre-wave radar and a neural network. Open access.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "romeo-2025",
+   "title": "Romeo: Fault Detection of Rotating Machinery via Fine-Grained mmWave Velocity Signature",
+   "authors": "Yanni Yang, Pengfei Hu, Jun Luo, Zhenlin An and others",
+   "year": 2025,
+   "venue": "IEEE Transactions on Mobile Computing 24(1), 227-242",
+   "url": "https://doi.org/10.1109/TMC.2024.3463955",
+   "kind": "method",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Finds faults of rotating machines from fine changes of speed, measured by millimetre-wave radar.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "acar-radar-2025",
+   "title": "Contactless Detection of Electrical Machine Bearing Faults: A Radar-Based Solution",
+   "authors": "Yunus Emre Acar, Salih Bilal Çetinkal",
+   "year": 2025,
+   "venue": "Black Sea Journal of Engineering and Science 8(5), 1328-1338",
+   "url": "https://doi.org/10.34248/bsengineering.1673237",
+   "kind": "method",
+   "topics": [
+    "remote"
+   ],
+   "machines": [
+    "bearing",
+    "motor"
+   ],
+   "summary": "Bearing faults of electric motors classified from radar signals of 880 experiments; the data are on Kaggle.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "ochieng-radar-2018",
+   "title": "A review of ground‐based radar as a noncontact sensor for structural health monitoring of in‐field wind turbines blades",
+   "authors": "Francis Xavier Ochieng, Craig Matthew Hancock, Gethin Wyn Roberts, Julien Le Kernec",
+   "year": 2018,
+   "venue": "Wind Energy 21(12), 1435-1449",
+   "url": "https://doi.org/10.1002/we.2252",
+   "kind": "review",
+   "topics": [
+    "remote"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "summary": "Review of radar on the ground that watches the blades of wind turbines in the field.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "streser-blade-2025",
+   "title": "Radar-Based Damage Detection in a Wind Turbine Blade Using Convolutional Neural Networks: A Proof-of-Concept Under Fatigue Loading",
+   "authors": "Erik Streser, Sercan Alipek, Manuel Rao, Jonas Simon and others",
+   "year": 2025,
+   "venue": "Sensors 25(11), 3337",
+   "url": "https://doi.org/10.3390/s25113337",
+   "kind": "method",
+   "topics": [
+    "remote"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "summary": "Radar sensors inside a 31 m blade and a neural network tell intact from damaged during a fatigue test. Open access.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "pieraccini-2013",
+   "title": "Monitoring of Civil Infrastructures by Interferometric Radar: A Review",
+   "authors": "Massimiliano Pieraccini",
+   "year": 2013,
+   "venue": "The Scientific World Journal 2013(1), 786961",
+   "url": "https://doi.org/10.1155/2013/786961",
+   "kind": "review",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Review of radar on the ground that measures the movement of bridges, dams and towers. Open access.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "ldv-review-2017",
+   "title": "An international review of laser Doppler vibrometry: Making light work of vibration measurement",
+   "authors": "S.J. Rothberg, M.S. Allen, P. Castellini, D. Di Maio and others",
+   "year": 2017,
+   "venue": "Optics and Lasers in Engineering 99, 11-22",
+   "url": "https://doi.org/10.1016/j.optlaseng.2016.10.023",
+   "kind": "review",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "International review of laser vibrometers: principle, speckle, rotating targets, use.",
+   "start": true,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "thermo-review-2013",
+   "title": "Infrared thermography for condition monitoring – A review",
+   "authors": "S. Bagavathiappan, B.B. Lahiri, T. Saravanan, John Philip and others",
+   "year": 2013,
+   "venue": "Infrared Physics & Technology 60, 35-55",
+   "url": "https://doi.org/10.1016/j.infrared.2013.03.006",
+   "kind": "review",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Review of thermal cameras for condition monitoring of electrical and mechanical parts.",
+   "start": true,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "evm-2012",
+   "title": "Eulerian video magnification for revealing subtle changes in the world",
+   "authors": "Hao-Yu Wu, Michael Rubinstein, Eugene Shih, John Guttag and others",
+   "year": 2012,
+   "venue": "ACM Transactions on Graphics 31(4), 1-8",
+   "url": "https://doi.org/10.1145/2185520.2185561",
+   "kind": "foundation",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Makes tiny changes in a video visible by filtering and magnifying each pixel over time.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "phase-video-2013",
+   "title": "Phase-based video motion processing",
+   "authors": "Neal Wadhwa, Michael Rubinstein, Frédo Durand, William T. Freeman",
+   "year": 2013,
+   "venue": "ACM Transactions on Graphics 32(4), 1-10",
+   "url": "https://doi.org/10.1145/2461912.2461966",
+   "kind": "foundation",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Magnifies movements through the phase of image waves, with less noise than before.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "event-camera-2024",
+   "title": "Intelligent Machinery Fault Diagnosis With Event-Based Camera",
+   "authors": "Xiang Li, Shupeng Yu, Yaguo Lei, Naipeng Li and others",
+   "year": 2024,
+   "venue": "IEEE Transactions on Industrial Informatics 20(1), 380-389",
+   "url": "https://doi.org/10.1109/TII.2023.3262854",
+   "kind": "method",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "From Xi’an Jiaotong University: first use of an event camera for machine fault diagnosis, according to the authors.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "array-review-2019",
+   "title": "A review of acoustic imaging methods using phased microphone arrays",
+   "authors": "R. Merino-Martínez, P. Sijtsma, M. Snellen, T. Ahlefeldt and others",
+   "year": 2019,
+   "venue": "CEAS Aeronautical Journal 10(1), 197-230",
+   "url": "https://doi.org/10.1007/s13272-019-00383-4",
+   "kind": "review",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Review of acoustic cameras: beamforming and the methods that clean its pictures. Open access.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "ps-insar-2001",
+   "title": "Permanent scatterers in SAR interferometry",
+   "authors": "A. Ferretti, C. Prati, F. Rocca",
+   "year": 2001,
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing 39(1), 8-20",
+   "url": "https://doi.org/10.1109/36.898661",
+   "kind": "foundation",
+   "topics": [
+    "remote"
+   ],
+   "machines": [],
+   "summary": "Points that reflect well for years let satellite radar measure ground movement of millimetres.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "scada-review-2017",
+   "title": "Using SCADA data for wind turbine condition monitoring – a review",
+   "authors": "Jannis Tautz‐Weinert, Simon J. Watson",
+   "year": 2017,
+   "venue": "IET Renewable Power Generation 11(4), 382-394",
+   "url": "https://doi.org/10.1049/iet-rpg.2016.0248",
+   "kind": "review",
+   "topics": [
+    "telemetry"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "summary": "Review of what ten-minute data can find in wind turbines, with real cases.",
+   "start": true,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "scada-nbm-2023",
+   "title": "Overview of normal behavior modeling approaches for SCADA-based wind turbine condition monitoring demonstrated on data from operational wind farms",
+   "authors": "Xavier Chesterman, Timothy Verstraeten, Pieter-Jan Daems, Ann Nowé and others",
+   "year": 2023,
+   "venue": "Wind Energy Science 8(6), 893-924",
+   "url": "https://doi.org/10.5194/wes-8-893-2023",
+   "kind": "review",
+   "topics": [
+    "telemetry"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "summary": "Compares models of the healthy turbine on data of real wind farms. Open access.",
+   "start": true,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "zaher-2009",
+   "title": "Online wind turbine fault detection through automated SCADA data analysis",
+   "authors": "A. Zaher, S.D.J. McArthur, D.G. Infield, Y. Patel",
+   "year": 2009,
+   "venue": "Wind Energy 12(6), 574-593",
+   "url": "https://doi.org/10.1002/we.319",
+   "kind": "method",
+   "topics": [
+    "telemetry"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "summary": "Automatic fault finding in SCADA data of wind turbines with neural networks and cooperating programs.",
+   "start": false,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "volponi-2014",
+   "title": "Gas Turbine Engine Health Management: Past, Present, and Future Trends",
+   "authors": "Allan J. Volponi",
+   "year": 2014,
+   "venue": "Journal of Engineering for Gas Turbines and Power 136(5), 051201",
+   "url": "https://doi.org/10.1115/1.4026126",
+   "kind": "review",
+   "topics": [
+    "telemetry"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "summary": "Past, present and future of health management of aircraft engines, by one of its pioneers.",
+   "start": true,
+   "added": "2026-12-28"
   }
  ]
 }
