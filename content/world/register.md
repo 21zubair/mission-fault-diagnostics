@@ -48,6 +48,15 @@ Three questions turn a name into a monitoring plan:
 | Classic sign | metal in the oil, vibration of a spool | chip detector, gear vibration | bearing temperature, cylinder pressure |
 | Reserve | second engine | almost none | time and tools on board |
 
+## Every name in 3D
+
+Click a name and it opens in the [hangar](hangar/), at its real size, with a person or a bus beside it. You can also type a name or a country into the hangar's search field.
+
+- **762 of 799 have their sizes.** For 116 aircraft they come from the Aircraft Characteristics Database of the US aviation authority FAA. All others are general knowledge, rounded, and not checked one by one.
+- **How the shape is made:** a program puts aircraft, helicopters, rockets and wind turbines together from their sizes and a short layout code (where wing, tail and engines sit). Ships, submarines, tanks, small drones, rovers and air taxis use the model of their kind, stretched to the real length and width.
+- So the size and the layout are those of the type, the details are not. A test compares wingspan, length and height of every aircraft with the table.
+- The turning parts can be clicked. Their speeds and faults are typical for the kind.
+
 ## Limits
 
 - Names and designators of 340 aircraft were compared with the ICAO list by a program, together with number and kind of engines. The other entries have no designator: ships, rockets, spacecraft, missiles, turbines, most drones, many military and most retired types.

@@ -35,6 +35,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Neural networks | `content/nets/`, `assets/js/nn.js`, `labs/nets.js` | 18 networks trained in the browser, engine with checked gradients |
 | Agentic AI | `content/agents/`, `labs/agent.js` | an agent on real recordings, team, code, newest methods |
 | References | `data/refs.json`, `tools/build_refs.py`, `labs/library.js` | 2,900 papers by method and by researcher, dataset matching |
+| Machines by name in 3D | `hangar/byname.js`, `data/dims.json` | 799 names, 762 with sizes (116 from the FAA table, the rest general knowledge), shapes built by a program, tested in `tests/byname.test.js` |
 | Mission game | `mission/` | A machine is down, six specialists and a commander with questions; rules in `engine.js`, tested in `tests/mission.test.js` |
 | Digital twins | `assets/js/twin.js`, `assets/js/labs/twin3d.js` | Eight simulated machines with a Kalman filter that finds the hidden wear |
 | Machine atlas | `content/world/`, `data/machines.json` | 66 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |

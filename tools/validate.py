@@ -91,7 +91,7 @@ faults = {f["id"] for f in fleet["faults"]}
 for m in fleet["machines"]:
     if m.get("drawn", True):
         need(re.search(rf"^    {m['id']}: \(\)", art, re.M), f"machine {m['id']}: no drawing in art.js")
-    need(re.search(rf"^  {m['id']}\(m\)", wires, re.M), f"machine {m['id']}: no 3D model in hangar/")
+    need(re.search(rf"^  {m['id']}\(m[,)]", wires, re.M), f"machine {m['id']}: no 3D model in hangar/")
     need((root / "hangar/thumbs" / f"{m['id']}.webp").exists(), f"machine {m['id']}: no picture in hangar/thumbs")
     need(m["id"] in anatomy, f"machine {m['id']}: no text in hangar/anatomy.json")
     for d in m["datasets"]:
