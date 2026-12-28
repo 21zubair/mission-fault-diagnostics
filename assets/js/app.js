@@ -6,7 +6,8 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const link = u => /^https:\/\//.test(u) ? esc(u) : '#home';
   const App = window.App = { datasets: [], papers: [], topics: {}, sections: [], esc };
-  const get = async (u, kind) => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return kind === 'text' ? r.text() : r.json(); };
+  /* A weak connection may drop a file: try three times, and the last time take a copy that the browser still has. */
+  const get = async (u, kind) => { for (let n = 0; ; n++) try { const r = await fetch(u, { cache: n < 2 ? 'no-cache' : 'force-cache' }); if (!r.ok) throw Object.assign(new Error(u + ' ' + r.status), { gone: r.status === 404 }); return await (kind === 'text' ? r.text() : r.json()); } catch (e) { if (e.gone || n === 2) throw e; await new Promise(f => setTimeout(f, 700 * (n + 1))); } };
   /* bearing seen from the front: fixed outer ring, turning balls and cage, faster inner ring with a notch */
   App.logo = Look.logo;
   const route = (s, t) => '#' + s + (t ? '-' + t : '');
@@ -187,5 +188,5 @@
     $('#nav').innerHTML = t.groups.map((g, i) => { const x = t.sections.find(s => s.id === g.sections[0]); return `<a href="${route(x.id, x.topics[0].id)}" data-s="${x.id}" data-n="${i}">${ti(g.icon)}${esc(g.title)}</a>`; }).join('');
     $('#foot-links').innerHTML = `<a href="https://github.com/${esc(site.repo)}" rel="noopener">Source on GitHub</a><a href="#research-add">Add a paper</a><a href="#university-cite">Cite this website</a><a href="https://github.com/VictorBauler/awesome-bearing-dataset" rel="noopener">Dataset facts: V. Bauler (MIT)</a><span>Updated ${esc(d.updated > p.updated ? d.updated : p.updated)}</span>`;
     addEventListener('hashchange', go); go();
-  }).catch(e => { console.error(e); view.innerHTML = '<div class="wrap wait"><h1>The page could not load its data</h1><p>If you opened the file from your disk, start a small server in this folder with <code>python -m http.server</code> and open <code>http://localhost:8000</code>.</p></div>'; });
+  }).catch(e => { console.error(e); view.innerHTML = location.protocol === 'file:' ? '<div class="wrap wait"><h1>The page could not load its data</h1><p>You opened the file from your disk. Start a small server in this folder with <code>python -m http.server</code> and open <code>http://localhost:8000</code>.</p></div>' : '<div class="wrap wait"><h1>The connection was interrupted</h1><p>The page is here, but its data did not arrive. This happens on a slow or busy line.</p><p><button type="button" class="btn main" onclick="location.reload()">Try again</button></p></div>'; });
 })();
