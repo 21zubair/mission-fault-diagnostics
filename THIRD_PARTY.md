@@ -53,3 +53,9 @@ SOFTWARE.
 - NumPy, SciPy, scikit-learn, pandas, joblib, threadpoolctl, contourpy, kiwisolver, cycler: BSD 3-Clause
 - Matplotlib: Matplotlib license (PSF style)
 - fontTools, pytz, six, pyparsing: MIT; Pillow: MIT-CMU; packaging and python-dateutil: Apache 2.0 or BSD
+
+## Added with eye signs and voice
+
+- MediaPipe Face Mesh by Google (npm `@mediapipe/face_mesh` 0.4.1633559619), Apache License 2.0, `assets/vendor/face/`
+- PocketSphinx and SphinxBase (Carnegie Mellon University), BSD-type licence, compiled for the browser as pocketsphinx.js by Sylvain Chevalier, MIT License, `assets/vendor/speech/`. Two changes: the small built-in voice model was taken out, and conversions from decimal numbers to integers now saturate instead of stopping the program.
+- US English acoustic model by Alpha Cephei Inc., BSD-type licence, text in `assets/vendor/speech/README-model`; words from the CMU Pronouncing Dictionary, BSD-type licence, `assets/vendor/speech/words.dict`

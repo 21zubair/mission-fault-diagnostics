@@ -22,8 +22,8 @@ export function studio(gl, dark, tint) {
 
 const hash = t => { let h = 7; for (const c of t) h = (h * 31 + c.charCodeAt(0)) % 997; return h / 997; };
 export function metal(item) {
-  const glass = /cockpit|window|glass|canopy|cabin glazing|windscreen|solar/i.test(item.id), part = item.kind === 'part';
-  return { glass, part, shade: hash(item.id), m: new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, metalness: glass ? .2 : part ? .95 : .62, roughness: glass ? .08 : part ? .24 : .4 }) };
+  const glass = /cockpit|window|glass|canopy|cabin glazing|windscreen|solar/i.test(item.id), part = item.kind === 'part', person = item.id === 'pilot';
+  return { glass, part, person, shade: hash(item.id), m: new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, metalness: person ? .05 : glass ? .2 : part ? .95 : .62, roughness: person ? .62 : glass ? .08 : part ? .24 : .4 }) };
 }
 export function holo() {
   return new THREE.ShaderMaterial({ side: THREE.DoubleSide, transparent: true, depthWrite: false, uniforms: { c: { value: new Color() }, k: { value: 1 }, t: { value: 0 } },

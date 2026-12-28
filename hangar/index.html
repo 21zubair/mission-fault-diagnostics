@@ -23,15 +23,15 @@
   <section id="stage" class="wv-stage" aria-label="3D model">
     <div id="title"><h2 id="name"></h2><p id="facts"></p><div id="go"></div></div>
     <div id="cursor" hidden></div><div id="caption" aria-live="off"></div>
-    <div id="cam"><button class="btn main" id="start">Use my hands</button><div id="seen" hidden><canvas id="feed" width="320" height="240"></canvas><span id="mode"></span><button id="stop">Stop</button></div><p id="note" hidden></p></div>
+    <div id="cam"></div>
+    <div id="run" hidden></div>
     <div id="tools">
       <div class="set" role="radiogroup" aria-label="Drawing"><button data-mode="xray" role="radio">X-ray</button><button data-mode="blue" role="radio">Blueprint</button><button data-mode="solid" role="radio">Solid</button><button data-mode="real" role="radio">Concept</button><button data-mode="holo" role="radio">Hologram</button></div>
-      <button id="film" aria-pressed="false">Film</button><button id="split" aria-pressed="false">Take apart</button><button id="spin" aria-pressed="true">Turn</button><button id="names2" aria-pressed="true">Names</button><button id="reset">Reset</button>
+      <button id="runit" aria-pressed="false">Run it</button><button id="film" aria-pressed="false">Film</button><button id="split" aria-pressed="false">Take apart</button><button id="spin" aria-pressed="true">Turn</button><button id="names2" aria-pressed="true">Names</button><button id="reset">Reset</button>
     </div>
   </section>
   <aside id="info" tabindex="-1"></aside>
 </main>
-<video id="video" playsinline muted hidden></video>
 <noscript><p class="wait">This page needs JavaScript.</p></noscript>
 <script type="module" src="hangar.js"></script>
 </body>

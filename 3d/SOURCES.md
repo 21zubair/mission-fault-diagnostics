@@ -7,3 +7,4 @@
   - Regions: Desikan et al., NeuroImage 31, 968 (2006)
 - **Hand tracking** (`../assets/vendor/hands`): MediaPipe Hands by Google, Apache License 2.0. It runs in the browser. No video leaves the device.
 - **3D drawing** (`../assets/vendor/three`): three.js, MIT License.
+- **Face and eyes** (`../assets/vendor/face`): MediaPipe Face Mesh by Google, Apache License 2.0. **Speech** (`../assets/vendor/speech`): PocketSphinx, BSD-type licence. Both run in the browser; no picture and no sound leaves the device.

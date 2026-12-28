@@ -43,6 +43,10 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Machine atlas | `content/world/`, `data/machines.json` | 66 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
 | Complete assemblies | `hangar/units.js`, `tools/units_text.py` → `data/units.json` | gearbox, engine, helicopter and car drive line, nacelle: 402 named sub-parts, 3,266 single pieces |
 | Physics and materials | `content/physics/`, `content/materials/`, `assets/js/labs/physics.js`, `assets/js/flow.js`, `data/materials.json` | 20 solved problems, a live flow simulation, 31 materials |
+| Flight lab | `fly/` | 14 aircraft to fly, from drone to flying wing and helicopter; `fly/flight.js` holds the physics (air, lift, stall, drag, Mach, rotors), tested in `tests/flight.test.js`; sizes in `fly/fleet.js` are typical, not of one product |
+| Hands, eyes, voice | `hangar/sense.js`, `signs.js`, `words.js`, `voice-worker.js` | camera and microphone are opened only after a click, everything is computed on the device; own signs and words are kept in the browser |
+| Running machines | `hangar/run.js`, `hangar/sound.js`, `tools/build_run.py` → `data/run.json` | computed sound and typical values for all 66 machines, healthy or with a damaged part |
+| People at the controls | `hangar/operator.js`, `tools/build_posts.py` → `data/posts.json` | ten stations with a jointed 3D person and the way of each command to the moving part |
 | Machine hangar | `hangar/`, `data/components.json` | 3D model of every machine as X-ray, blueprint, solid, concept model or hologram; click a part to fly to it, then look inside one of 28 components with 167 pieces and 203 marked fault places |
 | 3D anatomy | `content/anatomy/`, `data/anatomy.json` | 6 components in 3D with 56 faults and their graphs |
 | Types | `content/types/`, `data/types.json` | 33 kinds of bearings, gears, motors and bladed wheels in 3D: use, faults, causes, how fast |

@@ -1,0 +1,1635 @@
+{
+ "components": [
+  {
+   "id": "airpilot",
+   "post": true,
+   "machines": [
+    "airliner",
+    "cargo",
+    "bizjet",
+    "sst",
+    "awacs"
+   ],
+   "name": "Airline pilot at the side stick",
+   "text": "The pilot does not pull the control surface. The hand moves a small stick, sensors read it, computers decide, and oil at about 200 bar or more moves the surface. This is called fly-by-wire. Many airliners have a side stick, others a control wheel, but the way of the command is the same.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Pilot",
+     "text": "Looks, decides, commands and checks. One pilot flies, the second one watches and reads the lists.",
+     "n": 1
+    },
+    {
+     "id": "seat",
+     "name": "Seat",
+     "text": "Holds the pilot so that every control is in reach without leaning forward.",
+     "made": "Aluminium frame, foam",
+     "n": 1
+    },
+    {
+     "id": "stick",
+     "name": "Side stick",
+     "text": "Forward and back asks for nose down or up, left and right for a roll. It asks for a movement, not for an angle of the surface.",
+     "made": "Aluminium, springs",
+     "n": 1
+    },
+    {
+     "id": "throttle",
+     "name": "Thrust levers",
+     "text": "One lever for each engine. They tell the engine computer how much thrust you want.",
+     "n": 1
+    },
+    {
+     "id": "pedals",
+     "name": "Rudder pedals",
+     "text": "Turn the nose left or right on the runway and in side wind; the tips press the wheel brakes.",
+     "n": 1
+    },
+    {
+     "id": "displays",
+     "name": "Screens",
+     "text": "Horizon, speed, height, route, engines and warnings.",
+     "n": 1
+    },
+    {
+     "id": "overhead",
+     "name": "Overhead panel",
+     "text": "Switches for fuel, power, hydraulics, air and fire.",
+     "n": 1
+    },
+    {
+     "id": "sensor",
+     "name": "Stick sensors",
+     "text": "Several sensors read the same stick. If one disagrees, the computers ignore it.",
+     "n": 1
+    },
+    {
+     "id": "wires",
+     "name": "Signal wires",
+     "text": "Carry the command, on several separate paths.",
+     "made": "Shielded copper",
+     "n": 1
+    },
+    {
+     "id": "computer",
+     "name": "Three flight computers",
+     "text": "Compare, decide and limit: they will not let the aircraft stall or bend. Three are there so that two can outvote one.",
+     "n": 1
+    },
+    {
+     "id": "actuator",
+     "name": "Hydraulic actuator",
+     "text": "A small valve lets oil into one side of a cylinder, and the rod pushes with several tonnes.",
+     "made": "Steel, about 200 to 350 bar",
+     "n": 1
+    },
+    {
+     "id": "surface",
+     "name": "Elevator",
+     "text": "Its tail edge moves up, the tail goes down, the nose goes up.",
+     "made": "Carbon fibre",
+     "n": 1
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The pilot sees that the nose is too low and decides to raise it."
+    ],
+    [
+     "stick",
+     "The hand pulls the stick back a few degrees."
+    ],
+    [
+     "sensor",
+     "Sensors turn the angle into voltages."
+    ],
+    [
+     "wires",
+     "The signal runs to the computers in a few milliseconds."
+    ],
+    [
+     "computer",
+     "The computers compare the wish with speed and angle of attack, and send an order."
+    ],
+    [
+     "actuator",
+     "A valve opens and oil pushes the rod out."
+    ],
+    [
+     "surface",
+     "The elevator tilts and the air pushes the tail down."
+    ],
+    [
+     "displays",
+     "The horizon on the screen moves. The pilot sees the answer, and the circle is closed."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "stickdrift",
+     "piece": "sensor",
+     "name": "Stick sensor drifts",
+     "kind": "electric",
+     "what": "One of the sensors shows an angle although nobody touches the stick.",
+     "why": "Wear of its track, damp or a loose plug.",
+     "see": "The computers compare the sensors all the time and report the odd one.",
+     "first": true
+    },
+    {
+     "id": "jam",
+     "piece": "actuator",
+     "name": "Actuator leaks inside or sticks",
+     "kind": "wear",
+     "what": "Oil slips past the piston; the rod moves late or hunts around its place.",
+     "why": "Worn seals, dirt in the valve.",
+     "see": "Delay between order and position, more pump running, warm return oil."
+    },
+    {
+     "id": "chafe",
+     "piece": "wires",
+     "name": "Wire rubs through",
+     "kind": "wear",
+     "what": "The insulation is worn at a clamp; the signal breaks off now and then.",
+     "why": "Vibration and tight bends.",
+     "see": "Faults that come and go with shaking; the second path keeps the aircraft safe."
+    },
+    {
+     "id": "blank",
+     "piece": "displays",
+     "name": "Screen goes dark",
+     "kind": "electric",
+     "what": "A screen shows nothing.",
+     "why": "Power supply or overheating.",
+     "see": "The picture moves to the next screen; the maintenance memory names the box."
+    }
+   ]
+  },
+  {
+   "id": "lightpilot",
+   "post": true,
+   "machines": [
+    "trainer",
+    "turboprop",
+    "amphibian",
+    "airship"
+   ],
+   "name": "Pilot with a control wheel and steel cables",
+   "text": "In light aircraft and many older ones, the hand moves the control surface directly: wheel, chain, steel cable, pulley, lever, elevator. You feel the air in your hands. Larger propeller aircraft add small tabs or oil pressure to help.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Pilot",
+     "text": "Holds the wheel with a light hand and trims the force away.",
+     "n": 1
+    },
+    {
+     "id": "seat",
+     "name": "Seat",
+     "text": "Adjustable, so that small and tall pilots reach the pedals.",
+     "n": 1
+    },
+    {
+     "id": "yoke",
+     "name": "Control wheel",
+     "text": "Pull and the nose goes up; turn it like a car's wheel and the aircraft rolls.",
+     "made": "Aluminium",
+     "n": 1
+    },
+    {
+     "id": "pedals",
+     "name": "Rudder pedals",
+     "text": "Turn the nose and steer the front wheel on the ground.",
+     "n": 1
+    },
+    {
+     "id": "dials",
+     "name": "Instruments",
+     "text": "Speed, horizon, height, turn, direction, climb.",
+     "n": 1
+    },
+    {
+     "id": "throttle",
+     "name": "Throttle",
+     "text": "Push in for more power, pull out for less.",
+     "n": 1
+    },
+    {
+     "id": "cables",
+     "name": "Steel cables",
+     "text": "Two cables, one for each direction. They can only pull, never push.",
+     "made": "Steel, 3 mm, 133 wires",
+     "n": 2
+    },
+    {
+     "id": "pulleys",
+     "name": "Pulleys",
+     "text": "Lead the cables around the corners.",
+     "made": "Fibre-filled plastic, ball bearing",
+     "n": 3
+    },
+    {
+     "id": "horn",
+     "name": "Lever at the elevator",
+     "text": "Turns the pull of the cable into a turn of the elevator.",
+     "made": "Steel",
+     "n": 1
+    },
+    {
+     "id": "surface",
+     "name": "Elevator",
+     "text": "Moves in the air stream and tilts the aircraft.",
+     "made": "Aluminium sheet",
+     "n": 1
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The pilot wants to climb."
+    ],
+    [
+     "yoke",
+     "Both hands pull the wheel back, about 10 cm."
+    ],
+    [
+     "cables",
+     "One cable is pulled, the other is let go."
+    ],
+    [
+     "pulleys",
+     "The pulleys turn and lead the cable to the tail."
+    ],
+    [
+     "horn",
+     "The cable turns the lever."
+    ],
+    [
+     "surface",
+     "The elevator goes up, the tail goes down, the nose goes up."
+    ],
+    [
+     "dials",
+     "Climb and speed change on the dials."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "fray",
+     "piece": "cables",
+     "name": "Broken wires in the cable",
+     "kind": "fatigue",
+     "what": "Single thin wires break where the cable bends over a pulley.",
+     "why": "Thousands of bends, dry cable, too small a pulley.",
+     "see": "A cloth pulled along the cable catches on broken wires.",
+     "first": true
+    },
+    {
+     "id": "seize",
+     "piece": "pulleys",
+     "name": "Pulley does not turn",
+     "kind": "lube",
+     "what": "The cable slides over a standing pulley and cuts a flat into it.",
+     "why": "Old grease, sand, corrosion.",
+     "see": "Heavy controls, flat spots, squeaking."
+    },
+    {
+     "id": "hinge",
+     "piece": "horn",
+     "name": "Play in the hinge",
+     "kind": "wear",
+     "what": "The elevator can shake a little although the wheel stands still.",
+     "why": "Worn bolts and bushes.",
+     "see": "Move the surface by hand and feel for play; in flight, a tremble at high speed."
+    }
+   ]
+  },
+  {
+   "id": "jetpilot",
+   "post": true,
+   "machines": [
+    "fighter",
+    "wing"
+   ],
+   "name": "Pilot of a fast jet or a flying wing",
+   "text": "These aircraft are built to be unstable, because that makes them agile, or because a flying wing has no tail that holds it straight. No human is quick enough to balance them. Gyros feel every small tilt, and computers correct it many times a second. The pilot only says where to go. This is a museum view of the flying controls only.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Pilot with helmet and mask",
+     "text": "Breathes oxygen, wears trousers that press the legs in tight turns, and keeps both hands on the controls.",
+     "n": 1
+    },
+    {
+     "id": "seat",
+     "name": "Reclined seat",
+     "text": "Leaning back helps the blood stay in the head at 9 times the weight.",
+     "n": 1
+    },
+    {
+     "id": "stick",
+     "name": "Stick",
+     "text": "Hardly moves; many measure the force of the hand instead of the way.",
+     "n": 1
+    },
+    {
+     "id": "throttle",
+     "name": "Throttle",
+     "text": "Slides forward for thrust.",
+     "n": 1
+    },
+    {
+     "id": "pedals",
+     "name": "Rudder pedals",
+     "text": "",
+     "n": 1
+    },
+    {
+     "id": "displays",
+     "name": "Screens",
+     "text": "Flight, engine and map.",
+     "n": 1
+    },
+    {
+     "id": "hud",
+     "name": "Glass in front of the eyes",
+     "text": "Speed, height and horizon are mirrored into the view, so that the eyes stay outside.",
+     "made": "Coated glass",
+     "n": 1
+    },
+    {
+     "id": "sensor",
+     "name": "Force and angle sensors",
+     "text": "Read the hand.",
+     "n": 1
+    },
+    {
+     "id": "gyros",
+     "name": "Gyros and acceleration sensors",
+     "text": "Feel how the aircraft really turns, hundreds of times a second.",
+     "n": 1
+    },
+    {
+     "id": "wires",
+     "name": "Signal wires",
+     "text": "",
+     "n": 1
+    },
+    {
+     "id": "computer",
+     "name": "Flight computers",
+     "text": "Compare wish and reality and move all surfaces together.",
+     "n": 3
+    },
+    {
+     "id": "actuator",
+     "name": "Actuator",
+     "text": "Quick and strong: it follows many small orders every second.",
+     "n": 1
+    },
+    {
+     "id": "surface",
+     "name": "Control surface at the rear edge",
+     "text": "On a flying wing these flaps do everything: roll, pitch, and by splitting open also turning.",
+     "n": 1
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The pilot wants to turn and pull."
+    ],
+    [
+     "stick",
+     "The hand presses the stick."
+    ],
+    [
+     "sensor",
+     "Force becomes a signal."
+    ],
+    [
+     "computer",
+     "The computers know the wish, but also the speed and the limit of the wing."
+    ],
+    [
+     "gyros",
+     "The gyros report the true turn; the computers correct small tilts before the pilot could notice."
+    ],
+    [
+     "actuator",
+     "Oil or an electric motor drives the rod."
+    ],
+    [
+     "surface",
+     "The surfaces at the rear edge move, often against each other."
+    ],
+    [
+     "hud",
+     "The new path appears in front of the eyes."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "gyrodrift",
+     "piece": "gyros",
+     "name": "Gyro drifts",
+     "kind": "electric",
+     "what": "One gyro reports a turn that does not exist.",
+     "why": "Temperature, age, vibration.",
+     "see": "Four units vote; the odd one is switched off and reported.",
+     "first": true
+    },
+    {
+     "id": "jam",
+     "piece": "actuator",
+     "name": "Slow actuator",
+     "kind": "wear",
+     "what": "The surface follows late, and the aircraft begins to swing.",
+     "why": "Dirt in the valve, air in the oil, weak motor.",
+     "see": "Order and position are compared in every flight; growing delay is the early sign."
+    },
+    {
+     "id": "stickdrift",
+     "piece": "sensor",
+     "name": "Sensor of the stick fails",
+     "kind": "electric",
+     "what": "One channel falls out.",
+     "why": "Plug, wire or electronics.",
+     "see": "Vote of the channels, message on the screen."
+    }
+   ]
+  },
+  {
+   "id": "helipilot",
+   "post": true,
+   "machines": [
+    "heli",
+    "tandem",
+    "tiltrotor",
+    "gyro"
+   ],
+   "name": "Helicopter pilot: both hands and both feet",
+   "text": "Three controls work at the same time. The left hand lifts, the right hand tilts, the feet turn. All of it must get into a rotor that spins about four times a second. The swash plate does that: a lower plate that only tilts, and an upper plate that turns with the rotor and pushes the blades.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Pilot",
+     "text": "Moves all four limbs at once; hovering is balancing.",
+     "n": 1
+    },
+    {
+     "id": "seat",
+     "name": "Seat",
+     "text": "Takes up a hard landing.",
+     "n": 1
+    },
+    {
+     "id": "collective",
+     "name": "Collective lever",
+     "text": "Pull it up and all blades get more angle together: the helicopter climbs. A twist grip or a computer keeps the rotor speed.",
+     "n": 1
+    },
+    {
+     "id": "cyclic",
+     "name": "Cyclic stick",
+     "text": "Tilts the rotor disc, and the helicopter flies to where the disc leans.",
+     "n": 1
+    },
+    {
+     "id": "pedals",
+     "name": "Pedals",
+     "text": "Change the angle of the tail rotor blades and so turn the nose.",
+     "n": 1
+    },
+    {
+     "id": "displays",
+     "name": "Screens",
+     "text": "Rotor speed, torque, temperatures, horizon.",
+     "n": 1
+    },
+    {
+     "id": "rods",
+     "name": "Push rods",
+     "text": "Carry the movements of the levers up to the roof.",
+     "made": "Aluminium tubes",
+     "n": 3
+    },
+    {
+     "id": "booster",
+     "name": "Hydraulic boosters",
+     "text": "The blades push back with great force; three cylinders hold against it.",
+     "made": "Steel",
+     "n": 3
+    },
+    {
+     "id": "swashfix",
+     "name": "Swash plate, standing half",
+     "text": "Goes up and down and tilts, but does not turn.",
+     "made": "Aluminium, steel",
+     "n": 1
+    },
+    {
+     "id": "swashrot",
+     "name": "Swash plate, turning half",
+     "text": "Turns with the rotor on a large bearing and copies every tilt.",
+     "n": 1
+    },
+    {
+     "id": "mast",
+     "name": "Rotor mast",
+     "text": "Turns the rotor and carries the whole helicopter.",
+     "made": "Forged steel",
+     "n": 1
+    },
+    {
+     "id": "links",
+     "name": "Pitch links",
+     "text": "One rod for each blade: it twists the blade while it goes around.",
+     "made": "Steel, ball joints",
+     "n": 4
+    },
+    {
+     "id": "blades",
+     "name": "Rotor blades",
+     "text": "More angle on one side than on the other tilts the disc.",
+     "made": "Carbon and glass fibre, titanium edge",
+     "n": 4
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The pilot wants to climb and then fly forward."
+    ],
+    [
+     "collective",
+     "The left hand pulls up."
+    ],
+    [
+     "rods",
+     "The rods push towards the roof."
+    ],
+    [
+     "booster",
+     "Hydraulic cylinders add the force."
+    ],
+    [
+     "swashfix",
+     "The standing plate rises, or tilts for forward flight."
+    ],
+    [
+     "swashrot",
+     "The turning plate copies it."
+    ],
+    [
+     "links",
+     "The pitch links push the blades."
+    ],
+    [
+     "blades",
+     "All blades get more angle, or each blade gets more angle at the back of its circle."
+    ],
+    [
+     "displays",
+     "Torque and rotor speed show whether the engine keeps up."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "swashwear",
+     "piece": "swashrot",
+     "name": "Swash plate bearing worn",
+     "kind": "wear",
+     "what": "The two plates get play; the blades no longer follow exactly.",
+     "why": "Old grease, water, load that changes at every turn.",
+     "see": "Vibration once per turn; heat at the bearing; play when shaken by hand.",
+     "first": true
+    },
+    {
+     "id": "linkplay",
+     "piece": "links",
+     "name": "Play in a pitch link",
+     "kind": "wear",
+     "what": "One blade flies a little higher or lower than the others.",
+     "why": "Worn ball joint.",
+     "see": "The blade path is measured with a camera or a strobe: one blade is out of line, vibration once per turn."
+    },
+    {
+     "id": "boost",
+     "piece": "booster",
+     "name": "Booster loses pressure",
+     "kind": "wear",
+     "what": "The levers get heavy or creep.",
+     "why": "Leaking seal, air in the oil.",
+     "see": "Pressure lamp, a second hydraulic system takes over."
+    }
+   ]
+  },
+  {
+   "id": "taxi",
+   "post": true,
+   "machines": [
+    "evtol"
+   ],
+   "name": "Drone taxi: who flies it?",
+   "text": "Eight rotors lift the cabin. There is no swash plate and no lever for the blades: the computers steer only by the speed of each motor. Today such aircraft fly with a pilot on board, or by themselves with people on the ground who watch the flight. This cabin shows the second kind: the passenger picks a place on a screen, and the computers fly.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Passenger",
+     "text": "Picks the place, confirms, fastens the belt. In a type with a pilot, a stick is in front of this seat.",
+     "n": 1
+    },
+    {
+     "id": "seat",
+     "name": "Seat",
+     "text": "Built to take up a hard landing.",
+     "n": 1
+    },
+    {
+     "id": "touch",
+     "name": "Touch screen",
+     "text": "Shows the route and one large button for help or landing.",
+     "n": 1
+    },
+    {
+     "id": "radio",
+     "name": "Radio link",
+     "text": "Talks with the ground station and other aircraft; loss of the link must never be dangerous.",
+     "n": 1
+    },
+    {
+     "id": "eyes",
+     "name": "Cameras and distance sensors",
+     "text": "Look for birds, wires, other aircraft and a free landing place.",
+     "n": 1
+    },
+    {
+     "id": "computer",
+     "name": "Three flight computers",
+     "text": "Position, balance and route; two can outvote one.",
+     "n": 3
+    },
+    {
+     "id": "wires",
+     "name": "Signal wires",
+     "text": "Orders to every motor, on two paths.",
+     "n": 1
+    },
+    {
+     "id": "battery",
+     "name": "Battery in blocks",
+     "text": "If one block fails, the others still land the taxi.",
+     "made": "Lithium-ion cells",
+     "n": 5
+    },
+    {
+     "id": "inverter",
+     "name": "Motor controllers",
+     "text": "Turn direct current into the turning field of the motor.",
+     "n": 8
+    },
+    {
+     "id": "motor",
+     "name": "Electric motors",
+     "text": "One moving part each: the rotor on its bearings.",
+     "n": 8
+    },
+    {
+     "id": "rotor",
+     "name": "Rotors",
+     "text": "Half turn left, half turn right, so that the cabin does not spin.",
+     "made": "Carbon fibre",
+     "n": 8
+    },
+    {
+     "id": "lift",
+     "name": "Lift of each rotor",
+     "text": "The arrows show it: more on one side, and the taxi leans to the other.",
+     "n": 1
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The passenger chooses where to go."
+    ],
+    [
+     "touch",
+     "The screen sends the wish, not a movement."
+    ],
+    [
+     "computer",
+     "The computers plan the way, check wind, battery and traffic, and keep the balance."
+    ],
+    [
+     "eyes",
+     "Cameras and distance sensors report what is in the way."
+    ],
+    [
+     "wires",
+     "Each motor gets its own order."
+    ],
+    [
+     "inverter",
+     "The controllers set the current of every motor."
+    ],
+    [
+     "motor",
+     "Four motors speed up, four slow down."
+    ],
+    [
+     "rotor",
+     "The rotors on one side pull more."
+    ],
+    [
+     "lift",
+     "The cabin leans, and the lift pulls it sideways."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "chip",
+     "piece": "rotor",
+     "name": "Chipped rotor blade",
+     "kind": "overload",
+     "what": "A small piece of the tip is missing.",
+     "why": "Stone, bird or hail.",
+     "see": "Vibration once per turn of this rotor and more current for the same lift.",
+     "first": true
+    },
+    {
+     "id": "demag",
+     "piece": "motor",
+     "name": "Weak magnets",
+     "kind": "heat",
+     "what": "The motor needs more current for the same push.",
+     "why": "It has been too hot.",
+     "see": "Current and speed do not fit together any more."
+    },
+    {
+     "id": "cell",
+     "piece": "battery",
+     "name": "Weak battery cell",
+     "kind": "electric",
+     "what": "One cell drops in voltage early.",
+     "why": "Age, heat, a fault from production.",
+     "see": "Cell voltages and temperatures are watched one by one."
+    },
+    {
+     "id": "blind",
+     "piece": "eyes",
+     "name": "Dirty or blind sensor",
+     "kind": "electric",
+     "what": "The camera sees too little.",
+     "why": "Dirt, rain, low sun.",
+     "see": "Its picture is compared with the other sensors; if they disagree, the taxi lands."
+    }
+   ]
+  },
+  {
+   "id": "dronepilot",
+   "post": true,
+   "machines": [
+    "quad",
+    "uav",
+    "auv"
+   ],
+   "name": "Drone pilot on the ground",
+   "text": "Two thumbs, one radio link, four motors. The small computer on board keeps the drone level by itself; the pilot only asks it to lean. Larger drones have a whole room of screens on the ground, and underwater drones hang on a cable or follow a plan, because radio does not travel in water.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Drone pilot",
+     "text": "Keeps the drone in sight and knows the wind, the rules and the way home.",
+     "n": 1
+    },
+    {
+     "id": "remote",
+     "name": "Remote control",
+     "text": "Shows the camera picture, the battery and the height.",
+     "n": 1
+    },
+    {
+     "id": "sticks",
+     "name": "Two small sticks",
+     "text": "Left: up, down and turn. Right: forward, back, left, right.",
+     "n": 2
+    },
+    {
+     "id": "radio",
+     "name": "Radio waves",
+     "text": "Carry the order in a few thousandths of a second. If they stop, the drone flies home by itself.",
+     "n": 1
+    },
+    {
+     "id": "controller",
+     "name": "Flight controller",
+     "text": "A computer as big as a coin box. Gyros tell it how it leans, hundreds of times a second.",
+     "n": 1
+    },
+    {
+     "id": "speed",
+     "name": "Speed controllers",
+     "text": "Switch the current of each motor, thousands of times a second.",
+     "n": 4
+    },
+    {
+     "id": "motor",
+     "name": "Motors",
+     "text": "Magnets outside, copper inside.",
+     "n": 4
+    },
+    {
+     "id": "rotor",
+     "name": "Propellers",
+     "text": "Two turn left, two turn right.",
+     "made": "Plastic or carbon fibre",
+     "n": 4
+    },
+    {
+     "id": "battery",
+     "name": "Battery",
+     "text": "Gives 20 to 40 minutes.",
+     "made": "Lithium polymer",
+     "n": 1
+    },
+    {
+     "id": "camera",
+     "name": "Camera",
+     "text": "Hangs in a small frame that keeps it level.",
+     "n": 1
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The pilot wants the drone to fly away from him."
+    ],
+    [
+     "sticks",
+     "The right thumb pushes the stick."
+    ],
+    [
+     "remote",
+     "The remote control turns the angle into numbers."
+    ],
+    [
+     "radio",
+     "The radio sends them."
+    ],
+    [
+     "controller",
+     "The flight controller compares the wished lean with the true lean."
+    ],
+    [
+     "speed",
+     "Two speed controllers give more current, two give less."
+    ],
+    [
+     "motor",
+     "The rear motors turn faster."
+    ],
+    [
+     "rotor",
+     "The drone leans, and part of its lift now pulls it forward."
+    ],
+    [
+     "camera",
+     "The picture comes back to the screen."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "chip",
+     "piece": "rotor",
+     "name": "Chipped propeller",
+     "kind": "overload",
+     "what": "A notch in the blade.",
+     "why": "It touched a branch.",
+     "see": "Vibration in the flight log, blurred picture.",
+     "first": true
+    },
+    {
+     "id": "demag",
+     "piece": "motor",
+     "name": "One hot motor",
+     "kind": "heat",
+     "what": "This motor gets hotter than the others and must work harder.",
+     "why": "Worn bearing, bent shaft, weak magnets.",
+     "see": "Feel the four motors after landing; compare their commands in the log."
+    },
+    {
+     "id": "lost",
+     "piece": "radio",
+     "name": "Link breaks",
+     "kind": "electric",
+     "what": "The drone does not answer.",
+     "why": "Too far, a hill between, other transmitters.",
+     "see": "Signal strength falls first; the drone turns back by itself."
+    }
+   ]
+  },
+  {
+   "id": "desk",
+   "post": true,
+   "machines": [
+    "rocket",
+    "turbopump",
+    "satellite",
+    "station",
+    "rover",
+    "rig",
+    "tbm",
+    "wind",
+    "hydro",
+    "steam",
+    "gas",
+    "nuclear",
+    "directdrive",
+    "floating",
+    "vawt",
+    "tidal",
+    "pump",
+    "compressor",
+    "blower",
+    "motor",
+    "conveyor",
+    "paper",
+    "mill",
+    "kiln",
+    "elevator",
+    "washer",
+    "hdd",
+    "ct",
+    "centrifuge",
+    "dental"
+   ],
+   "name": "Operator in the control room",
+   "text": "Most machines have no driver. A person presses start, sets a wish such as speed, pressure or temperature, and a small computer called a controller does the rest: it switches the drive, reads the sensors and corrects. Large plants are watched day and night from a room like this. Small ones, like a washing machine, have the same chain in a small box.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Operator",
+     "text": "Starts, watches, decides when something is not as usual, and calls maintenance.",
+     "n": 1
+    },
+    {
+     "id": "seat",
+     "name": "Chair",
+     "text": "Shifts are long.",
+     "n": 1
+    },
+    {
+     "id": "desk",
+     "name": "Desk",
+     "text": "",
+     "n": 1
+    },
+    {
+     "id": "displays",
+     "name": "Screens",
+     "text": "Plant picture, trends, alarms.",
+     "n": 3
+    },
+    {
+     "id": "buttons",
+     "name": "Buttons and set points",
+     "text": "Start, stop, more, less, reset.",
+     "n": 8
+    },
+    {
+     "id": "stop",
+     "name": "Emergency stop",
+     "text": "Cuts the power by a wire of its own, not through the computer.",
+     "n": 1
+    },
+    {
+     "id": "computer",
+     "name": "Controller",
+     "text": "Runs its list of rules about a hundred times a second.",
+     "n": 1
+    },
+    {
+     "id": "drive",
+     "name": "Motor drive",
+     "text": "Changes the frequency of the current and so the speed of the motor.",
+     "n": 1
+    },
+    {
+     "id": "wires",
+     "name": "Power and signal cables",
+     "text": "",
+     "made": "Copper",
+     "n": 1
+    },
+    {
+     "id": "motor",
+     "name": "Motor",
+     "text": "Turns electricity into torque.",
+     "n": 1
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft with coupling",
+     "text": "Carries the torque to the machine.",
+     "made": "Steel",
+     "n": 1
+    },
+    {
+     "id": "machine",
+     "name": "Machine, here a pump",
+     "text": "Does the work. In other plants a fan, a mill, a belt or a turbine stands here.",
+     "n": 1
+    },
+    {
+     "id": "valve",
+     "name": "Control valve",
+     "text": "Lets more or less through.",
+     "n": 1
+    },
+    {
+     "id": "sensor",
+     "name": "Sensors",
+     "text": "Vibration, temperature, pressure, flow.",
+     "n": 2
+    },
+    {
+     "id": "back",
+     "name": "Signal that comes back",
+     "text": "Without it nobody would know what the machine really does.",
+     "n": 1
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The operator wants more flow."
+    ],
+    [
+     "buttons",
+     "He raises the set point."
+    ],
+    [
+     "computer",
+     "The controller sees the difference between wish and reality."
+    ],
+    [
+     "drive",
+     "The drive gives a higher frequency."
+    ],
+    [
+     "motor",
+     "The motor turns faster."
+    ],
+    [
+     "shaft",
+     "The coupling carries the torque on."
+    ],
+    [
+     "machine",
+     "The pump moves more water."
+    ],
+    [
+     "sensor",
+     "Sensors measure flow, pressure and vibration."
+    ],
+    [
+     "back",
+     "The values run back, and the controller corrects until wish and reality agree."
+    ],
+    [
+     "displays",
+     "The operator sees the new line on the screen."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "sensorlie",
+     "piece": "sensor",
+     "name": "Sensor shows a wrong value",
+     "kind": "electric",
+     "what": "The value stands still, jumps or drifts.",
+     "why": "Loose cable, damp, age.",
+     "see": "A value that never changes is suspicious; compare it with others that must fit.",
+     "first": true
+    },
+    {
+     "id": "contact",
+     "piece": "drive",
+     "name": "Burnt switch in the drive",
+     "kind": "heat",
+     "what": "The drive stops or the current is uneven.",
+     "why": "Heat, dust, many starts.",
+     "see": "Temperature of the cooler, uneven phase currents, infrared picture."
+    },
+    {
+     "id": "sticky",
+     "piece": "valve",
+     "name": "Valve sticks",
+     "kind": "wear",
+     "what": "The valve moves in jumps, and the flow swings.",
+     "why": "Tight packing, dirt, weak air pressure.",
+     "see": "Order and position differ; the flow draws a saw-tooth line."
+    },
+    {
+     "id": "estop",
+     "piece": "stop",
+     "name": "Emergency stop does not answer",
+     "kind": "electric",
+     "what": "A contact is stuck.",
+     "why": "Never tested.",
+     "see": "Test it on a plan: it must stop the machine every time."
+    }
+   ]
+  },
+  {
+   "id": "driver",
+   "post": true,
+   "machines": [
+    "train",
+    "ev",
+    "harvester",
+    "tank",
+    "piston",
+    "turbo"
+   ],
+   "name": "Driver: wheel, pedals, rack and brakes",
+   "text": "The hands turn a wheel, a small gear pushes a toothed rack, and the front wheels turn. The foot presses oil to the brakes. A train has no steering wheel, because the rails steer; there a lever sets traction and brake. Electric cars add a motor to the rack and brake with the drive motor first.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Driver",
+     "text": "Looks far ahead; the hands follow the eyes.",
+     "n": 1
+    },
+    {
+     "id": "seat",
+     "name": "Seat",
+     "text": "",
+     "n": 1
+    },
+    {
+     "id": "wheel",
+     "name": "Steering wheel",
+     "text": "Two to three turns from lock to lock.",
+     "n": 1
+    },
+    {
+     "id": "column",
+     "name": "Steering column with helping motor",
+     "text": "Measures the torque of the hands and adds more. It folds in a crash.",
+     "n": 1
+    },
+    {
+     "id": "pedals",
+     "name": "Pedals",
+     "text": "Right for power, next to it the brake.",
+     "n": 2
+    },
+    {
+     "id": "dials",
+     "name": "Instruments",
+     "text": "Speed, charge or fuel, temperature, warnings.",
+     "n": 1
+    },
+    {
+     "id": "rack",
+     "name": "Rack and pinion",
+     "text": "Turns the turn of the wheel into a push.",
+     "made": "Hardened steel",
+     "n": 1
+    },
+    {
+     "id": "tie",
+     "name": "Tie rods",
+     "text": "Connect the rack to the wheels.",
+     "made": "Steel, ball joints",
+     "n": 2
+    },
+    {
+     "id": "wheels",
+     "name": "Front wheels",
+     "text": "Turn and pull the car into the curve.",
+     "n": 2
+    },
+    {
+     "id": "brakeline",
+     "name": "Brake cylinder and pipe",
+     "text": "The foot presses oil at up to 100 bar and more.",
+     "made": "Steel pipe",
+     "n": 1
+    },
+    {
+     "id": "brake",
+     "name": "Brake calipers",
+     "text": "Press pads against the disc and turn motion into heat.",
+     "n": 2
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The driver sees a curve."
+    ],
+    [
+     "wheel",
+     "The hands turn the wheel."
+    ],
+    [
+     "column",
+     "A sensor feels the torque, and a motor helps."
+    ],
+    [
+     "rack",
+     "The pinion pushes the rack sideways."
+    ],
+    [
+     "tie",
+     "The rods pull one wheel and push the other."
+    ],
+    [
+     "wheels",
+     "Both front wheels turn, and the tyres pull the car around."
+    ],
+    [
+     "brakeline",
+     "If it is too fast, the foot presses oil into the pipes."
+    ],
+    [
+     "brake",
+     "The pads press on the discs."
+    ],
+    [
+     "dials",
+     "The speed falls."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "play",
+     "piece": "rack",
+     "name": "Play in the rack",
+     "kind": "wear",
+     "what": "The wheel can move a little before the car answers.",
+     "why": "Worn teeth, loose ball joints.",
+     "see": "A knock on rough roads; the car wanders.",
+     "first": true
+    },
+    {
+     "id": "air",
+     "piece": "brakeline",
+     "name": "Air in the brake pipe",
+     "kind": "assembly",
+     "what": "The pedal feels soft and goes down far.",
+     "why": "Leak, or a mistake at the last service.",
+     "see": "Long pedal way; low fluid."
+    },
+    {
+     "id": "worn",
+     "piece": "brake",
+     "name": "Worn pads",
+     "kind": "wear",
+     "what": "Metal rubs on metal.",
+     "why": "Every stop takes a little.",
+     "see": "Squeal, thickness, a wear contact lights a lamp."
+    }
+   ]
+  },
+  {
+   "id": "helm",
+   "post": true,
+   "machines": [
+    "ship",
+    "submarine",
+    "carrier",
+    "destroyer",
+    "cruise",
+    "lng",
+    "hovercraft",
+    "tug"
+   ],
+   "name": "Helmsman on the bridge",
+   "text": "A small wheel moves a rudder as large as a house wall. In between are a computer, pumps and two hydraulic rams. A long ship answers slowly: the helmsman turns, waits, and turns back early. Submarines have rudders for depth as well.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Helmsman",
+     "text": "Repeats every order aloud, steers and reports.",
+     "n": 1
+    },
+    {
+     "id": "wheel",
+     "name": "Ship's wheel",
+     "text": "Today often as small as a car's wheel.",
+     "n": 1
+    },
+    {
+     "id": "telegraph",
+     "name": "Engine telegraph",
+     "text": "Orders the speed: stop, slow, half, full.",
+     "n": 1
+    },
+    {
+     "id": "displays",
+     "name": "Radar, chart and rudder angle",
+     "text": "",
+     "n": 3
+    },
+    {
+     "id": "computer",
+     "name": "Steering control",
+     "text": "Compares the ordered rudder angle with the true one.",
+     "n": 1
+    },
+    {
+     "id": "wires",
+     "name": "Signal cables",
+     "text": "Two separate ways to the stern.",
+     "n": 1
+    },
+    {
+     "id": "pump",
+     "name": "Steering pumps",
+     "text": "Two pumps; one is enough. Both run in narrow waters.",
+     "n": 2
+    },
+    {
+     "id": "rams",
+     "name": "Hydraulic rams",
+     "text": "Push the rudder shaft around, with hundreds of tonnes.",
+     "made": "Steel",
+     "n": 2
+    },
+    {
+     "id": "stock",
+     "name": "Rudder stock",
+     "text": "The shaft that turns the rudder.",
+     "made": "Forged steel",
+     "n": 1
+    },
+    {
+     "id": "rudder",
+     "name": "Rudder",
+     "text": "Turns the water stream behind the propeller, and the stern swings.",
+     "made": "Steel plate",
+     "n": 1
+    },
+    {
+     "id": "back",
+     "name": "Angle that comes back",
+     "text": "A sensor at the rudder reports the true angle.",
+     "n": 1
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The order is: starboard ten."
+    ],
+    [
+     "wheel",
+     "The helmsman turns the wheel."
+    ],
+    [
+     "wires",
+     "The order runs to the stern."
+    ],
+    [
+     "computer",
+     "The control compares ten degrees with the true angle."
+    ],
+    [
+     "pump",
+     "The pump pushes oil to one side."
+    ],
+    [
+     "rams",
+     "One ram pushes, the other pulls."
+    ],
+    [
+     "stock",
+     "The shaft turns."
+    ],
+    [
+     "rudder",
+     "The water pushes against the rudder, and the stern swings."
+    ],
+    [
+     "back",
+     "The true angle runs back; at ten degrees the pump stops pushing."
+    ],
+    [
+     "displays",
+     "Rudder angle and heading appear on the bridge."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "leak",
+     "piece": "rams",
+     "name": "Ram leaks",
+     "kind": "wear",
+     "what": "Oil drips; the rudder creeps although no order is given.",
+     "why": "Worn seals.",
+     "see": "The pump starts more often; the angle drifts.",
+     "first": true
+    },
+    {
+     "id": "stockwear",
+     "piece": "stock",
+     "name": "Worn rudder bearing",
+     "kind": "wear",
+     "what": "The rudder shakes in the propeller stream.",
+     "why": "Sand, water, age.",
+     "see": "Clearance measured in dock; vibration at the stern."
+    },
+    {
+     "id": "feedback",
+     "piece": "back",
+     "name": "Wrong angle comes back",
+     "kind": "electric",
+     "what": "The bridge shows five degrees, the rudder stands at eight.",
+     "why": "Slipped lever, broken sensor.",
+     "see": "Compare the bridge with the scale at the rudder before every departure."
+    }
+   ]
+  },
+  {
+   "id": "machinist",
+   "post": true,
+   "machines": [
+    "cnc",
+    "robot"
+   ],
+   "name": "Machinist at a machine tool",
+   "text": "The machinist writes or loads a program. The control splits every path into thousands of small steps and sends them to the drives. Glass scales measure the true place and send it back. The door stays locked while the tool turns. A robot works the same way, with six joints instead of three slides.",
+   "route": "manual-operate",
+   "pieces": [
+    {
+     "id": "pilot",
+     "name": "Machinist",
+     "text": "Clamps the part, sets the zero point, listens to the cut.",
+     "n": 1
+    },
+    {
+     "id": "panel",
+     "name": "Control panel",
+     "text": "Program, position, spindle load.",
+     "n": 1
+    },
+    {
+     "id": "stop",
+     "name": "Emergency stop",
+     "text": "",
+     "n": 1
+    },
+    {
+     "id": "computer",
+     "name": "Control",
+     "text": "Works out the next place about a thousand times a second.",
+     "n": 1
+    },
+    {
+     "id": "drive",
+     "name": "Drives",
+     "text": "One for each axis and the spindle.",
+     "n": 1
+    },
+    {
+     "id": "wires",
+     "name": "Cables",
+     "text": "Bend with every movement for years.",
+     "n": 1
+    },
+    {
+     "id": "motor",
+     "name": "Axis motor",
+     "text": "Turns the screw.",
+     "n": 1
+    },
+    {
+     "id": "screw",
+     "name": "Ball screw",
+     "text": "Balls roll between screw and nut; one turn moves the table a few millimetres.",
+     "made": "Hardened steel",
+     "n": 1
+    },
+    {
+     "id": "table",
+     "name": "Table with the part",
+     "text": "Moves under the tool.",
+     "made": "Cast iron",
+     "n": 1
+    },
+    {
+     "id": "spindle",
+     "name": "Spindle",
+     "text": "Carries the tool; its bearings are the most precise part of the machine.",
+     "n": 1
+    },
+    {
+     "id": "tool",
+     "name": "Milling cutter",
+     "text": "Three teeth cut one chip each per turn.",
+     "made": "Tungsten carbide",
+     "n": 1
+    },
+    {
+     "id": "sensor",
+     "name": "Position scale",
+     "text": "Reads the true place to about a thousandth of a millimetre.",
+     "made": "Glass",
+     "n": 1
+    },
+    {
+     "id": "door",
+     "name": "Door with lock",
+     "text": "Opens only when everything stands still.",
+     "n": 1
+    }
+   ],
+   "chain": [
+    [
+     "pilot",
+     "The machinist presses start."
+    ],
+    [
+     "panel",
+     "The panel hands the program to the control."
+    ],
+    [
+     "door",
+     "The door locks first."
+    ],
+    [
+     "computer",
+     "The control works out the next points of the path."
+    ],
+    [
+     "drive",
+     "The drives send current to the motors."
+    ],
+    [
+     "motor",
+     "The motor turns the screw."
+    ],
+    [
+     "screw",
+     "The screw pushes the table."
+    ],
+    [
+     "table",
+     "The part moves under the tool."
+    ],
+    [
+     "tool",
+     "The cutter removes the chip."
+    ],
+    [
+     "sensor",
+     "The scale reports the true place, and the control corrects."
+    ]
+   ],
+   "faults": [
+    {
+     "id": "backlash",
+     "piece": "screw",
+     "name": "Play in the ball screw",
+     "kind": "wear",
+     "what": "The table answers late when the direction changes.",
+     "why": "Worn balls or nut.",
+     "see": "Circles come out with small steps at four places.",
+     "first": true
+    },
+    {
+     "id": "spindleb",
+     "piece": "spindle",
+     "name": "Spindle bearing damaged",
+     "kind": "fatigue",
+     "what": "Rough surface on the parts, warm spindle.",
+     "why": "A crash, too little oil, many hours.",
+     "see": "Envelope spectrum of the vibration, temperature."
+    },
+    {
+     "id": "doorlock",
+     "piece": "door",
+     "name": "Door lock bridged",
+     "kind": "assembly",
+     "what": "The machine runs with an open door.",
+     "why": "Somebody put the safety switch out of action.",
+     "see": "Test it every shift; never work on such a machine."
+    }
+   ]
+  }
+ ]
+}

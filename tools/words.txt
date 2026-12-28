@@ -920,6 +920,7 @@ planspall
 pmot
 pnas
 pnucene
+pocketsphinx
 pointerdown
 pointermove
 ppin

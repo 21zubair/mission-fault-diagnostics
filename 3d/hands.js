@@ -13,33 +13,36 @@ export const guide = [['pinch','Pinch and move','Turn'],['two','Pinch with both'
 const FILES = new URL('../assets/vendor/hands/', import.meta.url).href;
 const script = () => self.Hands ? Promise.resolve() : new Promise((ok, no) => { const s = document.createElement('script'); s.src = FILES + 'hands.js'; s.onload = ok; s.onerror = () => { s.remove(); no(new Error('hands.js')); }; document.head.append(s); });
 
-export function setup({ on, video, feed, show, say, idle }) {
-  const control = new Control(on), c = feed.getContext('2d'); let tracker = null, stream = null;
+export function setup({ on, video, feed, show, say, idle, control = new Control(on), found, extra, want = { hands: true } }) {
+  const c = feed.getContext('2d'); let tracker = null, stream = null;
   function result(r) {
     const W = feed.width, H = feed.height, ratio = (video.videoWidth || 4) / (video.videoHeight || 3);
     c.clearRect(0, 0, W, H); c.save(); c.translate(W, 0); c.scale(-1, 1); c.globalAlpha = .7; if (r.image) c.drawImage(r.image, 0, 0, W, H); c.restore();
     const hands = (r.multiHandLandmarks || []).map((l, i) => { l = l.map(p => ({ x: 1 - p.x, y: p.y, z: p.z })); return { id: (r.multiHandedness?.[i]?.label || i) + '', l, shape: l.map(p => ({ x: p.x, y: p.y / ratio, z: p.z })) }; });   // shape in square units, or a wide camera would squash the hand
     if (hands.length === 2 && hands[0].id === hands[1].id) hands[1].id += '2';
+    found?.(hands, ratio);
     c.lineWidth = 2.5; c.strokeStyle = '#fff'; c.fillStyle = '#ffb347';
     for (const { l } of hands) { c.beginPath(); for (const q of LINKS) q.forEach((i, j) => c[j ? 'lineTo' : 'moveTo'](l[i].x * W, l[i].y * H)); c.stroke(); for (const p of l) { c.beginPath(); c.arc(p.x * W, p.y * H, 3.2, 0, 7); c.fill(); } }
     control.update(hands, performance.now() / 1000);
   }
-  function stop() { stream?.getTracks().forEach(t => t.stop()); stream = null; control.update([], performance.now() / 1000); idle(); show('off'); }
+  function stop() { stream?.getTracks().forEach(t => t.stop()); stream = null; control.update([], performance.now() / 1000); found?.([], 4 / 3); idle(); show('off'); }
+  async function ready() { if (tracker) return; await script(); const t = new self.Hands({ locateFile: f => FILES + f }); t.setOptions({ maxNumHands: 2, modelComplexity: 1, minDetectionConfidence: .65, minTrackingConfidence: .6 }); t.onResults(result); await t.initialize(); tracker = t; }
   async function start() {
+    if (stream) { if (want.hands && !tracker) { show('load'); try { await ready(); } catch (e) { return fail(e); } show('on'); } return; }
     show('ask');
     try {
       if (!navigator.mediaDevices?.getUserMedia) throw Object.assign(new Error('no camera access'), { name: 'NotAllowedError' });
       stream = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, facingMode: 'user' }, audio: false });
       video.srcObject = stream; await video.play(); show('load');
-      if (!tracker) { await script(); const t = new self.Hands({ locateFile: f => FILES + f }); t.setOptions({ maxNumHands: 2, modelComplexity: 1, minDetectionConfidence: .65, minTrackingConfidence: .6 }); t.onResults(result); await t.initialize(); tracker = t; }
+      if (want.hands) await ready();
       show('on'); say('Keep your hand about 50 cm from the camera, in good light.');
       const mine = stream;
-      (async () => { while (stream === mine) { if (video.readyState >= 2 && !document.hidden) await tracker.send({ image: video }); await new Promise(requestAnimationFrame); } })().catch(fail);
+      (async () => { while (stream === mine) { if (video.readyState >= 2 && !document.hidden) { if (want.hands && tracker) await tracker.send({ image: video }); await extra?.(video); } await new Promise(requestAnimationFrame); } })().catch(fail);
     } catch (e) { fail(e); }
   }
   function fail(e) {
     console.warn('hand tracking', e); stop();
     say({ NotAllowedError: 'The camera is blocked. Allow it with the camera icon in the address bar, then press the button again.', NotFoundError: 'No camera was found. Mouse and touch still work.', NotReadableError: 'Another app is using the camera. Close it and try again.' }[e.name] || 'Hand tracking could not start here. Mouse and touch still work.', true);
   }
-  return { start, stop, result };
+  return { start, stop, result, get on() { return !!stream; } };
 }
