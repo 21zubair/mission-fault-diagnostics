@@ -41,7 +41,7 @@ These meanings follow the usual terms of the field, as in [Isermann 1997](https:
 
 ## Where it is used
 
-Wind turbines, aircraft engines and helicopters, railway axles, power stations, ships, pumps in the chemical industry, machine tools, robots, reaction wheels in satellites, blood pumps and lifts. [The atlas](#world-all) shows 42 of these machines.
+Wind turbines, aircraft engines and helicopters, railway axles, power stations, ships, pumps in the chemical industry, machine tools, robots, reaction wheels in satellites, blood pumps and lifts. [The atlas](#world-all) shows 66 of these machines.
 
 ## The path through this website
 

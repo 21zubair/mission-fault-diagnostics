@@ -6,7 +6,7 @@
   /* one calculation whose numbers can be changed */
   function sum(line, part, open) {
     const [id, a] = X.parse(line), c = X.C[id], v = a.slice(), out = el('div', { class: 'res' }), say = el('p', { class: 'say' }), P = { ...part }, res = n => JSON.stringify(X.solve([id, a], { ...part, rpm: n })), turns = res(part.rpm) !== res(part.rpm * 1.5);
-    const draw = () => { const r = X.solve([id, v], P); out.replaceChildren(...r.L.map(l => math(X.tex(l)))); say.textContent = r.say; };
+    const draw = () => { const r = X.solve([id, v], P), ok = r.L.every(l => Number.isFinite(l[2])); out.replaceChildren(...(ok ? r.L.map(l => math(X.tex(l))) : [])); say.textContent = ok ? r.say : 'These numbers give no result. Check their size and sign.'; };
     const field = (name, unit, get, set) => { const i = el('input', { type: 'number', step: 'any', value: +get().toPrecision(6), 'aria-label': name + (unit ? ' in ' + unit : ''), oninput: () => { const q = parseFloat(i.value); if (Number.isFinite(q) && (q !== 0 || get() === 0)) { set(q); draw(); } } }); return el('label', {}, el('span', { text: name }), i, unit && el('i', { text: unit })); };
     const box = el('section', { class: 'sum' }, el('h4', { text: c.t }), el('div', { class: 'given' }, turns && field('Speed', 'rpm', () => P.rpm, q => P.rpm = q), ['mesh', 'bpfo', 'cut'].includes(id) && field(id === 'bpfo' ? 'Balls or rollers' : id === 'cut' ? 'Cutting edges' : 'Teeth', '', () => P.n, q => P.n = q), ...c.in.map(([n, un], i) => field(n, un, () => v[i], q => v[i] = q))), out, say); draw(); return box;
   }

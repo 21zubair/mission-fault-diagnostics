@@ -49,7 +49,7 @@ $\tilde A$ says which sensors are connected. **Assumption:** the relation betwee
 
 Hide part of the signal and let the network fill it in, or make two changed copies of a window and ask the network to match them:
 
-$$ \ell_{i}=-\ln\frac{\exp(\text{sim}(z_i,z_i')/\tau)}{\sum_{k}\exp(\text{sim}(z_i,z_k)/\tau)} $$
+$$ \ell_{i}=-\ln\frac{\exp(\text{sim}(z_i,z_i')/\tau)}{\sum_{k\neq i}\exp(\text{sim}(z_i,z_k)/\tau)} $$
 
 Then a few labelled examples are enough for the last layer. This leads to [foundation models](#learning-foundation-models). Take care with the changes: turning a signal over in time is harmless for an image, but it changes the physics of an impact.
 

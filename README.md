@@ -1,6 +1,6 @@
 # Mission Fault Diagnostics
 
-An open encyclopedia and course for condition monitoring, fault diagnosis and fault prognosis of rotating machines, from palm-size drones to launch rockets, submarines and wind turbines: theory with equations, 64 machines in 3D, labs that calculate on **real recordings** or on **your own files**, Python that runs in the browser, machine learning, remaining useful life, a tested code library in Python and MATLAB, 119 public datasets and a growing paper library.
+An open encyclopedia and course for condition monitoring, fault diagnosis and fault prognosis of rotating machines, from palm-size drones to launch rockets, submarines and wind turbines: theory with equations, 66 machines in 3D, labs that calculate on **real recordings** or on **your own files**, Python that runs in the browser, machine learning, remaining useful life, a tested code library in Python and MATLAB, 119 public datasets and a growing paper library.
 
 **Made with Claude, an AI by Anthropic, under the direction of Zubair Ahmed, for education.** AI can make mistakes: check facts, formulas and code against the original sources. How to cite: see [CITATION.cff](CITATION.cff) or the section below.
 
@@ -59,7 +59,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Datasets, real data, multivariate | `content/datasets/`, `content/real/`, `content/multi/` | catalogue of 122, effect of load, T² and SPE, fusion, satellites and robots |
 | Tools | `content/tools/`, `data/methods.json` | analyse your own recording in the browser, 389 methods to search, a table of what is used and what is still open (`tools/count_methods.py`), 153 public codes (`tools/build_codes.py`), dataset checker, benchmark, mission profiles |
 | Code | `code/`, `content/code/`, `code/examples/` | write and run Python in the browser with 20 teaching programs, step-through and a helper; Python files for every topic, one small library in Python and MATLAB with the same results, a guide to EntropyHub |
-| Research | `content/research/`, `data/papers.json`, `data/latest.json` | 158 papers, new papers every day, books, groups, journals, how to cite |
+| Research | `content/research/`, `data/papers.json`, `data/latest.json` | 188 papers, new papers every day, books, groups, journals, how to cite |
 | Trainer app | `app/` | 21 short lessons with labs and quizzes, a review mode and a toolbox; installs on phones and laptops and works offline |
 
 The labs run in your browser. There is no server, no tracking and nothing to install. Each lab says whether its data are real or simulated.

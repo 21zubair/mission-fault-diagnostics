@@ -3165,7 +3165,7 @@
    ],
    "machines": [],
    "summary": "International review of laser vibrometers: principle, speckle, rotating targets, use.",
-   "start": true,
+   "start": false,
    "added": "2026-12-28"
   },
   {
@@ -3181,7 +3181,7 @@
    ],
    "machines": [],
    "summary": "Review of thermal cameras for condition monitoring of electrical and mechanical parts.",
-   "start": true,
+   "start": false,
    "added": "2026-12-28"
   },
   {
@@ -3279,7 +3279,7 @@
     "wind-turbine"
    ],
    "summary": "Review of what ten-minute data can find in wind turbines, with real cases.",
-   "start": true,
+   "start": false,
    "added": "2026-12-28"
   },
   {
@@ -3297,7 +3297,7 @@
     "wind-turbine"
    ],
    "summary": "Compares models of the healthy turbine on data of real wind farms. Open access.",
-   "start": true,
+   "start": false,
    "added": "2026-12-28"
   },
   {
@@ -3333,7 +3333,7 @@
     "aero-engine"
    ],
    "summary": "Past, present and future of health management of aircraft engines, by one of its pioneers.",
-   "start": true,
+   "start": false,
    "added": "2026-12-28"
   }
  ]

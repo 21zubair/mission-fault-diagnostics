@@ -4,7 +4,7 @@ Machines run for years, and nobody writes labels. Self-supervised learning makes
 
 [lab:ssllab]
 
-## Three kinds of questions
+## Five kinds of questions
 
 | Kind | Question | Known names |
 |---|---|---|
@@ -27,7 +27,7 @@ Similarities: 0.9 to its partner, 0.1 and $-0.2$ to two others, $\tau=0.5$.
 - $e^{1.8}=6.05,\ e^{0.2}=1.22,\ e^{-0.4}=0.67$, sum $7.94$
 - $\ell=-\ln(6.05/7.94)=0.27$
 
-With a partner similarity of only 0.1 the loss would be $-\ln(1.22/3.11)=0.93$. So training pulls partners together.
+With a partner similarity of only 0.1 the loss would be $-\ln(1.22/3.11)=0.94$. So training pulls partners together.
 
 ## Which changes are allowed?
 

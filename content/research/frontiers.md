@@ -12,7 +12,7 @@ Where the field stands at the end of 2026, what is still open, and where to begi
 | [Honest evaluation](#learning-evaluation) | splits by bearing, leakage-safe benchmarks | most older results were never repeated this way |
 | Physics inside learning | learnable filters, envelope layers, digital twins | systematic comparison with plain signal processing |
 | [Federated learning](#learning-federated) | clients that differ in memory, data and presence | few tests with really different machines |
-| New sensing | sound, laser, radar, video, phones, drive signals | far less public data than for vibration |
+| [New sensing](#sensing-map) | sound, laser, [radar](#radar-vibration), video, phones, drive signals | far less public data than for vibration |
 
 ## Entropy methods today
 

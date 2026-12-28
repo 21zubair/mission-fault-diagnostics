@@ -1,6 +1,6 @@
 # Where to start reading
 
-Fourteen or so papers that explain most of the field, from classic to current. Read them in this order and make the figures again with public data.
+Twenty-eight papers that explain most of the field, from classic to current. Read them in this order and make the figures again with public data.
 
 [view:start]
 
