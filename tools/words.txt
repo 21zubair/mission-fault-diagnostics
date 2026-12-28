@@ -27,6 +27,7 @@ agbhouse
 agentic
 agentrun
 agentteam
+airpilot
 aithe
 ajets
 ajpheart
@@ -47,6 +48,7 @@ arthurpessa
 arulampalam
 arxiv
 asce
+asin
 asoc
 async
 atan
@@ -105,6 +107,7 @@ borescope
 bozchalooi
 bpfi
 bpfo
+brakeline
 brayton
 brinell
 brinelling
@@ -236,6 +239,7 @@ deconvolution
 deepvib
 deepxde
 delam
+demag
 demodulations
 denoiser
 denoising
@@ -253,6 +257,7 @@ distr
 dmbee
 dmlc
 dolfinx
+doorlock
 dorsolateral
 dowhy
 dpbc
@@ -264,6 +269,7 @@ dpinion
 dragomiretskiy
 drillstrings
 drivetrains
+dronepilot
 drsn
 dsatools
 dteees
@@ -413,6 +419,7 @@ groupby
 gsup
 gudhi
 guet
+gyrodrift
 gyrodynes
 gyroplanes
 haape
@@ -426,6 +433,7 @@ haust
 heatcrack
 heli
 helidrive
+helipilot
 hemi
 hetgraph
 hexacopter
@@ -595,6 +603,7 @@ jdmd
 jeppm
 jeshraghian
 jetia
+jetpilot
 jfranklin
 jiang
 jiaxiang
@@ -659,6 +668,7 @@ lifefeat
 liftering
 liftfan
 lightgbm
+lightpilot
 liguge
 linecap
 linejoin
@@ -666,6 +676,7 @@ lineno
 linercrack
 lineri
 linero
+linkplay
 linspace
 lkurt
 lnlm
@@ -1074,6 +1085,7 @@ seglearn
 selcuk
 selfball
 sensorfault
+sensorlie
 sensorline
 sensorlist
 settrace
@@ -1124,6 +1136,7 @@ speechbrain
 speedp
 spikelab
 spikingjelly
+spindleb
 splitstream
 springbreak
 springsc
@@ -1145,6 +1158,8 @@ stembreak
 stemwear
 stepless
 stft
+stickdrift
+stockwear
 streser
 stringify
 subarray
@@ -1157,11 +1172,15 @@ sunh
 sunmp
 sunpit
 sunshaft
+sunv
 superalloy
 superalloys
 supergen
 susu
 svgd
+swashfix
+swashrot
+swashwear
 swbf
 swin
 swind

@@ -1,0 +1,48 @@
+16.00 Introduction to Aerospace Engineering and Design|16-00-introduction-to-aerospace-engineering-and-design-spring-2003
+16.001 Unified Engineering: Materials and Structures|16-001-unified-engineering-materials-and-structures-fall-2021
+16.00AJ Exploring Sea, Space and Earth|2-00aj-exploring-sea-space-earth-fundamentals-of-engineering-design-spring-2009
+16.01 Unified Engineering I to IV|16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006
+16.050 Thermal Energy|16-050-thermal-energy-fall-2002
+16.06 Principles of Automatic Control|16-06-principles-of-automatic-control-fall-2012
+16.07 Dynamics|16-07-dynamics-fall-2009
+16.100 Aerodynamics|16-100-aerodynamics-fall-2005
+16.120 Compressible Flow|16-120-compressible-flow-spring-2003
+16.121 Analytical Subsonic Aerodynamics|16-121-analytical-subsonic-aerodynamics-fall-2017
+16.13 Aerodynamics of Viscous Fluids|16-13-aerodynamics-of-viscous-fluids-fall-2003
+16.20 Structural Mechanics|16-20-structural-mechanics-fall-2002
+16.21 Techniques for Structural Analysis and Design|16-21-techniques-for-structural-analysis-and-design-spring-2005
+16.225 Computational Mechanics of Materials|16-225-computational-mechanics-of-materials-fall-2003
+16.230 Plates and Shells|2-081j-plates-and-shells-spring-2007
+16.30 Feedback Control Systems|16-30-feedback-control-systems-fall-2010
+16.30E Estimation and Control of Aerospace Systems|16-30-estimation-and-control-of-aerospace-systems-spring-2004
+16.322 Stochastic Estimation and Control|16-322-stochastic-estimation-and-control-fall-2004
+16.323 Principles of Optimal Control|16-323-principles-of-optimal-control-spring-2008
+16.333 Aircraft Stability and Control|16-333-aircraft-stability-and-control-fall-2004
+16.338 Dynamic Systems and Control|6-241j-dynamic-systems-and-control-spring-2011
+16.346 Astrodynamics|16-346-astrodynamics-fall-2008
+16.355 Software Engineering Concepts|16-355j-software-engineering-concepts-fall-2005
+16.36 Communication Systems Engineering|16-36-communication-systems-engineering-spring-2009
+16.37 Data Communication Networks|6-263j-data-communication-networks-fall-2002
+16.400 Human Factors Engineering|16-400-human-factors-engineering-fall-2011
+16.410 Principles of Autonomy and Decision Making|16-410-principles-of-autonomy-and-decision-making-fall-2010
+16.412 Cognitive Robotics|16-412j-cognitive-robotics-spring-2016
+16.50 Introduction to Propulsion Systems|16-50-introduction-to-propulsion-systems-spring-2012
+16.61 Aerospace Dynamics|16-61-aerospace-dynamics-spring-2003
+16.621 Experimental Projects I|16-621-experimental-projects-i-spring-2003
+16.622 Experimental Projects II|16-622-experimental-projects-ii-fall-2003
+16.63 System Safety|16-63j-system-safety-spring-2016
+16.660 Introduction to Lean Six Sigma Methods|16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012
+16.682 Prototyping Avionics|16-682-prototyping-avionics-spring-2006
+16.682T Technology in Transportation|16-682-technology-in-transportation-spring-2011
+16.687 Private Pilot Ground School|16-687-private-pilot-ground-school-january-iap-2019
+16.72 Air Traffic Control|16-72-air-traffic-control-fall-2006
+16.75 Airline Management|16-75j-airline-management-spring-2006
+16.422 Human Supervisory Control of Automated Systems|?
+16.512 Rocket Propulsion|?
+16.522 Space Propulsion|?
+16.540 Internal Flows in Turbomachines|?
+16.55 Ionized Gases|?
+16.851 Satellite Engineering|?
+16.863 System Safety, graduate level|?
+16.881 Robust System Design|?
+16.885 Aircraft Systems Engineering|?

@@ -43,6 +43,9 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Machine atlas | `content/world/`, `data/machines.json` | 66 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
 | Complete assemblies | `hangar/units.js`, `tools/units_text.py` → `data/units.json` | gearbox, engine, helicopter and car drive line, nacelle: 402 named sub-parts, 3,266 single pieces |
 | Physics and materials | `content/physics/`, `content/materials/`, `assets/js/labs/physics.js`, `assets/js/flow.js`, `data/materials.json` | 20 solved problems, a live flow simulation, 31 materials |
+| Aerospace courses | `tools/aero/*.txt`, `tools/build_aero.py` → `data/aero.json` | 460 courses of six schools; add a line to `courses.txt` and run the script |
+| News | `assets/js/labs/aero.js` (`SRC`) | the visitor's browser asks the sources on opening and every hour; nothing is stored on the server |
+| Competitions | `data/compete.json` | edit dates here; what is open or over follows from today's date |
 | Flight lab | `fly/` | 14 aircraft to fly, from drone to flying wing and helicopter; `fly/flight.js` holds the physics (air, lift, stall, drag, Mach, rotors), tested in `tests/flight.test.js`; sizes in `fly/fleet.js` are typical, not of one product |
 | Hands, eyes, voice | `hangar/sense.js`, `signs.js`, `words.js`, `voice-worker.js` | camera and microphone are opened only after a click, everything is computed on the device; own signs and words are kept in the browser |
 | Running machines | `hangar/run.js`, `hangar/sound.js`, `tools/build_run.py` → `data/run.json` | computed sound and typical values for all 66 machines, healthy or with a damaged part |

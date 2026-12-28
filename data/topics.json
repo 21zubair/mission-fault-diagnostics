@@ -24,6 +24,15 @@
    ]
   },
   {
+   "title": "Aerospace",
+   "icon": "aerospace",
+   "sections": [
+    "live",
+    "aero",
+    "subjects"
+   ]
+  },
+  {
    "title": "Methods",
    "icon": "fourier",
    "sections": [
@@ -836,6 +845,136 @@
      "words": "fatigue creep corrosion wear cavitation hydrogen embrittlement fracture toughness critical crack beach marks",
      "related": {},
      "group": "Failure"
+    }
+   ]
+  },
+  {
+   "id": "live",
+   "title": "News and contests",
+   "icon": "live-news",
+   "blurb": "Headlines that renew themselves every hour, rocket launches, safety orders and competitions.",
+   "topics": [
+    {
+     "id": "news",
+     "title": "News, every hour",
+     "words": "news today aviation airline airplane space rocket launch airworthiness directive headlines live",
+     "related": {}
+    },
+    {
+     "id": "compete",
+     "title": "Competitions",
+     "words": "competition contest challenge students teachers school rover rocket drone data challenge deadline registration",
+     "related": {}
+    }
+   ]
+  },
+  {
+   "id": "aero",
+   "title": "Learn aerospace",
+   "icon": "aero-plan",
+   "blurb": "460 courses of six leading schools, a study plan, and what is free.",
+   "topics": [
+    {
+     "id": "plan",
+     "title": "Study plan",
+     "words": "plan curriculum order years bachelor master",
+     "related": {}
+    },
+    {
+     "id": "courses",
+     "title": "All courses",
+     "words": "course list MIT TU Delft Imperial Stanford Georgia Tech Michigan syllabus",
+     "related": {}
+    },
+    {
+     "id": "schools",
+     "title": "Schools",
+     "words": "universities best schools compare catalogue",
+     "related": {}
+    },
+    {
+     "id": "free",
+     "title": "Free courses, books, tools",
+     "words": "free open textbook NASA FAA handbook XFOIL teachers resources",
+     "related": {}
+    }
+   ]
+  },
+  {
+   "id": "subjects",
+   "title": "Subjects",
+   "icon": "subjects-aerodynamics",
+   "blurb": "Ten subjects of aeronautics and space, each with its parts, formulas and courses.",
+   "topics": [
+    {
+     "id": "aerodynamics",
+     "title": "Aerodynamics",
+     "words": "lift drag wing Mach stall airfoil boundary layer",
+     "related": {},
+     "group": "Air and engine"
+    },
+    {
+     "id": "propulsion",
+     "title": "Propulsion",
+     "words": "jet engine rocket thrust turbine nozzle combustion",
+     "related": {},
+     "group": "Air and engine"
+    },
+    {
+     "id": "rotor",
+     "title": "Helicopters, drones, wind",
+     "words": "helicopter rotor drone wind turbine hover",
+     "related": {},
+     "group": "Air and engine"
+    },
+    {
+     "id": "structures",
+     "title": "Structures and materials",
+     "words": "stress composite fatigue flutter buckling",
+     "related": {},
+     "group": "Body and motion"
+    },
+    {
+     "id": "control",
+     "title": "Flight and control",
+     "words": "stability autopilot Kalman trim climb turn",
+     "related": {},
+     "group": "Body and motion"
+    },
+    {
+     "id": "avionics",
+     "title": "Avionics and autonomy",
+     "words": "navigation software autonomy sensors GPS",
+     "related": {},
+     "group": "Body and motion"
+    },
+    {
+     "id": "space",
+     "title": "Space flight",
+     "words": "orbit satellite Kepler re-entry spacecraft astronautics",
+     "related": {},
+     "group": "Space and system"
+    },
+    {
+     "id": "design",
+     "title": "Design and systems",
+     "words": "aircraft design systems engineering range Breguet",
+     "related": {},
+     "group": "Space and system"
+    },
+    {
+     "id": "transport",
+     "title": "Air transport and people",
+     "words": "airline airport air traffic control human factors",
+     "related": {},
+     "group": "Space and system"
+    },
+    {
+     "id": "safety",
+     "title": "Safety and maintenance",
+     "words": "safety reliability fatigue health monitoring Weibull maintenance",
+     "related": {},
+     "group": "Space and system"
     }
    ]
   },
