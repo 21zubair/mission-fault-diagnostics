@@ -44,7 +44,7 @@ This table is the heart of the game, and useful outside it. No single measuremen
 
 ## A good way to work
 
-- **Start wide.** Vibration and heat are quick. In the first two levels they also tell you from which side a disturbance comes.
+- **Start wide.** Vibration and heat are quick. In the first two levels, vibration also tells you from which side a disturbance comes.
 - **Then separate.** Two faults fit? Choose the measurement whose result you cannot predict. Unbalance and misalignment: heat shows only the second.
 - **Look inside last.** The endoscope needs seven minutes, but it ends the discussion.
 
