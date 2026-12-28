@@ -15,7 +15,7 @@ Fresh headlines about aircraft, airlines, engines and space flight. The page ask
 | Safety | [airworthiness directives](https://www.federalregister.gov/) of the American agency FAA: orders to inspect or repair, with the reason |
 
 - Your browser asks these services itself. They see your internet address, as any website does that you open. Some feeds pass through the free service rss2json.com.
-- We show headline, source and time only. The article belongs to its publisher and opens there.
+- We show headline, source and time. For safety orders we add the reason and the work from the official summary. Every article belongs to its publisher and opens there.
 - A program chooses the subjects by words in the headline, so now and then one is wrong. We do not check the news.
 - If a source does not answer, the others still work, and the last headlines stay.
 

@@ -17,8 +17,14 @@ advs
 aeafca
 aeafcb
 aelab
+aerocompete
+aerocourses
+aeroelasticity
 aeroengine
 aeroengines
+aeronews
+aeroplan
+aeroschools
 afterbegin
 agbbrg
 agbf
@@ -1120,6 +1126,7 @@ sobel
 softmax
 somatosensory
 sosfiltfilt
+spacejobs
 spaceplane
 spalled
 spallin
