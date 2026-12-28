@@ -1,6 +1,6 @@
-# Leading researchers and their papers
+# Papers by author
 
-Who shaped the field, and what to read from them. Open a name to see the papers, most cited first.
+What to read from the people who shaped the field. Open a name to see the papers, most cited first.
 
 [lab:refpeople]
 

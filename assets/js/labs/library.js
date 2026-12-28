@@ -1,4 +1,4 @@
-/* The reference library by method, the papers of leading researchers, and which dataset suits which method. */
+/* The reference library by method, the papers by author, and which dataset suits which method. */
 (function () {
   'use strict';
   const { define, el } = Lab, esc = s => App.esc(String(s)); let P = null;
@@ -21,6 +21,16 @@
       const list = () => { const w = q.value.toLowerCase().split(/\s+/).filter(Boolean), t = sel.value === 'all' ? R.papers : R.topics.find(x => x.id === sel.value).papers.map(i => R.papers[i]), yy = +y.value; return t.filter(p => (!yy || (yy > 0 ? p[2] >= yy : p[2] < -yy)) && (!w.length || w.every(v => (p[0] + ' ' + p[1] + ' ' + p[3] + ' ' + p[2]).toLowerCase().includes(v)))).sort(sorts[s.value]); };
       const paint = () => { const L = list(); out.innerHTML = L.slice(0, max).map(item).join(''); cnt.innerHTML = `<b>${L.length.toLocaleString('en')}</b> paper${L.length === 1 ? '' : 's'}. In the whole library ${n25.toLocaleString('en')} are from 2025 or later.`; more.hidden = L.length <= max; };
       host.textContent = ''; host.append(el('div', { class: 'controls' }, el('label', { class: 'ctl wide' }, el('span', { text: 'Search' }), q), el('label', { class: 'ctl wide' }, el('span', { text: 'Subject' }), sel), yl, sl), cnt, out, el('div', { class: 'controls' }, more, dl)); [q, sel, y, s].forEach(e => e.addEventListener('input', () => { max = 40; paint(); })); paint();
+    }).catch(() => { host.textContent = 'The papers could not be loaded.'; });
+  });
+
+  /* the most cited papers, by field and by time */
+  define('reftop', host => {
+    host.classList.add('lab', 'rb'); host.textContent = 'Loading…';
+    load().then(R => {
+      const F = { all: 'All fields', ...Object.fromEntries([...new Set(R.topics.map(t => t.group))].map(g => [g, g])) }, T = [['all', 'All years'], ['new', '2024 and later'], ['mid', '2015 to 2023'], ['old', 'Before 2000']]; let f = 'all', t = 'all', max = 25; const out = el('ol', { class: 'refs rank' }), say = el('p', { class: 'say', 'aria-live': 'polite' }), more = el('button', { class: 'btn', type: 'button', text: 'Show more', onclick: () => { max += 25; paint(); } }), chips = (L, get, set) => { const d = el('div', { class: 'chips', role: 'group', style: 'padding:14px 18px 0' }); L.forEach(([k, n]) => { const b = el('button', { type: 'button', text: n, onclick: () => { set(k); max = 25; d.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); paint(); } }); b.setAttribute('aria-pressed', k === get()); d.append(b); }); return d; };
+      const paint = () => { const ids = f === 'all' ? null : new Set(R.topics.filter(x => x.group === f).flatMap(x => x.papers)), L = R.papers.filter((p, i) => (!ids || ids.has(i)) && (t === 'all' || (t === 'new' ? p[2] >= 2024 : t === 'mid' ? p[2] >= 2015 && p[2] < 2024 : p[2] < 2000))).sort(sorts.top); out.innerHTML = L.slice(0, max).map(item).join(''); say.innerHTML = `The <b>${Math.min(max, L.length)}</b> most cited of ${L.length.toLocaleString('en')} papers.`; more.hidden = L.length <= max; };
+      host.textContent = ''; host.append(chips(Object.entries(F), () => f, k => { f = k; }), chips(T, () => t, k => { t = k; }), say, out, el('div', { class: 'controls' }, more)); paint();
     }).catch(() => { host.textContent = 'The papers could not be loaded.'; });
   });
 

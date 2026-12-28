@@ -2558,58 +2558,74 @@
    "blurb": "Papers, frontiers and a reading order.",
    "topics": [
     {
+     "id": "top",
+     "title": "Top research articles",
+     "words": "most cited best articles classic highly cited citations review",
+     "related": {},
+     "group": "Papers and articles"
+    },
+    {
      "id": "library",
      "title": "Paper library",
      "words": "articles journals recent",
-     "related": {}
+     "related": {},
+     "group": "Papers and articles"
     },
     {
      "id": "refs",
      "title": "References by method",
      "words": "references papers bibliography BibTeX CNN LSTM GRU transformer GCN GNN agentic LLM entropy wavelet bearing gear latest 2026 most cited",
-     "related": {}
+     "related": {},
+     "group": "Papers and articles"
     },
     {
      "id": "people",
-     "title": "Leading researchers",
+     "title": "Papers by author",
      "words": "researchers authors Isermann Randall Antoni Lei Yongbo Li Khandaker Noman Zubair Ahmed Gertler Frank Ding Jardine Zio Pecht legends pioneers",
-     "related": {}
+     "related": {},
+     "group": "Papers and articles"
     },
     {
      "id": "latest",
      "title": "New papers",
      "words": "latest newest daily automatic update recent articles",
-     "related": {}
+     "related": {},
+     "group": "Papers and articles"
     },
     {
      "id": "frontiers",
      "title": "State of the art",
      "words": "trends open problems 2026",
-     "related": {}
+     "related": {},
+     "group": "Papers and articles"
     },
     {
      "id": "books",
      "title": "Books",
      "words": "textbook handbook Randall Isermann Lei Harris",
-     "related": {}
+     "related": {},
+     "group": "Where they appear"
     },
     {
      "id": "journals",
      "title": "Journals and conferences",
      "words": "MSSP ISA IEEE venue where to publish",
-     "related": {}
+     "related": {},
+     "group": "Where they appear"
     },
     {
      "id": "start",
      "title": "Where to start reading",
      "words": "classic tutorial review reading list",
-     "related": {}
+     "related": {},
+     "group": "Read and add"
     },
     {
      "id": "add",
      "title": "Add a paper",
      "words": "upload article contribute",
-     "related": {}
+     "related": {},
+     "group": "Read and add"
     }
    ],
    "icon": "library"
