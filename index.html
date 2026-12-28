@@ -11,6 +11,15 @@
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/art.css">
 <link rel="stylesheet" href="assets/css/themes.css">
+<script>
+/* If the line drops one of the program files, load the page again, at most three times in a minute; then say so. */
+addEventListener('error', function (e) {
+  if (!e.target || e.target.tagName !== 'SCRIPT' || window.again) return; window.again = true; var L = [], now = Date.now();
+  try { L = JSON.parse(sessionStorage.getItem('mfd-again') || '[]').filter(function (t) { return now - t < 60000; }); L.push(now); sessionStorage.setItem('mfd-again', JSON.stringify(L)); } catch (x) { L = [0, 0, 0, 0]; }
+  if (L.length < 4) return setTimeout(function () { location.reload(); }, 600 * L.length);
+  addEventListener('DOMContentLoaded', function () { document.querySelector('main').innerHTML = '<div class="wrap wait"><h1>The connection was interrupted</h1><p>A part of the page did not arrive. This happens on a slow or busy line.</p><p><button type="button" class="btn main" onclick="location.reload()">Try again</button></p></div>'; });
+}, true);
+</script>
 <script src="assets/js/theme.js"></script>
 </head>
 <body>
