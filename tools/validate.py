@@ -73,7 +73,7 @@ for s in topics["sections"]:
         if page.exists():
             text = page.read_text(encoding="utf-8")
             for r in re.findall(r"\]\(#([\w-]+)\)", text):
-                need(r in routes or r.removeprefix("machine-") in machine_ids, f"{page}: broken link #{r}")
+                need(r in routes or r.removeprefix("machine-") in machine_ids or r.removeprefix("manual-") in machine_ids, f"{page}: broken link #{r}")
             for a, b in re.findall(r"^\[lab:([\w-]+) kind=([\w-]+)\]", text, re.M):
                 need(a != "gallery" or b in types, f"{page.name}: unknown kind {b}")
             for l in re.findall(r"^\[lab:([\w-]+)", text, re.M):

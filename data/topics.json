@@ -16,6 +16,7 @@
    "icon": "all",
    "sections": [
     "world",
+    "manual",
     "anatomy",
     "types",
     "machines",
@@ -445,6 +446,121 @@
      "title": "Real failures",
      "words": "accidents history incident report fatigue crash helicopter engine turbine bearing lessons learned",
      "related": {}
+    }
+   ]
+  },
+  {
+   "id": "manual",
+   "title": "Operating manuals",
+   "icon": "manual-all",
+   "blurb": "How each machine works, starts, runs and stops, and what every part does, with the calculation.",
+   "topics": [
+    {
+     "id": "all",
+     "title": "All manuals",
+     "words": "operating manual operate every machine instructions how it works",
+     "related": {},
+     "group": "Operate"
+    },
+    {
+     "id": "operate",
+     "title": "Start, run and stop",
+     "words": "start stop procedure run up coast down critical speed warm up turning gear interlock trip checklist",
+     "related": {
+      "topics": []
+     },
+     "group": "Operate"
+    },
+    {
+     "id": "gauges",
+     "title": "What the gauges say",
+     "words": "gauge pressure temperature current speed flow oil vibration alarm trip limits ISO 20816 reading",
+     "related": {},
+     "group": "Operate"
+    },
+    {
+     "id": "sums",
+     "title": "All calculations",
+     "words": "calculator formula equation tip speed torque power life pressure solved",
+     "related": {},
+     "group": "Operate"
+    },
+    {
+     "id": "m-shaft",
+     "title": "Shafts and rotors",
+     "words": "shaft rotor torsion bending critical speed unbalance inertia stress",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-bearing",
+     "title": "Rolling bearings",
+     "words": "rolling bearing Hertz contact life load fault frequency preload cage lubrication kappa",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-film",
+     "title": "Oil films and seals",
+     "words": "journal bearing oil film Reynolds Sommerfeld whirl whip seal face labyrinth",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-gear",
+     "title": "Gears",
+     "words": "gear involute mesh ratio planetary Willis tooth force bending strain wave worm",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-coupling",
+     "title": "Couplings, belts, ropes, brakes",
+     "words": "coupling clutch belt rope brake friction Euler Eytelwein misalignment",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-blade",
+     "title": "Blades, turbines, propellers",
+     "words": "blade velocity triangle Euler turbine compressor stage propeller wind Betz centrifugal",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-pump",
+     "title": "Pumps and fans",
+     "words": "pump head NPSH cavitation characteristic affinity laws surge fan hydraulic",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-piston",
+     "title": "Pistons, cranks, valves",
+     "words": "piston crank slider four stroke two stroke crosshead valve cam torsional firing order",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-motor",
+     "title": "Electric motors and generators",
+     "words": "motor generator slip poles torque rotating field permanent magnet inverter current",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-oil",
+     "title": "Oil and cooling",
+     "words": "oil viscosity lubrication cooling heat filter particle grease circulation",
+     "related": {},
+     "group": "The mechanics"
+    },
+    {
+     "id": "m-control",
+     "title": "Speed control and protection",
+     "words": "governor control PID speed valve overspeed trip protection interlock",
+     "related": {},
+     "group": "The mechanics"
     }
    ]
   },

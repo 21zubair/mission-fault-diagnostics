@@ -1,0 +1,271 @@
+# E energy path | B before the start | S start | R while it runs | T stop | N never. Parts: - id | what it does and how | calculations
+@quad
+E battery > speed controller > motor > propeller > thrust
+B Look at each propeller for cracks and feel for play in the motors; check that the battery is full, warm and locked; choose a place without people below
+S Switch on the remote control first, then the drone; wait for satellite reception and the compass check; take off and hover at two metres for half a minute
+R Watch battery voltage, motor temperature and the vibration value in the flight log; a drone that leans while hovering still has one weak motor or propeller
+T Land with at least a quarter of the charge left; motors off, battery out, then feel the four motors: one hot motor is a warning
+N Never touch turning propellers; never fly with a chipped one
+- rotor | Two thin wings that turn. They push air down and the drone up. Two turn left and two turn right, so that their torques cancel; the drone steers only by changing the four speeds. | tip 0.24 ; force 0.004 0.06 ; hover 0.9 0.12 4
+- motor | Magnets sit in the outer bell and turn around fixed copper coils. The controller switches the current from coil to coil just ahead of the magnets. | inv 14 ; torque 0.05
+- bearing | Two tiny ball bearings hold the shaft of each motor. They carry the thrust and every shake of the propeller, with one drop of grease for life. | bpfo 0.22 ; life 0.35 0.004 3
+@uav
+E fuel > engine > gearbox > propeller > thrust
+B Check oil, coolant and fuel for water; move every control surface by hand and by command; turn the propeller by hand and feel the compression
+S Warm the engine up at low power until the oil is above 50 °C; test full power against the brakes; take off
+R Watch oil pressure, cylinder temperature, fuel flow and vibration through the data link; the engine runs for a day without a pause, so slow trends matter most
+T Cool down for some minutes at idle after landing, then stop; take an oil sample and read the flight recorder
+N Never start with cold thick oil and full power
+- engine | Four cylinders burn fuel in turn and push the crankshaft. In larger drones a small gas turbine does this job. | piston 0.061 ; gas 0.08 70 ; fuel 0.006 43 0.3
+- gearbox | A small wheel on the crankshaft drives a larger one on the propeller shaft. The engine likes high speed, the propeller low speed. | mesh 57 ; tooth 85 0.07
+- prop | It pushes from behind, in the disturbed air of the wing. At every turn the blades cross this wake and feel a small knock. | tip 1.9 ; disc 1800 1.9 1.1
+- servo | A small motor with a gear train turns the rudder and the flaps. A sensor compares the ordered with the reached angle many times a second. | lever 60 0.15 ; harm 100
+@missile
+E fuel > small jet engine > thrust
+B Nothing is started here: in a museum the tanks are empty and the engine is a cut-open model
+S Small jet engines of this kind run on test stands: air blows the rotor up to speed, an igniter lights the fuel, and within seconds the engine idles
+R On the test stand people watch speed, exhaust temperature, fuel flow and thrust
+T Fuel off; the rotor runs down freely, and the time it needs tells about its bearings
+N Never go near an exhibit that has not been declared safe
+- engine | One compressor wheel, a ring-shaped burner and one turbine wheel on a short shaft. It is small and cheap, because it needs to live only for hours. | tip 0.3 ; press 5 288 0.78 6 ; jet 6 550 230
+- bearing | Two ball bearings, often with ceramic balls, cooled by a little fuel or oil mist that is not collected again. | dn 25 ; bpfo 0.24
+- fuelpump | Two gear wheels carry fuel around the outside of their housing. The flow follows the speed exactly. | mesh 11 ; head 0.00015 400 0.6 800
+- servo | An electric motor with a gear train turns a fin against the air stream. | lever 300 0.05 ; mesh 60
+@evtol
+E battery > inverters > motors > lift rotors and push propeller
+B Check each rotor and its free turning; battery temperature between 15 and 35 °C; all controllers must report ready
+S Power on, self-test of all motors one after the other, then all lift rotors together; climb straight up
+R Watch battery temperature, the current of each motor and its vibration; in fast flight the wing carries and the lift rotors stand still, lined up with the wind
+T Lift rotors on before landing, hover, touch down; cool the battery before charging
+N Never take off if one lift motor reports a fault, even if the others could carry you
+- rotor | A short, stiff rotor that lifts only during take-off and landing. It then stops, and its bearing carries wind shocks without turning, which is hard for a bearing. | tip 2.4 ; hover 2600 1.2 8 ; force 1.6 0.6
+- bearing | It carries the full lift of one rotor along the shaft. When the rotor stands still in flight, vibration can press small dents into the ring (false brinelling). | life 30 3.5 3 ; bpfo 0.2
+- motor | A flat ring motor with strong magnets gives high torque without a gearbox. Water or air cools the coils. | inv 20 ; torque 120 ; cool 6 15 3300
+- push | It pushes the aircraft forwards once the wing carries. | tip 2 ; disc 1500 2 1.2
+@heli
+E fuel > turboshaft engines > main gearbox > main rotor and tail rotor
+B Walk around: blades, dampers, tail rotor, oil levels, chip detector; covers off; rotor brake checked
+S Start one engine, let the rotor take up speed slowly, start the second one; wait until oil is warm and rotor speed is in the green band
+R Keep the rotor speed in the green band at all times; watch torque, turbine temperature, gearbox oil pressure and temperature; the chip light means land soon
+T Two minutes at idle to cool the turbines, engines off, rotor brake below the allowed speed
+N Never walk to a helicopter from behind: the tail rotor cannot be seen
+- rotor | Long blades that flap, swing and twist at every turn. A swash plate changes their angle once per turn, and that tilts the lift and steers. | tip 14 ; force 60 3.8 ; hover 6000 7 1
+- gearbox | Bevel wheels turn the power upwards, and planet stages bring 20,000 rpm down to 260. The box also carries the whole helicopter below the rotor. | mesh 108 ; tooth 1200 0.18 ; torque 1200
+- engine | A gas generator makes hot gas. A second, free turbine takes the power out and is not connected to the first shaft. | tip 0.25 ; press 14 288 0.8 5 ; expand 3.2 1050 0.86 5
+- shaft | A long thin shaft runs through the tail on several hanger bearings, with flexible couplings, because the tail bends in flight. | crit 1.6 0.09 0.08 ; shear 150 0.09 0.08
+- tail | Without it the body would turn against the main rotor. The pedals change its blade angle and turn the nose. | tip 2.6 ; disc 3500 2.6 1.2
+@turboprop
+E fuel > gas turbine > gearbox > propeller > thrust
+B Look into the intake, check oil, propeller edges and leaks; turn the propeller by hand
+S The starter turns the core, fuel and ignition come at about 12 percent speed; watch the exhaust temperature; at idle bring the blades out of the feather position
+R Hold torque and temperature below their limits; propeller governor keeps the speed constant and changes the blade angle instead
+T Feather the propeller, cool for some minutes at idle, fuel off
+N Never move the levers below flight idle in the air: the propeller would brake like a wall
+- prop | Six curved blades keep constant speed. Oil pressure turns them flat for take-off, steep for cruise and edge-on (feathered) if the engine stops. | tip 3.93 ; force 25 0.9 ; disc 30000 3.93 1.2
+- gearbox | Two stages bring 15,000 rpm down to 1,000. It is offset, so that the intake finds space. | mesh 130 ; tooth 1800 0.1
+- engine | Compressor, burner and turbine. Nearly all the energy of the gas goes to the shaft, only a little leaves as jet thrust. | tip 0.24 ; press 15 288 0.82 7 ; expand 12 1350 0.88 7
+@airliner
+E fuel > hot core > low-pressure turbine > fan > thrust
+B Look at every fan blade edge, the intake, the oil level and the tail pipe; read the messages of the last flight
+S Air from the auxiliary unit turns the high-pressure spool; at about 20 percent speed ignition and fuel come on; exhaust temperature rises, peaks and settles; then the second engine
+R Watch exhaust temperature, both spool speeds, oil pressure and temperature, vibration; at each take-off a snapshot goes to the ground for the trend
+T Three minutes at idle to cool the turbine evenly, then fuel off; listen while the fan runs down
+N Never stand in front of a running engine, even at idle; the danger zone reaches several metres
+- fan | It moves ten times more air around the core than through it, and makes about four fifths of the thrust. Blades are hollow titanium or carbon fibre. | tip 1.75 ; force 5 0.55 ; jet 450 290 70
+- comp | Rows of small blades squeeze the air step by step. If one row stalls, the flow turns back with a bang: surge. Movable guide vanes prevent that at low speed. | tip 0.6 ; press 12 380 0.88 40 ; force 0.15 0.27
+- turb | Hot gas, hotter than the melting point of the metal, drives these blades. Cooling air flows through them and covers them with a thin cool film. | tip 0.75 ; force 0.25 0.35 ; expand 3.5 1650 0.9 41
+- bearing | A ball bearing holds the shaft lengthwise, roller bearings let it grow when hot. Oil jets feed them, and the oil also carries the heat away. | dn 150 ; bpfo 0.13 ; cool 25 60 2000
+- agb | A thin radial shaft brings power from the high-pressure spool to a flat gearbox. It drives generator, oil, fuel and hydraulic pumps, and it turns the engine at the start. | mesh 45 ; tooth 150 0.12 ; torque 150
+@fighter
+E fuel > hot core > fan and turbine > jet, for short times with extra burning behind the turbine
+B Search the ground and the intake for loose objects; check oil and chip plug
+S A small starter turbine spins the core; light-up, then idle; test of the variable nozzle and vanes
+R Engine computers keep temperature, speed and nozzle within limits while power changes many times a flight; each full change costs fatigue life
+T Cool down at idle, fuel off, download the engine data
+N Never taxi behind another jet without distance: hot gas and stones
+- fan | Three stages squeeze the air at once strongly, because the engine must be thin. | tip 0.9 ; press 4 288 0.84 110
+- comp | It follows fast power changes without surge, helped by movable vanes and bleed valves. | tip 0.6 ; press 7 440 0.86 70
+- turb | Single-crystal blades, each grown as one crystal, resist creep in the hot gas. | force 0.3 0.33 ; expand 3.2 1800 0.89 72
+- bearing | It sits between two shafts that turn at different speeds, so both rings move. No sensor can be mounted on it: vibration reaches the outside only through other parts. | bpfo 0.12 ; dn 160
+- nozzle | A ring of flaps opens and closes the jet. The area must fit the gas flow, or the turbine gets too hot. | lever 8000 0.08 ; mesh 84
+@wing
+E fuel > buried engines > thrust; control flaps take the place of a tail
+B Check intakes deep inside the curved ducts with a lamp or a camera
+S As on other jet engines: air start, light-up, idle; then the hydraulic pumps and the flight computers
+R The computers balance the aircraft all the time, because without a tail it is not stable by itself; hydraulic pressure is therefore as important as thrust
+T Cool down, stop the engines one after the other, keep the hydraulics until the last flap is parked
+N Never switch the flight computers off in the air
+- fan | It breathes through a curved duct. The flow arrives uneven, so each blade feels stronger and weaker air at every turn. | tip 1.2 ; force 2 0.4 ; jet 130 400 200
+- bearing | Holds the low-pressure shaft; its load grows with the uneven flow. | dn 140 ; bpfo 0.13
+- agb | It drives generators and hydraulic pumps from the high-pressure spool. | mesh 50 ; tooth 120 0.12
+- pump | Nine small pistons in a turning barrel press oil at 270 bar. A tilting plate changes the stroke and so the flow. | head 0.003 3400 0.88 850 ; torque 90
+@tiltrotor
+E fuel > engines > tilting gearboxes > proprotors; one shaft joins both sides
+B Check both gearboxes, their oil and chip detectors, the tilt locks and the connecting shaft
+S Start with the rotors pointing up; bring both rotors to speed together; hover first
+R Tilt forwards only above the safe speed; watch gearbox temperature, because the oil must work in every position
+T Tilt back, land like a helicopter, cool down, rotor brake
+N Never land with the rotors pointing forwards: they are longer than the landing gear
+- rotor | Half propeller, half helicopter rotor: strongly twisted, short and stiff. Fast descent can push it into its own wake. | tip 11.6 ; force 130 2.6 ; hover 15000 5.8 2
+- gearbox | It sits in the tilting nacelle and must be oiled upright and lying down. | mesh 118 ; tooth 4000 0.25
+- engine | A strong turboshaft engine that also has to run standing on its tail. | press 15 288 0.83 16 ; expand 12 1500 0.88 16
+- shaft | If one engine stops, this shaft drives both rotors with the other one. It normally carries little and must be ready for everything. | shear 4000 0.14 0.125 ; crit 1.5 0.14 0.125
+@cargo
+E fuel > hot core > fan > thrust
+B Look for stones and rubber in the intakes: freighters use rough airfields
+S Air start of each engine in turn; watch the exhaust temperature, hot days need the most care
+R At heavy take-off the engines run near their limit for two minutes; those minutes decide their life
+T Reverse thrust only above walking speed, so that no sand is sucked in; cool down, fuel off
+N Never use reverse thrust on loose ground at low speed
+- fan | A large fan with wide blades that throw sand outwards, past the core. | tip 2.3 ; force 11 0.75 ; jet 900 290 80
+- comp | Ten or more stages. Sand rounds the blade edges, and efficiency goes down slowly. | tip 0.8 ; press 14 380 0.87 110
+- turb | Dust can melt and block the fine cooling holes, then single blades overheat. | force 0.4 0.42 ; expand 3.6 1600 0.9 112
+- bearing | A large ball bearing with a squeeze film: a thin oil ring around it calms the shaft when it passes critical speeds. | dn 220 ; life 300 25 3
+@bizjet
+E fuel > small hot core > fan > thrust
+B Covers off, look at fan and tail pipe, oil level within an hour after the last stop
+S Electric starter, fuel at about 10 percent speed, watch for a slow start with rising temperature: stop at once if it comes
+R Watch temperature margin and vibration; such engines fly few hours, so age and corrosion matter as much as use
+T Two minutes idle, fuel off, covers on to keep moisture out
+N Never leave it standing for months without the anti-corrosion run
+- fan | One piece of titanium: blades and disc are milled together (blisk), so no blade root can wear, but no blade can be changed. | tip 0.9 ; jet 110 320 100
+- comp | Four axial stages and one centrifugal wheel. Small blades: a gap of a tenth of a millimetre costs percent of power. | tip 0.3 ; press 15 330 0.8 14
+- turb | One or two stages, first with cooled blades. | force 0.05 0.13 ; expand 3.8 1450 0.88 14
+- bearing | Very fast and small, often with ceramic balls. | dn 60 ; bpfo 0.17
+@tandem
+E fuel > two engines > combining gearbox > shaft > front and rear rotor
+B Check that both rotors stand in the right position to each other, all shaft couplings and gearbox oils
+S Engines up, rotors turn together from the first moment, because the shaft joins them
+R Watch oil temperature of all five gearboxes; the load moves between the rotors when cargo moves
+T Cool down, rotors stop together
+N Never fly with a doubtful coupling: if the shaft lets go, the blades meet
+- front | Its circle overlaps the rear one, and the blades pass through each other like the beaters of a mixer. | tip 18 ; force 140 4.8 ; hover 12000 9 2
+- rear | It turns the other way round, so the torques cancel and no tail rotor is needed. It stands higher, away from the wake of the front one. | tip 18 ; disc 60000 18 1.2
+- gearbox | Combining box, two rotor boxes and two engine boxes. Planet stages under each rotor give the high torque. | mesh 180 ; tooth 3000 0.25
+- shaft | Seven pieces along the back of the body keep both rotors in step. | shear 2500 0.12 0.112 ; crit 1.4 0.12 0.112
+- engine | Two turboshafts at the rear; each alone can bring the helicopter home. | press 13 288 0.82 13 ; expand 11 1450 0.87 13
+@airship
+E fuel > piston engines > swivelling propellers; gas carries the weight
+B Measure gas pressure and purity, weigh the ship against the ground, check the valves
+S Engines on, propellers tilt upwards, leave the mast against the wind
+R Keep the inner air bags at pressure so that the hull stays stiff; watch weather more than engines
+T Come in against the wind, heavy by a little, onto the mast
+N Never let the hull pressure fall: a soft hull cannot be steered
+- engine | An ordinary aircraft engine at steady power for a whole day. | piston 0.098 ; gas 0.13 50 ; fuel 0.011 43 0.3
+- prop | A ring around the propeller saves noise and power at low speed. | tip 2.5 ; disc 2500 2.5 1.2
+- vector | A worm or ring gear tilts the whole propeller between forwards and up. | mesh 120 ; lever 2500 0.4
+- blower | Fans fill air bags inside the hull. When the ship climbs, the gas expands and the air is let out. | head 2 60 0.6 1.2 ; tip 0.4
+@amphibian
+E fuel > gas turbines > gearboxes > propellers; water through scoops
+B Rinse off salt, look for corrosion, check the hull for water, test the scoops and doors
+S Start on land or at the buoy; no water spray into the intakes
+R On the water run, twelve seconds fill the tanks: hold speed and height exactly; watch torque and temperature
+T Fresh water wash of engine and propeller after each day at sea
+N Never skip the salt wash
+- prop | Spray at take-off hits the blade edges like sandblasting. | tip 3.97 ; force 30 0.9 ; disc 32000 3.97 1.2
+- gearbox | It takes the shock when the hull hits waves at full power. | mesh 142 ; tooth 1770 0.12
+- engine | Salt settles on the first compressor blades and lowers the efficiency. Washing brings it back. | press 14 288 0.82 7 ; expand 11 1330 0.87 7
+- scoop | A hydraulic drive lets a small scoop down into the water at 130 km/h. | lever 900 0.3 ; brake 6000 36 12
+@trainer
+E fuel > four cylinders > crankshaft > propeller > thrust
+B Drain a little fuel and look for water; oil level; feel the propeller edge; move all controls
+S Fuel on, mixture rich, clear the area, starter; oil pressure must come within 30 seconds; test both magnetos at 1,800 rpm
+R Watch oil pressure, oil temperature and engine speed; carburettor heat in moist air against ice
+T Idle for a minute, pull the mixture, both magnetos off, key out
+N Never turn the propeller by hand unless you treat it as if it could start
+- prop | A solid aluminium blade pair. A stone nick at the edge can grow into a crack, so nicks are filed smooth. | tip 1.9 ; force 6 0.45 ; disc 2500 1.9 1.2
+- piston | Four air-cooled cylinders fire twice per turn. | piston 0.098 ; gas 0.13 50 ; fuel 0.007 43 0.28
+- crank | It turns the pushes of the pistons into rotation and carries the propeller at its front end. | torque 120 ; spin 1.6
+- mag | A turning magnet makes the spark without any battery. There are two, for safety. | mesh 18 ; torque 0.05
+@awacs
+E fuel > gas turbines > propellers, and generators for the radar
+B As any large aircraft; in addition check the free turning of the dome and its cooling
+S Engines, then generators, then cooling, then the radar
+R The dome turns once in ten seconds; watch its motor current, one full turn shows dents as a pattern
+T Radar off, cooling runs on, dome stopped and locked
+N Never stand near a radar antenna that is transmitting
+- dome | A large slow bearing holds the disc against wind and weight. It turns so slowly that it hardly shows in vibration; motor current and sound emission do better. | slew 900 150 ; dn 1500
+- prop | Eight curved blades, counter-rotating or single, give much thrust at low noise. | tip 4.1 ; disc 40000 4.1 1.2
+- gearbox | It joins the turbine with the propeller and drives a large generator. | mesh 150 ; tooth 3400 0.14
+- engine | It works for ten hours at steady power. | press 16 288 0.83 14 ; expand 13 1400 0.88 14
+@sst
+E fuel > hot core > jet; the intake slows supersonic air down
+B Check intake ramps, tyres and fuel balance
+S Air start of the four engines, warm the fuel system, test the ramps
+R Above the speed of sound the intake makes most of the pressure; the ramps move all the time, fuel is pumped backwards to move the centre of mass
+T Fuel forwards again, long cooling, because the whole aircraft is hot
+N Never let the shock wave slip out of the intake: the engine would surge
+- comp | The air enters hot, because it was already squeezed by the intake. | tip 1.2 ; press 11 400 0.85 190
+- turb | It drives only the compressor; the rest of the energy leaves as jet. | force 0.6 0.5 ; expand 2.8 1450 0.89 192
+- bearing | Its oil is cooled by the fuel, because the air around is hot. | dn 200 ; cool 40 50 2000
+- ramp | A screw moves plates in the intake, so that shock waves stand exactly at the lip. | screw 10 200 0.35 ; lever 20000 0.05
+@gyro
+E engine > push propeller > forward speed > air stream > free rotor > lift
+B Check rotor blades, head bearing, teeter bolt and the pre-rotator; wind below the limit
+S Engine warm, rotor brake off, pre-rotator brings the rotor to about 200 rpm; roll, let the air speed it up
+R The rotor is never driven in flight: air from below keeps it turning; watch its speed and the engine temperature
+T Land with almost no speed, stick forwards, let the rotor slow down, brake
+N Never push the nose down hard: an unloaded rotor slows down and cannot be saved
+- rotor | It turns like a maple seed, moved by the air that flows up through it. | tip 8.4 ; force 14 2.1 ; hover 400 4.2 1
+- bearing | One bearing pair on top carries the whole aircraft. | life 35 4.5 3 ; bpfo 0.18
+- prerot | A thin shaft or belt from the engine turns the rotor up before take-off, then lets go. | mesh 140 ; torque 5
+- engine | A light four-cylinder engine with a reduction gear. | piston 0.061 ; fuel 0.005 43 0.29
+- prop | It only pushes forwards. | tip 1.73 ; disc 2200 1.73 1.2
+@rocket
+E liquid fuel and oxygen > pumps > burning chamber > nozzle > thrust
+B Weeks of checks; pumps are cooled down with the cold liquid before the start; the rotor must turn freely
+S Valves open in a fixed order within fractions of a second; the engine is watched while the rocket is still held, and released only if all values are right
+R For some minutes: pump speed, pressures, bearing temperature and vibration at thousands of values a second; computers can stop an engine
+T Valves close oxygen last or first, as the design demands, so that nothing burns where it should not
+N Never let the pump run without liquid
+- inducer | A screw-shaped first wheel lifts the pressure a little, so that the main wheel does not cavitate. | tip 0.18 ; sigma 40 20
+- impeller | It throws the liquid outwards and makes most of the pressure. | tip 0.28 ; head 0.4 2500 0.75 1140
+- turbine | Hot gas from a small burner drives it. It starts cold and is at full power in a second. | tip 0.3 ; drop 30 900 0.6
+- bearing | Balls run in liquid oxygen or fuel: no oil, no grease. A soft plastic cage gives a trace of lubrication. | dn 65 ; bpfo 0.22
+- seal | It keeps fuel and oxygen apart on one shaft, with helium between them. | seal 5 70 3 0.05 ; tip 0.07
+@turbopump
+E hot gas > turbine > shaft > pump wheels > pressure
+B Cool down, dry, turn the shaft by hand and measure the torque
+S Gas to the turbine, full speed within a second
+R Pressure, speed, temperature of the bearings and vibration; the test lasts only minutes, so data are recorded at high rate
+T Run down, warm up, look inside with an endoscope
+N Never start with moisture inside: it freezes
+- inducer | Three long blades like a corkscrew take in liquid that almost boils. Bubbles at the edge can turn around the wheel and shake it. | tip 0.16 ; sigma 35 15
+- impeller | Six blades between two discs. At this speed the rim is close to the limit of the metal. | tip 0.26 ; head 0.13 5000 0.75 800 ; hoop 0.26 4430
+- bearing | A pair of ball bearings pressed against each other keeps the shaft stiff. | dn 60 ; life 60 4 3
+- seal | Rings with a tiny gap or teeth that swirl the leak. The swirl can drive the shaft into whirl; swirl brakes stop it. | whirl ; seal 8 60 3 0.05
+- turbine | Short blades in very hot, dense gas; they feel a pulse at every nozzle. | tip 0.24 ; force 0.02 0.11 ; drop 12 900 0.65
+@satellite
+E solar cells > battery > motor > spinning wheels; torque without any fuel
+B Months of tests on the ground: balance, vacuum, heat and cold
+S After separation the wheels start slowly and stop the tumbling; then the solar arrays open and turn to the sun
+R Watch wheel speed, motor current and bearing temperature; friction that rises for hours and falls again is an early sign
+T When a wheel gets too fast, small jets or magnets take the spin out
+N Never run through zero speed often: the oil film is lost there
+- wheel | A heavy ring. If the motor speeds it up to the right, the satellite turns to the left. | spin 0.08 ; bal 5 0.4 ; hoop 0.3 7850
+- bearing | Two ball bearings with a few milligrams of oil for 15 years in vacuum. | bpfo 0.2 ; dn 30
+- gyro | A wheel at constant speed whose axis is tilted. A small motor makes a large torque. | gyro 0.5 60 ; spin 0.5
+- sadm | It turns the solar wings once per orbit or once per day, in steps, and brings the current across slip rings. | harm 200 ; lever 5 0.1
+@station
+E solar cells > batteries > motors for turning, pumping and breathing
+B New units are tested by commands from the ground before the crew goes near
+S Slowly: gyros need hours to reach their speed
+R Thousands of values go to the ground each second; motor current and vibration of the gyros and pumps are followed day and night
+T Units are switched to their spare first, then stopped and exchanged
+N Never stop a cabin fan where people sleep: without gravity the used air stays around the head
+- cmg | Four wheels of 100 kg turn the 400-tonne station without fuel. | spin 7 ; gyro 7 3 ; bal 100 0.4
+- joint | It turns the large solar wings once per orbit. In 2007 damaged surfaces were found by a rising motor current and by dust on a spacewalk. | slew 1000 60 ; dn 3000
+- pump | It moves ammonia or water through the coolers. No spare part arrives quickly, so two loops run side by side. | head 0.001 60 0.4 620 ; cool 14 5 4700
+- fan | It moves the air, because warm air does not rise in weightlessness. | tip 0.2 ; head 0.05 15 0.4 1.2
+- armjoint | Motor and strain-wave gear move the arm slowly and exactly. | harm 200 ; lever 200 8
+@rover
+E solar cells or a heat source > battery > ten or more small gear motors
+B Warm up the gears before driving: grease is stiff at minus 80 °C
+S Short test turn of each wheel, then drive in steps, look, plan, drive again
+R Watch motor current of each wheel: a rising current means a stuck stone, sand or a dying gear
+T Stop with the wheels straight, solar cells to the sun, sleep before dark
+N Never drive on while a wheel slips deeper into the sand
+- wheel | Thin aluminium with ribs. Sharp stones have cut holes into such wheels. | road 0.52 ; lever 600 0.26
+- drive | A small motor at 5,000 rpm and planet gears that divide by about a thousand. | mesh 120 ; torque 0.02
+- armjoint | Strain-wave gears hold the arm without play. | harm 160 ; lever 60 1.5
+- drill | It turns and hammers into the rock. The current shows how hard the rock is. | cut 0.025 200 20 ; torque 0.1

@@ -1,0 +1,200 @@
+@ship
+E fuel > slow diesel engine > shaft > propeller > thrust
+B Warm cooling water and oil for hours, turn the engine slowly with the turning gear, drain water from the cylinders, test the reversing
+S Compressed air pushes the pistons and turns the engine; fuel comes on at the first turns; increase the load over an hour or more
+R Watch exhaust temperature of each cylinder, cylinder pressure, bearing temperature, oil mist in the crankcase, fuel per kilometre
+T Reduce slowly, stop, keep the oil pump and turning gear running until the engine is cool
+N Never open the crankcase while it is hot: oil mist can explode
+- engine | Pistons with more than two metres stroke push one slow shaft directly, without a gearbox. Each turn is a working stroke in every cylinder. | piston 2.5 ; gas 0.9 180 ; fuel 1.6 42 0.5
+- shaft | A steel shaft as thick as a tree carries the torque aft and the thrust of the propeller forwards. | shear 32000 0.75 0 ; torque 32000
+- bearing | The last bearing before the sea. The heavy propeller hangs on its end, so the load sits on its aft edge. | film 750 1500 700 120 750 ; whirl
+- prop | Five bronze blades, up to ten metres wide. They work in uneven water behind the hull, so the thrust pulses five times per turn. | tip 9 ; disc 2000000 9 1025 ; sigma 42 8
+- gen | Medium-speed diesel engines drive generators for lights, pumps and cooled containers. | slip 8 60 ; torque 3000
+@submarine
+E heat or battery > turbine or motor > reduction > propeller
+B Checks in harbour: shaft seal, cooling water, lubrication, all valves that go through the hull
+S First the cooling and oil pumps, then the drive at low speed
+R People watch the same as on any ship, and in addition noise: every rough bearing is heard far away under water
+T Drive to zero, cooling runs on
+N Never run a pump dry or with a closed valve
+- prop | Many curved blades turn slowly, so that they push much water gently and no bubbles form. | tip 5 ; sigma 31 50 ; disc 400000 5 1025
+- turbine | Steam drives two turbines; on other boats a battery feeds an electric motor. | tip 0.8 ; drop 20 900 0.8
+- gear | Two stages, very exact teeth, on soft mounts against noise. | mesh 180 ; tooth 7500 0.25
+- motor | An electric motor for quiet slow travel. | inv 8 ; torque 1500
+- pump | It brings sea water to the coolers. Its blades and its motor give fixed lines in the noise. | head 0.5 15 0.8 1025 ; tip 0.4
+@auv
+E battery > motor > gear > ducted propeller
+B Vacuum test of the hull, ballast for exactly this water, all seals clean
+S On deck a short run of the motor, then into the water, a shallow test dive first
+R It reports only when it comes up or by sound; motor current against speed tells about weeds, bearing and seal
+T Come up, rinse with fresh water, open only when dry
+N Never open a hull that may be under pressure
+- prop | A small slow propeller in a ring, safe against weeds and quiet. | tip 0.35 ; disc 60 0.35 1025
+- motor | A brushless motor, often in oil, so that the outside pressure cannot crush it. | inv 10 ; torque 0.2
+- seal | Two rings with oil between them. Many designs avoid the seal altogether and turn the propeller through the wall with magnets. | seal 3 20 2 0.1 ; film 20 20 0.1 30 25
+- gearbox | One planet stage makes slow, strong turning out of a fast little motor. Oil fills it completely, so that outside pressure cannot press water in. | mesh 96 ; tooth 0.2 0.02
+@rig
+E generators > top drive > drill string > bit; mud pumps clean the hole
+B Check brakes, hooks, all safety valves and mud weight
+S Mud circulation first, then slow turning, then weight on the bit
+R Watch torque, speed, pump pressure and returning mud; torque that swings slowly means stick-slip of the string
+T Lift off the bottom, keep turning, circulate the hole clean, stop
+N Never stop the mud flow while the bit cuts
+- topdrive | An electric motor hangs in the tower and turns the pipe from above. | inv 8 ; torque 800
+- string | Kilometres of steel pipe twist like a rubber band. The bit can stand still while the top turns, then rush at three times the speed. | shear 350 0.127 0.109 ; crit 9 0.127 0.109
+- bearing | It carries hundreds of tonnes of pipe while turning. | life 6000 2000 3.33 ; dn 600
+- pump | Three pistons press heavy mud down at up to 350 bar. Valves wear like sandpaper. | piston 0.305 ; gas 0.165 300 ; head 0.03 2500 0.85 1300
+@carrier
+E heat > steam or gas turbines > reduction gears > shafts > propellers
+B Hours of warming for steam plants: turbines turn slowly so that the rotors do not bend
+S Oil, cooling, vacuum, steam; then shaft by shaft
+R Watch bearing temperature on each of the long shafts, vibration of turbines and gears, condenser vacuum
+T Slow down, turning gear on until cool
+N Never let steam into a cold standing turbine
+- turbine | High-pressure and low-pressure turbines on each shaft; gas turbines on newer ships. | tip 1.2 ; drop 45 1000 0.82
+- gear | Two stages, wheels up to four metres wide, teeth cut to micrometres. | mesh 1000 ; tooth 50000 0.6
+- shaft | Tens of metres long on many bearings; the ship bends in waves and the line must follow. | shear 50000 0.85 0.5 ; torque 50000
+- prop | Five blades, each heavier than a car. | tip 6.5 ; disc 1800000 6.5 1025 ; sigma 52 9
+- catapult | Steam pistons or a long linear motor bring an aircraft to take-off speed in two seconds. The wear is counted in launches. | brake 25000 70 2.2
+- pump | Sea water for the condensers, day and night. | head 4 8 0.85 1025 ; tip 0.9
+@destroyer
+E fuel > gas turbines > main gear > shafts > adjustable propellers
+B Oil warm, intakes free of salt and ice, propeller pitch at zero
+S Starter turns the gas generator, light-up, idle in about a minute; clutch in, then pitch
+R Watch exhaust temperature, salt washing intervals, gear oil particles, shaft vibration at each speed
+T Pitch to zero, clutch out, cool at idle, fuel off
+N Never engage the clutch above its allowed speed difference
+- gasturbine | An aircraft engine on a frame. The power turbine is not joined to the gas generator. | press 18 288 0.86 70 ; expand 15 1450 0.88 71 ; tip 1.4
+- gear | It joins two turbines to one shaft and divides 3,600 by about 22. | mesh 480 ; tooth 40000 0.5
+- shaft | Hollow, because oil for the blade angle flows through it. | shear 37000 0.6 0.35 ; torque 37000
+- prop | The blades turn in the hub. So the ship can stop and go backwards without reversing the shaft. | tip 5.2 ; sigma 45 6
+- sonar | A pump that keeps the dome filled with water at constant pressure; its noise must stay low. | head 0.02 10 0.7 1025
+@cruise
+E fuel > diesel generators > cables > motors in pods under water > propellers
+B Two generators ready, pod seals and oil checked, steering tested to both sides
+S Generators one after the other, then the frequency converters, then the pods
+R The power management starts and stops generators as needed; watch pod bearing vibration and water in the oil, because repair means dry dock
+T Pods to zero, generators off one by one, shore power on
+N Never turn the pods quickly at full speed
+- pod | A ring gear or hydraulic motors turn the whole pod, 200 tonnes, to any side: it is the rudder too. | mesh 640 ; lever 400000 1.5
+- motor | A large slow synchronous motor inside the pod, cooled by air and by the sea. | inv 20 ; torque 20000
+- prop | It pulls instead of pushing and finds calm water. | tip 5.8 ; disc 1100000 5.8 1025 ; sigma 40 7
+- thruster | A propeller in a tunnel through the bow pushes the ship sideways to the pier. | tip 2.8 ; disc 200000 2.8 1025
+- gen | Twelve cylinders in a V turn a generator at constant speed. | piston 0.58 ; gas 0.46 190 ; fuel 0.6 42 0.47
+@lng
+E gas that boils off the cargo > engine > propeller
+B Gas detectors, nitrogen pressure between the pipe walls, cooling of the cargo pumps
+S Start on diesel fuel, change to gas at stable load
+R Watch tank pressure, compressor vibration, knocking of the engine, temperature of every tank wall
+T Change back to diesel fuel, flush the pipes with nitrogen
+N Never open a gas line that was not flushed
+- engine | A slow two-stroke engine that burns gas with a small flame of diesel oil as spark. | piston 2.8 ; gas 0.7 170 ; fuel 0.55 49 0.5
+- compressor | It takes gas at minus 140 °C from the tanks and presses it to the engine. | tip 0.35 ; press 3 135 0.75 1.2
+- pump | It stands on the floor of the tank in liquid gas, which cools and lubricates it. | head 0.4 150 0.8 450 ; tip 0.35
+- shaft | Direct from engine to propeller. | shear 13000 0.55 0 ; crit 8 0.55 0
+- prop | Large and slow, for the best efficiency. | tip 8.7 ; disc 1300000 8.7 1025
+@hovercraft
+E diesel engines > transmission > lift fans and propellers
+B Skirt without holes, area free of loose things, oil and belts checked
+S Engines up, lift fans fill the skirt, the craft rises; then propellers
+R Watch transmission temperature and fan vibration; salt and sand wear all edges
+T Slow down, lower onto the skirt, wash with fresh water
+N Never walk near the skirt or the propellers while it runs
+- prop | Turning blades in a ring push it forwards; rudders stand in the stream. | tip 3.5 ; disc 15000 3.5 1.2
+- liftfan | It presses air under the skirt. Only a little pressure is needed, because the area is large. | tip 1.7 ; head 100 250 0.75 1.2
+- gearbox | It shares the power between fan and propeller. | mesh 75 ; tooth 700 0.18
+- engine | Fast truck diesel engines. | piston 0.15 ; gas 0.13 160 ; fuel 0.04 43 0.4
+@tug
+E diesel engines > shafts > azimuth drives > propellers in nozzles
+B Winch brake and rope, oil of the azimuth drives, cooling water
+S Engines, clutch in at idle, test turning the drives all round
+R Full power for minutes, then idle: temperature changes wear the engine; watch bevel gear oil for particles
+T Cool down, clutch out, winch locked
+N Never stand near a tow rope under load
+- azimuth | Two bevel gear pairs bring the power down and around the corner, and the leg turns in all directions. | mesh 108 ; tooth 1800 0.35
+- prop | The ring around it gives up to a third more pull at low speed. | tip 2.8 ; disc 350000 2.8 1025
+- engine | Eight cylinders at medium speed. | piston 0.32 ; gas 0.28 180 ; fuel 0.1 42 0.42
+- winch | It holds the rope and lets it slip before it breaks. | rope 0.15 1080 2000 ; torque 200
+@train
+E overhead wire > transformer and converter > motors > gears > wheels
+B Brake test, look at wheels and pantograph, read the messages of the axle-box sensors
+S Raise the pantograph, main switch on, brake off, power up smoothly
+R Watch axle-box temperature (hot-box detectors along the line do it too), motor current, vibration of the bogies
+T Motors brake and feed power back into the wire; discs help below walking pace
+N Never run on with a hot axle box: the axle can break
+- wheel | Steel on steel. A flat spot from one hard braking hammers the rail and all bearings. | road 0.92 ; brake 57000 83 100
+- axlebox | Sealed roller bearing pairs carry a quarter of a coach each half axle, for more than a million kilometres. | life 900 85 3.33 ; bpfo 0.14
+- gearbox | One helical pair on the axle, shaken by every rail joint. | mesh 69 ; tooth 550 0.2
+- motor | An induction or magnet motor, fed with variable frequency. | inv 4 ; torque 550 ; cool 25 40 1005
+@ev
+E battery > inverter > motor > one-step gear > wheels
+B Nothing to do but unplug; the car tests insulation and contacts itself
+S Contactors close, the inverter is ready in a second
+R The motor also brakes and charges the battery; listen for whine from the gears and hum of a wheel bearing at speed
+T Park lock in, contactors open
+N Never touch orange cables
+- motor | Magnets inside the rotor and a turning field. Currents that jump through the bearing can burn fine stripes into the rings. | inv 8 ; torque 150 ; hoop 0.16 7700
+- bearing | Fast ball bearings, often with ceramic balls that stop electric currents. | dn 55 ; bpfo 0.22
+- gearbox | Two stages divide the motor speed by about nine. Without engine noise every tooth is heard. | mesh 75 ; tooth 150 0.06
+- hub | A double-row ball bearing with seal and speed sensor in one piece. | life 60 5 3 ; road 0.66
+@piston
+E fuel > burning gas > piston > crankshaft > work
+B Oil and coolant level, belt, leaks
+S Starter turns it, oil pressure within seconds, no high speed while cold
+R Watch oil pressure, coolant temperature, and listen: knocking, ticking and hissing mean different parts
+T Some minutes at idle after heavy work, so that the turbocharger cools
+N Never open the cooler while it is hot
+- piston | It slides up and down 40 times a second on an oil film thinner than a hair. Rings keep the gas above and the oil below. | piston 0.09 ; gas 0.08 120
+- valve | Cams push the valves open, springs close them. At half engine speed, because one cycle needs two turns. | force 0.1 0.004 ; torque 2
+- crank | It turns pushes into rotation. Counterweights balance the rods, a damper at the front calms its twisting. | spin 0.15 ; torque 100
+- bearing | Thin shells with an oil film. It wears almost only at starts. | film 55 22 8 12 30 ; whirl
+- belt | One ribbed belt drives generator, pump and cooler. | belt 0.15 0.06 5
+@turbo
+E exhaust gas > turbine wheel > shaft > compressor wheel > pressed air
+B Clean oil, clean air filter
+S It starts by itself with the exhaust; give the oil some seconds before high power
+R Watch boost pressure against engine load, whistle and blue smoke
+T Idle for a minute, so that the oil does not burn in the hot bearing
+N Never switch off right after full power
+- compwheel | A milled aluminium wheel sucks air in at the middle and throws it out at the rim. | tip 0.065 ; press 2.5 298 0.75 0.25 ; hoop 0.065 2700
+- turbwheel | A cast wheel of nickel alloy in gas of 900 °C. | tip 0.058 ; expand 2.4 1100 0.7 0.26
+- bearing | Loose brass rings float in oil between shaft and housing and turn at about a third of the shaft speed. | film 8 6 0.02 8 20 ; whirl
+- oil | The oil feeds and cools the bearing. A blocked pipe kills it within seconds. | cool 1.5 25 2000
+@harvester
+E diesel engine > belts and shafts > cutter, drum, fans, sieves
+B Grease points, belt tension, stone trap empty, fire extinguisher there; remove dry straw from hot places
+S Engine at idle, switch on threshing, then cutter, then full speed
+R Watch drum speed, grain losses and slip of the belts; feel all bearings at each stop with an infrared thermometer
+T Run empty, cutter off, threshing off, engine idle, then stop
+N Never clear a blockage while the engine runs
+- reel | It lays the stalks over the knife. | road 1.1
+- thresher | Bars on a heavy drum beat the grain out of the ears. | tip 0.6 ; spin 8 ; bal 300 16
+- fan | It blows the light chaff away over the sieves. | tip 0.55 ; head 5 40 0.5 1.2
+- belt | Long belts with changing pulley width set the speed without steps. | belt 0.3 0.4 60
+- axle | Large tapered rollers carry 15 tonnes in dust. | life 400 60 3.33 ; road 1.9
+@tbm
+E electric motors > pinions > ring gear > cutter head; hydraulic jacks push
+B Clear the head, test all alarms, grease pressure at the main seal
+S Conveyor first, then head slowly, then push
+R Watch torque, push force, grease flow and metal in the oil of the main bearing: changing it in the tunnel takes months
+T Pull back a little, stop the head, conveyor empty
+N Never enter the head without lock and permission
+- cutter | Steel discs roll over the rock and break chips out between them. | life 900 250 3.33 ; road 0.48
+- bearing | Metres wide, three rows of rollers, turning so slowly that the oil film is thin. | slew 90000 25000 ; dn 5000
+- gear | A dozen pinions share the torque on one ring. If one lags, the others carry more. | mesh 190 ; tooth 250 0.4
+- screw | A large screw brings the soil out and holds the pressure in the chamber. | screw 700 60000 0.3 ; torque 100
+@tank
+E fuel > engine > gearbox and steering > final drives > sprockets > tracks
+B Oil and coolant, air filter, track tension; people out of the way
+S Engine on, warm up at low speed, test the brakes, move off gently
+R Watch oil pressure, coolant temperature and the air filter warning; stop and feel the wheel hubs
+T Idle some minutes to cool the turbocharger, stop, block the tracks
+N Never climb on or stand beside a moving tracked vehicle
+- engine | Twelve cylinders in a V give power in a short block. | piston 0.165 ; gas 0.17 150 ; fuel 0.06 43 0.38
+- turbo | Exhaust gas presses more air into the cylinders. | tip 0.11 ; press 2.8 300 0.75 1
+- fan | Cooling is hard behind thick walls, so fans take a tenth of the engine power. | tip 0.6 ; head 12 300 0.6 1.1
+- gearbox | It changes gears and steers: one track runs faster than the other, and the power of the inner track goes to the outer one. | mesh 70 ; tooth 900 0.2
+- finaldrive | One more reduction next to the sprocket carries the highest torque of the vehicle. | mesh 85 ; torque 450
+- sprocket | Its teeth pull the track. Track and teeth wear together. | road 0.65 ; torque 450
+- roadwheel | Ball or roller bearings in hubs that dive through water and mud. | life 200 35 3.33 ; road 0.65
+- ring | A very wide ball ring lets the upper part turn. Shocks while standing press dents into it. | slew 3000 400 ; dn 2000

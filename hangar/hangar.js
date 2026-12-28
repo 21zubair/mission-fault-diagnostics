@@ -95,7 +95,7 @@ function info() {
     el('h3', { text: 'Learn the methods' }), el('ul', {}, ...cur.learn.map(r => el('li', {}, el('a', { href: '../#' + r, text: topic(r) })))),
     cur.datasets.length && el('h3', { text: 'Public data to practise on' }), el('ul', {}, ...cur.datasets.map(id => { const d = S.datasets.find(x => x.id === id); return ext(d.url, d.name, `${d.inst}. ${d.signals.join(', ')}`); })),
     papers.length && el('h3', { text: 'Papers' }), el('ul', {}, ...papers.map(p => ext(p.url, p.title, `${p.venue}, ${p.year}`))),
-    el('h3', { text: 'Read more' }), el('ul', {}, el('li', {}, el('a', { href: `../#machine-${cur.id}`, text: 'Page of this machine' })), ext('https://en.wikipedia.org/wiki/' + a.wiki, 'Wikipedia: ' + a.wiki.replace(/_/g, ' '))),
+    el('h3', { text: 'Read more' }), el('ul', {}, el('li', {}, el('a', { href: `../#machine-${cur.id}`, text: 'Page of this machine' })), el('li', {}, el('a', { href: `../#manual-${cur.id}`, text: 'Operating manual, with calculations' })), ext('https://en.wikipedia.org/wiki/' + a.wiki, 'Wikipedia: ' + a.wiki.replace(/_/g, ' '))),
     el('p', { text: 'The model is a concept drawing made for teaching. It shows where things are, not the exact shape of a product.' }),
     el('div', { class: 'step' }, el('a', { class: 'btn', href: '#' + L[(i + L.length - 1) % L.length].id, text: 'Previous' }), el('a', { class: 'btn', href: '#' + L[(i + 1) % L.length].id, text: 'Next machine' }))].filter(Boolean));
 }

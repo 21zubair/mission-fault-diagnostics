@@ -38,6 +38,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Machines by name in 3D | `hangar/byname.js`, `data/dims.json` | 799 names, 762 with sizes (116 from the FAA table, the rest general knowledge), shapes built by a program, tested in `tests/byname.test.js` |
 | Mission game | `mission/` | A machine is down, six specialists and a commander with questions; rules in `engine.js`, tested in `tests/mission.test.js` |
 | Digital twins | `assets/js/twin.js`, `assets/js/labs/twin3d.js` | Eight simulated machines with a Kalman filter that finds the hidden wear |
+| Operating manuals | `tools/manual/*.txt` → `data/manual.json` (`tools/build_manual.py`), `assets/js/manual.js`, `content/manual/` | How each of the 66 machines is started, run and stopped; function, mechanism and changeable calculations for 293 parts; tested in `tests/manual.test.js` |
 | Machine atlas | `content/world/`, `data/machines.json` | 66 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
 | Complete assemblies | `hangar/units.js`, `tools/units_text.py` → `data/units.json` | gearbox, engine, helicopter and car drive line, nacelle: 402 named sub-parts, 3,266 single pieces |
 | Physics and materials | `content/physics/`, `content/materials/`, `assets/js/labs/physics.js`, `assets/js/flow.js`, `data/materials.json` | 20 solved problems, a live flow simulation, 31 materials |
