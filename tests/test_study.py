@@ -1,10 +1,14 @@
 """The study in Python must give the numbers of the Workbench."""
 import contextlib, io, json, os, sys, tempfile, unittest
-import numpy as np
-H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, "..", "code", "study")); import fault_study as fs
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, "..", "code", "study"))
+try:
+    import numpy as np
+    import fault_study as fs
+except ImportError: np = None
 REF = json.load(open(os.path.join(H, "study.reference.json"), encoding="utf-8"))
 
 
+@unittest.skipUnless(np, "numpy and scipy are not installed")
 class Study(unittest.TestCase):
     @classmethod
     def setUpClass(c):
