@@ -13,6 +13,8 @@ python signals.py
 
 Each file runs by itself and prints a small demonstration. The results you see on these pages come from exactly these runs. The deep learning file also needs `torch`, and the EntropyHub tour needs `EntropyHub`.
 
+> For a complete study in one command, with feature selection and ablation, go to [full study in Python and MATLAB](#code-study).
+
 ## What is inside
 
 | File | Page | Algorithms |

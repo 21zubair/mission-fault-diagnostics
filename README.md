@@ -43,6 +43,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Machine atlas | `content/world/`, `data/machines.json` | 66 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |
 | Complete assemblies | `hangar/units.js`, `tools/units_text.py` → `data/units.json` | gearbox, engine, helicopter and car drive line, nacelle: 402 named sub-parts, 3,266 single pieces |
 | Physics and materials | `content/physics/`, `content/materials/`, `assets/js/labs/physics.js`, `assets/js/flow.js`, `data/materials.json` | 20 solved problems, a live flow simulation, 31 materials |
+| Full study in code | `code/study/`, `code/matlab/fault_study.m` | must give the numbers of the Workbench: after a change in `assets/js/bench.js` or `featx.js` run `node tools/study_reference.js` and the tests |
 | Aerospace courses | `tools/aero/*.txt`, `tools/build_aero.py` → `data/aero.json` | 460 courses of six schools; add a line to `courses.txt` and run the script |
 | News | `assets/js/labs/aero.js` (`SRC`) | the visitor's browser asks the sources on opening and every hour; nothing is stored on the server |
 | Competitions | `data/compete.json` | edit dates here; what is open or over follows from today's date |

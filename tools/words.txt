@@ -188,6 +188,7 @@ cobotops
 coderun
 cogsys
 cointegration
+colab
 combcase
 comp
 compchemeng
@@ -263,6 +264,7 @@ distr
 dmbee
 dmlc
 dolfinx
+doms
 doorlock
 dorsolateral
 dowhy
@@ -842,6 +844,7 @@ npsh
 nrel
 numericals
 numpy
+nums
 nunique
 nust
 nwpu

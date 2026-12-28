@@ -2531,6 +2531,12 @@
      "related": {}
     },
     {
+     "id": "guide",
+     "title": "A full study without code",
+     "words": "guide instructions step by step no code no matlab no python feature selection sequence domain ablation study how to paper",
+     "related": {}
+    },
+    {
      "id": "workbench",
      "title": "Workbench: your data, all steps",
      "words": "workbench upload own data univariate multivariate automatic detection sampling rate preprocessing pipeline time domain frequency domain ablation study supervised semi-supervised unsupervised self-supervised anomaly CNN LSTM GRU GCN",
@@ -2627,6 +2633,12 @@
      "id": "run",
      "title": "Write and run Python",
      "words": "python online run code editor execute browser playground learn programming beginner loop plot copilot helper notebook",
+     "related": {}
+    },
+    {
+     "id": "study",
+     "title": "Full study: Python, MATLAB",
+     "words": "code study pipeline ablation feature selection sequence colab matlab python download",
      "related": {}
     },
     {
