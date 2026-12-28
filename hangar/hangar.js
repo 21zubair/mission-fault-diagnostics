@@ -1,4 +1,5 @@
 import { Viewer, MODELS } from './viewer.js';
+import { Machine } from './kit.js';
 import { build, slug, origin } from './byname.js';
 import { setup } from '../3d/hands.js';
 const $ = i => document.getElementById(i), el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const n in a) n === 'on' ? Object.entries(a.on).forEach(([v, f]) => e.addEventListener(v, f)) : n === 'text' ? e.textContent = a[n] : e.setAttribute(n, a[n]); e.append(...k.filter(Boolean)); return e; };
@@ -68,7 +69,7 @@ function infoPart() {
 }
 /* a machine by name: true sizes, what is watched, parts that turn, data of the same kind */
 function infoName() {
-  const [n, c, y, d, k, id] = named, s = Q.items[n], dr = N.drives[k], items = view ? view.items() : [], same = N.items.filter(i => i[5] === id), j = same.indexOf(named), box = $('info'); rows = [];
+  const [n, c, y, d, k, id] = named, s = Q.items[n], dr = N.drives[k], items = view ? view.items() : (o => { build(named, s, cur.parts.map(p => p.id))(o); return [...o.items.values()]; })(new Machine()), same = N.items.filter(i => i[5] === id), j = same.indexOf(named), box = $('info'); rows = [];
   const row = (key, cls, name, side, text, more) => { const b = el('button', { type: 'button', class: 'row ' + cls, on: { pointerenter: e => { if (e.pointerType === 'mouse') view?.mark(view.find(key)); }, pointerleave: () => view?.mark(null), click: () => view && view.choose(view.find(key)) } }, el('b', {}, name, side && el('i', { text: side })), text && el('span', { text }), more); rows.push({ key, b }); return b; };
   const src = { F: 'Sizes: Aircraft Characteristics Database of the US aviation authority FAA, for the type with the same ICAO code.', G: 'Sizes: general knowledge, rounded, not checked one by one. Look them up with the maker before you use them.' }[s?.[0]], P = cur.parts.filter(p => !items.length || items.some(i => i.key === 'part' + p.id)), step = (i, t) => i && el('a', { class: 'btn', href: '#name-' + i.slug, text: t + i[0] });
   box.replaceChildren(...[
