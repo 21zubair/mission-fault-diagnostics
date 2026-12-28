@@ -1,14 +1,14 @@
-# Papers by author
+# Top scientists
 
-What to read from the people who shaped the field. Open a name to see the papers, most cited first.
+The thirty most cited scientists of machine fault diagnosis and prognosis in our library, and what to read from them. Open a name to see the papers, most cited first.
 
 [lab:refpeople]
 
-## About this list
+## How the order was made
 
-- The papers come from Crossref, searched by author name. Google Scholar has more, but does not allow programs to read its pages. Profiles: [Rolf Isermann](https://scholar.google.com/citations?hl=en&user=NGvELhkAAAAJ), [Yongbo Li](https://scholar.google.com/citations?hl=en&user=lKVar4UAAAAJ), [Khandaker Noman](https://scholar.google.com/citations?hl=en&user=MJl5XA4AAAAJ), [Zubair Ahmed](https://scholar.google.com/citations?user=TDKGIb4AAAAJ&hl=en).
-- For the first nine names all papers that we found are listed, for the others a choice of the most cited and the newest.
-- **Names can be shared by several people**, above all Chinese and Arabic names in Latin letters. Some papers may belong to someone else. Please tell us on GitHub.
-- The order says nothing about rank, and many important people are missing.
+- Each name is placed by the citations of its **ten most cited papers in this field**, counted by Crossref in December 2026. Other fields, books and older reports are mostly not counted.
+- We searched a list of well-known names. Somebody important can be missing.
+- **Names can be shared by several people**, above all Chinese names in Latin letters, so a few papers may belong to someone else. Please tell us on GitHub.
+- Citations show how well known a work is, not how good it is.
 
-More places to look: [journals and conferences](#research-journals).
+The articles themselves, without names first, are under [top research articles](#research-top).

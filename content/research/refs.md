@@ -12,4 +12,4 @@ Papers on fault diagnosis and prognosis, sorted into 93 subjects: networks, ways
 
 > **Chosen by a program, not read one by one.** A title can promise more than the paper holds. The [paper library](#research-library) has fewer papers, each with a short description. Links lead to the publisher; many papers there need a subscription.
 
-New papers of the last days are on [New papers](#research-latest). See also the [top articles](#research-top) and the [papers by author](#research-people).
+New papers of the last days are on [New papers](#research-latest). See also the [top articles](#research-top) and the [top scientists](#research-people).
