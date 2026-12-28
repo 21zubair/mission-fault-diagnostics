@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "title": "Multi-Dimensional interpretable transfer learning framework with Dual-Stage attention for Cross-Domain bearing remaining useful life prediction",
+   "authors": "T. Liu, Y. Li, Z. Li, X. Bai, Z. Liu, G. Song",
+   "year": 2027,
+   "venue": "Advanced Engineering Informatics 79, 105638",
+   "url": "https://doi.org/10.1016/j.aei.2026.105638",
+   "date": "2026-12-27",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "transfer",
+    "xai",
+    "prognostics",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-28"
+  },
+  {
+   "title": "Fault Bearing Recognition Based on MCSA Approach Using Principal Component Analysis and Power Spectrum Density",
+   "authors": "P. Dore, S. Chakkor, A. El Oualkadi, M. Baghouri",
+   "year": 2023,
+   "venue": "ASRIC Journal on Engineering Sciences 4(1), 126-138",
+   "url": "https://doi.org/10.68327/auoo6124",
+   "date": "2026-12-27",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-28"
+  },
   {
    "title": "Surrogate assisted neural architecture search for remaining useful life prediction with an offshore gearbox case study",
    "authors": "X. Yang, C. Qu, C. Zhang, T. Qin, C. Chen, X. Liu, J. Yang",
