@@ -11,4 +11,4 @@ Who shaped the field, and what to read from them. Open a name to see the papers,
 - **Names can be shared by several people**, above all Chinese and Arabic names in Latin letters. Some papers may belong to someone else. Please tell us on GitHub.
 - The order says nothing about rank, and many important people are missing.
 
-More places to look: [research groups](#research-groups), [journals](#research-journals), [universities in Xi'an](#research-xian).
+More places to look: [journals and conferences](#research-journals).

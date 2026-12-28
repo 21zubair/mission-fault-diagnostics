@@ -11,7 +11,7 @@ Where to go beyond this site: data, code, communities, journals and standards. C
 | New papers | [New papers](#research-latest) | collected every day by a program |
 | Entropy toolkit | [EntropyHub](https://www.entropyhub.xyz) and [our guide](#code-entropyhub) | free functions for MATLAB, Python and Julia |
 
-## Open code from research groups
+## Open code
 
 | Project | What it gives |
 |---|---|

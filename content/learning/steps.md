@@ -71,7 +71,7 @@ Around 2006 deep networks could not be trained directly. The way out was to trai
 
 $$ E(v,h)=-a^\top v-b^\top h-v^\top Wh,\qquad p(h_j=1\mid v)=\sigma\Big(b_j+\sum_iv_iw_{ij}\Big) $$
 
-It learns to make the data probable: $\Delta W=\eta\,(\langle vh^\top\rangle_{data}-\langle vh^\top\rangle_{model})$. The hidden units of the first machine become the visible units of the next. At the end the whole stack is trained with labels. Since about 2015 many papers on bearings used it, several of them [from Xi'an](#research-xian). Today normalisation, better activations and more data have replaced it, but the idea "first learn without labels" is back in [foundation models](#learning-foundation-models).
+It learns to make the data probable: $\Delta W=\eta\,(\langle vh^\top\rangle_{data}-\langle vh^\top\rangle_{model})$. The hidden units of the first machine become the visible units of the next. At the end the whole stack is trained with labels. Since about 2015 many papers on bearings used it. Today normalisation, better activations and more data have replaced it, but the idea "first learn without labels" is back in [foundation models](#learning-foundation-models).
 
 ## Try it
 

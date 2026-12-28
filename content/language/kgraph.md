@@ -50,7 +50,7 @@ RETURN f.name
 | The language model is fluent, but invents | It turns the question into a search in the graph |
 | The graph is exact, but needs exact questions | It answers only with facts that were found, and shows the path |
 
-This is called GraphRAG. Together with [retrieval from texts](#language-llm) it is one of the most active directions at present; two papers from NPU in the [Xi'an list](#research-xian) combine graphs and language models for aircraft equipment and for reports.
+This is called GraphRAG. Together with [retrieval from texts](#language-llm) it is one of the most active directions at present.
 
 A knowledge graph is not the same as a [graph network](#graphs-idea). The first stores facts, the second is a neural network that calculates on nodes and links. The two can be combined.
 

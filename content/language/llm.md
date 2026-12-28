@@ -48,7 +48,7 @@ If the search finds nothing, the answer must be "I do not know". A system that n
 
 ## Can it read vibration?
 
-Not directly. Ways that are being studied: turn the signal into features and words ("kurtosis 9.2, line at 81 Hz"), train a small adapter that turns pieces of signal into "words" for the model, or let the model only call classical tools. Research from Xi'an works on these as well: choose the topic *Language models* [on this page](#research-xian).
+Not directly. Ways that are being studied: turn the signal into features and words ("kurtosis 9.2, line at 81 Hz"), train a small adapter that turns pieces of signal into "words" for the model, or let the model only call classical tools.
 
 ## How to test one
 
