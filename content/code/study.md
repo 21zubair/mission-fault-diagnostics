@@ -14,7 +14,7 @@ The same study as in the [Workbench](#tools-workbench), as one Python file and o
 
 Open [colab.research.google.com](https://colab.research.google.com/), make a new notebook, paste this into the first cell and press the play button:
 
-```python
+```bash
 !git clone -q https://github.com/21zubair/mission-fault-diagnostics
 %cd mission-fault-diagnostics/code/study
 !python fault_study.py
@@ -22,7 +22,7 @@ Open [colab.research.google.com](https://colab.research.google.com/), make a new
 
 For your own data, upload a ZIP file with the folder button on the left, then:
 
-```python
+```bash
 !unzip -q /content/my_data.zip -d /content
 !python fault_study.py /content/my_data --fs 12000 --win 2048
 ```
@@ -108,4 +108,4 @@ V += [("My idea", "Without my new entropy", [i for i, n in enumerate(names) if "
 
 The classifier is a linear discriminant with a small ridge, written out in ten lines. For other classifiers take `features.csv` and the [classifier page](#code-learning), or choose them in the Workbench.
 
-More features live only in the Workbench: it has 165 formulas, the files here 43. *Save the features* gives you all of them as a table.
+More features live only in the Workbench: it has 165 formulas, the files here 52, with the same numbers. *Save the features* gives you all of them as a table.
