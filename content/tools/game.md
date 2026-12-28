@@ -48,6 +48,12 @@ This table is the heart of the game, and useful outside it. No single measuremen
 - **Then separate.** Two faults fit? Choose the measurement whose result you cannot predict. Unbalance and misalignment: heat shows only the second.
 - **Look inside last.** The endoscope needs seven minutes, but it ends the discussion.
 
+## Music
+
+The game brings its own background music: three pieces with a military mood (Night patrol, Convoy, Countdown) and three with a detective mood (Case file, Fingerprint, Cold case). "Fits the machine" chooses for you, and Countdown takes over in the last twelve minutes. Choose another piece or "Off" at the top of the game. On all other pages you find the same pieces under **Look**, "Background music".
+
+All of it was composed for this site and is played by a program, without recordings.
+
 ## What is real and what is not
 
 The machines, their parts and their typical faults are those of this site. Every failure in the game is **invented**, and all pictures and sounds are calculated. The commander follows written rules, no language model is involved. Your stars stay in your browser only.

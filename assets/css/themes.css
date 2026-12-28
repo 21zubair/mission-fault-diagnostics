@@ -54,7 +54,7 @@
 .themes{position:absolute;right:0;top:calc(100% + 8px);z-index:20;width:284px;max-height:calc(100vh - 80px);overflow-y:auto;padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 50px #0b0d3340}
 .themes button{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:6px 10px;border:0;border-radius:8px;background:none;color:var(--ink);text-align:left;cursor:pointer}.themes button:hover{background:var(--soft)}.themes button[aria-checked=true]{background:var(--tint)}
 .themes i{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);flex:none}.themes span{font-size:15px;line-height:1.25;color:var(--muted)}.themes b{display:block;font-size:17px;font-weight:600;color:var(--ink)}
-.themes label{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 10px;margin-top:4px;border-top:1px solid var(--line);font-size:16px;cursor:pointer}.themes input{width:18px;height:18px;accent-color:var(--accent)}
+.themes label{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 10px;margin-top:4px;border-top:1px solid var(--line);font-size:16px;cursor:pointer}.themes select{margin-left:auto;min-height:38px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:0 6px}.themes label[hidden]{display:none}.themes input{width:18px;height:18px;accent-color:var(--accent)}
 [data-theme=stealth] :is(.themes,.themes button,.themes i){border-radius:0}.themes input[type=range]{width:110px;margin-left:auto;height:auto}
 
 /* wireframe pictures and viewers */

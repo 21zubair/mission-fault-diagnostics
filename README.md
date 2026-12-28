@@ -90,7 +90,7 @@ A cartoon is optional: draw it in `assets/js/art.js`, add the position `at` of e
 
 `data/methods.json` holds the list behind the method search: name, family, what it solves, what data it suits, how mature it is, one sentence, a page and a paper. In `data/datasets.json` the fields `channels` and `vary` (speed, load, conditions) feed the dataset checker. Leave a field out when you do not know it; the checker then says so.
 
-Colours live at the top of `assets/css/site.css`, one tint per section. The looks (bright, GitHub light and dark, five stealth tones) and the hover effects are in `assets/css/themes.css`; the background music is composed by `assets/js/music.js` in the browser.
+Colours live at the top of `assets/css/site.css`, one tint per section. The looks (bright, GitHub light and dark, five stealth tones) and the hover effects are in `assets/css/themes.css`; the background music, seven pieces (calm, military, detective), is composed and played by `assets/js/music.js` in the browser.
 
 ## Change the code library
 
