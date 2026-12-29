@@ -65,15 +65,16 @@
     ]
   };
   window.Solved = SET;
+  Lab.solved = SET;
   /* the same problems with fresh numbers, for the exercise page; problems whose answer can be near zero are left out */
   Course.SETS.physics = Object.values(SET).flat().filter(s => !/gap/.test(s.t)).map(s => [s.t, r => { const v = {}; s.in.forEach(i => { const lo = i.min + (i.max - i.min) * .12, hi = i.max - (i.max - i.min) * .25; v[i.id] = +(i.min + Math.round((lo + (hi - lo) * r() - i.min) / i.step) * i.step).toFixed(4); }); const R = s.calc(v), [a, unit] = s.a(v, R); return { q: s.q(v) + ` Give the answer in <b>${unit}</b>.`, a, unit, steps: s.steps(v, R) }; }]);
 
   define('solved', host => {
-    const S = SET[host.dataset.kind], seen = {}; let cur = 0, L = null, shown = 0; host.classList.add('solved'); const tabs = el('div', { class: 'cxn', role: 'group', 'aria-label': 'Problems' }), box = el('div'); host.append(tabs, box);
+    const S = SET[host.dataset.kind], seen = {}; let cur = 0, L = null, shown = 0; host.classList.add('solved'); const tabs = el('div', { class: 'cxn', role: 'group', 'aria-label': 'Problems' }), box = el('div'); if (S.length > 1) host.append(tabs); host.append(box);
     S.forEach((s, i) => tabs.append(el('button', { type: 'button', text: i + 1, 'aria-label': `Problem ${i + 1}: ${s.t}`, title: s.t, onclick: () => go(i) })));
     const go = i => {
       cur = i; shown = 0; const s = S[i]; box.replaceChildren(); const inner = el('div', { class: 'slab' }); box.append(inner); [...tabs.children].forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
-      L = build(inner, { id: 'sv-' + host.dataset.kind + i, controls: s.in }); const p = L.canvas(w => w < 560 ? 270 : 330, 'Moving picture: ' + s.t), h3 = el('h3', { text: `${i + 1}. ${s.t}` }), q = el('p', { class: 'cxq' }), ol = el('ol', { class: 'cxs' }), mean = el('p', { class: 'mean' }), ans = el('p', { class: 'svans' }), next = el('button', { class: 'btn main', type: 'button', onclick: () => { shown = Math.min(99, shown + 1); text(); } }), all = el('button', { class: 'btn', type: 'button', text: 'Whole solution', onclick: () => { shown = 99; text(); } }), row = el('div', { class: 'svrow' }, next, all);
+      L = build(inner, { id: 'sv-' + host.dataset.kind + i, controls: s.in }); const p = L.canvas(w => w < 560 ? 270 : 330, 'Moving picture: ' + s.t), h3 = el('h3', { text: (S.length > 1 ? `${i + 1}. ` : '') + s.t }), q = el('p', { class: 'cxq' }), ol = el('ol', { class: 'cxs' }), mean = el('p', { class: 'mean' }), ans = el('p', { class: 'svans' }), next = el('button', { class: 'btn main', type: 'button', onclick: () => { shown = Math.min(99, shown + 1); text(); } }), all = el('button', { class: 'btn', type: 'button', text: 'Whole solution', onclick: () => { shown = 99; text(); } }), row = el('div', { class: 'svrow' }, next, all);
       L.layout(null, p); inner.prepend(h3, q); L.say.remove(); inner.append(row, ol, ans, mean); let R; const text = () => { const v = L.v; R = s.calc(v); q.innerHTML = s.q(v); const T = s.steps(v, R), n = Math.min(shown, T.length), end = shown >= T.length; ol.innerHTML = T.slice(0, n).map(t => `<li>${t}</li>`).join(''); const [z, u] = s.a(v, R); ans.innerHTML = end ? `Answer: <b>${f(z)} ${u}</b>` : ''; mean.innerHTML = end ? '<b>What it means.</b> ' + s.mean(v, R) : ''; next.textContent = shown ? 'Next step' : 'Solve step by step'; row.hidden = end; };
       L.onchange = text; text(); L.draw = t => { const g = L.begin(p); s.draw(g, P(g), t + 1.2, L.v, R); };
     }; go(0);

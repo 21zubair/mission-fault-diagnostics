@@ -26,6 +26,7 @@ need(len({c["u"] + c["n"] for c in calls["items"]}) == len(calls["items"]), "cal
 for d in robot.get("datasets", []):
     need(d["title"] and d["url"].startswith("https://") and re.fullmatch(r"\d{4}-\d\d-\d\d", d["date"]), f"new dataset {d['title']}")
 latest = robot["papers"]
+changes = read("data/changes.json")
 feeds = read("data/feeds.json")
 need(len({f["id"] for f in feeds}) == len(feeds) and all(f["u"].startswith("https://") and f["n"] and f["m"] and f["k"] for f in feeds), "feeds.json")
 need(set(robot.get("news", {})) <= {f["id"] for f in feeds} and all(len(x) == 3 and x[1].startswith("https://") for L in robot.get("news", {}).values() for x in L), "latest.json: news")
@@ -71,7 +72,7 @@ for r in mfpt["records"]:
     need((root / "data/real/mfpt" / (r["id"] + ".wav")).exists(), f"missing recording {r['id']}")
 for s in topics["sections"]:
     for t in s["topics"]:
-        need(re.search(rf"[ {{]'?({s['id']}-)?{t['id']}'?: \(\) =>", icons), f"no icon for {s['id']}-{t['id']}")
+        need(re.search(rf"[ {{]'?({s['id']}-)?{t['id']}'?: (\(\) =>|'[a-z-]+')", icons), f"no icon for {s['id']}-{t['id']}")
         for k in t["related"].get("topics", []):
             need(k in papers["topics"], f"{t['id']}: unknown paper topic {k}")
         page = root / "content" / s["id"] / (t["id"] + ".md")
@@ -150,5 +151,6 @@ if "--links" in sys.argv:
     import check_links
     check_links.main()
 
+for c in changes: need(c["r"] in {f"{s['id']}-{x['id']}" for s in topics["sections"] for x in s["topics"]} and re.fullmatch(r"\d{4}-\d\d-\d\d", c["d"]) and c["t"], f"changes.json: {c}")
 print("\n".join(errors) or f"OK: {len(fleet['machines'])} machines, {len(papers['papers'])} papers, {len(latest)} new papers, {len(data['datasets'])} datasets, {len(routes)} pages, {sum(len(c['faults']) for c in anatomy['components'])} 3D faults, {sum(len(g['types']) for g in types.values())} component types, {len(methods['methods'])} methods, {len(cases)} real failures, {len(register)} names, {len(missions['items'])} missions")
 sys.exit(bool(errors))

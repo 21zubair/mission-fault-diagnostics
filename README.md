@@ -38,6 +38,9 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Machines by name in 3D | `hangar/byname.js`, `data/dims.json` | 799 names, 762 with sizes (116 from the FAA table, the rest general knowledge), shapes built by a program, tested in `tests/byname.test.js` |
 | Mission game | `mission/` | A machine is down, six specialists and a commander with questions; rules in `engine.js`, tested in `tests/mission.test.js` |
 | Digital twins | `assets/js/twin.js`, `assets/js/labs/twin3d.js` | Eight simulated machines with a Kalman filter that finds the hidden wear |
+| Courses in chapters | `content/maintain/`, `rotating/`, `mecheng/`, `aeroeng/`, `assets/js/labs/courses.js`, `assets/js/courses/` | 38 chapters with moving drawings, worked problems and questions; every calculation is tested |
+| What is new | `assets/js/bell.js`, `data/changes.json` | the bell: a small card with a sound when papers, data, calls or pages were added since the last visit |
+| News of all machines | `data/feeds.json`, `tools/find_news.py`, `assets/js/labs/aero.js` | headlines gathered by the nightly robot, plus live services |
 | Operating manuals | `tools/manual/*.txt` → `data/manual.json` (`tools/build_manual.py`), `assets/js/manual.js`, `content/manual/` | How each of the 69 machines is started, run and stopped; function, mechanism and changeable calculations for 293 parts; tested in `tests/manual.test.js` |
 | Radar, remote sensing, remote diagnosis | `content/radar/`, `content/sensing/`, `content/remote/`, `assets/js/labs/remote.js` | 18 pages and 12 live models: radar equation, FMCW, vibration by phase, micro-Doppler, beams, heat, video, InSAR, links, SCADA; tested in `tests/remote.test.js` |
 | Machine atlas | `content/world/`, `data/machines.json` | 69 machines in 7 groups, 30 components and 14 fault types; damage a part, see its spectrum and hear it |

@@ -5,10 +5,20 @@
    "icon": "what",
    "sections": [
     "intro",
-    "university",
     "measure",
     "engineering",
     "physics"
+   ]
+  },
+  {
+   "title": "University",
+   "icon": "programme",
+   "sections": [
+    "university",
+    "maintain",
+    "rotating",
+    "mecheng",
+    "aeroeng"
    ]
   },
   {
@@ -211,6 +221,12 @@
    "icon": "programme",
    "topics": [
     {
+     "id": "courses",
+     "title": "Courses in chapters",
+     "words": "course chapter lecture university exercise numerical intelligent maintenance mechanical aerospace rotating",
+     "related": {}
+    },
+    {
      "id": "programme",
      "title": "Course path",
      "words": "course syllabus curriculum study plan levels university learn",
@@ -226,6 +242,304 @@
      "id": "cite",
      "title": "Cite and check",
      "words": "cite citation bibtex disclaimer claude education licence reference",
+     "related": {}
+    }
+   ]
+  },
+  {
+   "id": "maintain",
+   "title": "Intelligent maintenance",
+   "icon": "manual-all",
+   "blurb": "Ten chapters: from the reason for maintenance to a system that watches, names the fault, predicts and helps to decide.",
+   "topics": [
+    {
+     "id": "why",
+     "title": "1. Three ways",
+     "words": "run to failure preventive predictive condition based maintenance cost",
+     "group": "Why and when",
+     "related": {}
+    },
+    {
+     "id": "failure",
+     "title": "2. How parts fail",
+     "words": "P-F curve interval potential functional failure inspection",
+     "group": "Why and when",
+     "related": {}
+    },
+    {
+     "id": "reliability",
+     "title": "3. Reliability",
+     "words": "weibull bathtub MTBF availability failure rate",
+     "group": "Why and when",
+     "related": {}
+    },
+    {
+     "id": "measure",
+     "title": "4. Measure",
+     "words": "sensor sampling rate record length filter",
+     "group": "Measure and see",
+     "related": {}
+    },
+    {
+     "id": "indicator",
+     "title": "5. One number",
+     "words": "health indicator RMS kurtosis crest factor",
+     "group": "Measure and see",
+     "related": {}
+    },
+    {
+     "id": "alarm",
+     "title": "6. Alarms",
+     "words": "threshold false alarm control chart EWMA sigma",
+     "group": "Measure and see",
+     "related": {}
+    },
+    {
+     "id": "diagnose",
+     "title": "7. Is it true?",
+     "words": "bayes precision recall sensitivity base rate confusion",
+     "group": "Measure and see",
+     "related": {}
+    },
+    {
+     "id": "predict",
+     "title": "8. How long still?",
+     "words": "remaining useful life RUL prognosis exponential trend",
+     "group": "Predict and act",
+     "related": {}
+    },
+    {
+     "id": "decide",
+     "title": "9. Stop or wait?",
+     "words": "decision cost risk planning repair",
+     "group": "Predict and act",
+     "related": {}
+    },
+    {
+     "id": "system",
+     "title": "10. The whole system",
+     "words": "edge cloud ISO 13374 digital twin architecture",
+     "group": "Predict and act",
+     "related": {}
+    }
+   ]
+  },
+  {
+   "id": "rotating",
+   "title": "Rotating machines",
+   "icon": "physics-rotation",
+   "blurb": "Ten chapters: what turns, how it shakes, and which frequency names which part.",
+   "topics": [
+    {
+     "id": "power",
+     "title": "1. Torque and power",
+     "words": "torque power speed shaft",
+     "group": "The shaft",
+     "related": {}
+    },
+    {
+     "id": "unbalance",
+     "title": "2. Unbalance",
+     "words": "balancing influence coefficient trial weight 1x",
+     "group": "The shaft",
+     "related": {}
+    },
+    {
+     "id": "critical",
+     "title": "3. Critical speed",
+     "words": "resonance jeffcott whirl critical speed",
+     "group": "The shaft",
+     "related": {}
+    },
+    {
+     "id": "alignment",
+     "title": "4. Misalignment",
+     "words": "coupling offset angle universal joint 2x",
+     "group": "The shaft",
+     "related": {}
+    },
+    {
+     "id": "bearing",
+     "title": "5. Rolling bearings",
+     "words": "BPFO BPFI BSF FTF bearing fault frequencies envelope",
+     "group": "Bearings and gears",
+     "related": {}
+    },
+    {
+     "id": "gears",
+     "title": "6. Gears",
+     "words": "gear mesh frequency sidebands hunting tooth",
+     "group": "Bearings and gears",
+     "related": {}
+    },
+    {
+     "id": "planetary",
+     "title": "7. Planetary gearboxes",
+     "words": "epicyclic sun planet ring carrier",
+     "group": "Bearings and gears",
+     "related": {}
+    },
+    {
+     "id": "motor",
+     "title": "8. Electric motors",
+     "words": "slip broken rotor bar induction motor current MCSA",
+     "group": "Whole machines",
+     "related": {}
+    },
+    {
+     "id": "fluid",
+     "title": "9. Pumps and fans",
+     "words": "affinity laws cavitation blade pass pump fan",
+     "group": "Whole machines",
+     "related": {}
+    },
+    {
+     "id": "journal",
+     "title": "10. Oil film bearings",
+     "words": "journal bearing oil whirl whip orbit",
+     "group": "Whole machines",
+     "related": {}
+    }
+   ]
+  },
+  {
+   "id": "mecheng",
+   "title": "Mechanical engineering",
+   "icon": "engineering-mechanics",
+   "blurb": "Nine chapters on the fundamentals: forces, strength, motion, vibration, machine elements, heat, flow and making.",
+   "topics": [
+    {
+     "id": "forces",
+     "title": "1. Forces",
+     "words": "statics free body diagram moment equilibrium",
+     "group": "Forces and strength",
+     "related": {}
+    },
+    {
+     "id": "stress",
+     "title": "2. Stress and strain",
+     "words": "hooke young modulus yield safety factor",
+     "group": "Forces and strength",
+     "related": {}
+    },
+    {
+     "id": "bending",
+     "title": "3. Bending and twisting",
+     "words": "beam torsion fatigue notch von mises",
+     "group": "Forces and strength",
+     "related": {}
+    },
+    {
+     "id": "motion",
+     "title": "4. Motion and energy",
+     "words": "dynamics newton work power kinetic energy",
+     "group": "Motion",
+     "related": {}
+    },
+    {
+     "id": "vibration",
+     "title": "5. Vibration",
+     "words": "natural frequency damping spring mass resonance",
+     "group": "Motion",
+     "related": {}
+    },
+    {
+     "id": "elements",
+     "title": "6. Machine elements",
+     "words": "screw bolt preload gear belt coupling",
+     "group": "Motion",
+     "related": {}
+    },
+    {
+     "id": "heat",
+     "title": "7. Heat and engines",
+     "words": "thermodynamics carnot conduction efficiency",
+     "group": "Heat, flow, making",
+     "related": {}
+    },
+    {
+     "id": "fluids",
+     "title": "8. Flow in pipes",
+     "words": "bernoulli reynolds pressure loss continuity",
+     "group": "Heat, flow, making",
+     "related": {}
+    },
+    {
+     "id": "making",
+     "title": "9. Making and mounting",
+     "words": "tolerance fit manufacturing press fit bearing mounting",
+     "group": "Heat, flow, making",
+     "related": {}
+    }
+   ]
+  },
+  {
+   "id": "aeroeng",
+   "title": "Aerospace engineering",
+   "icon": "aerospace",
+   "blurb": "Nine chapters on the fundamentals: air, lift, drag, range, engines, structure, stability, rockets and orbits.",
+   "topics": [
+    {
+     "id": "air",
+     "title": "1. The atmosphere",
+     "words": "ISA standard atmosphere mach number density",
+     "group": "Flying",
+     "related": {}
+    },
+    {
+     "id": "lift",
+     "title": "2. Lift and stall",
+     "words": "lift coefficient stall speed angle of attack wing",
+     "group": "Flying",
+     "related": {}
+    },
+    {
+     "id": "drag",
+     "title": "3. Drag and glide",
+     "words": "drag polar aspect ratio glide lift to drag",
+     "group": "Flying",
+     "related": {}
+    },
+    {
+     "id": "range",
+     "title": "4. Range",
+     "words": "breguet range cruise fuel",
+     "group": "Flying",
+     "related": {}
+    },
+    {
+     "id": "engine",
+     "title": "5. Jet engines",
+     "words": "thrust bypass turbofan propulsive efficiency",
+     "group": "Engine and structure",
+     "related": {}
+    },
+    {
+     "id": "structure",
+     "title": "6. Loads and structure",
+     "words": "load factor bank angle fatigue damage tolerance",
+     "group": "Engine and structure",
+     "related": {}
+    },
+    {
+     "id": "stability",
+     "title": "7. Stability",
+     "words": "static margin centre of gravity neutral point fly by wire",
+     "group": "Engine and structure",
+     "related": {}
+    },
+    {
+     "id": "rocket",
+     "title": "8. Rockets",
+     "words": "tsiolkovsky rocket equation stages specific impulse",
+     "group": "Space",
+     "related": {}
+    },
+    {
+     "id": "orbit",
+     "title": "9. Orbits",
+     "words": "orbital speed satellite geostationary reaction wheel",
+     "group": "Space",
      "related": {}
     }
    ]

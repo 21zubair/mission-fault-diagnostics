@@ -1,19 +1,5 @@
 [
  {
-  "id": "rp",
-  "n": "Reliable Plant",
-  "k": "trade",
-  "m": "plant",
-  "u": "https://www.reliableplant.com/rss"
- },
- {
-  "id": "ml",
-  "n": "Machinery Lubrication",
-  "k": "trade",
-  "m": "plant",
-  "u": "https://www.machinerylubrication.com/rss/"
- },
- {
   "id": "sd",
   "n": "ScienceDaily",
   "k": "science",
@@ -49,13 +35,6 @@
   "u": "https://www.energy-storage.news/feed/"
  },
  {
-  "id": "wp",
-  "n": "Windpower Engineering",
-  "k": "trade",
-  "m": "power",
-  "u": "https://www.windpowerengineering.com/feed/"
- },
- {
   "id": "wn",
   "n": "World Nuclear News",
   "k": "trade",
@@ -75,13 +54,6 @@
   "k": "trade",
   "m": "chem",
   "u": "https://www.chemengonline.com/feed/"
- },
- {
-  "id": "pr",
-  "n": "Processing Magazine",
-  "k": "trade",
-  "m": "chem",
-  "u": "https://www.processingmagazine.com/rss"
  },
  {
   "id": "ss",
@@ -140,13 +112,6 @@
   "u": "https://splash247.com/feed/"
  },
  {
-  "id": "rt",
-  "n": "RailTech",
-  "k": "trade",
-  "m": "road",
-  "u": "https://www.railtech.com/feed/"
- },
- {
   "id": "ek",
   "n": "Electrek",
   "k": "trade",
@@ -203,20 +168,6 @@
   "u": "https://news.mit.edu/rss/topic/aeronautics"
  },
  {
-  "id": "cs",
-  "n": "US Chemical Safety Board",
-  "k": "safety",
-  "m": "chem",
-  "u": "https://www.csb.gov/rss"
- },
- {
-  "id": "nr",
-  "n": "US Nuclear Regulatory Commission",
-  "k": "safety",
-  "m": "atom",
-  "u": "https://www.nrc.gov/public-involve/rss?feed=news"
- },
- {
   "id": "rz",
   "n": "Robotics and Automation News",
   "k": "trade",
@@ -231,13 +182,6 @@
   "u": "https://spectrum.ieee.org/feeds/topic/energy.rss"
  },
  {
-  "id": "pt",
-  "n": "Power Transmission Engineering",
-  "k": "trade",
-  "m": "plant",
-  "u": "https://www.powertransmission.com/rss"
- },
- {
   "id": "hy",
   "n": "Hydro Review",
   "k": "trade",
@@ -245,17 +189,66 @@
   "u": "https://www.hydroreview.com/feed/"
  },
  {
-  "id": "rg",
-  "n": "Railway Gazette",
-  "k": "trade",
-  "m": "road",
-  "u": "https://www.railwaygazette.com/rss"
- },
- {
   "id": "qw",
   "n": "Physics World",
   "k": "science",
   "m": "quant",
   "u": "https://physicsworld.com/c/quantum/feed/"
+ },
+ {
+  "id": "pe",
+  "n": "Plant Engineering",
+  "k": "trade",
+  "m": "plant",
+  "u": "https://www.plantengineering.com/feed/"
+ },
+ {
+  "id": "ef",
+  "n": "Efficient Plant",
+  "k": "trade",
+  "m": "plant",
+  "u": "https://www.efficientplantmag.com/feed/"
+ },
+ {
+  "id": "mw",
+  "n": "Maintworld",
+  "k": "trade",
+  "m": "plant",
+  "u": "https://www.maintworld.com/rss"
+ },
+ {
+  "id": "en",
+  "n": "The Engineer",
+  "k": "trade",
+  "m": "plant",
+  "u": "https://www.theengineer.co.uk/rss"
+ },
+ {
+  "id": "rj",
+  "n": "International Railway Journal",
+  "k": "trade",
+  "m": "road",
+  "u": "https://www.railjournal.com/feed/"
+ },
+ {
+  "id": "gr",
+  "n": "Global Railway Review",
+  "k": "trade",
+  "m": "road",
+  "u": "https://www.globalrailwayreview.com/feed/"
+ },
+ {
+  "id": "pi",
+  "n": "Process Industry Informer",
+  "k": "trade",
+  "m": "chem",
+  "u": "https://www.processindustryinformer.com/feed/"
+ },
+ {
+  "id": "ne",
+  "n": "Neutron Bytes",
+  "k": "trade",
+  "m": "atom",
+  "u": "https://neutronbytes.com/feed/"
  }
 ]
