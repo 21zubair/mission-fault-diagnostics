@@ -16,6 +16,8 @@ export function orbit(o) {
   return { a, low: h1, high: h2, period: T, sink: -(2 / 3) * a * (2 * o.MEAN_MOTION_DOT) / o.MEAN_MOTION * 1000, launch: y ? +y[1] : null, kind: Math.abs(T - 1436) < 25 ? 'geo' : h2 < 2000 ? 'low' : 'mid' };
 }
 
+/* sinking in words. More than 100 km a day, or strong rising, comes from orbit data that no longer fit: the satellite steers or is about to burn up */
+export const sinking = f => f.sink < -1e5 || f.sink > 2e4 ? 'orbit changes fast' : f.sink > 50 ? 'rises' : f.sink > -5 ? 'keeps its height' : `sinks about ${f.sink < -950 ? (-f.sink / 1000).toFixed(1) + ' km' : Math.max(10, Math.round(-f.sink / 10) * 10) + ' m'} a day`;
 /* what a satellite is for, read from its name and orbit. Order matters: the first match counts. */
 export const USE = [['net', 'Internet and phone'], ['nav', 'Navigation'], ['wx', 'Weather'], ['sea', 'Watches the ocean'], ['land', 'Watches the land'], ['sta', 'Space stations'], ['oth', 'Science and others']];
 const RULE = [
@@ -120,7 +122,7 @@ const Y = 365.25; export const RHYTHM = {
 export function signs({ ships = [], planes = [], sats = [], floats = [], now = Date.now() }) {
   const L = []; for (const s of ships) if ([2, 6, 14].includes(s.nav)) L.push({ kind: 'ship', id: s.id, name: s.name || 'MMSI ' + s.id, t: NAV[s.nav] });
   for (const a of planes) if (a.sq === '7700') L.push({ kind: 'plane', id: a.id, name: a.call || a.id, t: 'Emergency code 7700, cause not known' });
-  const low = sats.map(s => [s, orbit(s.o)]).filter(([s, f]) => !s.station && f.kind === 'low' && (f.low < 300 || f.sink < -500)).sort((a, b) => a[1].low - b[1].low); for (const [s, f] of low.slice(0, 4)) L.push({ kind: 'sat', id: s.id, name: s.name, t: `Lowest point ${Math.round(f.low)} km, sinks about ${f.sink < -950 ? (-f.sink / 1000).toFixed(1) + ' km' : Math.round(-f.sink / 10) * 10 + ' m'} a day` });
+  const low = sats.map(s => [s, orbit(s.o)]).filter(([s, f]) => !s.station && f.kind === 'low' && (f.low < 300 || f.sink < -500)).sort((a, b) => a[1].low - b[1].low); for (const [s, f] of low.slice(0, 4)) L.push({ kind: 'sat', id: s.id, name: s.name, t: `Lowest point ${Math.round(f.low)} km, ${sinking(f)}` });
   for (const f of floats.filter(f => now - f.t > LATE).sort((a, b) => b.t - a.t).slice(0, 3)) L.push({ kind: 'float', id: f.id, name: 'Robot ' + f.id, t: `Silent for ${Math.round((now - f.t) / 864e5)} days, normal is about 10` });
   return L;
 }
