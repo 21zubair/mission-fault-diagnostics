@@ -164,6 +164,21 @@
    "found": "2026-12-29"
   },
   {
+   "title": "Uncertainty analysis of dynamic behavior of one stage gear system with eccentricity defect",
+   "authors": "A. Guerine, A. El Hafidi, P. Leclaire",
+   "year": 2025,
+   "venue": "Structural Engineering and Mechanics 94(1), 63-69",
+   "url": "https://doi.org/10.12989/sem.2025.94.1.063",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [],
+   "machines": [
+    "gearbox"
+   ],
+   "found": "2026-12-29"
+  },
+  {
    "title": "Sensor-based Fault Diagnosis of Gear Lubrication Systems Using a Novel Relative Contribution Autoencoder and Fully Connected Neural Network Algorithm Combined with Fuzzy Logic",
    "authors": "H. Gao, K. C. Wang, Y. Mao",
    "year": 2026,
@@ -382,6 +397,23 @@
    "found": "2026-12-29"
   },
   {
+   "title": "Correcting Record Boundaries in Decimated Vibration Snapshots for Condition Monitoring of Industrial Robot Bearings",
+   "authors": "B. Yang",
+   "year": 2026,
+   "venue": "Precision Mechanics & Digital Fabrication 3(1), 41-59",
+   "url": "https://doi.org/10.56578/pmdf030104",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-29"
+  },
+  {
    "title": "Comparative analysis of neural network and support vector machine models for vibration-based automotive engine fault diagnosis",
    "authors": "J. Niu",
    "year": 2026,
@@ -572,6 +604,21 @@
    "found": "2026-12-27"
   },
   {
+   "title": "Stability control of distributed drive electric vehicles considering fault-output features of motor drive system",
+   "authors": "Y. Zhu, Y. Li, X. Ma, C. Xing, Y. He",
+   "year": 2026,
+   "venue": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering, 09544070261515768",
+   "url": "https://doi.org/10.1177/09544070261515768",
+   "date": "2026-12-26",
+   "source": "journal",
+   "kind": "method",
+   "topics": [],
+   "machines": [
+    "motor"
+   ],
+   "found": "2026-12-29"
+  },
+  {
    "title": "Sampling-Rate Reduction and Generalization Across Operating Loads and Fault-Size Groups in Machine-Learning-Based Bearing Fault Diagnosis: A Recording-Separated Study on the Case Western Reserve University Bearing Dataset",
    "authors": "S. A. Khaleed, K. R. Rakholia, N. Y. Adam, A. S. Ibrahim, Y. M. Umar, M. Umar",
    "year": 2026,
@@ -637,6 +684,23 @@
     "rotor"
    ],
    "found": "2026-12-27"
+  },
+  {
+   "title": "Characteristics analysis of turn-to-turn short circuit fault in auxiliary transformers for high-speed trains with the diagnosis methodology",
+   "authors": "S. Xiao, Q. Wang, L. Fu, J. Zeng, G. Wu, Y. Cao, T. Li, Z. Zhan, H. Li, J. Qing, G. Gao, Y. Guo, X. Zhang",
+   "year": 2027,
+   "venue": "Electric Power Systems Research 267, 114799",
+   "url": "https://doi.org/10.1016/j.epsr.2026.114799",
+   "date": "2026-12-26",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "rail"
+   ],
+   "found": "2026-12-29"
   },
   {
    "title": "Bump-foil augmented fault-tolerant active magnetic bearing design",
@@ -765,6 +829,21 @@
     "pump"
    ],
    "found": "2026-12-26"
+  },
+  {
+   "title": "BEARING THERMAL DIAGNOSTICS KAMAZ VEHICLE HUBS",
+   "authors": "M. N. Erokhin, E. P. Timashov, A. G. Pastukhov",
+   "year": 2026,
+   "venue": "Проблемы машиностроения и надежности машин / Journal of Machinery Manufacture and Reliability, 91",
+   "url": "https://doi.org/10.83906/s3034580426020086",
+   "date": "2026-12-25",
+   "source": "journal",
+   "kind": "method",
+   "topics": [],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-29"
   },
   {
    "title": "An LLM Enhanced by Log-Determinant Information Gain for Few-Shot Cross-Domain Remaining Useful Life Prediction of Aero-Engines under Predictive Uncertainty",
@@ -972,6 +1051,24 @@
    "found": "2026-12-26"
   },
   {
+   "title": "Multi-model fusion framework incorporating digital twin concepts for gas path fault isolation of a micro gas turbine",
+   "authors": "Y. Zhu, Y. Yu, Z. Ding, G. Xia, M. Jiang, Z. Fang, Y. Wu, Y. Yao",
+   "year": 2027,
+   "venue": "Thermal Science and Engineering Progress 81, 105054",
+   "url": "https://doi.org/10.1016/j.tsep.2026.105054",
+   "date": "2026-12-24",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "twin",
+    "fusion"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "found": "2026-12-29"
+  },
+  {
    "title": "Harmonic Calibration of Fisher-Weighted Nearest Neighbors for Few-Shot Bearing Fault Diagnosis",
    "authors": "G. Li, W. Zhang, M. Lv, Q. Wu, S. Wu",
    "year": 2026,
@@ -1071,6 +1168,24 @@
     "bearing"
    ],
    "found": "2026-12-26"
+  },
+  {
+   "title": "Automated wind turbine blade defect inspection from unmanned aerial vehicle imagery using a lightweight detection framework",
+   "authors": "T. Xu, J. Wang, F. Xue, S. Sun, H. Wu, F. Zhao",
+   "year": 2027,
+   "venue": "Engineering Applications of Artificial Intelligence 190, 116926",
+   "url": "https://doi.org/10.1016/j.engappai.2026.116926",
+   "date": "2026-12-24",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "wind-turbine",
+    "uav"
+   ],
+   "found": "2026-12-29"
   },
   {
    "title": "Semantically aligned fault diagnosis from PFMEA to sensor observations",
@@ -21490,10 +21605,24 @@
  "plants": {
   "mech": [
    {
+    "title": "A Machine Learning-Driven Intelligent CI/CD Pipeline Optimisation Framework with Build-Failure Prediction and Test Case Prioritisation for Automated Software Deployment",
+    "authors": "R. Vasanthasyam, B. Tarachand",
+    "venue": "International Journal of Engineering Research and Science & Technology 20(3), 608-612",
+    "url": "https://doi.org/10.62643/ijerst.2024.v20.n3.5115",
+    "date": "2026-12-29"
+   },
+   {
     "title": "Pipeline leak detection in peri-urban areas under Morocco Conditions",
     "authors": "M. Barnes",
     "venue": "Peer-Reviewed Academic Research Journals 10(9)",
     "url": "https://doi.org/10.83842/64x1f317",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "Multi-Sensor-Based Reliability Analysis and Fault Diagnosis of Inertia Friction Welding Equipment",
+    "authors": "C. Zhang, D. Liu, G. Ding, Z. Lei, M. Yuan, K. Yu, W. Liang, W. Wang",
+    "venue": "Machines 15(1), 20",
+    "url": "https://doi.org/10.3390/machines0004756438",
     "date": "2026-12-28"
    },
    {
@@ -21530,6 +21659,13 @@
     "venue": "International journal of physics and energy 1(1), 1467-1474",
     "url": "https://doi.org/10.56028/ijpe.1.1.1467-1474.2026",
     "date": "2026-12-25"
+   },
+   {
+    "title": "Sensor sufficiency for aviation piston pump fault isolation: An exhaustive recording-level comparison of hydraulic pressure and vibration",
+    "authors": "M. Ayar",
+    "venue": "Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering, 09544100261521186",
+    "url": "https://doi.org/10.1177/09544100261521186",
+    "date": "2026-12-24"
    },
    {
     "title": "Pipeline leak detection under Cyprus Conditions",
@@ -21887,27 +22023,6 @@
     "venue": "International Journal of Automation and Control 1(1), 10082696",
     "url": "https://doi.org/10.1504/ijaac.2028.10082696",
     "date": "2026-12-02"
-   },
-   {
-    "title": "Research status and challenges on fault diagnosis methodology for sensors and actuators of aeroengine control systems",
-    "authors": "H. LI, L. GOU, Q. SHEN, Y. ZHOU, X. HAN",
-    "venue": "Journal of Propulsion Technology 47(10), 1-25",
-    "url": "https://doi.org/10.3724/1001-4055.202507076",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "Reducing Energy Consumption in an Embedded Classification Pipeline for Fault Diagnosis on a Multicore Microcontroller",
-    "authors": "R. Ūselis, A. Serackis, R. Pomarnacki",
-    "venue": "Symmetry 18(12), 2014",
-    "url": "https://doi.org/10.3390/sym18122014",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "Predictive Analytics and Anomaly Detection Using Scalable Machine Learning Pipelines",
-    "authors": "Sriharsha Gudi",
-    "venue": "Journal of Intelligent Decision Making and Information Science 2(1s), 184-203",
-    "url": "https://doi.org/10.17762/jidmis.v2.6513",
-    "date": "2026-12-01"
    }
   ],
   "chem": [
@@ -21937,6 +22052,13 @@
     "authors": "G. Liu, X. Zhu, K. Qiao, X. Wang, X. Zhou, M. Liu, C. Mu, Z. Liu, P. Fu, H. Wang, F. Xi, D. Zhu",
     "venue": "AIMS Energy 14(6), 1560-1602",
     "url": "https://doi.org/10.3934/energy.2026060",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "Relationship Between Specific Borehole Heat Extraction and Long-Term Temperature Degradation of Ground Heat Exchangers",
+    "authors": "A. Chmielewska, E. Stefanowicz",
+    "venue": "Energies 20(1), 7",
+    "url": "https://doi.org/10.3390/en0004736365",
     "date": "2026-12-25"
    },
    {
@@ -22323,23 +22445,9 @@
     "venue": "Electrochimica Acta 583, 150508",
     "url": "https://doi.org/10.1016/j.electacta.2026.150508",
     "date": "2026-11-24"
-   },
-   {
-    "title": "An adaptive open-set fault diagnosis framework for industrial processes using condition-invariant contrastive learning and knowledge update",
-    "authors": "Z. Yang, K. Du, Y. Chai",
-    "venue": "Computers & Chemical Engineering 218, 109989",
-    "url": "https://doi.org/10.1016/j.compchemeng.2026.109989",
-    "date": "2026-11-24"
    }
   ],
   "atom": [
-   {
-    "title": "X-ray diagnostics for the measurements of a bremsstrahlung radiation spectra of the FT-2 tokamak plasma with a high photon counting rate",
-    "authors": "Buts M. K., Kantor M. Yu., Esipov L. A.",
-    "venue": "Письма в журнал технической физики 50(12), 131",
-    "url": "https://doi.org/10.83906/tpl.2024.12.60374.6596k",
-    "date": "2026-12-28"
-   },
    {
     "title": "Application of Doppler backscattering diagnostics for studying edge localized modes on the Globus-M2 tokamak",
     "authors": "Tokarev A. Yu., Yashin A. Yu., Zhiltsov N. S., Kurskiev G. S., Minaev V. B., Petrov Yu. V., Ponomarenko A. M., Sakharov N. V.",
@@ -22366,6 +22474,13 @@
     "authors": "N. Solovev, D. Shelukhin",
     "venue": "Физика плазмы / Plasma Physics Reports 52(2), 223",
     "url": "https://doi.org/10.83906/s0367292126020045",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "Alignment of the Thomson scattering diagnostic on Globus-M2 tokamak",
+    "authors": "E. Tkachenko, G. Kurskiev, N. Zhiltsov, P. Chernakov, S. Tolstyakov, N. Sakharov, Y. Petrov, V. Minaev, E. Kiselev, E. Mukhin, A. Novokhatsky, A. Nikolaev, V. Solovey, A. Telnova, P. Shchegolev",
+    "venue": "Физика плазмы / Plasma Physics Reports 51(11), 1287",
+    "url": "https://doi.org/10.83906/s0367292125110105",
     "date": "2026-12-25"
    },
    {
@@ -22630,6 +22745,13 @@
     "date": "2026-12-25"
    },
    {
+    "title": "Early Internal Short Circuit Diagnosis for Lithium-Ion Batteries Based on Electro-Mechanical Dual-Domain Feature Fusion",
+    "authors": "X. Xiong, Y. Wang, H. Shi, Y. Zhu, Q. Huang",
+    "venue": "IEEE Transactions on Industrial Electronics, 1-12",
+    "url": "https://doi.org/10.1109/tie.2026.3762188",
+    "date": "2026-12-25"
+   },
+   {
     "title": "A Power Transformer Fault Diagnosis Approach Integrating Multimodal Feature Fusion and a Two-Stage Risk Stratification Strategy",
     "authors": "Z. Qiu, Y. Wang, C. Sun",
     "venue": "Sensors 27(1), 78",
@@ -22658,6 +22780,13 @@
     "date": "2026-12-24"
    },
    {
+    "title": "Influence of Thermal Parameters on Small-Data Li-Ion Battery RUL Prediction",
+    "authors": "O. R. Bruj, A. Calborean, E. Bruj, O. Raita, V. Rednic, R. Gutt",
+    "venue": "Batteries 13(1), 4",
+    "url": "https://doi.org/10.3390/batteries0004700023",
+    "date": "2026-12-24"
+   },
+   {
     "title": "GDA-DETR: Global-Detail Semantic Alignment for Photovoltaic Cell Defect Detection",
     "authors": "S. Wang, Y. Zhou",
     "venue": "Engineering Research Express",
@@ -22669,6 +22798,13 @@
     "authors": "S. Deniz, B. Yağiz, Y. Altun",
     "venue": "Muş Alparslan Üniversitesi Fen Bilimleri Dergisi",
     "url": "https://doi.org/10.18586/msufbd.2044737",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Coupled effects of fast-charging protocols and state-of-charge windows on electrochemical aging and electrode microstructural degradation in commercial lithium-ion batteries",
+    "authors": "M. Zhiani, M. Moslemi, H. Gharibi",
+    "venue": "Journal of Energy Storage 189, 126476",
+    "url": "https://doi.org/10.1016/j.est.2026.126476",
     "date": "2026-12-24"
    },
    {
@@ -22957,27 +23093,6 @@
     "venue": "Solar Energy 324, 115474",
     "url": "https://doi.org/10.1016/j.solener.2026.115474",
     "date": "2026-12-18"
-   },
-   {
-    "title": "Explainable XGBoost for Lithium-Ion Battery State-of-Health Estimation Across Discharge Windows",
-    "authors": "J. Kim",
-    "venue": "International Journal of Research and Innovation in Applied Science 11(12), 398-402",
-    "url": "https://doi.org/10.51584/ijrias.2026.11120023",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Dual-branch feature fusion network with enhanced cuckoo catfish optimization for transformer fault diagnosis",
-    "authors": "X. Zhang, L. Zhang",
-    "venue": "Electric Power Systems Research 267, 114764",
-    "url": "https://doi.org/10.1016/j.epsr.2026.114764",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Digital twin-driven micromagnetic field inversion for ITSC fault diagnosis in power transformers",
-    "authors": "B. Wang, L. Wang",
-    "venue": "Scientific Reports",
-    "url": "https://doi.org/10.1038/s41598-026-80711-x",
-    "date": "2026-12-18"
    }
   ],
   "chip": [
@@ -23024,11 +23139,39 @@
     "date": "2026-12-29"
    },
    {
+    "title": "Semiconductor defect states through school-based delivery under Jamaica Conditions",
+    "authors": "M. Wachira",
+    "venue": "Peer-Reviewed Academic Research Journals 10(10)",
+    "url": "https://doi.org/10.83842/3mjzb276",
+    "date": "2026-12-28"
+   },
+   {
     "title": "An Improved Three-Source Fault-Tolerant Multilevel Inverter Topology",
     "authors": "M. Samiullah, M. D. Siddique, A. T. Al-Awami, S. Mekhilef",
     "venue": "IEEE Open Journal of the Industrial Electronics Society, 1-13",
     "url": "https://doi.org/10.1109/ojies.2026.3768354",
     "date": "2026-12-28"
+   },
+   {
+    "title": "AI-Based Real-Time PCB Defect Detection Using YOLOv5s-GhostConv",
+    "authors": "B. Dhanalakshmi, B. B, D. Gokul, V. M, V. D",
+    "venue": "IJIREEICE 14(12)",
+    "url": "https://doi.org/10.17148/ijireeice.2026.141220",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "EVOLUTION OF WAFER DEFECT DETECTION IN PHOTOLITHOGRAPHY: FROM CONVENTIONAL IMAGE PROCESSING TO DEEP LEARNING",
+    "authors": "N. A. Abdul Aziz, Z. Hussain, M. K. Osman, S. Z. Yahaya",
+    "venue": "International Journal of Innovation and Industrial Revolution 8(27), 1",
+    "url": "https://doi.org/10.35631/ijirev.827001",
+    "date": "2026-12-27"
+   },
+   {
+    "title": "DEEP LEARNING FOR WAFER DEFECT DETECTION AND CLASSIFICATION IN SEMICONDUCTOR PHOTOLITHOGRAPHY: A STRUCTURED REVIEW",
+    "authors": "N. A. Abdul Aziz, Z. Hussain, M. K. Osman, S. Z. Yahaya",
+    "venue": "International Journal of Innovation and Industrial Revolution 8(27), 42",
+    "url": "https://doi.org/10.35631/ijirev.827003",
+    "date": "2026-12-27"
    },
    {
     "title": "An Effective Voltage-Based Open-Circuit Fault Diagnosis Scheme for Five-Level Cascaded H-Bridge Inverters under Variable-Frequency Level-Shifted PWM",
@@ -23372,37 +23515,16 @@
     "venue": "IEEE Transactions on Power Electronics, 1-17",
     "url": "https://doi.org/10.1109/tpel.2026.3752957",
     "date": "2026-11-11"
-   },
-   {
-    "title": "Adaptive Physics-Informed Neural Network for Capacitor Remaining Useful Life Prediction in DC–DC Converters",
-    "authors": "H. Wang, X. Zhou, J. Hu, X. Kong, J. Pan",
-    "venue": "Electronics 15(21), 5170",
-    "url": "https://doi.org/10.3390/electronics15215170",
-    "date": "2026-11-09"
-   },
-   {
-    "title": "A hybrid DETR-YOLOv10 framework for PCB micro-defect detection",
-    "authors": "Y. Yu, X. Yang, B. Ren",
-    "venue": "Engineering Research Express 8(21), 215411",
-    "url": "https://doi.org/10.1088/2631-8695/aeb35a",
-    "date": "2026-11-09"
-   },
-   {
-    "title": "INT8-Quantized YOLOv8m for PCB Defect Detection on AMD Kria KV260: Accuracy and Deployment Performance Evaluation",
-    "authors": "İ. Budak, S. Bal, H. Korkmaz",
-    "venue": "Applied Sciences 16(21), 10965",
-    "url": "https://doi.org/10.3390/app162110965",
-    "date": "2026-11-05"
-   },
-   {
-    "title": "Diagnosis methods — or perhaps methods for solving inverse problems? On ambiguity groups and measurement accuracy in the diagnosis of linear analog circuit",
-    "authors": "P. Sidyk",
-    "venue": "International Journal of Electronics and Telecommunications 72(4), 1-7",
-    "url": "https://doi.org/10.24425/ijet.2026.6332",
-    "date": "2026-11-05"
    }
   ],
   "quant": [
+   {
+    "title": "Identifiability limits and optimal calibration in collisional quantum thermometry",
+    "authors": "S. Yu",
+    "venue": "Physics Letters A 606, 132490",
+    "url": "https://doi.org/10.1016/j.physleta.2026.132490",
+    "date": "2026-12-25"
+   },
    {
     "title": "Quantum Error Correction: From Stabilizer Codes to Fault-Tolerant Quantum Computing",
     "authors": "Z. Pan",
@@ -23711,6 +23833,1779 @@
     "url": "https://doi.org/10.1007/s10921-026-01420-z",
     "date": "2026-09-23"
    }
+  ]
+ },
+ "news": {
+  "sd": [
+   [
+    "Scientists discover a strange form of magnetism that exists in just one dimension",
+    "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+    1798421882
+   ],
+   [
+    "Scientists give robots glowing skin that lights up with every move",
+    "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+    1797337046
+   ],
+   [
+    "Diamonds aren’t forever at eight times the speed of sound",
+    "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+    1797221798
+   ],
+   [
+    "Time itself may have a tiny flaw that no clock can escape",
+    "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+    1797167600
+   ],
+   [
+    "New plastic uses atomic chaos to block heat without sacrificing strength",
+    "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+    1797081731
+   ],
+   [
+    "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+    "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+    1796817856
+   ],
+   [
+    "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+    "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+    1796425751
+   ],
+   [
+    "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+    "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+    1796128935
+   ],
+   [
+    "This bullet-stopping metal foam could make cars dramatically safer",
+    "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+    1796042740
+   ],
+   [
+    "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+    "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+    1795957639
+   ],
+   [
+    "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+    "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+    1795951607
+   ],
+   [
+    "Scientists create stunning, non-fading paint without a single pigment",
+    "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+    1795872857
+   ],
+   [
+    "Harvard’s tiny UV light chip could help shrink quantum computers",
+    "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+    1795749740
+   ],
+   [
+    "Interstellar solar sails hit a bizarre problem at 75% of light speed",
+    "https://www.sciencedaily.com/releases/2026/11/261120071305.htm",
+    1795348769
+   ],
+   [
+    "CERN scientists finally find evidence of a particle decay so rare it took 40 years to detect",
+    "https://www.sciencedaily.com/releases/2026/11/261119194530.htm",
+    1795177403
+   ],
+   [
+    "A material just one atom thick reveals a strange quantum secret",
+    "https://www.sciencedaily.com/releases/2026/11/261115085554.htm",
+    1794878739
+   ],
+   [
+    "The secret to building Moon bases may be hiding in emergency blankets",
+    "https://www.sciencedaily.com/releases/2026/11/261115085549.htm",
+    1794801061
+   ],
+   [
+    "Physicists defy expectations by controlling the magnetic heart of a single atom",
+    "https://www.sciencedaily.com/releases/2026/11/261114202232.htm",
+    1794797762
+   ]
+  ],
+  "mm": [
+   [
+    "MIT community members elected to the National Academy of Inventors for 2026",
+    "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+    1797970500
+   ],
+   [
+    "Study opens a route toward more sustainable ammonia production",
+    "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+    1797847200
+   ],
+   [
+    "Four MIT students named 2027 Marshall Scholars",
+    "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218",
+    1797613200
+   ],
+   [
+    "Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research",
+    "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
+    1797543600
+   ],
+   [
+    "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91",
+    "https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214",
+    1797278400
+   ],
+   [
+    "Following the question",
+    "https://news.mit.edu/2026/following-the-question-ellen-roche-1207",
+    1796680500
+   ],
+   [
+    "Physicists “squeeze” the largest object yet, approaching a quantum state",
+    "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+    1796637600
+   ],
+   [
+    "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
+    "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
+    1796238000
+   ],
+   [
+    "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+    "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+    1796072400
+   ],
+   [
+    "New approach enables physically consistent AI models of chaotic systems",
+    "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
+    1795204800
+   ],
+   [
+    "Ultrasound imaging without the gel",
+    "https://news.mit.edu/2026/ultrasound-imaging-without-gel-1119",
+    1795114800
+   ],
+   [
+    "Building blocks for a greener skyline",
+    "https://news.mit.edu/2026/building-blocks-for-greener-skyline-miana-smith-1118",
+    1794978000
+   ],
+   [
+    "MIT School of Engineering faculty and staff receive awards in summer 2026",
+    "https://news.mit.edu/2026/mit-engineering-faculty-staff-receive-awards-summer-2026-1116",
+    1794861900
+   ]
+  ],
+  "pw": [
+   [
+    "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
+    "https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity/",
+    1798491391
+   ],
+   [
+    "Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online",
+    "https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online/",
+    1798478277
+   ],
+   [
+    "AI Has an Electricity Problem and AI Can Help Solve It",
+    "https://www.powermag.com/ai-has-an-electricity-problem-and-ai-can-help-solve-it/",
+    1798467064
+   ],
+   [
+    "Why U.S. Power Forecasting Requires a New Approach to PPA Data",
+    "https://www.powermag.com/why-u-s-power-forecasting-requires-a-new-approach-to-ppa-data/",
+    1798467022
+   ],
+   [
+    "POWER Digest [January 2027]",
+    "https://www.powermag.com/power-digest-january-2027/",
+    1798466978
+   ],
+   [
+    "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
+    "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+    1798410728
+   ],
+   [
+    "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+    "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+    1798128129
+   ],
+   [
+    "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+    "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
+    1798126079
+   ],
+   [
+    "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
+    "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+    1798069751
+   ],
+   [
+    "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
+    "https://www.powermag.com/kairos-power-secures-omterra-turbine-manufacturing-capacity-for-hermes-2-nuclear-plant/",
+    1798046259
+   ]
+  ],
+  "pv": [
+   [
+    "German researchers propose new designs for more sustainable, repairable solar modules",
+    "https://www.pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules/",
+    1798539300
+   ],
+   [
+    "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
+    "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
+    1798538400
+   ],
+   [
+    "Irrigation pumps soak up surplus PV and cut curtailment by 90%",
+    "https://www.pv-magazine.com/2026/12/29/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/",
+    1798536600
+   ],
+   [
+    "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
+    "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings/",
+    1798533900
+   ],
+   [
+    "Flat Glass plans solar glass factory in Oman",
+    "https://www.pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman/",
+    1798533580
+   ],
+   [
+    "Bangladesh launches EPC tender for 442 MW solar-plus-storage project",
+    "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/",
+    1798532975
+   ],
+   [
+    "How plug-in solar captured the American imagination in 2026",
+    "https://www.pv-magazine.com/2026/12/29/how-plug-in-solar-captured-the-american-imagination-in-2026/",
+    1798532439
+   ],
+   [
+    "Power models may underestimate losses in bifacial solar modules",
+    "https://www.pv-magazine.com/2026/12/29/conventional-power-prediction-models-may-underestimate-bifacial-solar-module-losses-study-finds/",
+    1798531200
+   ],
+   [
+    "US solar manufacturer reshores specialty modules for off-grid use",
+    "https://www.pv-magazine.com/2026/12/29/us-solar-manufacturer-reshores-specialty-modules-for-off-grid-use/",
+    1798528500
+   ],
+   [
+    "The Middle East’s energy sovereignty play",
+    "https://www.pv-magazine.com/2026/12/29/the-middle-easts-energy-sovereignty-play/",
+    1798520400
+   ]
+  ],
+  "es": [
+   [
+    "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
+    "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+    1798096179
+   ],
+   [
+    "A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
+    "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
+    1798095495
+   ],
+   [
+    "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+    "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
+    1798092460
+   ],
+   [
+    "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
+    "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
+    1798037931
+   ],
+   [
+    "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
+    "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
+    1798033085
+   ],
+   [
+    "NeoVolta signs 9GWh supply agreement with US SK On subsidiary",
+    "https://www.energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary/",
+    1798031956
+   ],
+   [
+    "Best of ESN Premium in 2026",
+    "https://www.energy-storage.news/best-of-esn-premium-in-2026/",
+    1798031177
+   ],
+   [
+    "A year in Energy-Storage.news exclusive Guest Blogs, Part One: January to June 2026",
+    "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-one-january-to-june-2026/",
+    1798020995
+   ],
+   [
+    "Hithium announces new BESS for LDES era: an analysis and comparison",
+    "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison/",
+    1798020524
+   ],
+   [
+    "India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says",
+    "https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
+    1798018061
+   ],
+   [
+    "Global BESS deployments: down 5% in November, but up 41% year-to-date",
+    "https://www.energy-storage.news/global-bess-deployments-down-5-in-november-but-up-41-year-to-date/",
+    1797951921
+   ],
+   [
+    "A new day for the energy transition",
+    "https://www.energy-storage.news/a-new-day-for-the-energy-transition/",
+    1797951229
+   ],
+   [
+    "Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states",
+    "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states/",
+    1797948436
+   ],
+   [
+    "Energy-Storage.news most-read news stories of 2026",
+    "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026/",
+    1797940648
+   ],
+   [
+    "BESS is ‘a success story being failed by GB market design’",
+    "https://www.energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design/",
+    1797936525
+   ],
+   [
+    "CATL sues Pentagon over ‘Chinese military company’ designation",
+    "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation/",
+    1797913398
+   ],
+   [
+    "LEAG and HyperStrong partner for second 1.6GWh BESS in Germany",
+    "https://www.energy-storage.news/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany/",
+    1797864268
+   ],
+   [
+    "Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS",
+    "https://www.energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess/",
+    1797861851
+   ]
+  ],
+  "wn": [
+   [
+    "Nuclear energy's key moments in 2026",
+    "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026",
+    1798041956
+   ],
+   [
+    "Work on first Hualong One 2.0 demonstration unit progresses",
+    "https://www.world-nuclear-news.org/articles/work-on-first-hualong-one-20-demonstration-unit-progresses",
+    1798026362
+   ],
+   [
+    "BWXT to 'nearly quadruple' TRISO capacity at Virginia plant",
+    "https://www.world-nuclear-news.org/articles/bwxt-to-quadruple-triso-capacity-at-virginia-plant",
+    1798025493
+   ],
+   [
+    "Plant uprates expected to add 1,049 MW to US grid",
+    "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
+    1798021839
+   ],
+   [
+    "Dutch state acquires majority stake in EPZ",
+    "https://www.world-nuclear-news.org/articles/dutch-state-acquires-majority-stake-in-epz",
+    1798019974
+   ],
+   [
+    "Kairos 'reserves' Omterra turbine production capacity",
+    "https://www.world-nuclear-news.org/articles/kairos-reserves-omterra-turbine-production-capacity",
+    1798012942
+   ],
+   [
+    "Nukem and UzAtom form joint venture",
+    "https://www.world-nuclear-news.org/articles/nukem-and-uzatom-form-joint-venture",
+    1797953732
+   ],
+   [
+    "Pre-licence milestones for Orano's US enrichment project",
+    "https://www.world-nuclear-news.org/articles/pre-licence-milestones-for-oranos-us-enrichment-project",
+    1797953474
+   ],
+   [
+    "Czech measures meet EU state aid rules, European Commission concludes",
+    "https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
+    1797950333
+   ],
+   [
+    "Peab to help develop SEALER reactor buildings",
+    "https://www.world-nuclear-news.org/articles/peab-to-help-develop-sealer-reactor-buildings",
+    1797941138
+   ],
+   [
+    "Akkuyu units mark construction landmarks",
+    "https://www.world-nuclear-news.org/articles/akkuyu-units-mark-construction-landmarks",
+    1797936141
+   ],
+   [
+    "First criticality for MARVEL research reactor",
+    "https://www.world-nuclear-news.org/articles/first-criticality-for-marvel-research-reactor",
+    1797867973
+   ],
+   [
+    "Fuel loading under way for Sanmen 3",
+    "https://www.world-nuclear-news.org/articles/fuel-loading-under-way-for-sanmen-3",
+    1797860640
+   ],
+   [
+    "Amazon, Vistra, X-energy announce Pennsylvania SMR project",
+    "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
+    1797860524
+   ],
+   [
+    "EDF awards civil engineering contract for EPR2 construction",
+    "https://www.world-nuclear-news.org/articles/edf-awards-engineering-contract-for-epr2-construction",
+    1797857504
+   ],
+   [
+    "Proposals invited for SMR project in Argentina",
+    "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
+    1797854236
+   ],
+   [
+    "Taipower applies to restart second nuclear power plant",
+    "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
+    1797607416
+   ],
+   [
+    "US data centre developer to evaluate Xe-100 deployment",
+    "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
+    1797596483
+   ]
+  ],
+  "ia": [
+   [
+    "Update 381 – IAEA Director General Statement on Situation in Ukraine",
+    "https://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+    1798050237
+   ],
+   [
+    "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
+    "https://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation",
+    1798020000
+   ],
+   [
+    "The IAEA in 2026",
+    "https://www.iaea.org/newscenter/multimedia/videos/the-iaea-in-2026",
+    1797842773
+   ],
+   [
+    "Sudan Restores Cancer Treatment with IAEA Support",
+    "https://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
+    1797753606
+   ],
+   [
+    "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+    "https://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
+    1797587835
+   ],
+   [
+    "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
+    "https://www.iaea.org/newscenter/news/iaea-supports-introduction-of-improved-wheat-varieties-in-egypt",
+    1797511942
+   ],
+   [
+    "What is Radiation?",
+    "https://www.iaea.org/newscenter/news/what-is-radiation",
+    1797319800
+   ],
+   [
+    "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
+    "https://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
+    1797267651
+   ],
+   [
+    "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
+    "https://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
+    1797259589
+   ],
+   [
+    "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
+    "https://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
+    1797239054
+   ],
+   [
+    "Lebanon Makes Steady Progress in Cancer Control, Review Finds",
+    "https://www.iaea.org/newscenter/news/lebanon-makes-steady-progress-in-cancer-control-review-finds",
+    1797237060
+   ],
+   [
+    "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+    "https://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+    1797004200
+   ],
+   [
+    "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+    "https://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+    1797003000
+   ],
+   [
+    "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+    "https://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
+    1796991583
+   ],
+   [
+    "Update 379 – IAEA Director General Statement on Situation in Ukraine",
+    "https://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+    1796921950
+   ]
+  ],
+  "ce": [
+   [
+    "ITT Flow Technologies expands pump manufacturing in China",
+    "https://www.chemengonline.com/itt-flow-technologies-expands-pump-manufacturing-in-china/",
+    1798037544
+   ],
+   [
+    "Vitol to acquire 50% of SK Incheon Petrochem from SK Innovation for $680 million",
+    "https://www.chemengonline.com/vitol-to-acquire-50-of-sk-incheon-petrochem-from-sk-innovation-for-680-million/",
+    1797985168
+   ],
+   [
+    "Toray and AEMC form polyimide JV in Taiwan for semiconductor manufacturing",
+    "https://www.chemengonline.com/toray-and-aemc-form-polyimide-jv-in-taiwan-for-semiconductor-manufacturing/",
+    1797985073
+   ],
+   [
+    "Nextchem announces new project awards in Asia and Egypt",
+    "https://www.chemengonline.com/nextchem-announces-new-project-awards-in-asia-and-egypt/",
+    1797954333
+   ],
+   [
+    "Plug Power to supply electrolyzers for Trafford Green Hydrogen project in the U.K.",
+    "https://www.chemengonline.com/plug-power-to-supply-electrolyzers-for-trafford-green-hydrogen-project-in-the-u-k/",
+    1797953864
+   ],
+   [
+    "SunHydrogen brings all 16 hydrogen panels online at Austin pilot plant",
+    "https://www.chemengonline.com/sunhydrogen-brings-all-16-hydrogen-panels-online-at-austin-pilot-plant/",
+    1797953715
+   ],
+   [
+    "DuPont to acquire packaging manufacturer Nelipak",
+    "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/",
+    1797953573
+   ],
+   [
+    "Triton Hydrogen opens R&D facility in the U.K.",
+    "https://www.chemengonline.com/triton-hydrogen-opens-rd-facility-in-the-u-k/",
+    1797948465
+   ],
+   [
+    "Aduro and Coperion test full-scale equipment for Netherlands waste-plastics recycling plant",
+    "https://www.chemengonline.com/aduro-and-coperion-test-full-scale-equipment-for-netherlands-waste-plastics-recycling-plant/",
+    1797870601
+   ],
+   [
+    "Evonik to source renewable hydrogen from new 5-MW electrolyzer at Rheinfelden site",
+    "https://www.chemengonline.com/evonik-to-source-renewable-hydrogen-from-new-5-mw-electrolyzer-at-rheinfelden-site/",
+    1797870328
+   ]
+  ],
+  "ss": [
+   [
+    "The Top 5 Semiconductor Stories of 2026",
+    "https://spectrum.ieee.org/top-semiconductor-news-2026",
+    1798466402
+   ],
+   [
+    "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "https://spectrum.ieee.org/analog-ai-chips",
+    1798297202
+   ],
+   [
+    "The Top 6 Tech Policy Stories of 2026",
+    "https://spectrum.ieee.org/top-tech-policy-news-2026",
+    1797868802
+   ],
+   [
+    "China’s Memory-Chip Makers Will Take on the World in 2027",
+    "https://spectrum.ieee.org/chinese-memory-industry",
+    1797865202
+   ],
+   [
+    "The Backside of Future Chips Will Do More Than Deliver Power",
+    "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+    1797535565
+   ],
+   [
+    "Could Hardwired Hardware Pause Frontier AI Development?",
+    "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+    1797516001
+   ],
+   [
+    "The Future of Transistor Wires Is the Topological Conductor",
+    "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+    1796407201
+   ],
+   [
+    "Glenn Zorpette: The Editor Who Went to See for Himself",
+    "https://spectrum.ieee.org/glenn-zorpette-retires",
+    1796133601
+   ],
+   [
+    "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+    "https://spectrum.ieee.org/sram-memory-z2ram",
+    1795269602
+   ],
+   [
+    "Advanced Metrology for Defect Detection, Tool Health, and Semiconductor Yield Enhancement",
+    "https://event.on24.com/wcc/mr/7058967/655F0A675F5C3415546D597247025DA8?utm_source=evident122&utm_medium=IEEE&utm_campaign=series1",
+    1794826803
+   ]
+  ],
+  "ee": [
+   [
+    "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
+    "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
+    1798534800
+   ],
+   [
+    "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+    "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
+    1798473600
+   ],
+   [
+    "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+    "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+    1798449342
+   ],
+   [
+    "What Do You Want to Build This Holiday?",
+    "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+    1798132582
+   ],
+   [
+    "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+    "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+    1798113953
+   ],
+   [
+    "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
+    "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
+    1798102800
+   ],
+   [
+    "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+    "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+    1798066800
+   ],
+   [
+    "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+    "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
+    1798038835
+   ],
+   [
+    "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
+    "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+    1798030800
+   ],
+   [
+    "Four Giants and a Wedding",
+    "https://www.eetimes.com/four-giants-and-a-wedding/",
+    1797987600
+   ]
+  ],
+  "qi": [
+   [
+    "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
+    "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+    1798536175
+   ],
+   [
+    "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
+    "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+    1798449131
+   ],
+   [
+    "Where Is Quantum Headed in 2027? We Asked the Experts",
+    "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+    1798448227
+   ],
+   [
+    "Guest Post: Quantum Computing Predictions for 2027",
+    "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/",
+    1798444800
+   ],
+   [
+    "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+    "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+    1798290250
+   ],
+   [
+    "TQI’s Top Quantum Research Stories of 2026",
+    "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
+    1798113652
+   ],
+   [
+    "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
+    "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
+    1798112500
+   ],
+   [
+    "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+    "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+    1798038340
+   ],
+   [
+    "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+    "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+    1798018957
+   ],
+   [
+    "AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins",
+    "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure/",
+    1798009200
+   ]
+  ],
+  "qr": [
+   [
+    "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem",
+    "https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/",
+    1798489118
+   ],
+   [
+    "Podcast with Sanket Deshpande & Aishwarya Das, Cofounders of Dirac Labs",
+    "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs/",
+    1798484218
+   ],
+   [
+    "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure",
+    "https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/",
+    1798334184
+   ],
+   [
+    "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027",
+    "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027/",
+    1798333411
+   ],
+   [
+    "USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration",
+    "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration/",
+    1798330582
+   ],
+   [
+    "Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Single Optical Nanofiber",
+    "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber/",
+    1798329186
+   ],
+   [
+    "448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the World’s First Commercial Quantum Computing Solution",
+    "https://quantumcomputingreport.com/448th-supply-chain-management-wing-quantum-research-sciences-and-ibm-achieve-historic-milestone-deployment-of-the-worlds-first-commercial-quantum-computing-solution/",
+    1797982025
+   ],
+   [
+    "Zurich Instruments to Supply ZQCS Control System with Real-Time Branching for 150-Qubit UK ProQure Testbed",
+    "https://quantumcomputingreport.com/zurich-instruments-to-supply-zqcs-control-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed/",
+    1797981997
+   ],
+   [
+    "IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation",
+    "https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation/",
+    1797981555
+   ],
+   [
+    "Quantum Art and MegazoneCloud Partner to Bring Trapped-Ion Quantum Computing to South Korea",
+    "https://quantumcomputingreport.com/quantum-art-and-megazonecloud-partner-to-bring-trapped-ion-quantum-computing-to-south-korea/",
+    1797980096
+   ]
+  ],
+  "sr": [
+   [
+    "Video Friday: Happy Robot Holidays 2026!",
+    "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+    1798218002
+   ],
+   [
+    "Humanoid Robots Take a Step Back From Legs",
+    "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    1798120803
+   ],
+   [
+    "The Top 5 Robotics Stories of 2026",
+    "https://spectrum.ieee.org/top-robots-stories-2026",
+    1798038002
+   ],
+   [
+    "Video Friday: All-Terrain Quadruped Rocks Arms",
+    "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+    1797615001
+   ],
+   [
+    "Ping-Pong Robot Is a Breakthrough for Humanoids",
+    "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+    1797433202
+   ],
+   [
+    "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    1797325202
+   ],
+   [
+    "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+    "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+    1797010202
+   ],
+   [
+    "Russia Wants to Protect Its Data Centers From Drone Attacks",
+    "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+    1796734801
+   ],
+   [
+    "The Ups and Downs of Robot Sounds",
+    "https://spectrum.ieee.org/robot-sounds",
+    1796479201
+   ],
+   [
+    "Video Friday: The Robot You’ll Want to Hug",
+    "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    1796403601
+   ],
+   [
+    "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+    "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+    1795618803
+   ],
+   [
+    "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+    "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+    1795195803
+   ],
+   [
+    "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+    "https://spectrum.ieee.org/telesurgery-stroke",
+    1794837602
+   ],
+   [
+    "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+    "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+    1794823201
+   ],
+   [
+    "Why Skydio Built a Lopsided Drone",
+    "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
+    1794751202
+   ]
+  ],
+  "rr": [
+   [
+    "10 most popular robotics stories of 2026",
+    "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+    1798488190
+   ],
+   [
+    "Robotics Summit 2027 call for speakers ends Dec. 30",
+    "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+    1798477461
+   ],
+   [
+    "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot",
+    "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+    1798057609
+   ],
+   [
+    "Why scaling robotics in 2027 requires more than AI",
+    "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
+    1797966023
+   ],
+   [
+    "Five Pillars of Successful Robotics Adoption",
+    "https://www.therobotreport.com/five-pillars-of-successful-robotics-adoption/",
+    1797963680
+   ],
+   [
+    "The 2026 robotics year in review",
+    "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
+    1797874360
+   ],
+   [
+    "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+    "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+    1797626644
+   ],
+   [
+    "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+    "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+    1797535113
+   ],
+   [
+    "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+    "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+    1797524858
+   ],
+   [
+    "How to win your first customers in robotics",
+    "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+    1797522953
+   ],
+   [
+    "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+    "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+    1797464143
+   ],
+   [
+    "The best of times, the worst of times: robotics investing in 2026",
+    "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+    1797453466
+   ],
+   [
+    "Human delivery drivers are showing Spot the way",
+    "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+    1797368916
+   ],
+   [
+    "ABB wants AI developers to put its robots to work",
+    "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+    1797357073
+   ],
+   [
+    "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+    "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
+    1797343200
+   ]
+  ],
+  "ms": [
+   [
+    "Iran Designates Royal Australian Navy As Terrorist Organisation In Retaliation For IRGC Listing",
+    "https://www.marineinsight.com/iran-designates-royal-australian-navy-terrorist/?utm_source=rss&utm_medium=rss&utm_campaign=iran-designates-royal-australian-navy-terrorist",
+    1798462754
+   ],
+   [
+    "2 Russia-Linked Shadow Fleet Tankers Spotted Circling Over Undersea Cable Linking UK And Faroe Islands",
+    "https://www.marineinsight.com/shadow-fleet-tankers-shefa-2-cable-faroe/?utm_source=rss&utm_medium=rss&utm_campaign=shadow-fleet-tankers-shefa-2-cable-faroe",
+    1798462750
+   ],
+   [
+    "Oil From South Korean Tanker Collision Spreads To Jeju Waters As 422,000 Litres Leak Into Sea",
+    "https://www.marineinsight.com/oil-spill-jeju-tanker-collision-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=oil-spill-jeju-tanker-collision-south-korea",
+    1798462747
+   ],
+   [
+    "IMO Confirms Death Of 2 Seafarers Aboard Oil Tanker Al Tarf Struck Off Oman",
+    "https://www.marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman/?utm_source=rss&utm_medium=rss&utm_campaign=al-tarf-tanker-two-seafarers-dead-oman",
+    1798462507
+   ],
+   [
+    "Indonesian Ferry Carrying 718 People Runs Aground Amid Strong Winds And High Waves",
+    "https://www.marineinsight.com/indonesian-ferry-718-people-runs-aground/?utm_source=rss&utm_medium=rss&utm_campaign=indonesian-ferry-718-people-runs-aground",
+    1798462207
+   ],
+   [
+    "Australia’s Last Lighthouse Supply Ship MV Cape Don Lifted Out Of Sydney Harbour Over Sinking Risk",
+    "https://www.marineinsight.com/australia-last-lighthouse-supply-ship-cape-don/?utm_source=rss&utm_medium=rss&utm_campaign=australia-last-lighthouse-supply-ship-cape-don",
+    1798461905
+   ],
+   [
+    "US Navy’s Expeditionary Sea Base Spotted Off Cuba Amid Rising Tensions",
+    "https://www.marineinsight.com/us-expeditionary-sea-base-spotted-off-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=us-expeditionary-sea-base-spotted-off-cuba",
+    1798461602
+   ],
+   [
+    "UK’s Most Advanced Anti-Submarine Warship HMS Glasgow Suffers Flooding At Shipyard",
+    "https://www.marineinsight.com/hms-glasgow-suffers-flooding-shipyard/?utm_source=rss&utm_medium=rss&utm_campaign=hms-glasgow-suffers-flooding-shipyard",
+    1798461306
+   ],
+   [
+    "Dominican Republic Seizes 70,200 Gallons Of Diesel From Cuba-Bound Ship",
+    "https://www.marineinsight.com/dominican-republic-seizes-cuba-bound-diesel/?utm_source=rss&utm_medium=rss&utm_campaign=dominican-republic-seizes-cuba-bound-diesel",
+    1798461009
+   ],
+   [
+    "Saudi-Led Coalition Acts Against 4 More Ships Accused Of Supplying Houthis At Yemen’s Ras Isa Port",
+    "https://www.marineinsight.com/saudi-coalition-four-ships-ras-isa-houthis/?utm_source=rss&utm_medium=rss&utm_campaign=saudi-coalition-four-ships-ras-isa-houthis",
+    1798460708
+   ],
+   [
+    "255 New BYD Cars Burn At Spanish Port After Storm Diane Batters Gijón",
+    "https://www.marineinsight.com/byd-cars-burn-gijon-port-storm/?utm_source=rss&utm_medium=rss&utm_campaign=byd-cars-burn-gijon-port-storm",
+    1798460407
+   ],
+   [
+    "China Coast Guard Finds 230 Kg Of Suspected Cocaine On Malaysian Yacht After Engine Failure",
+    "https://www.marineinsight.com/china-coast-guard-suspected-cocaine-malaysian-yacht/?utm_source=rss&utm_medium=rss&utm_campaign=china-coast-guard-suspected-cocaine-malaysian-yacht",
+    1798460015
+   ],
+   [
+    "Captain And Chief Engineer Of Sunken MSC Elsa 3 Allowed To Leave India After 19 Months",
+    "https://www.marineinsight.com/msc-elsa-3-captain-chief-engineer-leave-india/?utm_source=rss&utm_medium=rss&utm_campaign=msc-elsa-3-captain-chief-engineer-leave-india",
+    1798273207
+   ],
+   [
+    "Spain Removes All 7,000 Tonnes Of Diesel From Capsized Tanker Med Emre",
+    "https://www.marineinsight.com/med-emre-diesel-removed-cartagena/?utm_source=rss&utm_medium=rss&utm_campaign=med-emre-diesel-removed-cartagena",
+    1798273190
+   ],
+   [
+    "Fake-Flagged Container Ship Abandoned With $100,000 In Unpaid Crew Wages Leaves Chinese Waters",
+    "https://www.marineinsight.com/china-closes-probe-abandoned-ship-jin-hai-star/?utm_source=rss&utm_medium=rss&utm_campaign=china-closes-probe-abandoned-ship-jin-hai-star",
+    1798273164
+   ]
+  ],
+  "sp": [
+   [
+    "Norway’s Eitzen hands shipping reins to next generation",
+    "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/",
+    1798480627
+   ],
+   [
+    "Top Ships cashes in on sole suezmax",
+    "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/",
+    1798478112
+   ],
+   [
+    "Cyan Sentinel takes offshore orderbook to seven",
+    "https://splash247.com/cyan-sentinel-takes-offshore-orderbook-to-seven/",
+    1798477527
+   ],
+   [
+    "Cadeler lines up two vessels for European foundation job",
+    "https://splash247.com/cadeler-lines-up-two-vessels-for-european-foundation-job/",
+    1798477011
+   ],
+   [
+    "Seagems builds on Brazilian contract haul",
+    "https://splash247.com/seagems-builds-on-brazilian-contract-haul/",
+    1798476839
+   ],
+   [
+    "South Korea sweetens newbuild financing for smaller shipowners",
+    "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/",
+    1798445681
+   ],
+   [
+    "Wilson goes bigger with Indian newbuild quartet",
+    "https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet/",
+    1798445260
+   ],
+   [
+    "ADNOC L&S splashes $525m on VLGC quartet",
+    "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
+    1798444861
+   ],
+   [
+    "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+    "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+    1798127058
+   ],
+   [
+    "Eldorado Drilling strikes deal for SFL semisub",
+    "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+    1798126811
+   ]
+  ],
+  "ek": [
+   [
+    "Patent drawings may show the next Ferrari EV – and it is NOTHING like the Luce",
+    "https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/",
+    1798509530
+   ],
+   [
+    "The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?",
+    "https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals/",
+    1798496351
+   ],
+   [
+    "Chevy’s bigger electric SUV could be running out of time",
+    "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/",
+    1798489341
+   ],
+   [
+    "Ireland just broke its wind power record – but there’s a catch",
+    "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/",
+    1798489212
+   ],
+   [
+    "The UK’s largest offshore wind turbines just came online",
+    "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
+    1798486421
+   ],
+   [
+    "Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more",
+    "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit/",
+    1798484400
+   ],
+   [
+    "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less",
+    "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
+    1798483325
+   ],
+   [
+    "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
+    "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
+    1798479376
+   ],
+   [
+    "Tesla still doesn’t know how much compute self-driving needs",
+    "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
+    1798476696
+   ],
+   [
+    "Toyota reveals a closer look at the next Corolla [Video]",
+    "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/",
+    1798472369
+   ],
+   [
+    "These were the absolute biggest e-bike news stories of the year",
+    "https://electrek.co/2026/12/28/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year/",
+    1798471619
+   ],
+   [
+    "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
+    "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/",
+    1798470005
+   ],
+   [
+    "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+    "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+    1798467288
+   ],
+   [
+    "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
+    "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/",
+    1798465822
+   ],
+   [
+    "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+    "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+    1798408415
+   ],
+   [
+    "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+    "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/",
+    1798397230
+   ],
+   [
+    "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+    "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+    1798389400
+   ],
+   [
+    "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+    "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+    1798384282
+   ]
+  ],
+  "sf": [
+   [
+    "The VC-25A Air Force One Has A Medical Suite, 2 Galleys & Room For Over 70 Passengers",
+    "https://simpleflying.com/vc-25a-air-force-one-medical-suite-2-galleys-room-over-70-passengers/",
+    1798534820
+   ],
+   [
+    "Here's Why Australia Canceled Its Order For F-35 Fighter Jets",
+    "https://simpleflying.com/why-australia-canceled-order-f-35-jets/",
+    1798531220
+   ],
+   [
+    "52 Million Passengers At An Airport Built For 35 Million: My Experience Flying Through Manila",
+    "https://simpleflying.com/manila-airport-trip-report/",
+    1798524020
+   ],
+   [
+    "American Airlines Boeing 737 Stranded In Cuba By FAA Ban Hours Before Its Flight Home",
+    "https://simpleflying.com/american-airlines-boeing-737-stranded-cuba-faa-airspace-ban/",
+    1798516584
+   ],
+   [
+    "The 5 Most Advanced Military Drones In Service Today",
+    "https://simpleflying.com/the-5-most-advanced-military-drones-in-service-today/",
+    1798507821
+   ],
+   [
+    "The Most-Produced American Supersonic Military Aircraft Could Be Retired By The New Decade After 70 Years Of Flying",
+    "https://simpleflying.com/most-produced-american-supersonic-military-aircraft-retired-new-decade-70-years-flying/",
+    1798506020
+   ],
+   [
+    "Delta A330 Aborts Landing 2 Times In Boston Before Diverting To Detroit With Instrument Failure",
+    "https://simpleflying.com/delta-a330-aborts-landing-2-boston-diverts-detroit-instrument-failure/",
+    1798505690
+   ],
+   [
+    "Delta A330 Spends Nearly 9 Hours In The Air After 2 Nor'easter Go-Arounds & Radio Altimeter Fault",
+    "https://simpleflying.com/delta-a330-dublin-boston-go-arounds-noreaster-detroit-diversion/",
+    1798504396
+   ],
+   [
+    "Nearly 50% Of Singapore Airlines A380 Fleet Hit By Christmas Chaos As Diversions & Cancellations Disrupt Thousands",
+    "https://simpleflying.com/singapore-airlines-a380-christmas-chaos-diversions-cancellations-disrupt-thousands/",
+    1798497419
+   ],
+   [
+    "Northrop Grumman Built Just 21 B-2 Spirit Bombers & The US Air Force Still Flies 19",
+    "https://simpleflying.com/northop-grumman-built-21-b-2-spirit-bombers-us-air-force-still-flies-19/",
+    1798495221
+   ]
+  ],
+  "at": [
+   [
+    "‘The industry is entering a critical phase.’ Vaeridion CEO on new funding round",
+    "https://www.aerotime.aero/articles/the-industry-is-entering-a-critical-phase-vaeridion-ceo-on-new-funding-round",
+    1798518720
+   ],
+   [
+    "Lufthansa cabin crew reject labor deal despite promise of 1,000 new jobs",
+    "https://www.aerotime.aero/articles/lufthansa-cabin-crew-reject-labor-deal-1000-jobs",
+    1798499069
+   ],
+   [
+    "Secret study finds US Air Force was unprepared for war with Iran",
+    "https://www.aerotime.aero/articles/us-air-force-iran-war-secret-rand-study",
+    1798497414
+   ],
+   [
+    "FAA extends Cuba flight ban as disruption spreads across Caribbean",
+    "https://www.aerotime.aero/articles/faa-extends-cuba-flight-ban-caribbean-travel-disruption",
+    1798480398
+   ],
+   [
+    "US F-35 fighter jets strike naval shipyard in Cuba, FAA restricts flights",
+    "https://www.aerotime.aero/articles/usaf-f35-fighter-jets-strike-cuba-havana-shipyard",
+    1798457008
+   ],
+   [
+    "UPDATED: Finnish F/A-18 fighter shot down a likely Russian missile over central Finland",
+    "https://www.aerotime.aero/articles/finnish-f-a-18-fighter-shoots-down-unidentified-aircraft-over-central-finland",
+    1798450320
+   ],
+   [
+    "FLYR’s product chief on building Riyadh Air’s retailing from scratch: video",
+    "https://www.aerotime.aero/articles/flyrs-product-chief-on-building-riyadh-airs-retailing-from-scratch-video",
+    1798445484
+   ],
+   [
+    "Air India plans to double its international services out of Mumbai",
+    "https://www.aerotime.aero/articles/air-india-plans-to-double-its-international-services-out-of-mumbai",
+    1798111784
+   ],
+   [
+    "ITA Airways settles $96 million loan early buoyed by progressive two years",
+    "https://www.aerotime.aero/articles/ita-airways-settles-96-million-loan-early-buoyed-by-progressive-two-years",
+    1798109624
+   ],
+   [
+    "Elon Musk’s SpaceX concedes Ukraine’s Starlink access was constrained",
+    "https://www.aerotime.aero/articles/elon-musk-spacex-ukraine-starlink-access-constrained",
+    1798105357
+   ],
+   [
+    "The most memorable (and forgettable) Christmas aircraft liveries and designs",
+    "https://www.aerotime.aero/articles/christmas-themed-liveries-festive",
+    1798084860
+   ],
+   [
+    "JetBlue offers $250K lottery to employees who don’t call in sick over holidays",
+    "https://www.aerotime.aero/articles/jetblue-250k-employee-lottery-holiday-attendance",
+    1798058319
+   ],
+   [
+    "Norse Atlantic’s UK collapse leaves creditors facing $171M shortfall",
+    "https://www.aerotime.aero/articles/norse-atlantic-uk-collapse-creditors-171-million",
+    1798057137
+   ],
+   [
+    "EVA Air to buy 16 Boeing 787-9 Dreamliners in deal worth up to $6.76B",
+    "https://www.aerotime.aero/articles/eva-air-boeing-787-9-dreamliner-order-16-aircraft",
+    1798055475
+   ],
+   [
+    "Over 2,000 pounds of potatoes carried on Alaska’s first Boise-Honolulu flight",
+    "https://www.aerotime.aero/articles/over-2000-pounds-of-potatoes-carried-on-alaskas-first-boise-honolulu-flight",
+    1798037823
+   ],
+   [
+    "American Airlines drops holiday accessory ban for flight attendants after uproar",
+    "https://www.aerotime.aero/articles/american-airlines-drops-holiday-accessory-ban-for-flight-attendants-after-uproar",
+    1798032343
+   ],
+   [
+    "Three killed in Pyrenees helicopter crash during avalanche risk inspection",
+    "https://www.aerotime.aero/articles/three-killed-in-pyrenees-helicopter-crash-during-avalanche-risk-inspection",
+    1798030563
+   ],
+   [
+    "airBaltic receives second multi-million finance injection following US approval",
+    "https://www.aerotime.aero/articles/airbaltic-second-tranche-finance-chapter-11-bankruptcy-court",
+    1798029362
+   ]
+  ],
+  "le": [
+   [
+    "Airlines Face Punishing Winter in High Fuel-Cost Environment",
+    "https://leehamnews.com/2026/12/28/airlines-face-punishing-winter-in-high-fuel-cost-environment/",
+    1798473656
+   ],
+   [
+    "Can ATR Expand US Turboprop Fleet? Part 2: Operational Costs",
+    "https://leehamnews.com/2026/12/23/can-atr-expand-us-turboprop-fleet-part-2-operational-costs/",
+    1798042809
+   ],
+   [
+    "JetZero Files for Z4 Certification Without an Engine",
+    "https://leehamnews.com/2026/12/22/jetzero-files-for-z4-certification-without-an-engine/",
+    1797965654
+   ],
+   [
+    "MA700 Demonstrator Makes Zhuhai Debut on Domestic Power",
+    "https://leehamnews.com/2026/12/21/ma700-demonstrator-makes-zhuhai-debut-on-domestic-power/",
+    1797890972
+   ],
+   [
+    "Open Comments Thread: Week of December 21, 2026",
+    "https://leehamnews.com/2026/12/21/open-comments-thread-week-of-december-21-2026/",
+    1797875141
+   ],
+   [
+    "Who Owns the Traffic Layer? Exploring Airspace Implications of Archer-SkyGrid Deal",
+    "https://leehamnews.com/2026/12/19/who-owns-the-traffic-layer-exploring-airspace-implications-of-archer-skygrid-deal/",
+    1797688843
+   ],
+   [
+    "Will Airbus Stretch the A220? Part 5: Business Plan",
+    "https://leehamnews.com/2026/12/17/will-airbus-stretch-the-a220-part-5-business-plan/",
+    1797517228
+   ],
+   [
+    "Industry Holds Breath on Boeing’s 777X Certification Timeline",
+    "https://leehamnews.com/2026/12/16/industry-holds-breath-on-boeings-777x-certification-timeline/",
+    1797453864
+   ],
+   [
+    "Balancing Backlogs and Launching Next-Generation Aircraft",
+    "https://leehamnews.com/2026/12/15/balancing-backlogs-and-launching-next-generation-aircraft/",
+    1797376312
+   ],
+   [
+    "Airbus Boosts U.S. Manufacturing Capacity to Support A350 Program",
+    "https://leehamnews.com/2026/12/15/airbus-boosts-u-s-manufacturing-capacity-to-support-a350-program/",
+    1797365881
+   ]
+  ],
+  "fr": [
+   [
+    "Airspace restrictions in place following US strikes on Cuba",
+    "https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/",
+    1798472503
+   ],
+   [
+    "Who’s flying to Syria? A look at the routes coming back to the map",
+    "https://www.flightradar24.com/blog/aviation-news/whos-flying-to-syria-a-look-at-the-routes-coming-back-to-the-map/",
+    1797807406
+   ],
+   [
+    "AvTalk Episode 400: Southwest Airlines COO, Andrew Watterson",
+    "https://www.flightradar24.com/blog/avtalk-podcast/avtalk-400/",
+    1797595969
+   ],
+   [
+    "Air India takes delivery of its first A350-1000",
+    "https://www.flightradar24.com/blog/aviation-news/air-india-takes-delivery-of-its-first-a350-1000/",
+    1797538512
+   ],
+   [
+    "Southwest takes delivery of the first 737-7 MAX",
+    "https://www.flightradar24.com/blog/aviation-news/southwest-takes-delivery-of-the-first-737-7-max/",
+    1797450272
+   ],
+   [
+    "Time to say goodbye: the story of Austrian Airlines’ 767 fleet",
+    "https://www.flightradar24.com/blog/aircraft-stories/time-to-say-goodbye-the-story-of-austrian-airlines-767-fleet/",
+    1797015622
+   ],
+   [
+    "AvTalk Episode 399: The Spiciest of jets",
+    "https://www.flightradar24.com/blog/avtalk-podcast/avtalk-399/",
+    1796984560
+   ],
+   [
+    "Tracking the world’s last DC-8",
+    "https://www.flightradar24.com/blog/aviation-news/tracking-the-worlds-last-dc-8/",
+    1796679058
+   ],
+   [
+    "SpiceJet cancels all flights amid financial uncertainty",
+    "https://www.flightradar24.com/blog/aviation-news/airline-news/spicejet-cancels-all-flights-amid-financial-uncertainty/",
+    1796401855
+   ],
+   [
+    "AvTalk Episode 398: Norse mythology",
+    "https://www.flightradar24.com/blog/avtalk-podcast/avtalk-398/",
+    1796379028
+   ]
+  ],
+  "ea": [
+   [
+    "EASA publishes new European Plan for Aviation Safety, strengthening the link between strategy, risks and actions",
+    "https://www.easa.europa.eu/newsroom-and-events/press-releases/easa-publishes-new-european-plan-aviation-safety-strengthening-link-between-strategy-risks-and",
+    1797890400
+   ],
+   [
+    "EASA publishes report analysing book and claim approaches for sustainable aviation fuel in the EU",
+    "https://www.easa.europa.eu/newsroom-and-events/news/easa-publishes-report-analysing-book-and-claim-approaches-sustainable-aviation-fuel-eu",
+    1797544800
+   ],
+   [
+    "New EASA Ground Handling web pages now available",
+    "https://www.easa.europa.eu/newsroom-and-events/news/new-easa-ground-handling-web-pages-now-available",
+    1797544800
+   ],
+   [
+    "New vacancy published: Production Organisation Expert",
+    "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-production-organisation-expert",
+    1797458400
+   ],
+   [
+    "New vacancy published: IT Officer - Artificial Intelligence",
+    "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-it-officer-artificial-intelligence",
+    1797458400
+   ],
+   [
+    "New vacancy published: API & Integration Expert",
+    "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-api-integration-expert",
+    1797458400
+   ],
+   [
+    "New vacancy published: Data Governance Officer",
+    "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-data-governance-officer",
+    1797458400
+   ],
+   [
+    "Stakeholder Survey on Higher Airspace Operations (HAO): Safety, Sustainability and Cybersecurity",
+    "https://www.easa.europa.eu/newsroom-and-events/news/stakeholder-survey-higher-airspace-operations-hao-safety-sustainability-and-cybersecurity",
+    1797372000
+   ],
+   [
+    "First of Europe's major air traffic control system manufacturers approved under the new EU ATM/ANS equipment framework",
+    "https://www.easa.europa.eu/newsroom-and-events/press-releases/first-europes-major-air-traffic-control-system-manufacturers-approved-under-new-eu-atmans-equipment",
+    1797285600
+   ],
+   [
+    "EASA Management Board appoints new members to the Board of Appeal",
+    "https://www.easa.europa.eu/newsroom-and-events/news/easa-management-board-appoints-new-members-board-appeal",
+    1796940000
+   ],
+   [
+    "IATA and EASA Share Lithium Battery Safety Tips for Christmas Travellers",
+    "https://www.easa.europa.eu/newsroom-and-events/press-releases/iata-and-easa-share-lithium-battery-safety-tips-christmas-travellers",
+    1796940000
+   ],
+   [
+    "EASA and EUROCONTROL publish an updated assessment of gate-to-gate CO2 emissions in a joint report",
+    "https://www.easa.europa.eu/newsroom-and-events/news/easa-and-eurocontrol-publish-updated-assessment-gate-gate-co2-emissions-joint-report",
+    1796594400
+   ],
+   [
+    "EASA launches passenger survey on Ethics in AI for aviation",
+    "https://www.easa.europa.eu/newsroom-and-events/news/easa-launches-passenger-survey-ethics-ai-aviation",
+    1796248800
+   ],
+   [
+    "EASA published Revision from November 2026 of the Easy Access Rules for Air Traffic Controllers’ Licensing and Certification",
+    "https://www.easa.europa.eu/newsroom-and-events/news/easa-published-revision-november-2026-easy-access-rules-air-traffic-controllers-licensing-and",
+    1795989600
+   ],
+   [
+    "A new EASA Pro homepage – discover the breadth of EASA’s work",
+    "https://www.easa.europa.eu/newsroom-and-events/news/new-easa-pro-homepage-discover-breadth-easas-work",
+    1795557600
+   ],
+   [
+    "EASA further improves ReFuelEU Aviation reporting with version 3 of the Sustainability Portal",
+    "https://www.easa.europa.eu/newsroom-and-events/news/easa-further-improves-refueleu-aviation-reporting-version-3-sustainability-portal",
+    1795384800
+   ]
+  ],
+  "na": [
+   [
+    "NASA Takes Quantum Communications to Skies",
+    "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+    1797621730
+   ],
+   [
+    "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+    "https://www.nasa.gov/aeronautics/first-portion-nasa-hybrid-jet-engine-project/",
+    1796320800
+   ],
+   [
+    "NASA to Conduct Low-Altitude Flights Over Texas Farmland",
+    "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
+    1794935540
+   ]
+  ],
+  "mi": [
+   [
+    "MIT community members elected to the National Academy of Inventors for 2026",
+    "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+    1797970500
+   ],
+   [
+    "MIT AeroAstro alumni propel engineering leadership students into project management",
+    "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208",
+    1797617700
+   ],
+   [
+    "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
+    "https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211",
+    1797025800
+   ],
+   [
+    "Reasoning system guides LLMs to choose the best problem-solving strategy",
+    "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    1796878800
+   ],
+   [
+    "No GPS? No problem.",
+    "https://news.mit.edu/2026/no-gps-no-problem-1210",
+    1796878800
+   ],
+   [
+    "Data centers can produce pollution that is detectable from space, MIT study finds",
+    "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+    1796844000
+   ],
+   [
+    "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
+    "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
+    1796533200
+   ],
+   [
+    "Electric seaglider created by MIT alumni takes flight",
+    "https://news.mit.edu/2026/electric-seaglider-from-mit-alumni-takes-flight-1125",
+    1795582800
+   ],
+   [
+    "New approach enables physically consistent AI models of chaotic systems",
+    "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
+    1795204800
+   ],
+   [
+    "This featherweight, flying robot carries its own sensors and computers",
+    "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
+    1795028400
+   ]
+  ],
+  "rz": [
+   [
+    "From the Kettering Bug to FPV: A Short History of Kamikaze Drones",
+    "https://roboticsandautomationnews.com/2026/12/29/from-the-kettering-bug-to-fpv-a-short-history-of-kamikaze-drones/109469/",
+    1798539479
+   ],
+   [
+    "Ukraine’s Drone Makers Are Now Building Europe’s Defense",
+    "https://roboticsandautomationnews.com/2026/12/29/ukraines-drone-makers-are-now-building-europes-defense/109468/",
+    1798539250
+   ],
+   [
+    "Buying Used Agitated Reactors: What Plant Teams Check Before Signing",
+    "https://roboticsandautomationnews.com/2026/12/29/buying-used-agitated-reactors-what-plant-teams-check-before-signing/109464/",
+    1798538294
+   ],
+   [
+    "Why Window Hardware Deserves More Attention Before You Buy",
+    "https://roboticsandautomationnews.com/2026/12/29/why-window-hardware-deserves-more-attention-before-you-buy/109460/",
+    1798536982
+   ],
+   [
+    "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
+    "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456/",
+    1798513019
+   ],
+   [
+    "Documenting a Process with AI: Flowcharts, Diagrams and Where They Still Need a Human",
+    "https://roboticsandautomationnews.com/2026/12/29/documenting-a-process-with-ai-flowcharts-diagrams-and-where-they-still-need-a-human/109452/",
+    1798511246
+   ],
+   [
+    "Stainless Steel vs. Galvanized Wire Rope: How to Choose the Right Cable for Your Application",
+    "https://roboticsandautomationnews.com/2026/12/29/stainless-steel-vs-galvanized-wire-rope-how-to-choose-the-right-cable-for-your-application/109445/",
+    1798510703
+   ],
+   [
+    "From Meta’s Bombyx to NBN’s Cable Rover: The evolution of robotic fibre installation",
+    "https://roboticsandautomationnews.com/2026/12/29/from-metas-bombyx-to-nbns-cable-rover-the-evolution-of-robotic-fibre-installation/109441/",
+    1798509406
+   ],
+   [
+    "The Overlooked Bottleneck: Handling Packaging Waste in Automated Warehouses",
+    "https://roboticsandautomationnews.com/2026/12/29/the-overlooked-bottleneck-handling-packaging-waste-in-automated-warehouses/109436/",
+    1798508362
+   ],
+   [
+    "Small Drones, Big Demands: What Front-Line Units Need From Tactical UAS",
+    "https://roboticsandautomationnews.com/2026/12/29/small-drones-big-demands-what-front-line-units-need-from-tactical-uas/109435/",
+    1798507989
+   ],
+   [
+    "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
+    "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
+    1798057396
+   ],
+   [
+    "Who Holds Negligent Parties Fully Accountable for Your Injuries?",
+    "https://roboticsandautomationnews.com/2026/12/23/who-holds-negligent-parties-fully-accountable-for-your-injuries/109386/",
+    1798046188
+   ],
+   [
+    "The Hidden Costs of Picking the Wrong Forklift Rental Service",
+    "https://roboticsandautomationnews.com/2026/12/23/the-hidden-costs-of-picking-the-wrong-forklift-rental-service/109385/",
+    1798046001
+   ],
+   [
+    "Beyond the Factory Floor: The Growing Role of Enterprise Software in Industrial Automation",
+    "https://roboticsandautomationnews.com/2026/12/23/beyond-the-factory-floor-the-growing-role-of-enterprise-software-in-industrial-automation/109384/",
+    1798045817
+   ],
+   [
+    "EU adopts around 800 harmonized machinery standards ahead of new regulations",
+    "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
+    1798041064
+   ]
+  ],
+  "se": [
+   [
+    "The Top 5 Energy Stories of 2026",
+    "https://spectrum.ieee.org/top-power-energy-news-2026",
+    1798380001
+   ],
+   [
+    "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+    "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+    1798028265
+   ],
+   [
+    "Powering Progress With Renewable Energy",
+    "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+    1797620401
+   ],
+   [
+    "Why Tonga Is Betting on Underwater Volcano Power",
+    "https://spectrum.ieee.org/tonga-offshore-geothermal",
+    1797602401
+   ],
+   [
+    "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+    "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+    1797015601
+   ],
+   [
+    "New Data Center Demos an Energy-Saving Mode",
+    "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+    1796824801
+   ],
+   [
+    "Finland Looks to Stake a Claim in Small Modular Reactors",
+    "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors",
+    1796738401
+   ],
+   [
+    "Glenn Zorpette: The Editor Who Went to See for Himself",
+    "https://spectrum.ieee.org/glenn-zorpette-retires",
+    1796133601
+   ],
+   [
+    "Data Centers Must Disclose Erratic Power Use, Regulators Say",
+    "https://spectrum.ieee.org/nercs-data-center-power-rules",
+    1795525202
+   ]
+  ],
+  "hy": [
+   [
+    "How storm restoration could help close the lineworker shortage",
+    "https://www.renewableenergyworld.com/power-grid/outage-management/how-storm-restoration-could-help-close-the-lineworker-shortage/",
+    1798455600
+   ],
+   [
+    "Could floating offshore data centers fix the siting problem? — This Week in Cleantech",
+    "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/could-floating-offshore-data-centers-fix-the-siting-problem-this-week-in-cleantech/",
+    1798069366
+   ],
+   [
+    "How are DERs, AI, and distribution planning evolving with the grid of today and shaping it for tomorrow?",
+    "https://www.renewableenergyworld.com/power-grid/how-are-ders-ai-and-distribution-planning-evolving-with-the-grid-of-today-and-shaping-it-for-tomorrow/",
+    1797962256
+   ],
+   [
+    "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?",
+    "https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity/",
+    1797937200
+   ],
+   [
+    "When one charging session costs $2,000: A field case study in EV charging demand charges",
+    "https://www.renewableenergyworld.com/electric-vehicle/ev-charging/when-one-charging-session-costs-2000-a-field-case-study-in-ev-charging-demand-charges/",
+    1797850800
+   ],
+   [
+    "Data centers, distributed energy, cyberattacks, and more: Here’s what the energy industry is expecting in 2027",
+    "https://www.renewableenergyworld.com/power-grid/data-centers-distributed-energy-cyberattacks-and-more-heres-what-the-energy-industry-is-expecting-in-2027/",
+    1797628006
+   ],
+   [
+    "Are home batteries the answer to grid strain? — This Week in Cleantech",
+    "https://www.renewableenergyworld.com/energy-storage/battery/are-home-batteries-the-answer-to-grid-strain-this-week-in-cleantech/",
+    1797617406
+   ],
+   [
+    "Strategic procurement for renewable energy: Four lessons on how supply chain strategy drives project economics",
+    "https://www.renewableenergyworld.com/energy-business/new-project-development/strategic-procurement-for-renewable-energy-four-lessons-on-how-supply-chain-strategy-drives-project-economics/",
+    1797591600
+   ],
+   [
+    "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
+    "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project/",
+    1797521820
+   ],
+   [
+    "Another EPC shares details of its dalliance with AI-powered construction robots",
+    "https://www.renewableenergyworld.com/solar/utility-scale/another-epc-shares-details-of-its-dalliance-with-ai-powered-construction-robots/",
+    1797514991
+   ]
+  ],
+  "qw": [
+   [
+    "Quantum science and technology: highlights of 2026",
+    "https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2026/",
+    1798452017
+   ],
+   [
+    "Quantum firms urge rapid adoption of quantum communication protocols amid AI advances",
+    "https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/",
+    1797512424
+   ],
+   [
+    "When more qubits mean fewer errors",
+    "https://physicsworld.com/a/when-more-qubits-mean-fewer-errors/",
+    1796738623
+   ],
+   [
+    "Quantum position verification could help outwit hackers",
+    "https://physicsworld.com/a/quantum-position-verification-could-help-outwit-hackers/",
+    1796377507
+   ],
+   [
+    "DNA-based quantum sensors could improve bioimaging",
+    "https://physicsworld.com/a/dna-based-quantum-sensors-could-improve-bioimaging/",
+    1795618839
+   ],
+   [
+    "Taking an atomic approach to silicon quantum computing",
+    "https://physicsworld.com/a/taking-an-atomic-approach-to-silicon-quantum-computing/",
+    1795096837
+   ],
+   [
+    "Single-molecule spin qubits can be controlled with light",
+    "https://physicsworld.com/a/single-molecule-spin-qubits-can-be-controlled-with-light/",
+    1794927643
+   ]
   ]
  }
 }
