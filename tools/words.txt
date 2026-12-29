@@ -13,6 +13,8 @@ adaboost
 adcaij
 addpaper
 adrr
+adsb
+adsbdb
 advengsoft
 advs
 aeafca
@@ -38,6 +40,7 @@ agentrun
 agentteam
 aici
 airpilot
+aisstream
 aithe
 ajets
 ajpheart
@@ -70,7 +73,9 @@ asce
 asin
 asoc
 async
+asynchron
 atan
+ation
 atob
 attcalc
 auditable
@@ -98,6 +103,7 @@ ballspall
 bandpass
 bandt
 baraniuk
+basescore
 bauler
 bcal
 bcalp
@@ -155,9 +161,11 @@ cagecrack
 cagewear
 calc
 calib
+calibrat
 callosum
 camwa
 camwear
+capacitances
 captum
 carburettor
 carcrack
@@ -196,6 +204,7 @@ cestems
 cfpn
 cfrp
 changhua
+chatbot
 checkbox
 chem
 cheng
@@ -224,6 +233,7 @@ cobot
 cobotops
 coderun
 codit
+cogen
 cogsys
 cointegration
 colab
@@ -298,6 +308,7 @@ delam
 demag
 demodulations
 demped
+denois
 denoiser
 denoising
 detrend
@@ -306,12 +317,14 @@ devel
 dfourer
 diag
 dict
+digitraffic
 directdrive
 directivity
 dirg
 disccoup
 disconnector
 discretized
+disp
 displaceable
 dist
 distr
@@ -332,6 +345,7 @@ dpbr
 dpin
 dpinion
 dragomiretskiy
+draught
 drillstrings
 drivetrains
 dronepilot
@@ -384,12 +398,14 @@ epjconf
 epjp
 epjqt
 epsr
+eqbook
 equivarian
 equivariant
 ercmvmde
 erez
 escnn
 esime
+espoir
 estogu
 eswa
 etran
@@ -398,6 +414,7 @@ euromechsol
 evelope
 evtol
 exergy
+explainab
 extruders
 eyeng
 facebookresearch
@@ -426,6 +443,7 @@ fenrg
 fenske
 fermenters
 fesi
+fewlives
 fewshot
 fibre
 fibres
@@ -450,6 +468,7 @@ fmech
 fmed
 fmre
 fneur
+fpga
 fract
 frai
 fraope
@@ -463,6 +482,7 @@ fsqe
 fstf
 ftable
 fuelpump
+futureload
 fuzzify
 fuzzyen
 fwidth
@@ -477,9 +497,11 @@ gbbi
 gbbo
 gbbr
 gboil
+gearlife
 gebraeel
 geits
 gelu
+generali
 generalizability
 genflute
 genh
@@ -536,6 +558,7 @@ hexacopter
 hgnn
 hier
 hifz
+highp
 higuchi
 hist
 hjorth
@@ -718,6 +741,7 @@ inshaft
 insi
 intechopen
 intelli
+interpretab
 interpretability
 interpretml
 intershaft
@@ -812,6 +836,7 @@ keyways
 kgmax
 kgraph
 khaleghi
+khanjahan
 kidozh
 kilonewtons
 kimm
@@ -819,6 +844,7 @@ kiwisolver
 klank
 knccez
 knosys
+koks
 kolmogorov
 koopman
 kpeters
@@ -914,6 +940,7 @@ matmap
 matplotlib
 matrank
 matwhere
+mbar
 mblade
 mbolts
 mcost
@@ -924,6 +951,7 @@ mechatronic
 mechatronics
 mecheng
 mechmachtheory
+mediump
 medk
 medoids
 mehran
@@ -934,6 +962,7 @@ metadata
 metroaerospace
 mfcc
 mfglet
+mflow
 mfpt
 mgbh
 mhouse
@@ -958,9 +987,11 @@ misalign
 misalignments
 mises
 mline
+mlpa
 mmol
 mmshm
 mohyunho
+mokai
 monoblock
 monostable
 morabito
@@ -969,6 +1000,7 @@ motorfault
 mould
 mrcm
 mrmr
+mroad
 mrow
 mseal
 mshaft
@@ -1037,6 +1069,7 @@ neuro
 neuromorphic
 newdata
 newdatashort
+newmachine
 newplants
 nist
 nitrided
@@ -1084,11 +1117,14 @@ onclick
 onerror
 oninput
 onload
+opencalls
 openfast
 openset
+operat
 opercularis
 opssat
 optim
+optimi
 optn
 optuna
 orbitalis
@@ -1105,6 +1141,7 @@ oubr
 overfit
 overfits
 overfitting
+oversampled
 overspeed
 overtemperature
 ownsignal
@@ -1160,6 +1197,7 @@ physleta
 physrep
 picid
 pieraccini
+piezo
 piml
 pinlock
 pinn
@@ -1182,8 +1220,10 @@ pnucene
 pocketsphinx
 pointerdown
 pointermove
+polic
 polyadic
 polytope
+poryang
 ppin
 preload
 preloaded
@@ -1202,6 +1242,7 @@ procir
 procs
 proeng
 progmetrics
+prognos
 prognosability
 progpy
 programme
@@ -1242,6 +1283,7 @@ quantile
 qubit
 qubits
 rainflow
+raisa
 raminmh
 raphaelvallat
 ratemap
@@ -1271,6 +1313,7 @@ renene
 renyi
 repo
 repr
+reproducib
 resample
 resampled
 resampling
@@ -1323,6 +1366,7 @@ rwvb
 rzef
 saconet
 sadm
+samp
 sampen
 sampl
 sarj
@@ -1332,6 +1376,8 @@ sayano
 scada
 scalogram
 scalograms
+scarc
+schedul
 schoen
 scikit
 scipy
@@ -1345,6 +1391,7 @@ sealf
 sealleak
 searchable
 seatwear
+secur
 seglearn
 selcuk
 selfball
@@ -1371,6 +1418,7 @@ sidx
 sigkinds
 sigpro
 simplicial
+simulat
 siny
 situ
 sizespeed
@@ -1435,6 +1483,7 @@ stft
 stickdrift
 stiction
 stockwear
+strateg
 streser
 stringify
 subarachnoid
@@ -1464,6 +1513,7 @@ swind
 sylvain
 symplectic
 synchroextracting
+synchroni
 synchrosqueezed
 synchrosqueezing
 syncw
@@ -1532,6 +1582,7 @@ timeseries
 timesfm
 timesnet
 tinglixie
+tinyml
 tipdamage
 tiprub
 tmag
@@ -1563,6 +1614,7 @@ trispect
 trispectral
 trispectrum
 tristable
+trustworth
 tsfm
 tsfresh
 tshaft
@@ -1641,6 +1693,7 @@ wemdcd
 wheelh
 wheelset
 wheelsets
+whenfuse
 widodo
 windblade
 windgear
@@ -1660,6 +1713,7 @@ xueyi
 yawt
 ybrk
 ycnt
+yday
 yeefaydu
 yining
 ykcn
@@ -1667,6 +1721,7 @@ ylabel
 ymax
 ymot
 ymssp
+yongman
 ypin
 yring
 yubin
@@ -1675,6 +1730,7 @@ yunyueye
 zadeh
 zaher
 zakrajsek
+zawra
 zeeman
 zeroshot
 zhang
