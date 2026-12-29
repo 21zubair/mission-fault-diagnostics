@@ -48,3 +48,5 @@ The proportional hazards model joins age and sensors, for example vibration $z$:
 $$ h(t,z)=\frac\beta\eta\left(\frac t\eta\right)^{\beta-1}\exp(\gamma^\top z) $$
 
 It is the bridge from reliability to prognosis. [Jardine et al. 2006](https://doi.org/10.1016/j.ymssp.2005.09.012) review this and related methods.
+
+All the well-known curves side by side: [the famous curves](#intro-curves).

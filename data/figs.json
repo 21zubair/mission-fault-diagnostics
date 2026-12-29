@@ -2971,5 +2971,41 @@
     "low and slow"
    ]
   ]
+ },
+ "research-copilot": {
+  "k": "flow",
+  "t": "How the copilot works",
+  "p": [
+   [
+    "person",
+    "Your words",
+    "machine, signals, aim, time"
+   ],
+   [
+    "search",
+    "Match",
+    "with 32 open questions"
+   ],
+   [
+    "database",
+    "Data",
+    "which open sets fit?"
+   ],
+   [
+    "calendar",
+    "Plan",
+    "test first, then the idea"
+   ],
+   [
+    "doc",
+    "Papers",
+    "newest and most cited"
+   ],
+   [
+    "eye",
+    "You decide",
+    "and check"
+   ]
+  ]
  }
 }

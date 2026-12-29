@@ -1198,6 +1198,7 @@ pheat
 phen
 phmap
 phmconf
+phmcurves
 phme
 phoenixdyf
 photogrammetric
@@ -1249,6 +1250,7 @@ pretraining
 prev
 priori
 probengmech
+probs
 procir
 procs
 proeng
@@ -1338,6 +1340,7 @@ ress
 reversers
 reweighted
 reweighting
+rgba
 richman
 rimbolt
 rimni
@@ -1391,6 +1394,7 @@ scalogram
 scalograms
 scarc
 schedul
+schem
 schoen
 scikit
 scipy

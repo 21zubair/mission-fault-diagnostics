@@ -982,5 +982,11 @@
   "Watch the push in the seat: why does it grow while the engine stays the same?",
   "Tap an event to jump to it.",
   "The rocket is invented and the film simplified. The equations are real."
+ ],
+ "phmcurves": [
+  "The title of the picture names the upward axis. The sideways axis is named below it.",
+  "Move one slider at a time. Which part of the curve moves, and which part stays?",
+  "The shape is the message. The numbers are examples.",
+  "Drawn from textbook equations, not from measurements of your machine."
  ]
 }

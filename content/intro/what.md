@@ -50,3 +50,5 @@ Wind turbines, aircraft engines and helicopters, railway axles, power stations, 
 3. Study your component: [types](#types-bearings), [3D anatomy](#anatomy-bearing) and [mechanisms](#machines-bearing).
 4. Learn the tools: [signals](#signals-fourier), [features](#features-list), [machine learning](#learning-pattern), [advanced AI](#ai-explainable).
 5. Test them on [real data](#real-load), and predict the [remaining life](#prognosis-overview).
+
+The curves that every book on machine health shows: [the famous curves](#intro-curves).

@@ -803,5 +803,12 @@
  "make-submarine": [
   "The wall does not tear, it folds. Frames prevent it.",
   "Every dive is a load cycle."
+ ],
+ "research-copilot": [
+  "A good question can be answered with yes and with no, and both answers help somebody."
+ ],
+ "intro-curves": [
+  "The bathtub describes many machines, never the health of one.",
+  "Every curve is a model. Ask who measured it, on what, and how large the scatter was."
  ]
 }

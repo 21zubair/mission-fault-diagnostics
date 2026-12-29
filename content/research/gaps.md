@@ -23,3 +23,5 @@ A gap is a good subject if you can say what you would do with **both** answers.
 ## How this page was made
 
 The list is **our own reading** of the papers collected here, not a formal survey. The papers under each gap are chosen by the words of their title. Title and number of citations come from Crossref. The newest papers change every morning. The texts are looked through every week: a gap that a paper has closed moves to [what has been done](#research-progress). Do you know one that is missing? [Tell us](https://github.com/21zubair/mission-fault-diagnostics/issues).
+
+Not sure which one fits you? Ask the [research copilot](#research-copilot).

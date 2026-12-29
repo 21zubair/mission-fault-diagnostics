@@ -1,6 +1,16 @@
 [
  {
   "d": "2026-12-30",
+  "t": "Research copilot: tell it your machine and signals, it suggests open questions with data, a fair test and a plan",
+  "r": "research-copilot"
+ },
+ {
+  "d": "2026-12-30",
+  "t": "The famous curves: bathtub, P-F, Weibull, Wöhler, Paris, Stribeck, Campbell and 19 more, all with sliders",
+  "r": "intro-curves"
+ },
+ {
+  "d": "2026-12-30",
   "t": "Life of a machine: eleven chapters from raw material to service, for bearing, gearbox, jet engine, wind turbine, aircraft, airship, rocket, satellite and submarine, with a satellite launch as a calculated film",
   "r": "make-all"
  },
@@ -48,15 +58,5 @@
   "d": "2026-12-29",
   "t": "Parameter studies: every setting, tried out on real recordings",
   "r": "params-overview"
- },
- {
-  "d": "2026-12-29",
-  "t": "32 research gaps, and what new methods have done so far",
-  "r": "research-gaps"
- },
- {
-  "d": "2026-12-29",
-  "t": "Contests for posters, essays, papers, 3D design and videos, and how to prepare",
-  "r": "live-compete"
  }
 ]

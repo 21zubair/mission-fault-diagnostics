@@ -157,6 +157,12 @@
      }
     },
     {
+     "id": "curves",
+     "title": "The famous curves",
+     "words": "bathtub curve P-F curve Weibull reliability S-N Wöhler Paris crack growth Stribeck creep wear resonance Campbell pump curve ROC learning curve RUL cone health indicator maintenance cost",
+     "related": {}
+    },
+    {
      "id": "approaches",
      "title": "Three families of methods",
      "words": "knowledge-based model-based data-driven hybrid theory overview",
@@ -3679,6 +3685,13 @@
      "id": "frontiers",
      "title": "State of the art",
      "words": "trends open problems 2026",
+     "related": {},
+     "group": "What is open"
+    },
+    {
+     "id": "copilot",
+     "title": "Research copilot",
+     "words": "assistant suggest research idea topic thesis proposal helper chat advice plan question",
      "related": {},
      "group": "What is open"
     },
