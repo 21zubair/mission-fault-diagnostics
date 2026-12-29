@@ -2,6 +2,8 @@
 
 > **Solved example.** A gearbox has 8 accelerometers, 25,600 samples a second, 24 bits each. That is $8\cdot25{,}600\cdot24=4.9$ million bits a second, or **53 GB a day**. A wind park of 100 turbines makes 5 TB a day. A small satellite link carries some megabytes.
 
+[lab:fig kind=remote-data]
+
 ## Send less without losing the fault
 
 | Way | Factor | What you lose |

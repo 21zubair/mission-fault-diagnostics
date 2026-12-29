@@ -2,6 +2,8 @@
 
 Turn a machine, take it apart, add a fault and watch the vibration change while it runs. Use your hands in front of the camera, a mouse or touch.
 
+[lab:fig kind=machines-models]
+
 <p><a class="btn main" href="3d/">Open the 3D models</a></p>
 
 For wireframe models of 69 whole machines, from drones to ships, go to the [machine hangar](hangar/).

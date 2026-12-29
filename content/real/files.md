@@ -2,6 +2,8 @@
 
 Some labs on this website calculate with real recordings. Here is what they are, where they come from, and what you may do with them.
 
+[lab:fig kind=real-files]
+
 ## What is included
 
 | File | Content | Origin | Licence |

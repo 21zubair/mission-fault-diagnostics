@@ -2,6 +2,8 @@
 
 Accidents and breakdowns that really happened, from a rocket pump to a wheel bearing on a train. Each one is told from a public source, most of them official investigation reports.
 
+[lab:fig kind=world-cases]
+
 [view:cases]
 
 ## What they have in common

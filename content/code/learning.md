@@ -2,6 +2,8 @@
 
 Simple models first. They are fast, they need little data, and they show whether the features carry the information. The lesson is [Machine learning](#learning-machine-learning).
 
+[lab:fig kind=code-learning]
+
 ## Scaling without a leak
 
 [code:learning.py#standardise]

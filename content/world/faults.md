@@ -2,6 +2,8 @@
 
 Fourteen ways in which rotating machines go wrong. Look at the time signal first, then at the spectrum, and always ask what else could look the same.
 
+[lab:fig kind=world-faults]
+
 [view:faults]
 
 ## Three questions before you name a fault

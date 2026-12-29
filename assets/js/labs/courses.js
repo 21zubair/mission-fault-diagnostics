@@ -61,6 +61,6 @@
   define('courseplan', host => {
     const s = root.App.sections.find(x => x.id === 'course'), d = done(), won = t => d['course-' + t.id], n = s.topics.filter(won).length, all = s.topics.length, next = s.topics.find(t => !won(t)), parts = [...new Set(s.topics.map(t => t.group))]; host.classList.add('cplan', 'one'); host.dataset.s = 'course';
     host.append(el('div', { class: 'cptop' }, el('div', { class: 'xp', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': all, 'aria-valuenow': n, 'aria-label': s.title }, el('i', { style: `width:${n / all * 100}%` })), el('p', {}, `${n} of ${all} chapters finished. `, next && el('a', { class: 'btn main', href: '#course-' + next.id, text: n ? 'Go on with chapter ' + next.title : 'Begin with chapter 1' }))),
-      ...parts.map((g, i) => el('section', {}, el('h4', { text: `Part ${i + 1}: ${g}` }), el('ol', {}, ...s.topics.filter(t => t.group === g).map(t => el('li', { class: won(t) ? 'won' : '' }, el('a', { href: '#course-' + t.id, text: t.title })))))));
+      ...parts.map((g, i) => el('section', {}, el('h4', { text: `Part ${i + 1}: ${g}` }), el('p', { class: 'cpex' }, el('a', { href: 'account/', text: 'Exam and certificate' })), el('ol', {}, ...s.topics.filter(t => t.group === g).map(t => el('li', { class: won(t) ? 'won' : '' }, el('a', { href: '#course-' + t.id, text: t.title })))))));
   });
 })(typeof window === 'undefined' ? globalThis : window);

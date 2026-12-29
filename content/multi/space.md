@@ -2,6 +2,8 @@
 
 A satellite cannot visit a workshop, and a robot arm never runs at constant speed. Both are watched by many channels at once.
 
+[lab:fig kind=multi-space]
+
 ## Public data
 
 | Data | What it is | Channels | Faults |

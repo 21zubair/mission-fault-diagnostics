@@ -2,6 +2,8 @@
 
 The antenna of a weather, harbour or airport radar turns day and night for twenty years, in storm, salt and frost. It is a slow, heavily loaded rotating machine, and it is diagnosed like one.
 
+[lab:fig kind=radar-machine]
+
 ## Parts and faults
 
 | Part | What it does | How it fails | What finds it |

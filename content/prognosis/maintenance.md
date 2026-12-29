@@ -2,6 +2,8 @@
 
 Nobody buys a forecast. A plant buys fewer stops. This page turns a probability into a date. The whole way around it, step by step: [intelligent maintenance](#smart-overview).
 
+[lab:fig kind=prognosis-maintenance]
+
 ## Four ways to maintain
 
 | Strategy | Rule | Fits |

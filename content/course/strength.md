@@ -47,4 +47,4 @@ Keep broken parts. Do not clean them and do not fit the halves together, because
 
 [lab:ask kind=course-strength]
 
-Go deeper: [damage of materials](#materials-damage), [crack growth and bearing life, solved](#physics-strength), chapter [31](#course-growth) on how fast cracks grow.
+Go deeper: [damage of materials](#materials-damage), [crack growth and bearing life, solved](#physics-strength), chapter [30](#course-growth) on how fast cracks grow.

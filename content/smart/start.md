@@ -2,6 +2,8 @@
 
 Many projects end as a pilot that nobody uses. This plan begins small and ends with a decision.
 
+[lab:fig kind=smart-start]
+
 | Week | Work | Done when |
 |---|---|---|
 | 1 | Talk to the people who repair. List the five worst stops of last year | five machines with costs |

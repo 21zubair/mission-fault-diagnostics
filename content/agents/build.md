@@ -2,6 +2,8 @@
 
 Sixty lines are enough to see how an agent works. The tools are real. The "model" is a function you can replace by any language model.
 
+[lab:fig kind=agents-build]
+
 ```python
 """A diagnosis agent. Replace choose() by a language model with tool calling."""
 import json

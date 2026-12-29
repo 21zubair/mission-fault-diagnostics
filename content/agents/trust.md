@@ -2,6 +2,8 @@
 
 An agent can be wrong in new ways. It writes well, so its mistakes look like knowledge. This page lists what goes wrong and how to test for it.
 
+[lab:fig kind=agents-trust]
+
 ## Seven ways to fail
 
 | Failure | Example | Protection |

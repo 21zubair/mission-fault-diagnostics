@@ -2,6 +2,8 @@
 
 Between sensor and decision the data pass six stations. Each can lose or spoil them.
 
+[lab:fig kind=smart-data]
+
 | Station | Task | Typical numbers |
 |---|---|---|
 | Sensor and recorder | sample, filter | 25,600 Hz, 24 bits |

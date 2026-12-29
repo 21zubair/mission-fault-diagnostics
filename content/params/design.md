@@ -2,6 +2,8 @@
 
 A parameter study answers three questions: does this setting matter, which value is safe, and how large is the area in which nothing changes. Here is the way, from the plan to the figure.
 
+[lab:fig kind=params-design]
+
 ## Seven steps
 
 1. **Write the question in one sentence.** "How does the window length change the score of these features on bearings that were never seen?"

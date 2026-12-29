@@ -2,6 +2,8 @@
 
 Learn this whole site in short lessons, on a phone or a laptop. Each lesson has one of the labs, a few cards and a quiz.
 
+[lab:fig kind=learning-trainer]
+
 <p><a class="btn main" href="app/">Open the trainer</a></p>
 
 ## What is inside

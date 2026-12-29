@@ -2,6 +2,8 @@
 
 The same study as in the [Workbench](#tools-workbench), as one Python file and one MATLAB file: windows, features of four domains, features in sequence, an honest test, ablation and tables.
 
+[lab:fig kind=code-study]
+
 | | Python | MATLAB |
 |---|---|---|
 | File | [`fault_study.py`](code/study/fault_study.py) and [`faultlab.py`](code/python/faultlab.py) | [`fault_study.m`](code/matlab/fault_study.m) and the other files of its [folder](https://github.com/21zubair/mission-fault-diagnostics/tree/main/code/matlab) |

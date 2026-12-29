@@ -45,7 +45,7 @@ As long as nothing grows, there is nothing to carry on. A forecast that begins o
 
 - **Training and testing on the same bearing.** The curve then looks perfect and is worthless.
 - **One number without a range.** "20 days" is no forecast. "12 to 30 days, most likely 20" is one.
-- **A new load, the old curve.** Ten percent more load can mean a third less life.
+- **A new load, the old curve.** Ten percent more load can take a quarter of the life of a ball bearing.
 
 ## What research works on
 

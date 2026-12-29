@@ -2,6 +2,8 @@
 
 A network that learns its own filters from raw vibration. It needs PyTorch. The lesson is [Deep learning](#learning-deep-learning).
 
+[lab:fig kind=code-deep]
+
 ## A 1-D convolutional network
 
 $$y_j^{(l)}=\mathrm{ReLU}\Big(\mathrm{BN}\big(\textstyle\sum_i w_{ij}^{(l)} * y_i^{(l-1)}+b_j^{(l)}\big)\Big)$$

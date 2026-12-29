@@ -2,6 +2,8 @@
 
 Twenty-eight papers that explain most of the field, from classic to current. Read them in this order and make the figures again with public data.
 
+[lab:fig kind=research-start]
+
 [view:start]
 
 ## A plan for eight weeks

@@ -2,6 +2,8 @@
 
 Every diagnosis method uses knowledge from somewhere: from people, from physics, or from data. Knowing which one helps you to choose.
 
+[lab:fig kind=intro-approaches]
+
 | | Knowledge-based | Model-based | Data-driven |
 |---|---|---|---|
 | Source | experience, manuals, rules | equations of the machine | recorded data |

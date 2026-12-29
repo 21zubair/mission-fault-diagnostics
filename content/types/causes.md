@@ -2,6 +2,8 @@
 
 Faults are not random punishments. Most have a cause you can name, a moment when they like to start, and a typical pace.
 
+[lab:fig kind=types-causes]
+
 ## Causes at a glance
 
 | Component | Fault | Why | When it likes to start | Pace |

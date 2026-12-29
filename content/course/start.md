@@ -27,7 +27,7 @@ It goes with you through all chapters, always with the same numbers. Come back t
 | Fan | 8 blades, 482 rpm | 8.04 Hz, blades 64.3 Hz |
 | Motor bearing 6205 | 9 balls | 87.8 Hz outer ring, 132.7 Hz inner ring |
 
-You need not understand the last column yet. After chapter 15 you will be able to calculate every number in it yourself.
+You need not understand the last column yet. After chapter 16 you will be able to calculate every number in it yourself.
 
 ## Three ways to look after a machine
 

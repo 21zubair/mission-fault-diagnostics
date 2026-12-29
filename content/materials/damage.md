@@ -2,6 +2,8 @@
 
 A broken part tells its story on its surface. Eight ways to fail, and how you find them in time.
 
+[lab:fig kind=materials-damage]
+
 | Damage | What happens inside | Where | Found by |
 |---|---|---|---|
 | **Fatigue** | a crack grows a little with every load cycle | shafts, blades, gears | vibration, ultrasound, dye |

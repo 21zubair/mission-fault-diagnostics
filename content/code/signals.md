@@ -2,6 +2,8 @@
 
 From raw vibration to evidence. The matching lessons are under [Signals](#signals-fourier).
 
+[lab:fig kind=code-signals]
+
 ## Fault frequencies
 
 $$f_{BPFO}=\frac{n f_r}{2}\left(1-\frac{d}{D}\cos\phi\right),\quad f_{BPFI}=\frac{n f_r}{2}\left(1+\frac{d}{D}\cos\phi\right),\quad f_{BSF}=\frac{D f_r}{2d}\left(1-\Big(\frac{d}{D}\cos\phi\Big)^2\right),\quad f_{FTF}=\frac{f_r}{2}\left(1-\frac{d}{D}\cos\phi\right)$$

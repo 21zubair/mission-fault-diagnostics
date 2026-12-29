@@ -2,6 +2,8 @@
 
 The most important page of this library. A wrong split turns any method into a good one. The lesson is [Honest evaluation](#learning-evaluation).
 
+[lab:fig kind=code-evaluation]
+
 ## Metrics
 
 $$P=\frac{TP}{TP+FP},\qquad R=\frac{TP}{TP+FN},\qquad F_1=\frac{2PR}{P+R}$$

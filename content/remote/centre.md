@@ -2,6 +2,8 @@
 
 One person, five hundred machines. The skill of a centre is not finding faults. It is not drowning in alarms.
 
+[lab:fig kind=remote-centre]
+
 ## Who already does it
 
 | Field | What is sent | What is watched |

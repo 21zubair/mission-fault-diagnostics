@@ -2,6 +2,8 @@
 
 A forecast without a range is half a forecast. And a range is worth nothing until someone has checked how often it was right.
 
+[lab:fig kind=prognosis-uncertainty]
+
 ## Where doubt comes from
 
 | Source | Example | Can more data reduce it? |

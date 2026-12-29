@@ -2,6 +2,8 @@
 
 Intelligent maintenance fails most often at the first step: somebody buys sensors for the machine that is easy to reach, not for the one that hurts.
 
+[lab:fig kind=smart-choose]
+
 ## Step 1: what does a stop cost?
 
 $$ c_f=\underbrace{h\cdot c_h}_{\text{lost production}}+\underbrace{c_{part}+c_{work}}_{\text{repair}}+\underbrace{c_{second}}_{\text{other parts broken}}+c_{safety} $$

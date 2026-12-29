@@ -2,6 +2,8 @@
 
 Every algorithm of this site as short, readable Python, with the maths beside it. Copy one function or take a whole file.
 
+[lab:fig kind=code-start]
+
 ## Get it
 
 ```bash

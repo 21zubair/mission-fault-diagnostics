@@ -2,6 +2,8 @@
 
 From recordings to a table for your paper, in the browser. No MATLAB, no Python, nothing to install. Your files stay on your computer.
 
+[lab:fig kind=tools-guide]
+
 > Quick way: open the [Workbench](#tools-workbench), press **Real bearings, 1 sensor**, then **Do all steps for me**. After about a minute you have a result, an ablation study and a report.
 
 ## Before you start: sort your files

@@ -2,6 +2,8 @@
 
 A paper teaches one idea, a book teaches the field. These are well-known works, ordered by what you want to learn. Each link leads to the publisher's page.
 
+[lab:fig kind=research-books]
+
 ## Vibration and rotating machines
 
 | Book | Why read it | Level |

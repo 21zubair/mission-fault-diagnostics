@@ -2,6 +2,8 @@
 
 Light has a wavelength of half a thousandth of a millimetre. So it does to nanometres what radar does to micrometres.
 
+[lab:fig kind=sensing-laser]
+
 ## Laser Doppler vibrometer
 
 One beam goes to the machine, one stays inside. Where they meet again, they beat. The frequency of the beat is the speed of the surface:

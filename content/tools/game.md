@@ -2,6 +2,8 @@
 
 A machine stands still. You have one hour on the game clock, six specialists, and a commander who keeps asking questions. Find the part, the fault, and decide what to do.
 
+[lab:fig kind=tools-game]
+
 **[Start the game](mission/)**, or open one machine at once: [wind turbine](mission/#wind), [airliner](mission/#airliner), [tank](mission/#tank), [submarine](mission/#submarine), [pump](mission/#pump), [Mars rover](mission/#rover). All 66 machines of the hangar can break down.
 
 ## How to play

@@ -292,6 +292,7 @@ datacheck
 dataset
 datasets
 dateutil
+dayl
 dcase
 dcmu
 ddcls
@@ -926,6 +927,7 @@ mainbrg
 manis
 manoeuvre
 manoeuvres
+maplibre
 mapss
 marcotcr
 markovian
@@ -1072,6 +1074,7 @@ newdata
 newdatashort
 newmachine
 newplants
+nightl
 nist
 nitrided
 nleng
@@ -1278,6 +1281,7 @@ pytz
 pywt
 qinenergy
 qkernel
+qrcode
 quadcopter
 quadcopters
 quadrotor
@@ -1648,6 +1652,7 @@ underdetermined
 unida
 unifault
 univariate
+unshift
 unsup
 unsw
 uoemd

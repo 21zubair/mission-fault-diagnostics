@@ -2,6 +2,8 @@
 
 Turn a window into a few numbers, then keep the ones that matter. The lesson is [Time and frequency features](#features-statistical).
 
+[lab:fig kind=code-features]
+
 ## Statistics of one window
 
 $$\mathrm{RMS}=\sqrt{\tfrac1N\sum x_i^2},\quad \mathrm{Kurtosis}=\frac{\tfrac1N\sum(x_i-\bar x)^4}{\sigma^4},\quad \mathrm{Crest}=\frac{\max|x_i|}{\mathrm{RMS}}$$

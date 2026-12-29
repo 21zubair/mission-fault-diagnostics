@@ -2,6 +2,8 @@
 
 Feature engineering is the craft of building numbers that make the problem easy. A good feature with a simple classifier often beats a poor feature with a deep network.
 
+[lab:fig kind=features-engineering]
+
 ## Five steps
 
 | Step | What you do | Example |

@@ -2,6 +2,8 @@
 
 A fault starts in the metal, travels through a machine, becomes a voltage, then numbers, then a decision. Each step belongs to another subject. You do not need all of each, but you need the part that touches the next one.
 
+[lab:fig kind=engineering-map]
+
 | Step | Subject | The question it answers | Page |
 |---|---|---|---|
 | A part is loaded and cracks | Materials, strength | How much can it carry, and how long? | [materials](#materials-map), [strength](#physics-strength) |

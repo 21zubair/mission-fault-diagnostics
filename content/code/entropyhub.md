@@ -2,6 +2,8 @@
 
 EntropyHub is a free toolkit with dozens of entropy functions for MATLAB, Python and Julia. This guide explains each one in simple words, with its formula and what it is good for on a machine. The explanations are ours; the reference is the [EntropyHub documentation](https://www.entropyhub.xyz/matlab/EHmatlab.html).
 
+[lab:fig kind=code-entropyhub]
+
 ## Install
 
 | Language | How |

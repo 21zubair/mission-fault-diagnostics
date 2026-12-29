@@ -2,6 +2,8 @@
 
 Diagnosis looks at now. Prognosis looks ahead: **how long will it last, and how sure are we?**
 
+[lab:fig kind=prognosis-overview]
+
 ## The remaining useful life
 
 If the machine reaches its limit at time $T_{EoL}$ and today is $t$, the remaining useful life is

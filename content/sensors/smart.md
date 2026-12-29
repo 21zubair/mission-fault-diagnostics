@@ -2,6 +2,8 @@
 
 A modern sensor has its own computer, its own battery and its own radio. It measures, calculates and sends only the answer. This page shows what that saves and what it costs.
 
+[lab:fig kind=sensors-smart]
+
 ## What happens inside
 
 | Part | Task | Power |

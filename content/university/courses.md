@@ -16,6 +16,17 @@ One course on rotating machines, in theory and practice. It begins with the firs
 
 One chapter takes about an hour, with paper.
 
+## Exam and certificate
+
+Learning is free and needs no account. With a [free account](account/), from any country, you can also take the exams:
+
+1. Each of the six parts has an exam: 25 questions, drawn at random, 45 minutes.
+2. **18 right answers, 72 %, are enough.** Three tries in 24 hours.
+3. You load the certificate as PDF. Everybody can [check its code](account/).
+4. After six parts the final exam opens, with a certificate for the whole course.
+
+The certificate shows that you passed our exam. It is not a degree and not accredited.
+
 ## Which way through the course?
 
 | You are | Way |
@@ -29,6 +40,6 @@ Two chapters are games: solve mystery faults in [chapter 22](#course-detective),
 
 ## Good to know
 
-- The chapters were written with an AI from textbook knowledge. The formulas are standard, and a program tests the calculations, but nobody has reviewed them as a professor would. If you find an error, [tell us](https://github.com/21zubair/mission-fault-diagnostics/issues).
+- The chapters were written with an AI from textbook knowledge. On 30 December 2026 the AI read all 38 chapters again and recalculated their numbers, and corrected what it found. A program tests the calculations too. But no human specialist has reviewed them yet. If you find an error, [tell us](https://github.com/21zubair/mission-fault-diagnostics/issues).
 - The example machine, its costs and its measurements are made up or simulated so that the numbers are easy to follow. Real recordings are named as such.
 - The [course path](#university-programme) shows how the rest of this site fits to the course. Flying is a subject of its own: [flight fundamentals](#aeroeng-air).

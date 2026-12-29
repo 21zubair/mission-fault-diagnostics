@@ -2,6 +2,8 @@
 
 A gauge alone says little. Two gauges together tell a story: temperature **with** load, pressure **with** flow, current **with** speed.
 
+[lab:fig kind=manual-gauges]
+
 | Gauge | Normal | Rises slowly | Falls slowly | Jumps |
 |---|---|---|---|---|
 | Vibration (mm/s) | constant at equal speed and load | wear, dirt, growing unbalance | loose sensor | lost blade, broken part |

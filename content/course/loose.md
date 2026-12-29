@@ -33,7 +33,7 @@ The first one: do the bolts hold? The second one: where does a cracked shaft sho
 
 ## In practice
 
-- Lay a finger across the gap between foot and frame while the machine runs. You feel a loose foot at once.
+- Hold a vibration sensor first on the foot, then on the frame beside it. A loose foot moves much more than its frame. Use a sensor and not your hand where something turns nearby.
 - Compare the vibration of the foot, the frame and the floor. Where it jumps, there is the gap.
 - Tighten in steps and crosswise, with a torque wrench, and write down the value.
 

@@ -2,6 +2,8 @@
 
 The most valuable minute comes when the old bearing lies on the table. Was the computer right? Without this answer no system becomes better.
 
+[lab:fig kind=smart-learn]
+
 ## The feedback form: five questions
 
 1. Was there a fault? yes / no

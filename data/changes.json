@@ -1,6 +1,16 @@
 [
  {
   "d": "2026-12-30",
+  "t": "Concept drawings on 52 more pages",
+  "r": "intro-approaches"
+ },
+ {
+  "d": "2026-12-30",
+  "t": "Free account, exams for each part of the course, and a certificate as PDF for 72 %",
+  "r": "university-courses"
+ },
+ {
+  "d": "2026-12-30",
   "t": "The mission team has new names and portraits: Commander Allahbachayo, Sorath, Sohni, Komal, Sachal, Abdul Jabbar, Mehran",
   "r": "tools-mission"
  },
@@ -48,15 +58,5 @@
   "d": "2026-12-29",
   "t": "Sensor study: 42 sensors with moving drawings, equations, data sheets, circuits and calibration",
   "r": "sensors-all"
- },
- {
-  "d": "2026-12-29",
-  "t": "Under every graph: how to read it. All features in every list",
-  "r": "signals-envelope"
- },
- {
-  "d": "2026-12-29",
-  "t": "Sounds of the world: quiet music and nature from every continent, also without instruments",
-  "r": "tools-sounds"
  }
 ]

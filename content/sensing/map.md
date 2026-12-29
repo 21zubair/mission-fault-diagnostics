@@ -2,6 +2,8 @@
 
 A sensor on the machine is best. But sometimes the part turns, glows, carries high voltage, stands in the sea or flies. Then you look from outside.
 
+[lab:fig kind=sensing-map]
+
 | Method | Measures | Distance | Finest | Finds | Blind for |
 |---|---|---|---|---|---|
 | [Laser vibrometer](#sensing-laser) | speed of a point | 0.1 to 300 m | nanometres | bearings, gears, modes | fog, dirt, moving targets |

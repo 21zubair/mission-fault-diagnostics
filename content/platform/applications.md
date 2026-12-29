@@ -2,6 +2,8 @@
 
 The same five steps, six very different machines. Compare how little of the work is the network itself.
 
+[lab:fig kind=platform-applications]
+
 | Step | Bearing | Battery | Transformer | Chemical plant | Solar plant | Quantum computer |
 |---|---|---|---|---|---|---|
 | **Measure** | vibration | voltage, current, heat | gases in the oil | 50 slow signals | infrared pictures | thousands of 0 and 1 |

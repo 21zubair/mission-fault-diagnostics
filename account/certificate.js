@@ -1,0 +1,30 @@
+/* Draws the certificate and packs it into a PDF, here in the browser. A picture is used so that names in every script look right. */
+export const COURSE = 'Fault Diagnosis and Prognosis of Rotating Machines', PARTS = ['Understand the machine', 'Measure and read', 'Name the fault', 'Let the computer decide', 'Predict the remaining life', 'Practice', 'Final exam of the whole course'];
+export const SITE = 'https://21zubair.github.io/mission-fault-diagnostics/account/';
+export const checkUrl = c => SITE + '#check=' + c.code;
+const W = 2480, H = 1754, day = d => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+export async function draw(c) {
+  const F = '"Barlow","Noto Sans","Noto Sans Arabic","Noto Sans SC",sans-serif'; try { await Promise.all([document.fonts.load('600 60px Barlow'), document.fonts.load('400 60px Barlow')]); } catch { /* the system font is used */ }
+  const k = document.createElement('canvas'); k.width = W; k.height = H; const g = k.getContext('2d'), blue = '#0b5fbf', ink = '#17222e', grey = '#5b6875'; g.fillStyle = '#fff'; g.fillRect(0, 0, W, H);
+  /* left band: a bearing, half out of the page */
+  g.save(); g.beginPath(); g.rect(0, 0, 560, H); g.clip(); g.fillStyle = blue; g.fillRect(0, 0, 560, H); g.translate(40, H * .56); g.strokeStyle = 'rgba(255,255,255,.92)'; [[430, 16], [352, 10], [200, 10], [130, 16]].forEach(([r, w]) => { g.lineWidth = w; g.beginPath(); g.arc(0, 0, r, 0, 7); g.stroke(); }); for (let i = 0; i < 9; i++) { const a = i / 9 * 2 * Math.PI + .2; g.lineWidth = 9; g.beginPath(); g.arc(276 * Math.cos(a), 276 * Math.sin(a), 66, 0, 7); g.stroke(); } g.restore();
+  g.save(); g.fillStyle = '#fff'; g.textAlign = 'left'; g.font = `600 54px ${F}`; g.fillText('Mission Fault', 84, 160); g.fillText('Diagnostics', 84, 224); g.restore();
+  const X = 690, max = W - X - 130, fit = (t, w, s, min) => { do { g.font = `${w} ${s}px ${F}`; s -= 2; } while (g.measureText(t).width > max && s > min); }, wrap = (t, y, lh) => { let l = ''; for (const w of t.split(' ')) { if (g.measureText(l + w).width > max) { g.fillText(l.trim(), X, y); y += lh; l = ''; } l += w + ' '; } g.fillText(l.trim(), X, y); return y + lh; };
+  g.textAlign = 'left'; g.fillStyle = ink; g.font = `600 92px ${F}`; g.fillText('Certificate of completion', X, 250); g.fillStyle = grey; g.font = `400 42px ${F}`; g.fillText('This certifies that', X, 392);
+  g.fillStyle = blue; fit(c.name, 600, 116, 40); g.direction = 'ltr'; g.fillText(c.name, X, 530); g.fillStyle = '#c9d3dd'; g.fillRect(X, 572, max, 3);
+  g.fillStyle = ink; g.font = `400 46px ${F}`; let y = wrap(c.part === 7 ? `has completed the online course ${COURSE}, passed the exams of all six parts, and passed the final exam` : `has passed the exam of part ${c.part} of the online course ${COURSE}`, 668, 66);
+  g.fillStyle = blue; g.font = `600 58px ${F}`; if (c.part < 7) { y = wrap(PARTS[c.part - 1], y + 34, 74); } else y += 20;
+  [['Result', c.score + ' %'], ['Date', day(c.date)], ['Code', c.code]].forEach(([n, v], i) => { const x = X + [0, 330, 830][i]; g.fillStyle = grey; g.font = `400 36px ${F}`; g.fillText(n, x, 1130); g.fillStyle = ink; g.font = `600 48px ${F}`; g.fillText(v, x, 1192); });
+  g.fillStyle = grey; g.font = `400 34px ${F}`; g.fillText('25 questions, chosen at random. 72 % is needed to pass.', X, 1268);
+  g.fillStyle = ink; g.font = `600 46px ${F}`; g.fillText('Mission Fault Diagnostics, Zubair Ahmed', X, 1438); g.fillStyle = grey; g.font = `400 32px ${F}`; g.fillText('Issuer of this certificate', X, 1486);
+  g.fillText('An open online course, made with the help of AI. The exam was taken online without', X, 1600); g.fillText('supervision. This is not a university degree and not an accredited qualification.', X, 1644);
+  const q = qrcode(0, 'M'); q.addData(checkUrl(c)); q.make(); const n = q.getModuleCount(), s = Math.floor(280 / n), qx = W - 130 - n * s, qy = 1366; g.fillStyle = '#000'; for (let r = 0; r < n; r++) for (let j = 0; j < n; j++) if (q.isDark(r, j)) g.fillRect(qx + j * s, qy + r * s, s, s); g.fillStyle = grey; g.font = `400 30px ${F}`; g.textAlign = 'right'; g.fillText('Scan to check it', W - 130, qy + n * s + 46);
+  return k;
+}
+/* one page A4, landscape, with the picture and a link on the QR code */
+export async function pdf(c) {
+  const k = await draw(c), jpg = new Uint8Array(await (await new Promise(r => k.toBlob(r, 'image/jpeg', .93))).arrayBuffer()), enc = new TextEncoder(), P = [], off = []; let n = 0; const put = x => { const b = typeof x === 'string' ? enc.encode(x) : x; P.push(b); n += b.length; }, obj = (i, s, bin) => { off[i] = n; put(`${i} 0 obj\n${s}`); if (bin) { put('\nstream\n'); put(bin); put('\nendstream'); } put('\nendobj\n'); }, hex = s => '<FEFF' + [...Array(s.length)].map((_, i) => s.charCodeAt(i).toString(16).padStart(4, '0')).join('') + '>';
+  const w = 841.89, h = 595.28, cs = enc.encode(`q ${w} 0 0 ${h} 0 0 cm /I Do Q`); put('%PDF-1.5\n'); put(new Uint8Array([37, 226, 227, 207, 211, 10]));
+  obj(1, '<< /Type /Catalog /Pages 2 0 R /Lang (en) >>'); obj(2, '<< /Type /Pages /Kids [3 0 R] /Count 1 >>'); obj(3, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${w} ${h}] /Resources << /XObject << /I 4 0 R >> >> /Contents 5 0 R /Annots [6 0 R] >>`); obj(4, `<< /Type /XObject /Subtype /Image /Width ${W} /Height ${H} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpg.length} >>`, jpg); obj(5, `<< /Length ${cs.length} >>`, cs); obj(6, `<< /Type /Annot /Subtype /Link /Rect [${w - 150} 10 ${w - 40} 135] /Border [0 0 0] /A << /S /URI /URI (${checkUrl(c)}) >> >>`); obj(7, `<< /Title ${hex('Certificate ' + c.code + ', ' + c.name)} /Author ${hex('Mission Fault Diagnostics')} /Subject ${hex(COURSE + ', ' + PARTS[c.part - 1] + ', ' + c.score + ' %')} >>`);
+  const x = n; put(`xref\n0 8\n0000000000 65535 f \n${off.slice(1).map(o => String(o).padStart(10, '0') + ' 00000 n \n').join('')}trailer\n<< /Size 8 /Root 1 0 R /Info 7 0 R >>\nstartxref\n${x}\n%%EOF\n`); return new Blob(P, { type: 'application/pdf' });
+}

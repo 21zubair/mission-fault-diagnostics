@@ -95,3 +95,8 @@ Not included in this repository. `assets/js/music.js` plays them from Wikimedia'
 - `earth/globe/`: `lights`, `ground` and `relief` are made from NASA pictures (city lights, Blue Marble, topography; public domain), taken from the example folder of three-globe 2.45.7 (MIT License); `coast` and `earth/inner.json` are made from Natural Earth 1:50m, public domain, by way of world-atlas.
 - `earth/plants.json`: Global Power Plant Database 1.3.0, World Resources Institute, CC BY 4.0. Kept: plants from 30 MW with turning machines; left out: solar, wind, batteries.
 - Collected by the robot on the branch `live`: adsb.lol (ODbL), CelesTrak, NOAA National Data Buoy Center (public domain), and aisstream.io if a key is set. Argo floats: these data were collected and made freely available by the International Argo Program and the national programs that contribute to it (https://argo.ucsd.edu, https://www.ocean-ops.org). The Argo Program is part of the Global Ocean Observing System. https://doi.org/10.17882/42182
+
+## Added with the account page
+
+- qrcode-generator 1.4.4 by Kazuhiko Arase, MIT License, `assets/vendor/qrcode/`: the QR code on the certificates.
+- Accounts, exams and certificates are stored with [Supabase](https://supabase.com/) in Singapore.

@@ -1,0 +1,1559 @@
+{
+ "intro-approaches": {
+  "k": "vs",
+  "t": "One noisy bearing, seen by three experts",
+  "p": [
+   [
+    "person",
+    "Knowledge",
+    "\"It hisses, and the grease is dark.\" Rules of experienced people, written as if and then."
+   ],
+   [
+    "gears",
+    "Physics",
+    "The ball passes 88 times a second. An equation says where the line must lie."
+   ],
+   [
+    "database",
+    "Data",
+    "A thousand old recordings vote. Nobody needs to know the equation."
+   ]
+  ],
+  "n": "All three look at the same machine. The best systems join them."
+ },
+ "university-programme": {
+  "k": "flow",
+  "t": "The path through the site",
+  "p": [
+   [
+    "gears",
+    "Machine",
+    "what turns, and why it breaks"
+   ],
+   [
+    "sensor",
+    "Signal",
+    "what a sensor sees of it"
+   ],
+   [
+    "search",
+    "Diagnosis",
+    "which part, which fault"
+   ],
+   [
+    "life",
+    "Prognosis",
+    "how long still"
+   ],
+   [
+    "tool",
+    "Decision",
+    "what to do, and when"
+   ]
+  ]
+ },
+ "sensors-smart": {
+  "k": "flow",
+  "t": "Inside a wireless sensor",
+  "p": [
+   [
+    "shake",
+    "Feel",
+    "a chip moves with the machine"
+   ],
+   [
+    "wire",
+    "Convert",
+    "voltage becomes numbers"
+   ],
+   [
+    "chip",
+    "Calculate",
+    "a wave of 50 kB becomes ten features"
+   ],
+   [
+    "radio",
+    "Send",
+    "a few bytes, once an hour"
+   ],
+   [
+    "battery",
+    "Sleep",
+    "99.9 % of the time, to save the battery"
+   ]
+  ],
+  "n": "Sending costs far more energy than calculating. So the answer travels, and the wave stays."
+ },
+ "engineering-map": {
+  "k": "flow",
+  "t": "One fault crosses all subjects",
+  "p": [
+   [
+    "crack",
+    "Materials",
+    "a crack starts in the steel"
+   ],
+   [
+    "shaft",
+    "Mechanics",
+    "stiffness changes, the shaft moves"
+   ],
+   [
+    "sensor",
+    "Electronics",
+    "movement becomes voltage"
+   ],
+   [
+    "fft",
+    "Signals",
+    "voltage becomes lines"
+   ],
+   [
+    "model",
+    "Computer science",
+    "lines become a name"
+   ],
+   [
+    "balance",
+    "Economics",
+    "a name becomes a decision"
+   ]
+  ]
+ },
+ "world-all": {
+  "k": "map",
+  "t": "Where the machines stand",
+  "p": [
+   [
+    "ball",
+    "Dental turbine",
+    "light, 400,000 rpm",
+    12,
+    12
+   ],
+   [
+    "motor",
+    "Motor, pump",
+    "the workhorses",
+    38,
+    50
+   ],
+   [
+    "jet",
+    "Jet engine",
+    "heavy and fast",
+    62,
+    30
+   ],
+   [
+    "wind",
+    "Wind turbine",
+    "heavy and slow",
+    82,
+    80
+   ],
+   [
+    "ship",
+    "Ship engine",
+    "very heavy, 100 rpm",
+    90,
+    66
+   ]
+  ],
+  "n": "Fast machines give clear lines in a second. Slow ones need minutes of recording. The places are only rough.",
+  "ax": [
+   "heavier",
+   "slower"
+  ]
+ },
+ "world-parts": {
+  "k": "flow",
+  "t": "The same family of parts in every machine",
+  "p": [
+   [
+    "motor",
+    "Drive",
+    "gives the torque"
+   ],
+   [
+    "shaft",
+    "Shaft",
+    "carries it"
+   ],
+   [
+    "bearing",
+    "Bearing",
+    "holds the shaft and lets it turn"
+   ],
+   [
+    "gears",
+    "Gears",
+    "change speed and torque"
+   ],
+   [
+    "fan",
+    "Working part",
+    "moves air, water, load"
+   ],
+   [
+    "wire",
+    "Electrics",
+    "feed and control it"
+   ]
+  ],
+  "n": "Know the faults of these six and you can read any machine."
+ },
+ "world-faults": {
+  "k": "vs",
+  "t": "Three pictures behind fourteen faults",
+  "p": [
+   [
+    "signal",
+    "Forced, once per turn",
+    "Unbalance, bent shaft, misalignment. A smooth wave at the speed or twice the speed."
+   ],
+   [
+    "hits",
+    "Hits and ringing",
+    "Bearing, broken tooth, looseness. Short knocks that repeat."
+   ],
+   [
+    "sound",
+    "Broad noise",
+    "Rubbing, cavitation, dry bearings. No clear line, energy everywhere."
+   ]
+  ],
+  "n": "First decide which picture you see. Then only a few faults are left."
+ },
+ "world-cases": {
+  "k": "flow",
+  "t": "How most accidents grow",
+  "p": [
+   [
+    "wear",
+    "A small weakness",
+    "a scratch, a wrong part, old grease"
+   ],
+   [
+    "question",
+    "A sign nobody followed",
+    "a noise, a trend, a note in the log"
+   ],
+   [
+    "pressure",
+    "More load",
+    "a hot day, a late delivery"
+   ],
+   [
+    "cross",
+    "The failure",
+    "in seconds"
+   ],
+   [
+    "search",
+    "The investigation",
+    "finds that each step could have been stopped"
+   ]
+  ]
+ },
+ "manual-gauges": {
+  "k": "vs",
+  "t": "Two gauges tell more than one",
+  "p": [
+   [
+    "thermo",
+    "Temperature with load",
+    "Warmer at the same load: friction, less cooling."
+   ],
+   [
+    "pressure",
+    "Pressure with flow",
+    "Less pressure at the same flow: a worn wheel."
+   ],
+   [
+    "current",
+    "Current with speed",
+    "More current at the same speed: something brakes."
+   ]
+  ]
+ },
+ "plants-compare": {
+  "k": "flow",
+  "t": "Choose from the physics to the method",
+  "p": [
+   [
+    "search",
+    "What changes first?",
+    "heat, pressure, light, current, position"
+   ],
+   [
+    "clock",
+    "How fast?",
+    "seconds, days or years"
+   ],
+   [
+    "database",
+    "How many examples?",
+    "none, some, thousands"
+   ],
+   [
+    "tree",
+    "Then the method",
+    "limit, model, statistics or learning"
+   ]
+  ]
+ },
+ "types-causes": {
+  "k": "loop",
+  "t": "How one fault feeds the next",
+  "p": [
+   [
+    "bolt",
+    "Loose foot",
+    "the machine moves"
+   ],
+   [
+    "shaft",
+    "Misalignment",
+    "the coupling is bent"
+   ],
+   [
+    "bearing",
+    "Bearing load",
+    "higher than planned"
+   ],
+   [
+    "heat",
+    "Heat",
+    "the oil becomes thin"
+   ],
+   [
+    "pit",
+    "Damage",
+    "rough surfaces, more vibration"
+   ],
+   [
+    "shake",
+    "More vibration",
+    "the foot becomes looser"
+   ]
+  ],
+  "n": "Repair the first link and not only the last one."
+ },
+ "machines-models": {
+  "k": "flow",
+  "t": "What you can do with a machine here",
+  "p": [
+   [
+    "loop",
+    "Turn it",
+    "mouse, touch or your hands"
+   ],
+   [
+    "assemble",
+    "Take it apart",
+    "each part flies out"
+   ],
+   [
+    "crack",
+    "Add a fault",
+    "choose the place and the size"
+   ],
+   [
+    "signal",
+    "Watch the signal",
+    "it changes while the machine runs"
+   ],
+   [
+    "ear",
+    "Hear it",
+    "healthy against faulty"
+   ]
+  ]
+ },
+ "materials-damage": {
+  "k": "vs",
+  "t": "What the broken surface tells",
+  "p": [
+   [
+    "crack",
+    "Fatigue",
+    "Fine lines like a shell, then a small rough rest. Many small loads."
+   ],
+   [
+    "cut",
+    "Overload",
+    "Rough all over, often bent. One large load."
+   ],
+   [
+    "corrosion",
+    "Corrosion",
+    "Brown, pitted, branched. Water and time."
+   ],
+   [
+    "wear",
+    "Wear",
+    "Smooth, thinner, grooves in one direction. Rubbing."
+   ]
+  ]
+ },
+ "features-engineering": {
+  "k": "flow",
+  "t": "From the wave to one good number",
+  "p": [
+   [
+    "signal",
+    "Window",
+    "cut a piece that holds several turns"
+   ],
+   [
+    "filter",
+    "Clean",
+    "keep the band where the fault lives"
+   ],
+   [
+    "features",
+    "Count",
+    "RMS, peaks, lines, entropies"
+   ],
+   [
+    "balance",
+    "Correct",
+    "divide by what is normal for load and speed"
+   ],
+   [
+    "scatter",
+    "Test",
+    "do healthy and faulty separate?"
+   ]
+  ]
+ },
+ "learning-trainer": {
+  "k": "loop",
+  "t": "How the trainer lets you remember",
+  "p": [
+   [
+    "book",
+    "Short lesson",
+    "five minutes"
+   ],
+   [
+    "tool",
+    "Lab",
+    "try it yourself"
+   ],
+   [
+    "question",
+    "Quiz",
+    "three questions"
+   ],
+   [
+    "calendar",
+    "Again after days",
+    "just before you forget"
+   ],
+   [
+    "check",
+    "Known",
+    "the pause becomes longer"
+   ]
+  ]
+ },
+ "params-design": {
+  "k": "flow",
+  "t": "The way of a parameter study",
+  "p": [
+   [
+    "question",
+    "One question",
+    "which setting, which range?"
+   ],
+   [
+    "split",
+    "Fix the test",
+    "whole machines apart, before the first result"
+   ],
+   [
+    "table",
+    "Run the grid",
+    "one setting at a time, then pairs"
+   ],
+   [
+    "bell",
+    "Repeat",
+    "other random starts show the scatter"
+   ],
+   [
+    "resonance",
+    "Read the curve",
+    "a broad top is safe, a sharp peak is luck"
+   ]
+  ]
+ },
+ "platform-applications": {
+  "k": "flow",
+  "t": "The five steps are always the same",
+  "p": [
+   [
+    "sensor",
+    "Measure",
+    ""
+   ],
+   [
+    "filter",
+    "Clean",
+    ""
+   ],
+   [
+    "features",
+    "Describe",
+    ""
+   ],
+   [
+    "model",
+    "Decide",
+    ""
+   ],
+   [
+    "tool",
+    "Act",
+    ""
+   ]
+  ],
+  "n": "Six machines, one chain. The learning part is one step of five, and usually the shortest."
+ },
+ "agents-build": {
+  "k": "loop",
+  "t": "What an agent does again and again",
+  "p": [
+   [
+    "question",
+    "Goal",
+    "\"Is this pump healthy?\""
+   ],
+   [
+    "tree",
+    "Plan",
+    "which tool next?"
+   ],
+   [
+    "tool",
+    "Tool",
+    "spectrum, limit, search"
+   ],
+   [
+    "eye",
+    "Look",
+    "read the result"
+   ],
+   [
+    "check",
+    "Enough?",
+    "if not, go round again"
+   ]
+  ],
+  "n": "A limit for the number of rounds keeps it from walking in circles."
+ },
+ "agents-trust": {
+  "k": "vs",
+  "t": "Where an agent goes wrong",
+  "p": [
+   [
+    "book",
+    "It invents",
+    "a source, a number, a bearing type"
+   ],
+   [
+    "tool",
+    "It uses a tool badly",
+    "wrong unit, wrong file, wrong speed"
+   ],
+   [
+    "loop",
+    "It turns in circles",
+    "or stops too early"
+   ],
+   [
+    "shield",
+    "It obeys strangers",
+    "a sentence in a document gives it orders"
+   ]
+  ],
+  "n": "Each needs its own test. A fluent text is no sign of truth."
+ },
+ "radar-machine": {
+  "k": "flow",
+  "t": "The drive of a radar antenna",
+  "p": [
+   [
+    "motor",
+    "Motor",
+    "1,500 rpm"
+   ],
+   [
+    "gears",
+    "Gearbox",
+    "about 1 : 100"
+   ],
+   [
+    "gear",
+    "Slewing ring",
+    "a bearing as wide as a table, with teeth"
+   ],
+   [
+    "dish",
+    "Antenna",
+    "6 to 24 turns a minute, in wind and ice"
+   ],
+   [
+    "wire",
+    "Rotary joint",
+    "carries power and signal across the turning gap"
+   ]
+  ]
+ },
+ "sensing-map": {
+  "k": "vs",
+  "t": "Look from outside, but with what?",
+  "p": [
+   [
+    "laser",
+    "Laser",
+    "Movement of nanometres. Needs a free view."
+   ],
+   [
+    "camera",
+    "Camera",
+    "Heat, cracks, movement of whole surfaces."
+   ],
+   [
+    "ear",
+    "Sound",
+    "Hisses, leaks, knocks. Hears the neighbour, too."
+   ],
+   [
+    "dish",
+    "Radar",
+    "Movement through fog, dust and distance."
+   ],
+   [
+    "satellite",
+    "Satellite",
+    "Ground and dams, millimetres a year."
+   ]
+  ]
+ },
+ "sensing-laser": {
+  "k": "flow",
+  "t": "How a laser hears a vibration",
+  "p": [
+   [
+    "laser",
+    "Light goes out",
+    "one pure colour"
+   ],
+   [
+    "shake",
+    "The surface moves",
+    "toward the light or away"
+   ],
+   [
+    "signal",
+    "The colour shifts",
+    "a tiny change of frequency, f = 2 v / λ"
+   ],
+   [
+    "spectrum",
+    "Interference",
+    "the shifted light beats against the old one"
+   ],
+   [
+    "fft",
+    "Speed of the surface",
+    "read without touching it"
+   ]
+  ]
+ },
+ "remote-data": {
+  "k": "flow",
+  "t": "Shrink the data, keep the fault",
+  "p": [
+   [
+    "signal",
+    "Raw wave",
+    "53 GB a day"
+   ],
+   [
+    "envelope",
+    "Envelope",
+    "the band of the fault, sampled slowly"
+   ],
+   [
+    "features",
+    "Features",
+    "some hundred numbers an hour"
+   ],
+   [
+    "alarm",
+    "Event",
+    "one line, only when something changes"
+   ]
+  ],
+  "n": "Each step loses something. Keep the raw wave at the machine for some weeks."
+ },
+ "remote-centre": {
+  "k": "flow",
+  "t": "From five hundred machines to one call",
+  "p": [
+   [
+    "wind",
+    "All readings",
+    "thousands an hour"
+   ],
+   [
+    "limit",
+    "Rules and models",
+    "some hundred hits a day"
+   ],
+   [
+    "filter",
+    "Grouping",
+    "the same cause is shown once"
+   ],
+   [
+    "person",
+    "A person looks",
+    "ten cases a day"
+   ],
+   [
+    "tool",
+    "A message that helps",
+    "what, where, how sure, until when"
+   ]
+  ]
+ },
+ "smart-example": {
+  "k": "flow",
+  "t": "The case in one line",
+  "p": [
+   [
+    "sensor",
+    "Record",
+    "0.92 V at the bearing"
+   ],
+   [
+    "signal",
+    "Compare",
+    "higher than the healthy history"
+   ],
+   [
+    "envelope",
+    "Name",
+    "a line at the outer ring"
+   ],
+   [
+    "life",
+    "Forecast",
+    "weeks, with a range"
+   ],
+   [
+    "balance",
+    "Decide",
+    "repair at the planned stop"
+   ],
+   [
+    "camera",
+    "Look",
+    "was it right?"
+   ]
+  ]
+ },
+ "smart-choose": {
+  "k": "map",
+  "t": "Which machine gets the first sensor?",
+  "p": [
+   [
+    "motor",
+    "Watch now",
+    "fails often, hurts much",
+    82,
+    18
+   ],
+   [
+    "jet",
+    "Watch, and keep a spare",
+    "rare, but very dear",
+    22,
+    18
+   ],
+   [
+    "bolt",
+    "Repair the cause",
+    "often, but cheap",
+    82,
+    80
+   ],
+   [
+    "fan",
+    "Run to failure",
+    "rare and cheap",
+    22,
+    80
+   ]
+  ],
+  "ax": [
+   "fails more often",
+   "costs less when it stops"
+  ]
+ },
+ "smart-data": {
+  "k": "flow",
+  "t": "Six stations between sensor and screen",
+  "p": [
+   [
+    "sensor",
+    "Sensor",
+    "loose? drifting?"
+   ],
+   [
+    "wire",
+    "Converter",
+    "overload, wrong rate"
+   ],
+   [
+    "chip",
+    "Edge computer",
+    "features, buffer"
+   ],
+   [
+    "radio",
+    "Network",
+    "gaps, late packets"
+   ],
+   [
+    "database",
+    "Store",
+    "time stamps, units"
+   ],
+   [
+    "eye",
+    "Screen",
+    "what somebody sees"
+   ]
+  ],
+  "n": "At each station a fault of the data can look like a fault of the machine."
+ },
+ "smart-work": {
+  "k": "flow",
+  "t": "From the order to the proof",
+  "p": [
+   [
+    "doc",
+    "Work order",
+    "what, where, why, which tool"
+   ],
+   [
+    "shield",
+    "Lock",
+    "power off, locked, tried"
+   ],
+   [
+    "tool",
+    "Repair",
+    "clean, warm, measured"
+   ],
+   [
+    "signal",
+    "First hour",
+    "new reference"
+   ],
+   [
+    "camera",
+    "Photo of the old part",
+    "goes back to the computer"
+   ]
+  ]
+ },
+ "smart-learn": {
+  "k": "loop",
+  "t": "The loop that makes a system better",
+  "p": [
+   [
+    "alarm",
+    "Alarm",
+    ""
+   ],
+   [
+    "person",
+    "Decision",
+    ""
+   ],
+   [
+    "tool",
+    "Repair",
+    ""
+   ],
+   [
+    "camera",
+    "Look at the part",
+    "was the name right?"
+   ],
+   [
+    "table",
+    "Count",
+    "hits, misses, false alarms"
+   ],
+   [
+    "model",
+    "Correct the model",
+    "limits, labels"
+   ]
+  ],
+  "n": "Without the photo the loop is open, and nothing is learned."
+ },
+ "smart-start": {
+  "k": "flow",
+  "t": "Twelve weeks",
+  "p": [
+   [
+    "search",
+    "Week 1 to 2",
+    "choose five machines"
+   ],
+   [
+    "sensor",
+    "Week 3 to 4",
+    "measure by hand, mount sensors"
+   ],
+   [
+    "limit",
+    "Week 5 to 8",
+    "learn what is normal, set limits"
+   ],
+   [
+    "tool",
+    "Week 9 to 11",
+    "follow each alarm to the machine"
+   ],
+   [
+    "balance",
+    "Week 12",
+    "count, then go on or stop"
+   ]
+  ]
+ },
+ "prognosis-overview": {
+  "k": "flow",
+  "t": "Three questions along one life",
+  "p": [
+   [
+    "check",
+    "Healthy",
+    "only watch"
+   ],
+   [
+    "alarm",
+    "Detected",
+    "something is different"
+   ],
+   [
+    "search",
+    "Diagnosed",
+    "this part, this fault"
+   ],
+   [
+    "fan2",
+    "Prognosis",
+    "so long, with this range"
+   ],
+   [
+    "calendar",
+    "Action",
+    "before the early end of the range"
+   ]
+  ]
+ },
+ "prognosis-uncertainty": {
+  "k": "vs",
+  "t": "A good and a bad range",
+  "p": [
+   [
+    "fan2",
+    "Honest",
+    "Nine of ten true ends lie inside a 90 % range."
+   ],
+   [
+    "cut",
+    "Too narrow",
+    "Only six of ten. The forecast is too sure of itself."
+   ],
+   [
+    "cloud",
+    "Too wide",
+    "All ten, but \"3 to 300 days\" helps nobody."
+   ]
+  ]
+ },
+ "prognosis-maintenance": {
+  "k": "vs",
+  "t": "Four ways to keep a machine alive",
+  "p": [
+   [
+    "cross",
+    "Run to failure",
+    "cheap parts without danger"
+   ],
+   [
+    "calendar",
+    "By the calendar",
+    "parts that wear evenly"
+   ],
+   [
+    "eye",
+    "By condition",
+    "faults that show signs"
+   ],
+   [
+    "fan2",
+    "By forecast",
+    "dear stops that need a date"
+   ]
+  ]
+ },
+ "datasets-choose": {
+  "k": "flow",
+  "t": "From the question to the data",
+  "p": [
+   [
+    "question",
+    "Your question",
+    "new load? new bearing? remaining life?"
+   ],
+   [
+    "bearing",
+    "Machine and part",
+    "does the set hold yours?"
+   ],
+   [
+    "pit",
+    "How were the faults made?",
+    "grown or cut by hand"
+   ],
+   [
+    "table",
+    "How many real parts?",
+    "not how many windows"
+   ],
+   [
+    "split",
+    "Can you split fairly?",
+    "if not, take another one"
+   ]
+  ]
+ },
+ "real-files": {
+  "k": "flow",
+  "t": "What happened to the recordings",
+  "p": [
+   [
+    "database",
+    "Public source",
+    "with its licence"
+   ],
+   [
+    "cut",
+    "Short pieces",
+    "some seconds of each"
+   ],
+   [
+    "chip",
+    "Smaller numbers",
+    "rounded to 16 bits"
+   ],
+   [
+    "signal",
+    "In your browser",
+    "the lab calculates live"
+   ]
+  ]
+ },
+ "multi-space": {
+  "k": "flow",
+  "t": "How a satellite is watched",
+  "p": [
+   [
+    "satellite",
+    "In orbit",
+    "hundreds of channels"
+   ],
+   [
+    "chip",
+    "On board",
+    "limits and safe mode"
+   ],
+   [
+    "radio",
+    "Contact",
+    "ten minutes per pass"
+   ],
+   [
+    "dish",
+    "Ground station",
+    "receives the stored data"
+   ],
+   [
+    "model",
+    "Comparison",
+    "does the wheel need more current than last month?"
+   ]
+  ]
+ },
+ "tools-game": {
+  "k": "flow",
+  "t": "One mission",
+  "p": [
+   [
+    "alarm",
+    "Machine down",
+    "read what the crew says"
+   ],
+   [
+    "search",
+    "Choose a part",
+    "where could it be?"
+   ],
+   [
+    "team",
+    "Send the team",
+    "each sees something else"
+   ],
+   [
+    "question",
+    "Answer the commander",
+    "extra points"
+   ],
+   [
+    "check",
+    "Report the fault",
+    "and what to do"
+   ]
+  ]
+ },
+ "tools-guide": {
+  "k": "flow",
+  "t": "The study in the Workbench",
+  "p": [
+   [
+    "database",
+    "Load files",
+    "one folder for each class"
+   ],
+   [
+    "cut",
+    "Windows",
+    "length and overlap"
+   ],
+   [
+    "features",
+    "Features",
+    "four domains"
+   ],
+   [
+    "filter",
+    "Choose",
+    "one after the other"
+   ],
+   [
+    "split",
+    "Honest test",
+    "whole files apart"
+   ],
+   [
+    "table",
+    "Tables",
+    "for your paper"
+   ]
+  ]
+ },
+ "code-start": {
+  "k": "flow",
+  "t": "How to use a function from here",
+  "p": [
+   [
+    "doc",
+    "Copy",
+    "one function or the file"
+   ],
+   [
+    "code",
+    "Read",
+    "the maths stands beside it"
+   ],
+   [
+    "signal",
+    "Try",
+    "with the example signal"
+   ],
+   [
+    "database",
+    "Your data",
+    "load, check the rate, run"
+   ]
+  ]
+ },
+ "code-study": {
+  "k": "flow",
+  "t": "How the parts work together",
+  "p": [
+   [
+    "database",
+    "load",
+    "files and labels"
+   ],
+   [
+    "cut",
+    "windows",
+    "pieces of equal length"
+   ],
+   [
+    "features",
+    "features",
+    "one row for each window"
+   ],
+   [
+    "split",
+    "folds",
+    "whole files apart"
+   ],
+   [
+    "model",
+    "classifier",
+    "learns, then is tested"
+   ],
+   [
+    "table",
+    "ablation",
+    "what happens without each piece?"
+   ]
+  ]
+ },
+ "code-matlab": {
+  "k": "vs",
+  "t": "Two languages, one result",
+  "p": [
+   [
+    "code",
+    "MATLAB",
+    "short commands, toolboxes, a licence"
+   ],
+   [
+    "code",
+    "Python",
+    "free, large libraries for learning"
+   ],
+   [
+    "check",
+    "The same numbers",
+    "both give the same 29 features"
+   ]
+  ]
+ },
+ "code-signals": {
+  "k": "flow",
+  "t": "From vibration to evidence",
+  "p": [
+   [
+    "signal",
+    "Load",
+    "volts to g"
+   ],
+   [
+    "fft",
+    "Spectrum",
+    "which frequencies?"
+   ],
+   [
+    "filter",
+    "Band",
+    "where does it ring?"
+   ],
+   [
+    "envelope",
+    "Envelope",
+    "the rhythm of the hits"
+   ],
+   [
+    "check",
+    "Compare",
+    "with the calculated lines"
+   ]
+  ]
+ },
+ "code-entropy": {
+  "k": "flow",
+  "t": "The idea behind every entropy",
+  "p": [
+   [
+    "signal",
+    "Signal",
+    "values in their order"
+   ],
+   [
+    "cut",
+    "Short patterns",
+    "of two or three values"
+   ],
+   [
+    "table",
+    "Count",
+    "how often does each pattern come?"
+   ],
+   [
+    "bell",
+    "Spread",
+    "all equal: high; one alone: low"
+   ],
+   [
+    "features",
+    "One number",
+    "regular or irregular"
+   ]
+  ]
+ },
+ "code-entropyhub": {
+  "k": "vs",
+  "t": "Five families in the toolkit",
+  "p": [
+   [
+    "signal",
+    "Base",
+    "one signal"
+   ],
+   [
+    "split",
+    "Cross",
+    "two signals: how alike?"
+   ],
+   [
+    "table",
+    "Multivariate",
+    "many channels together"
+   ],
+   [
+    "camera",
+    "Bidimensional",
+    "images"
+   ],
+   [
+    "layer",
+    "Multiscale",
+    "from fast to slow"
+   ]
+  ]
+ },
+ "code-features": {
+  "k": "flow",
+  "t": "From a window to the best few numbers",
+  "p": [
+   [
+    "cut",
+    "Window",
+    ""
+   ],
+   [
+    "features",
+    "Many features",
+    "29 or more"
+   ],
+   [
+    "scatter",
+    "Rank",
+    "which separate the classes?"
+   ],
+   [
+    "filter",
+    "Keep a few",
+    "without repeating the same news"
+   ]
+  ]
+ },
+ "code-learning": {
+  "k": "vs",
+  "t": "How three simple models decide",
+  "p": [
+   [
+    "scatter",
+    "Neighbours",
+    "the closest known points vote"
+   ],
+   [
+    "split",
+    "Widest street",
+    "a border with the most free space"
+   ],
+   [
+    "tree",
+    "Forest",
+    "hundreds of small trees vote"
+   ]
+  ]
+ },
+ "code-deep": {
+  "k": "flow",
+  "t": "A small network, layer by layer",
+  "p": [
+   [
+    "signal",
+    "Wave",
+    "1,024 values"
+   ],
+   [
+    "filter",
+    "Convolution",
+    "sixteen learned filters"
+   ],
+   [
+    "cut",
+    "Pooling",
+    "keep the strongest answers"
+   ],
+   [
+    "model",
+    "Dense layer",
+    "joins them"
+   ],
+   [
+    "check",
+    "Name",
+    "with a probability"
+   ]
+  ]
+ },
+ "code-shared": {
+  "k": "vs",
+  "t": "Learning from other machines",
+  "p": [
+   [
+    "scatter",
+    "Transfer",
+    "The points of machine B have moved. Shift them until they fit."
+   ],
+   [
+    "cloud",
+    "Federated",
+    "Each plant trains at home. Only the changed weights travel."
+   ]
+  ]
+ },
+ "code-evaluation": {
+  "k": "vs",
+  "t": "The wrong split and the right one",
+  "p": [
+   [
+    "cross",
+    "Windows mixed",
+    "Pieces of one bearing on both sides. The model knows it by heart."
+   ],
+   [
+    "check",
+    "Bearings apart",
+    "The test holds only bearings that were never seen."
+   ]
+  ]
+ },
+ "research-frontiers": {
+  "k": "map",
+  "t": "Where new work pays off",
+  "p": [
+   [
+    "bearing",
+    "Known fault, steady speed",
+    "solved",
+    14,
+    82
+   ],
+   [
+    "split",
+    "New load",
+    "much work, slow progress",
+    42,
+    42
+   ],
+   [
+    "fan2",
+    "Honest range of the life",
+    "open",
+    66,
+    24
+   ],
+   [
+    "question",
+    "Machine never seen",
+    "wide open",
+    86,
+    14
+   ]
+  ],
+  "ax": [
+   "harder",
+   "more often solved"
+  ]
+ },
+ "research-start": {
+  "k": "flow",
+  "t": "How to read one paper",
+  "p": [
+   [
+    "eye",
+    "Figures first",
+    "what is claimed?"
+   ],
+   [
+    "split",
+    "The split",
+    "how was it tested?"
+   ],
+   [
+    "table",
+    "The table",
+    "how large is the scatter?"
+   ],
+   [
+    "code",
+    "Make one figure again",
+    "with public data"
+   ],
+   [
+    "question",
+    "Write one doubt",
+    "it may become your own paper"
+   ]
+  ]
+ },
+ "research-books": {
+  "k": "flow",
+  "t": "A good order",
+  "p": [
+   [
+    "gears",
+    "Machines and vibration",
+    "what moves"
+   ],
+   [
+    "fft",
+    "Signals",
+    "how to see it"
+   ],
+   [
+    "model",
+    "Learning",
+    "how to decide"
+   ],
+   [
+    "life",
+    "Reliability",
+    "how long it lasts"
+   ]
+  ]
+ }
+}

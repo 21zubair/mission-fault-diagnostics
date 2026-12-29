@@ -2,6 +2,8 @@
 
 Start from your question, not from the most cited name.
 
+[lab:fig kind=datasets-choose]
+
 [view:recommended]
 
 ## Six questions to ask any dataset

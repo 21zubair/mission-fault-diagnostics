@@ -2,6 +2,8 @@
 
 Two ways to learn from machines that are not yours. The lessons are [Transfer](#learning-transfer) and [Federated learning](#learning-federated).
 
+[lab:fig kind=code-shared]
+
 ## Transfer: how different are two machines?
 
 The maximum mean discrepancy compares two clouds of points:

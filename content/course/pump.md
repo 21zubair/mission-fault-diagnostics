@@ -28,7 +28,7 @@ Our fan at 80% speed moves 80% of the air but needs only 51% of the power. This 
 
 ## The pipe belongs to the pump
 
-Friction takes pressure away along the pipe: $\Delta p=\lambda\,\frac{L}{d}\,\tfrac12\rho v^2$. For the same flow the loss falls with the **fifth power** of the diameter. A pipe that is 20% wider needs only 40% of the pump power, year after year. A clogged filter or a half-closed valve before the pump lowers the pressure there, and cavitation follows. So "the pump is defective" often means "the filter is dirty".
+Friction takes pressure away along the pipe: $\Delta p=\lambda\,\frac{L}{d}\,\tfrac12\rho v^2$. For the same flow the loss falls with the **fifth power** of the diameter. In a pipe that is 20% wider the friction costs only 40% of the pump power that it cost before, year after year. A clogged filter or a half-closed valve before the pump lowers the pressure there, and cavitation follows. So "the pump is defective" often means "the filter is dirty".
 
 ## Worked examples
 

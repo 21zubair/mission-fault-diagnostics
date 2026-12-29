@@ -2,6 +2,8 @@
 
 Start with the physics of the machine, not with the network.
 
+[lab:fig kind=plants-compare]
+
 | Machine | Clock of its faults | Signal, values a second | First method | Then |
 |---|---|---|---|---|
 | Bearing, gear | shaft speed | vibration, 10,000 and more | [envelope spectrum](#signals-envelope) | [CNN](#nets-cnn) on spectra |

@@ -2,6 +2,8 @@
 
 Where the field stands at the end of 2026, what is still open, and where to begin reading. This is our reading of the papers in the library, not a formal survey.
 
+[lab:fig kind=research-frontiers]
+
 ## Seven directions
 
 | Direction | What is new | What is still open |

@@ -2,6 +2,8 @@
 
 From volt to money with a pocket calculator. Cooling water pump, 1,480 rpm, bearing with 8 balls of 17.46 mm on a circle of 72.5 mm. The case is invented, the arithmetic is real.
 
+[lab:fig kind=smart-example]
+
 ## 1. Which frequencies do we look for?
 
 $f_r=1480/60=24.67$ Hz, $d/D=0.2408$.

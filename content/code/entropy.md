@@ -2,6 +2,8 @@
 
 One idea, many ways of counting. Read [Entropy, step by step](#features-entropy) first; here is the same path in code. For a tour of a complete toolkit see the [EntropyHub guide](#code-entropyhub).
 
+[lab:fig kind=code-entropy]
+
 $$H=-\sum_i p_i\ln p_i$$
 
 What changes from method to method is only **what counts as an outcome**.

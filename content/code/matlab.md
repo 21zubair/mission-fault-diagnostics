@@ -2,6 +2,8 @@
 
 A small library that does the same in both languages, with the same names. Load a file, get the 29 features, the entropies and the envelope spectrum.
 
+[lab:fig kind=code-matlab]
+
 | | Python | MATLAB |
 |---|---|---|
 | Files | [`faultlab.py`](code/python/faultlab.py) | [folder `code/matlab`](https://github.com/21zubair/mission-fault-diagnostics/tree/main/code/matlab) |

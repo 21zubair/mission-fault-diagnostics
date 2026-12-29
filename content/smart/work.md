@@ -2,6 +2,8 @@
 
 Up to here everything was numbers. Now someone takes a spanner.
 
+[lab:fig kind=smart-work]
+
 ## The work order
 
 | Field | Example |
