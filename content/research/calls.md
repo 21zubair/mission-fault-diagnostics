@@ -7,8 +7,8 @@ Special issues and conferences on fault diagnosis, condition monitoring, prognos
 ## How this page stays up to date
 
 1. **Passed deadlines move away by themselves.** The page looks at today's date each time you open it.
-2. **Every morning** a robot looks for new calls and adds what names our subject. Such entries say *found by the robot*.
-3. **Every week** the list is checked again against the official pages, because many journals do not let robots read their calls.
+2. **Every morning** a robot reads the news feeds of WikiCFP and adds conferences whose title names our subject. Such entries say *found by the robot*. Nobody has judged them yet.
+3. **Every week** the hand-made list is compared with the official pages, and new special issues of journals are added. Publishers do not let robots read those.
 
 ## Look for yourself
 

@@ -23,6 +23,7 @@ class More(unittest.TestCase):
         page = '''<rss><item><title>ICPHM 2027 : Prognostics and Health Management</title><link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=1&amp;copyownerid=2</link><description>Prognostics and Health Management [Alexandria, USA] [Jun 7, 2027 - Jun 9, 2027]</description></item></rss>'''
         c = [dict(x, dates=[dict(d=f.deadline('<tr><th>Submission Deadline</th><td align="center"> <span>Feb 1, 2027</span></td></tr>'), w="Submission")]) for x in f.feed(page)]
         self.assertEqual((c[0]["n"], c[0]["where"], c[0]["dates"][0]["d"]), ("ICPHM 2027: Prognostics and Health Management", "Alexandria, USA", "2027-02-01")); self.assertIn("eventid=1&copyownerid=2", c[0]["u"])
+        self.assertEqual(f.merge_calls([], c, {f.short("IEEE Conference on PHM (ICPHM 2027)")}, DAY)[0], [])
         self.assertEqual(f.deadline('<meta name="ROBOTS" content="NOINDEX,NOFOLLOW"><th>Submission Deadline</th><td>Feb 1, 2027</td>'), "")
         s = [dict(n=n, kind="issue", u=n, dates=[dict(d=d, w="Manuscript")]) for n, d in (("Fault Diagnosis of Rotating Machinery", "2027-02-28"), ("Robots for Everything in Life", "2027-10-30"), ("Old Fault Diagnosis", "2026-10-30"))]
         L, new = f.merge_calls([], c + s + s, set(), DAY); self.assertEqual([x["kind"] for x in L], ["conf", "issue"]); self.assertEqual(f.merge_calls(L, [], set(), datetime.date(2027, 2, 2))[0][0]["kind"], "issue")

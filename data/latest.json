@@ -12485,36 +12485,6 @@
    "found": "2026-12-29"
   },
   {
-   "n": "AEiC 2027: 31st Ada-Europe International Conference on Reliable Software Technologies, AEiC 2027",
-   "kind": "conf",
-   "by": "",
-   "when": "Jun 8, 2027 - Jun 11, 2027",
-   "where": "Berlin, Germany",
-   "u": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203805&copyownerid=1115",
-   "dates": [
-    {
-     "d": "2027-01-25",
-     "w": "Submission"
-    }
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "n": "CTRQ 2027: The Twentieth International Conference on Communication Theory, Reliability, and Quality of Service",
-   "kind": "conf",
-   "by": "",
-   "when": "Apr 18, 2027 - Apr 22, 2027",
-   "where": "Lisbon, Portugal",
-   "u": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204125&copyownerid=83510",
-   "dates": [
-    {
-     "d": "2027-01-26",
-     "w": "Submission"
-    }
-   ],
-   "found": "2026-12-29"
-  },
-  {
    "n": "ICRE 2027: 2027 11th International Conference on Reliability Engineering (ICRE 2027)",
    "kind": "conf",
    "by": "",
@@ -12524,21 +12494,6 @@
    "dates": [
     {
      "d": "2027-03-01",
-     "w": "Submission"
-    }
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "n": "ISSSR 2027: The 13th International Symposium on System Security, Safety, and Reliability",
-   "kind": "conf",
-   "by": "",
-   "when": "May 15, 2027 - May 16, 2027",
-   "where": "Kunming, China",
-   "u": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203581&copyownerid=31894",
-   "dates": [
-    {
-     "d": "2027-04-01",
      "w": "Submission"
     }
    ],

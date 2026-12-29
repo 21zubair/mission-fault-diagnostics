@@ -21,7 +21,7 @@ NOTDATA = (r"load[- ]bearing|(fe|graphite|water|gas|oil|iron|coal|sand|al|co2)-b
 # Files that belong to a paper (results, code), not recordings of a machine
 EXTRA = r"reproduc|replicat|experiment outputs|analysis outputs|supporting data|latency|decisions and|transformer with|transformer network|enabled framework|optimizing|sparse domain|learning$|sensor fusion$|re-evaluation|benchmark arrays|disentangle|emulator|frozen|study package|processed|predictive analytics|comprehensive|spectral contrast|supplement|supporting information|\bcodes?\b|scripts?\b|results|audit|protocol|figures?\b|source data for|data for a publication|package|benchmark results|neural networks? for|transfer learning|a review|survey|framework|approach|method for|toward|: [a-z]+ing [a-z]+ (in|of) "
 CALL = r"fault|diagnos|prognos|condition monitoring|health (monitoring|management)|predictive maintenance|reliab|rotating|vibration|machine(ry)? (dynamics|monitoring)|maintenance"
-NOTCALL = r"public health|medical|clinical|cancer|disease|nurs|patient|software reliab|dependab|cyber|network(s|ing)? (and|security)|human reliab|mental|health ?care|hospital"
+NOTCALL = r"communication|quality of service|software|system security|public health|medical|clinical|cancer|disease|nurs|patient|software reliab|dependab|cyber|network(s|ing)? (and|security)|human reliab|mental|health ?care|hospital"
 MONTHS = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
 WORDS = ["bearing AND (fault OR vibration OR failure OR degradation OR defect)", "(gearbox OR gear OR \"wind turbine\") AND (fault OR vibration OR degradation OR \"condition monitoring\")",
          "(\"induction motor\" OR \"electric motor\" OR motor OR pump OR compressor OR spindle) AND (fault OR \"condition monitoring\")",
@@ -152,12 +152,16 @@ def deadline(page):
     return date(text(m[1])) if m else ""
 
 
+short = lambda n: (re.search(r"\b[A-Z][A-Za-z-]{2,}\s?20\d\d", n) or [""])[0].replace(" ", "").lower()
+
+
 def merge_calls(old, found, known, today):
+    old = [c for c in old if not fp.hit(NOTCALL, c["n"]) and not (short(c["n"]) and short(c["n"]) in known)]
     now, urls, names, fresh = today.isoformat(), {c["u"] for c in old}, {key(c["n"]) for c in old} | known, []
     for c in found:
-        if c["dates"][0]["d"] < now or c["u"] in urls or key(c["n"]) in names or fp.hit(NOTCALL, c["n"]) or not fp.hit(CALL, c["n"]):
+        if c["dates"][0]["d"] < now or c["u"] in urls or key(c["n"]) in names or (short(c["n"]) and short(c["n"]) in names) or fp.hit(NOTCALL, c["n"]) or not fp.hit(CALL, c["n"]):
             continue
-        urls.add(c["u"]); names.add(key(c["n"])); fresh.append(dict(c, found=now))
+        urls.add(c["u"]); names |= {key(c["n"]), short(c["n"])}; fresh.append(dict(c, found=now))
     return sorted((c for c in old + fresh if c["dates"][0]["d"] >= now), key=lambda c: c["dates"][0]["d"])[:200], fresh
 
 
@@ -214,7 +218,7 @@ def known():
     root = ap.FILE.parent
     d = json.loads((root / "datasets.json").read_text(encoding="utf-8"))["datasets"]
     c = json.loads((root / "calls.json").read_text(encoding="utf-8"))["items"]
-    return {(x.get(k) or "").lower() for x in d for k in ("url", "paper")} - {""}, {key(x["n"]) for x in c}
+    return {(x.get(k) or "").lower() for x in d for k in ("url", "paper")} - {""}, {key(x["n"]) for x in c} | {short(x["n"]) for x in c} - {""}
 
 
 if __name__ == "__main__":
