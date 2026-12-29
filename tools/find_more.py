@@ -4,7 +4,7 @@
   python tools/find_more.py             # try it out: prints what it finds and changes nothing
 
 Datasets: Zenodo, Hugging Face, and DataCite, where most data archives register their data (Mendeley Data, IEEE DataPort, Figshare, Dataverse, Zenodo and others).
-Calls:    the lists of WikiCFP and of the journals in ISSUES, only where the rules for robots of the site allow it.
+Calls:    the news feeds of WikiCFP and of the journals in ISSUES, only where the rules for robots of the site allow it.
 Uses only the Python standard library. To change what is found, edit the word lists.
 """
 import datetime, html, json, re, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
@@ -135,11 +135,21 @@ def date(s):
 text = lambda s: " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s)).split())
 
 
-def wikicfp(page):
-    """Rows come in pairs: short name and full name, then when, where and deadline."""
-    for m in re.finditer(r'<a href="(/cfp/servlet/event\.showcfp\?[^"]+)">(.*?)</a>\s*</td>\s*<td[^>]*>(.*?)</td>\s*</tr>\s*<tr[^>]*>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>', page, re.S):
-        if d := date(text(m[6])):
-            yield dict(n=f"{text(m[2])}: {text(m[3])}", kind="conf", by="", when=text(m[4]), where=text(m[5]), u="http://www.wikicfp.com" + html.unescape(m[1]), dates=[dict(d=d, w="Submission")])
+def feed(xml):
+    """The news feed of a WikiCFP category: name, place and time, without the deadline."""
+    for m in re.finditer(r"<item>(.*?)</item>", xml, re.S):
+        part = {k: text(html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", (re.search(rf"<{k}>(.*?)</{k}>", m[1], re.S) or ["", ""])[1]))) for k in ("title", "link", "description")}
+        b = re.findall(r"\[([^\]]*)\]", part["description"])
+        if part["title"] and part["link"].startswith("http"):
+            yield dict(n=re.sub(r"\s*:\s*", ": ", part["title"], count=1), kind="conf", by="", when=b[-1].strip() if len(b) > 1 else "", where=b[0].strip() if b else "", u=part["link"])
+
+
+def deadline(page):
+    """The date in the row 'Submission Deadline'. A page that asks robots to stay out is not read."""
+    if re.search(r'<meta[^>]+robots[^>]+noindex', page, re.I):
+        return ""
+    m = re.search(r"Submission Deadline\s*</th>\s*<td[^>]*>(.*?)</td>", page, re.S | re.I)
+    return date(text(m[1])) if m else ""
 
 
 def issues(page, journal, base):
@@ -170,8 +180,13 @@ def ask(jobs, say, pause):
     return found
 
 
+RULES = {}
+
+
 def fetch(url):
-    if not allowed(url):
+    if url.split("?")[0] not in RULES:
+        RULES[url.split("?")[0]] = allowed(url)
+    if not RULES[url.split("?")[0]]:
         raise PermissionError("the site does not want robots here, so it was left alone")
     return get(url)
 
@@ -185,14 +200,17 @@ def more(doc, known_data, known_calls, today, say=print, pause=3):
     say(f"Datasets: {len(new)} new, {len(data)} listed.")
     for d in new[:60]:
         say(f" + {d['date']} {d['at']} | {d['title'][:140]}{' (material of a paper)' if d['extra'] else ''}")
-    def wiki(w):
-        page = fetch("http://www.wikicfp.com/cfp/servlet/tool.search?" + urllib.parse.urlencode({"q": w, "year": "f"}))
-        L = list(wikicfp(page))
-        if not L:                          # helps to repair the reading when the site changes its form
-            i = page.find("showcfp")
-            say(f"   WikiCFP sent {len(page)} characters, {page.count('showcfp')} events: {' '.join(page[max(0, i - 300):i + 700].split())}")
-        return L
-    jobs = [(f"WikiCFP, {w}", lambda w=w: wiki(w)) for w in ("fault diagnosis", "condition monitoring", "prognostics", "reliability")] + \
+    seen = {c["u"] for c in calls}
+
+    def wiki(cat):
+        L = [c for c in feed(fetch("http://www.wikicfp.com/cfp/rss?" + urllib.parse.urlencode({"cat": cat}))) if fp.hit(CALL, c["n"]) and not fp.hit(NOTCALL, c["n"])]
+        say(f"   {cat}: {len(L)} titles fit")
+        for c in L[:12]:
+            if c["u"] not in seen and key(c["n"]) not in known_calls:
+                seen.add(c["u"]); time.sleep(pause)
+                if d := deadline(fetch(c["u"])):
+                    yield dict(c, dates=[dict(d=d, w="Submission")])
+    jobs = [(f"WikiCFP, {w}", lambda w=w: wiki(w)) for w in ("reliability", "maintenance", "mechanical engineering", "signal processing", "condition monitoring", "industrial engineering", "sensors")] + \
            [(f"{j}, page {i}", lambda j=j, u=u, i=i: issues(fetch(u.format(i)), j, "https://www.mdpi.com")) for j, u in ISSUES.items() for i in range(1, 7)]
     calls, new = merge_calls(calls, ask(jobs, say, pause), known_calls, today)
     say(f"Calls for papers: {len(new)} new, {len(calls)} listed.")

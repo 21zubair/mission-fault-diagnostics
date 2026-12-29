@@ -20,9 +20,10 @@ class More(unittest.TestCase):
     def test_names(self): self.assertEqual(f.people(["BABU, T", "G", "Anna Berg", "Fourth, X"]), "Babu, Berg")
 
     def test_calls(self):
-        page = '''<tr><td rowspan="2"><a href="/cfp/servlet/event.showcfp?eventid=1&amp;copyownerid=2">ICPHM 2027</a></td><td align="left" colspan="3">Prognostics and Health Management</td></tr>
-          <tr><td align="left">Jun 7, 2027 - Jun 9, 2027</td><td align="left">Alexandria</td><td align="left">Feb 1, 2027 (Jan 5, 2027)</td></tr>'''
-        c = list(f.wikicfp(page)); self.assertEqual((c[0]["n"], c[0]["dates"][0]["d"]), ("ICPHM 2027: Prognostics and Health Management", "2027-02-01")); self.assertIn("eventid=1&copyownerid=2", c[0]["u"])
+        page = '''<rss><item><title>ICPHM 2027 : Prognostics and Health Management</title><link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=1&amp;copyownerid=2</link><description>Prognostics and Health Management [Alexandria, USA] [Jun 7, 2027 - Jun 9, 2027]</description></item></rss>'''
+        c = [dict(x, dates=[dict(d=f.deadline('<tr><th>Submission Deadline</th><td align="center"> <span>Feb 1, 2027</span></td></tr>'), w="Submission")]) for x in f.feed(page)]
+        self.assertEqual((c[0]["n"], c[0]["where"], c[0]["dates"][0]["d"]), ("ICPHM 2027: Prognostics and Health Management", "Alexandria, USA", "2027-02-01")); self.assertIn("eventid=1&copyownerid=2", c[0]["u"])
+        self.assertEqual(f.deadline('<meta name="ROBOTS" content="NOINDEX,NOFOLLOW"><th>Submission Deadline</th><td>Feb 1, 2027</td>'), "")
         page = '<div><a class="t" href="/journal/machines/special_issues/AB12">Fault Diagnosis of Rotating Machinery</a> submission deadline <b>28 Feb 2027</b></div><div><a href="/journal/machines/special_issues/CD34">Robots for Everything in Life</a> submission deadline 30 Oct 2026</div>'
         s = list(f.issues(page, "Machines", "https://www.mdpi.com")); self.assertEqual([x["dates"][0]["d"] for x in s], ["2027-02-28", "2026-10-30"])
         L, new = f.merge_calls([], c + s + s, set(), DAY); self.assertEqual([x["kind"] for x in L], ["conf", "issue"]); self.assertEqual(f.merge_calls(L, [], set(), datetime.date(2027, 2, 2))[0][0]["kind"], "issue")
