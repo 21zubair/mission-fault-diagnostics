@@ -84,3 +84,12 @@ Not included in this repository. `assets/js/music.js` plays them from Wikimedia'
 | [Birds by the Mantanay river](https://commons.wikimedia.org/wiki/File:Aves_junto_al_r%C3%ADo_Mantanay.flac), Peru | Yupanasimi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [Bell miners above the valley](https://commons.wikimedia.org/wiki/File:Manorina_melanophrys_-_Bell_Miner_XC459678.mp3), Blue Mountains, Australia | James Ray | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [Calls of the tūī](https://commons.wikimedia.org/wiki/File:T%C5%AB%C4%AB_calls_2026-12-20.flac), Wellington, New Zealand | Tom Ackroyd | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+## Added with Live Earth
+
+- MapLibre GL JS 6.23.1, BSD 3-Clause, `assets/vendor/maplibre/`
+- satellite.js 7.2.0, MIT License, `assets/vendor/satellite/`. Only the parts for reading elements, SGP4 and coordinates, joined into one file.
+- `earth/wind/`: positions and building years of wind turbines from Global Renewables Watch (Microsoft, Planet, The Nature Conservancy), MIT License, https://github.com/microsoft/global-renewables-watch, rounded to about 15 m and sorted into cells of 10 degrees.
+- `earth/tiles/`: NASA Blue Marble, public domain. `earth/borders.json`: Natural Earth, public domain, by way of world-atlas.
+- Asked by the visitor's browser, nothing is stored here: Sentinel-2 cloudless 2020 by EOX (CC BY-NC-SA 4.0), NASA GIBS, Fintraffic digitraffic.fi (CC BY 4.0), CelesTrak, Open-Meteo (CC BY 4.0), OpenStreetMap by Overpass (ODbL), adsbdb.
+- Collected by the robot on the branch `live`: adsb.lol (ODbL), CelesTrak, and aisstream.io if a key is set.

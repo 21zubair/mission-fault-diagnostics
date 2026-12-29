@@ -32,6 +32,8 @@ This is the law of rare events, and it hits every detector: see [honest evaluati
 
 > **Solved example.** A ship to the wind park costs 30,000. If the bearing fails before the planned service in 60 days, the damage is 400,000. The prognosis says: 20 percent chance to fail within these 60 days. Waiting costs on average $0.2\cdot400{,}000=80{,}000$. Going now costs 30,000. Go. Below a chance of $30/400=7.5$ percent it is better to wait. So the diagnosis does not have to be certain. It must only be on the right side of this border.
 
+**Plan it with the real weather:** on [Live Earth](earth/) choose any wind turbine and a job. The page finds the hours of the next seven days in which the wind allows it and the stop costs least energy.
+
 ## A message that helps
 
 Bad: "Alarm 4711, gearbox, index 83".

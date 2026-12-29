@@ -2,6 +2,8 @@
 
 A satellite cannot hear a bearing. But machines stand on ground, dams hold back lakes, and towers stand on foundations. All of that can move, by millimetres in a year, and radar from 700 km sees it.
 
+**See it live:** [Live Earth](earth/) shows ships, satellites, aircraft and 375,000 wind turbines that a neural network found in satellite pictures.
+
 ## InSAR: two pictures, one difference
 
 The satellite passes again after some days on nearly the same path. For every point it compares the **phase** of the echo. If the ground has moved by $d$ along the line of sight:
