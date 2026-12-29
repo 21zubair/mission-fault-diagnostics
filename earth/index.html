@@ -11,6 +11,9 @@
 <link rel="stylesheet" href="../assets/vendor/maplibre/maplibre-gl.css">
 <link rel="stylesheet" href="earth.css">
 <script src="../assets/js/theme.js"></script>
+<!-- everything is asked for at once, while the program is still on its way -->
+<link rel="modulepreload" href="../assets/vendor/maplibre/maplibre-gl.mjs"><link rel="modulepreload" href="../assets/vendor/satellite/satellite.mjs"><link rel="modulepreload" href="core.js"><link rel="modulepreload" href="sky.js">
+<script>{ const R = 'https://raw.githubusercontent.com/21zubair/mission-fault-diagnostics/live/', L = ['plants.json', 'wind/index.json', R + 'aircraft.json', R + 'ocean.json', 'https://meri.digitraffic.fi/api/ais/v1/locations', 'https://meri.digitraffic.fi/api/ais/v1/vessels']; let t = 0; try { t = +localStorage.getItem('earth-orbits-t'); } catch { } if (Date.now() - t > 432e5) L.unshift(R + 'orbits.json'); window.early = {}; for (const u of L) early[u] = fetch(u, { credentials: 'omit' }).catch(() => null); fetch('../assets/vendor/maplibre/maplibre-gl-worker.mjs?v=6.23.1').catch(() => null); }</script>
 </head>
 <body data-s="world" class="earth">
 <header class="bar">
@@ -21,6 +24,7 @@
 </header>
 <main>
   <div id="map" aria-label="Globe with satellite pictures. Drag to turn, scroll to come closer, click an object to choose it."></div>
+  <p id="wait" role="status">Loading the globe…</p>
   <section id="left" aria-label="What is shown">
     <div id="pics" role="radiogroup" aria-label="Picture of the Earth"></div>
     <p id="picsay"></p>
