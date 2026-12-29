@@ -5,6 +5,7 @@
   const WHAT = { rain: 'rain on leaves', sea: 'slow waves on a beach', brook: 'a small stream over stones', trees: 'gusts in the leaves', dawn: 'a few invented bird calls', polar: 'wind over the ice' };
   const time = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`, link = (h, t) => el('a', { href: h, target: '_blank', rel: 'noopener', text: t });
   define('sounds', host => {
+    if (!Look.tune.only) { host.textContent = 'This page has just been renewed, and your browser still holds an older part of it. Reload it in a few minutes.'; return; }
     host.classList.add('snd'); const line = el('p', { class: 'say', 'aria-live': 'polite', text: 'Loading the list …' }), list = el('div'), box = el('input', { type: 'checkbox', id: 'snd-pure' }), stop = el('button', { type: 'button', class: 'btn', text: 'Stop', onclick: () => Look.tune.stop() });
     host.append(el('div', { class: 'sndtop' }, el('label', { for: 'snd-pure' }, box, ' Only sounds without instruments'), stop), line, list); box.onchange = () => Look.tune.only(box.checked);
     Look.tune.load().then(() => {

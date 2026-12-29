@@ -133,7 +133,7 @@
   function roll() {
     const T = by[id]; if (!tape) { const a = tape = new Audio(); let k = 0; a.loop = true; a.volume = 0; a.preload = 'auto'; const fail = () => { if (tape !== a) return; if (++k < T.src.length) { a.src = T.src[k]; a.play().catch(() => { }); return; } lost[T.id] = true; tape = null; a.onerror = null; a.pause(); tell('stand-in'); if (on) play(); };
       a.onerror = fail; a.onplaying = () => { if (tape !== a) return; clearTimeout(a.wait); tell('playing'); }; a.src = T.src[0]; a.late = () => { k = T.src.length; fail(); }; }
-    const a = tape; clearTimeout(a.wait); if (a.readyState < 3) { tell('loading'); a.wait = setTimeout(a.late, 12e3); } a.play().catch(e => { if (e.name === 'NotAllowedError') clearTimeout(a.wait); }); glide(a, vol, 1.5);
+    const a = tape; clearTimeout(a.wait); if (a.readyState < 3) { tell('loading'); a.wait = setTimeout(a.late, 25e3); } a.play().catch(e => { if (e.name === 'NotAllowedError') clearTimeout(a.wait); }); glide(a, vol, 1.5);
   }
   function play() { const was = on; on = true; ready(); if (now().src) { ac.resume(); clearInterval(timer); return roll(); } ac.resume().then(() => { if (!on || now().src) return; begin(.15); next = Math.max(next, ac.currentTime + .15); feed(); clearInterval(timer); timer = setInterval(feed, 400); if (!was || E.master.gain.value < vol * .9) fade(vol, id === 'calm' ? 3 : 1.2); if (!by[id].src) tell('playing'); }); }
   function pause() { on = false; if (tape) { const a = tape; clearTimeout(a.wait); glide(a, 0, .7, () => { if (!on) a.pause(); }); } tell('off'); if (!ac) return; fade(0, .8); clearInterval(timer); setTimeout(() => { if (!on) ac.suspend(); }, 900); }

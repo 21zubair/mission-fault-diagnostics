@@ -19,4 +19,4 @@ For Antarctica there is no recording, because we found none with a free licence 
 
 ## If a recording does not play
 
-The recordings are loaded from Wikimedia when you press Play. Some networks do not let them through. After twelve seconds without sound, a similar sound made on this site takes its place, and the line above the list says so. Everything made on this site also works where Wikimedia is blocked.
+The recordings are loaded from Wikimedia when you press Play. Some networks do not let them through. It can take ten seconds until one starts. After 25 seconds without sound, a similar sound made on this site takes its place, and the line above the list says so. Everything made on this site also works where Wikimedia is blocked.
