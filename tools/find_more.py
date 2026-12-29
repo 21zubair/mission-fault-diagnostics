@@ -4,7 +4,7 @@
   python tools/find_more.py             # try it out: prints what it finds and changes nothing
 
 Datasets: Zenodo, Hugging Face, and DataCite, where most data archives register their data (Mendeley Data, IEEE DataPort, Figshare, Dataverse, Zenodo and others).
-Calls:    the news feeds of WikiCFP and of the journals in ISSUES, only where the rules for robots of the site allow it.
+Calls:    the news feeds of WikiCFP. Special issues of journals are added by hand to data/calls.json, because publishers do not let robots read them.
 Uses only the Python standard library. To change what is found, edit the word lists.
 """
 import datetime, html, json, re, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
@@ -20,7 +20,6 @@ NOTDATA = (r"load[- ]bearing|(fe|graphite|water|gas|oil|iron|coal|sand|al|co2)-b
            r"battery|photovoltaic|solar|\bfish|insect|\bbird|muscle|cardi|vocal|tooth decay|dental|orthodon|heavy.duty truck tyre|child|gear hobbing|fishing gear|landing gear noise|logistics|freight|damping|damper|attitude|hydrate|grid.forming|loosening of dental|converter fault|suppression|mitigat|aerodynamic|assembly robot")
 # Files that belong to a paper (results, code), not recordings of a machine
 EXTRA = r"reproduc|replicat|experiment outputs|analysis outputs|supporting data|latency|decisions and|transformer with|transformer network|enabled framework|optimizing|sparse domain|learning$|sensor fusion$|re-evaluation|benchmark arrays|disentangle|emulator|frozen|study package|processed|predictive analytics|comprehensive|spectral contrast|supplement|supporting information|\bcodes?\b|scripts?\b|results|audit|protocol|figures?\b|source data for|data for a publication|package|benchmark results|neural networks? for|transfer learning|a review|survey|framework|approach|method for|toward|: [a-z]+ing [a-z]+ (in|of) "
-ISSUES = {"Machines": "https://www.mdpi.com/journal/machines/special_issues?page_no={}"}
 CALL = r"fault|diagnos|prognos|condition monitoring|health (monitoring|management)|predictive maintenance|reliab|rotating|vibration|machine(ry)? (dynamics|monitoring)|maintenance"
 NOTCALL = r"public health|medical|clinical|cancer|disease|nurs|patient|software reliab|dependab|cyber|network(s|ing)? (and|security)|human reliab|mental|health ?care|hospital"
 MONTHS = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
@@ -139,6 +138,7 @@ def feed(xml):
     """The news feed of a WikiCFP category: name, place and time, without the deadline."""
     for m in re.finditer(r"<item>(.*?)</item>", xml, re.S):
         part = {k: text(html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", (re.search(rf"<{k}>(.*?)</{k}>", m[1], re.S) or ["", ""])[1]))) for k in ("title", "link", "description")}
+        part["link"] = (re.search(r"<link>(.*?)</link>", m[1], re.S) or ["", ""])[1].strip().replace("&amp;", "&")   # not unescape: "&copyownerid" is no copyright sign
         b = re.findall(r"\[([^\]]*)\]", part["description"])
         if part["title"] and part["link"].startswith("http"):
             yield dict(n=re.sub(r"\s*:\s*", ": ", part["title"], count=1), kind="conf", by="", when=b[-1].strip() if len(b) > 1 else "", where=b[0].strip() if b else "", u=part["link"])
@@ -150,14 +150,6 @@ def deadline(page):
         return ""
     m = re.search(r"Submission Deadline\s*</th>\s*<td[^>]*>(.*?)</td>", page, re.S | re.I)
     return date(text(m[1])) if m else ""
-
-
-def issues(page, journal, base):
-    """Every link to a special issue, and the first deadline that follows it."""
-    for m in re.finditer(r'<a[^>]+href="(/journal/[\w-]+/special_issues/[\w-]+)"[^>]*>(.*?)</a>(.{0,6000}?)(?=<a[^>]+href="/journal/[\w-]+/special_issues/[\w-]+"|$)', page, re.S):
-        d = re.search(r"deadline(.{0,160})", text(m[3]), re.I)
-        if len(text(m[2])) > 12 and d and date(d[1]):
-            yield dict(n=text(m[2]), kind="issue", by=journal, when="", where="", u=base + m[1], dates=[dict(d=date(d[1]), w="Manuscript")])
 
 
 def merge_calls(old, found, known, today):
@@ -210,8 +202,7 @@ def more(doc, known_data, known_calls, today, say=print, pause=3):
                 seen.add(c["u"]); time.sleep(pause)
                 if d := deadline(fetch(c["u"])):
                     yield dict(c, dates=[dict(d=d, w="Submission")])
-    jobs = [(f"WikiCFP, {w}", lambda w=w: wiki(w)) for w in ("reliability", "maintenance", "mechanical engineering", "signal processing", "condition monitoring", "industrial engineering", "sensors")] + \
-           [(f"{j}, page {i}", lambda j=j, u=u, i=i: issues(fetch(u.format(i)), j, "https://www.mdpi.com")) for j, u in ISSUES.items() for i in range(1, 7)]
+    jobs = [(f"WikiCFP, {w}", lambda w=w: wiki(w)) for w in ("reliability", "maintenance", "mechanical engineering", "signal processing", "condition monitoring", "industrial engineering", "sensors")]
     calls, new = merge_calls(calls, ask(jobs, say, pause), known_calls, today)
     say(f"Calls for papers: {len(new)} new, {len(calls)} listed.")
     for c in new:
