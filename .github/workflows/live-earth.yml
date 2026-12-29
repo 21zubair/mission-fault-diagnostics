@@ -1,4 +1,4 @@
-# About every 20 minutes: collect aircraft (and ships of the world, if there is a key) and, twice a day, satellite orbits
+# About every 20 minutes: collect aircraft, buoys, diving robots (and ships of the world, if there is a key) and, twice a day, all satellite orbits
 # for the page "Live Earth". The files go to the branch "live", which always holds one single commit, so the repository does not grow.
 # Ships of the whole world: get a free key at https://aisstream.io and save it under Settings > Secrets and variables > Actions as AISSTREAM_KEY.
 name: Live Earth
@@ -25,7 +25,7 @@ jobs:
         env: { TOKEN: "${{ github.token }}" }
         run: |
           cd live
-          echo "Data for the page Live Earth, renewed by a robot. Aircraft: adsb.lol (ODbL). Orbits: celestrak.org. Ships: aisstream.io." > README.md
+          echo "Data for the page Live Earth, renewed by a robot. Aircraft: adsb.lol (ODbL). Orbits: celestrak.org. Diving robots: Argo. Buoys: NOAA NDBC. Ships: aisstream.io." > README.md
           git init -q -b live
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

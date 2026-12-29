@@ -1,7 +1,11 @@
 [
  {
   "d": "2026-12-29",
-<<<<<<< HEAD
+  "t": "Live Earth: a stealth globe with every active satellite at its true height, ships and measuring robots at sea, wind turbines and power plants on land, and the work that can take place now",
+  "r": "sensing-satellite"
+ },
+ {
+  "d": "2026-12-29",
   "t": "Open calls: co-authors, articles, posters, for students, teachers and researchers",
   "r": "research-open"
  },
@@ -34,10 +38,6 @@
   "d": "2026-12-29",
   "t": "Sensor study: 42 sensors with moving drawings, equations, data sheets, circuits and calibration",
   "r": "sensors-all"
-=======
-  "t": "Live Earth: ships, satellites, aircraft and 375,000 wind turbines on a satellite globe, with the work that can take place now",
-  "r": "sensing-satellite"
->>>>>>> c7a4995 (Live Earth: ships, satellites, aircraft and wind turbines on a satellite globe, with the work that can take place now)
  },
  {
   "d": "2026-12-29",
