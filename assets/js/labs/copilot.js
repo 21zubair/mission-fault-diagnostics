@@ -3,7 +3,7 @@
   'use strict';
   const { define, el } = Lab, C = Copilot, get = f => Guides.get('data/' + f), web = u => /^https?:/.test(u) ? u : '#', day = s => new Date(s + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }), num = n => n.toLocaleString('en');
   const now = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }, out = (t, u) => el('a', { href: web(u), rel: 'noopener', text: t }), here = (t, r) => el('a', { href: '#' + r, text: t }), LV = ['', 'beginner', 'master', 'PhD or later'];
-  const TRY = ['Vibration and sound of a wind turbine gearbox, PhD, 6 months', 'I am a beginner with a laptop, bearings, 6 weeks', 'Remaining life of aircraft engines, master thesis', 'Motor current, detect faults early', 'Entropy features with an SVM for gearboxes'];
+  const TRY = ['I am a beginner. What is a good first project?', 'I need a topic for a thesis, 4 months', 'How can faults be found earlier?', 'How long will a machine last?', 'How can I trust the answer of a computer?', 'Which calls for papers are open?'];
   define('copilot', host => {
     host.classList.add('lab', 'cop'); host.textContent = 'Loading…';
     Promise.all(['gaps.json', 'refs.json', 'latest.json', 'calls.json', 'methods.json', 'usage.json'].map(get)).then(([G, R, N, K, Y, U]) => {
