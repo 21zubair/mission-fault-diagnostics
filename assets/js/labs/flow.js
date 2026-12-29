@@ -8,7 +8,7 @@
   const waves = L => { const m = {}; return id => { if (m[id] === undefined) { m[id] = null; Real.wav(id).then(x => { m[id] = x; L.wake(); }).catch(() => L.tell('The recording could not be loaded. Reload the page.')); } return m[id]; }; };
 
   /* ---------- the whole way at once ---------- */
-  const SHOW = ['rms', 'kurt', 'crest', 'fc', 'flat', 'de', 'ek', 'bpfo', 'bpfi'];
+  const SHOW = ['rms', 'kurt', 'crest', 'fc', 'flat', 'se', 'ek', 'bpfo', 'bpfi'];
   define('pipeline', host => {
     const L = build(host, { id: 'pl', t0: .1, controls: [caseCtl('ov3'), { id: 'w', label: 'Window', min: 1, max: 22, step: 1, value: 1 }] }), p = L.canvas(w => w < 700 ? 1010 : 640, 'Four steps from a vibration signal to a point on the map of features'); L.layout(null, p); const wave = waves(L), memo = {}; let hold = false; L.onchange = k => { if (k === 'w') { hold = true; } else { hold = false; L.t = 0; } };
     Real.when(L, host, Real.mfpt(), d => { const ref = SHOW.map(k => { const v = d.X.filter((_, i) => d.y[i] === 0).map(r => r[ix[k]]), m = D.mean(v); return [m, Math.sqrt(D.mean(v.map(q => (q - m) ** 2))) || 1]; });

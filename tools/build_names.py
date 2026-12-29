@@ -27,5 +27,8 @@ for n, L in raw.items():
     cap = lambda t: t if t != t.upper() else t.capitalize()
     out.append(dict(n=n, s=[s for c, s in subs if c >= 2 or c == len(big)][:3] or [subs[0][1]] * (subs[0][0] > 0), y=[min(p['year'] for p in P if p['year']), max(p['year'] for p in P if p['year'])], p=[[cap(clean(p['title'])), clean(p['author_names'][0]).title() if clean(p['author_names'][0]).isupper() else clean(p['author_names'][0]), p['year'], clean(p['journal']), p['doi'], p['cited_by'] or 0] for p in P[:6]]))
 out.sort(key=lambda x: plain(x['n']).split()[-1])
+nice = lambda a: ' '.join(w.capitalize() if len(w) > 1 and w.isupper() and w.isalpha() else w for w in a.split())
+for x in out:
+    for p in x['p']: p[1] = nice(p[1])
 (R / 'data/names.json').write_text(json.dumps(dict(checked='2026-12-29', people=out), ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 print(len(out), 'names,', sum(len(x['p']) for x in out), 'papers; few or none:', none)

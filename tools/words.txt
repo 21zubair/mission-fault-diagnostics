@@ -369,6 +369,7 @@ engfailanal
 enginerul
 ensembling
 entlist
+entm
 entmap
 entropies
 entropyhub
@@ -615,6 +616,7 @@ icirt
 icit
 icivpr
 icjes
+icmic
 icmit
 icmtma
 icnsc
@@ -1148,6 +1150,7 @@ photogrammetric
 physa
 physfd
 physicsnemo
+physleta
 physrep
 picid
 pieraccini
@@ -1568,6 +1571,7 @@ turboshaft
 turboshafts
 turbwheel
 txjz
+typeof
 tyres
 uconn
 udtl
