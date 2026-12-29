@@ -1,0 +1,350 @@
+{
+ "bearing": [
+  {
+   "q": "The same bearing (C = 20.3 kN) carries 3 kN at 960 rpm. After how many hours have 10 % failed?",
+   "u": "h",
+   "e": "(20.3/3)**3*1e6/(60*960)",
+   "s": "(20.3 / 3)³ = 309.8 million turns. Divided by 60 · 960 turns an hour.",
+   "d": 0,
+   "a": 5379
+  },
+  {
+   "q": "How much more load may it carry if half the life is enough? Give the factor.",
+   "u": "",
+   "e": "2**(1/3)",
+   "s": "Life goes with 1/P³. So P may grow by the cube root of 2.",
+   "d": 2,
+   "a": 1.26
+  },
+  {
+   "q": "The line of the outer ring stands at 88 Hz when the shaft turns with 24.67 Hz. Where is it at 1,000 rpm?",
+   "u": "Hz",
+   "e": "88*(1000/60)/24.67",
+   "s": "All bearing lines move with the speed: 88 · 16.67 / 24.67.",
+   "d": 1,
+   "a": 59.5
+  },
+  {
+   "q": "A hole of 60 mm shall grow by 0.05 mm. How many degrees warmer must the ring be? (α = 12 · 10⁻⁶ per K)",
+   "u": "K",
+   "e": "0.05/(12e-6*60)",
+   "s": "ΔT = 0.05 / (12·10⁻⁶ · 60).",
+   "d": 0,
+   "a": 69
+  }
+ ],
+ "gearbox": [
+  {
+   "q": "75 kW at 1,480 rpm. How large is the torque?",
+   "u": "N·m",
+   "e": "75000/(2*Math.PI*1480/60)",
+   "s": "T = P / ω with ω = 2π · 1,480 / 60 = 155 1/s.",
+   "d": 0,
+   "a": 484
+  },
+  {
+   "q": "A pinion with 24 teeth turns at 1,480 rpm. What is the mesh frequency?",
+   "u": "Hz",
+   "e": "24*1480/60",
+   "s": "24 teeth · 24.67 turns a second.",
+   "d": 0,
+   "a": 592
+  },
+  {
+   "q": "How many hours of carburising for 0.9 mm?",
+   "u": "h",
+   "e": "(0.9/0.63)**2",
+   "s": "t = (0.9 / 0.63)².",
+   "d": 2,
+   "a": 2.04
+  },
+  {
+   "q": "21 teeth drive 83. Speed of the slow shaft at 1,480 rpm?",
+   "u": "rpm",
+   "e": "1480*21/83",
+   "s": "1,480 · 21 / 83.",
+   "d": 0,
+   "a": 374
+  }
+ ],
+ "wind": [
+  {
+   "q": "Blades of 40 m, wind 10 m/s, cp = 0.42, no other losses, air 1.225 kg/m³. Power?",
+   "u": "kW",
+   "e": ".5*1.225*Math.PI*1600*1000*.42/1000",
+   "s": "Area 5,027 m². Half the density times area times v³ is 3.08 MW, times 0.42.",
+   "d": 0,
+   "a": 1293
+  },
+  {
+   "q": "How much more power has a wind of 12 m/s than one of 9 m/s? Give the factor.",
+   "u": "",
+   "e": "(12/9)**3",
+   "s": "Third power of 12 / 9.",
+   "d": 2,
+   "a": 2.37
+  },
+  {
+   "q": "Rotor 14 rpm, generator 1,500 rpm. What is the gear ratio?",
+   "u": "",
+   "e": "1500/14",
+   "s": "1,500 / 14.",
+   "d": 0,
+   "a": 107
+  },
+  {
+   "q": "Tip speed of a 70 m blade at 11 rpm?",
+   "u": "m/s",
+   "e": "2*Math.PI*70*11/60",
+   "s": "2π · 70 · 11 / 60.",
+   "d": 1,
+   "a": 80.6
+  }
+ ],
+ "aircraft": [
+  {
+   "q": "Cabin pressure 0.6 bar above outside, radius 2.8 m, skin 1.8 mm. Stress?",
+   "u": "MPa",
+   "e": "6e4*2.8/1.8e-3/1e6",
+   "s": "σ = Δp · r / t = 60,000 · 2.8 / 0.0018 Pa.",
+   "d": 1,
+   "a": 93.3
+  },
+  {
+   "q": "An aircraft makes 4 flights a day on 340 days a year. How many flights in 25 years?",
+   "u": "",
+   "e": "4*340*25",
+   "s": "4 · 340 · 25.",
+   "d": 0,
+   "a": 34000
+  },
+  {
+   "q": "The stress range drops by 10 %. How much longer does a crack need, with m = 3? Give the factor.",
+   "u": "",
+   "e": "(1/.9)**3",
+   "s": "Growth goes with Δσ³, so the life grows by (1 / 0.9)³.",
+   "d": 2,
+   "a": 1.37
+  },
+  {
+   "q": "Mass 70 t, lift 16 times the drag. Thrust needed for level flight?",
+   "u": "kN",
+   "e": "70*9.81/16",
+   "s": "Thrust = weight / 16.",
+   "d": 1,
+   "a": 42.9
+  }
+ ],
+ "engine": [
+  {
+   "q": "150 kg/s of air, flight speed 220 m/s, jet 320 m/s. Thrust?",
+   "u": "kN",
+   "e": "150*100/1000",
+   "s": "F = 150 · (320 − 220).",
+   "d": 1,
+   "a": 15
+  },
+  {
+   "q": "A blade of 0.2 kg at 0.3 m radius, 12,000 rpm. Pull at the foot?",
+   "u": "kN",
+   "e": ".2*(12000*Math.PI/30)**2*.3/1000",
+   "s": "ω = 1,257 1/s. F = m ω² r.",
+   "d": 1,
+   "a": 94.7
+  },
+  {
+   "q": "A fan of 22 blades turns at 4,200 rpm. At which frequency does it sing?",
+   "u": "Hz",
+   "e": "22*4200/60",
+   "s": "22 · 70.",
+   "d": 0,
+   "a": 1540
+  },
+  {
+   "q": "A rotor of 80 kg turns with 6,000 rpm. Its centre of mass is 1 µm off the axis. Force on the bearings?",
+   "u": "N",
+   "e": "80*(2*Math.PI*100)**2*1e-6",
+   "s": "F = m ω² e = 80 · 628² · 10⁻⁶.",
+   "d": 1,
+   "a": 31.6
+  }
+ ],
+ "rocket": [
+  {
+   "q": "Isp = 350 s, mass falls from 100 t to 20 t. Speed gained?",
+   "u": "km/s",
+   "e": "350*9.81*Math.log(5)/1000",
+   "s": "350 · 9.81 · ln 5.",
+   "d": 2,
+   "a": 5.53
+  },
+  {
+   "q": "A rocket weighs 300 t and pushes with 4,200 kN. Thrust over weight?",
+   "u": "",
+   "e": "4200/(300*9.81)",
+   "s": "4,200 / (300 · 9.81).",
+   "d": 2,
+   "a": 1.43
+  },
+  {
+   "q": "How many tonnes of fuel does a stage of 5 t empty mass with 10 t of cargo need for 3 km/s, with Isp = 300 s?",
+   "u": "t",
+   "e": "15*(Math.exp(3000/(300*9.81))-1)",
+   "s": "m₀ / m₁ = exp(3,000 / 2,943) = 2.77. Fuel = 15 · 1.77.",
+   "d": 1,
+   "a": 26.6
+  },
+  {
+   "q": "Tank with 4 bar, radius 2 m, allowed stress 320 MPa. Wall?",
+   "u": "mm",
+   "e": "4e5*2/320e6*1000",
+   "s": "t = p r / σ.",
+   "d": 2,
+   "a": 2.5
+  }
+ ],
+ "satellite": [
+  {
+   "q": "2 kW must be shone away at 10 °C (283 K), ε = 0.85. Area of the radiator?",
+   "u": "m²",
+   "e": "2000/(.85*5.67e-8*283**4)",
+   "s": "A = P / (ε σ T⁴).",
+   "d": 1,
+   "a": 6.5
+  },
+  {
+   "q": "A wheel stores 25 N·m·s. The mean torque is 15 µN·m. After how many days is it full?",
+   "u": "days",
+   "e": "25/15e-6/86400",
+   "s": "25 / (15·10⁻⁶) seconds, divided by 86,400.",
+   "d": 1,
+   "a": 19.3
+  },
+  {
+   "q": "A gentle shake shows 41.0 Hz before and 38.9 Hz after the test. How many per cent has the frequency dropped?",
+   "u": "%",
+   "e": "(41-38.9)/41*100",
+   "s": "(41.0 − 38.9) / 41.0. More than a few per cent: look for a loose part.",
+   "d": 1,
+   "a": 5.1
+  },
+  {
+   "q": "Stiffness goes with the square of the frequency. How much stiffness was lost in this test?",
+   "u": "%",
+   "e": "(1-(38.9/41)**2)*100",
+   "s": "1 − (38.9 / 41.0)².",
+   "d": 1,
+   "a": 10
+  }
+ ],
+ "launch": [
+  {
+   "q": "Speed on a round orbit in 500 km height?",
+   "u": "km/s",
+   "e": "Math.sqrt(398600/6878)",
+   "s": "√(398,600 / 6,878).",
+   "d": 2,
+   "a": 7.61
+  },
+  {
+   "q": "How long is one turn there?",
+   "u": "min",
+   "e": "2*Math.PI*Math.sqrt(6878**3/398600)/60",
+   "s": "T = 2π √(r³ / μ).",
+   "d": 1,
+   "a": 94.6
+  },
+  {
+   "q": "Speed of the ground at 40° latitude?",
+   "u": "m/s",
+   "e": "465*Math.cos(40*Math.PI/180)",
+   "s": "465 · cos 40°.",
+   "d": 0,
+   "a": 356
+  },
+  {
+   "q": "Air 0.6 kg/m³, speed 280 m/s. Air load?",
+   "u": "kPa",
+   "e": ".5*.6*280**2/1000",
+   "s": "q = ½ ϱ v².",
+   "d": 1,
+   "a": 23.5
+  },
+  {
+   "q": "Δv = 1,500 m/s, Isp = 320 s, 4 t at the start. How much fuel?",
+   "u": "t",
+   "e": "4*(1-Math.exp(-1500/(320*9.81)))",
+   "s": "4 · (1 − exp(−1,500 / 3,139)).",
+   "d": 2,
+   "a": 1.52
+  }
+ ],
+ "submarine": [
+  {
+   "q": "Pressure in 350 m depth, sea water 1,025 kg/m³?",
+   "u": "bar",
+   "e": "1025*9.81*350/1e5",
+   "s": "ϱ g h, divided by 100,000.",
+   "d": 1,
+   "a": 35.2
+  },
+  {
+   "q": "Radius 2 m, wall 18 mm, 150 m deep. Stress?",
+   "u": "MPa",
+   "e": "1025*9.81*150*2/.018/1e6",
+   "s": "p = 1.51 MPa, times 2, divided by 0.018.",
+   "d": 0,
+   "a": 168
+  },
+  {
+   "q": "A boat of 800 m³ goes from sea water (1,025) into brackish water (1,010). How many tonnes must be pumped out?",
+   "u": "t",
+   "e": "800*15/1000",
+   "s": "800 · (1,025 − 1,010) kg.",
+   "d": 1,
+   "a": 12
+  },
+  {
+   "q": "Force on a round window of 0.3 m diameter at 200 m?",
+   "u": "kN",
+   "e": "1025*9.81*200*Math.PI*.15**2/1000",
+   "s": "2.01 MPa · 0.0707 m².",
+   "d": 0,
+   "a": 142
+  }
+ ],
+ "airship": [
+  {
+   "q": "Lift of 5,000 m³ of pure helium: air 1.225, helium 0.169 kg/m³?",
+   "u": "kg",
+   "e": "5000*(1.225-.169)",
+   "s": "5,000 · 1.056.",
+   "d": 0,
+   "a": 5280
+  },
+  {
+   "q": "The ship loses 40 kg of lift in a week, 1.035 kg for each m³. How much helium leaked?",
+   "u": "m³",
+   "e": "40/1.035",
+   "s": "40 / 1.035.",
+   "d": 1,
+   "a": 38.6
+  },
+  {
+   "q": "The purity falls from 98 % to 94 %. How many per cent of the lift are gone?",
+   "u": "%",
+   "e": "(1-.94/.98)*100",
+   "s": "Lift goes with the share of helium: 1 − 0.94 / 0.98.",
+   "d": 1,
+   "a": 4.1
+  },
+  {
+   "q": "Three engines of 147 kW push the ship at 125 km/h with 70 % efficiency. How large is the drag?",
+   "u": "kN",
+   "e": "3*147*.7/(125/3.6)",
+   "s": "P · η = D · v: 308.7 kW / 34.7 m/s.",
+   "d": 1,
+   "a": 8.9
+  }
+ ]
+}

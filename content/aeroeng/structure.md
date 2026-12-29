@@ -31,3 +31,5 @@ Move the sliders and solve it step by step. The drawing follows your numbers.
 [lab:ask kind=aeroeng-structure]
 
 Go deeper: [structures](#subjects-structures), [crack growth, solved](#physics-strength), [health of aircraft](#world-care).
+
+How the body and the wing are made and tested: [life of an aircraft](#make-aircraft).

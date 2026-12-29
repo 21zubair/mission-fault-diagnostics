@@ -37,3 +37,5 @@ A rocket engine lives for minutes and may fail within milliseconds. Sensors watc
 [lab:ask kind=aeroeng-rocket]
 
 Go deeper: [turbopump in the hangar](hangar/#turbopump), [space](#subjects-space), [missions by name](#world-missions).
+
+How a rocket is built and tested: [life of a rocket](#make-rocket). A whole launch as a film: [launch of a satellite](#make-launch).

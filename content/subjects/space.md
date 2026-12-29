@@ -32,3 +32,5 @@ Several spacecraft, the Kepler telescope among them, lost their exact pointing t
 - Wertz and others, *Space Mission Engineering: The New SMAD*
 
 Read on here: [space missions by name](#world-missions), [links: radio, satellite, sea](#remote-link).
+
+How a satellite is built, tested and launched: [life of a satellite](#make-satellite), [the launch](#make-launch).

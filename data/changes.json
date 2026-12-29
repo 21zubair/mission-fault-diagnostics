@@ -1,6 +1,16 @@
 [
  {
   "d": "2026-12-30",
+  "t": "Life of a machine: eleven chapters from raw material to service, for bearing, gearbox, jet engine, wind turbine, aircraft, airship, rocket, satellite and submarine, with a satellite launch as a calculated film",
+  "r": "make-all"
+ },
+ {
+  "d": "2026-12-30",
+  "t": "New books on diagnosis, prognosis and the machines themselves",
+  "r": "research-books"
+ },
+ {
+  "d": "2026-12-30",
   "t": "Concept drawings on 52 more pages",
   "r": "intro-approaches"
  },
@@ -48,15 +58,5 @@
   "d": "2026-12-29",
   "t": "Contests for posters, essays, papers, 3D design and videos, and how to prepare",
   "r": "live-compete"
- },
- {
-  "d": "2026-12-29",
-  "t": "Intelligent maintenance: clickable flowchart, live pipeline, 74 equations, road of learning, one case by hand",
-  "r": "smart-overview"
- },
- {
-  "d": "2026-12-29",
-  "t": "Sensor study: 42 sensors with moving drawings, equations, data sheets, circuits and calibration",
-  "r": "sensors-all"
  }
 ]

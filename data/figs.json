@@ -1555,5 +1555,1421 @@
     "how long it lasts"
    ]
   ]
+ },
+ "make-all": {
+  "k": "flow",
+  "t": "One life, eight stations",
+  "p": [
+   [
+    "ore",
+    "Raw material",
+    "ore, oil, sand, cloth"
+   ],
+   [
+    "forge",
+    "Parts",
+    "cast, forged, laid, cut"
+   ],
+   [
+    "assemble",
+    "Assembly",
+    "fits, bolts, welds"
+   ],
+   [
+    "shake",
+    "Test",
+    "harder than real life"
+   ],
+   [
+    "truck",
+    "Transport",
+    "the first strange load"
+   ],
+   [
+    "clock",
+    "First start",
+    "the most dangerous hour"
+   ],
+   [
+    "sensor",
+    "Service",
+    "watched for years"
+   ],
+   [
+    "recycle",
+    "End",
+    "used again or melted"
+   ]
+  ],
+  "n": "A fault can be born at each station. It often shows only two or three stations later."
+ },
+ "make-bearing-steel": {
+  "k": "flow",
+  "t": "From scrap to clean steel",
+  "p": [
+   [
+    "ore",
+    "Scrap and ore",
+    "sorted"
+   ],
+   [
+    "furnace",
+    "Melting",
+    "electric arc, 1,600 °C"
+   ],
+   [
+    "vacuum",
+    "Vacuum",
+    "gas and oxygen are drawn out"
+   ],
+   [
+    "melt",
+    "Casting",
+    "thick strands"
+   ],
+   [
+    "roll",
+    "Rolling",
+    "bars, tubes, wire"
+   ],
+   [
+    "search",
+    "Check",
+    "ultrasound looks for inclusions"
+   ]
+  ]
+ },
+ "make-bearing-rings": {
+  "k": "flow",
+  "t": "A ring in seven steps",
+  "p": [
+   [
+    "cut",
+    "Cut",
+    "a piece of the bar or tube"
+   ],
+   [
+    "forge",
+    "Forge",
+    "the fibres follow the ring"
+   ],
+   [
+    "lathe",
+    "Turn",
+    "shape with a little extra"
+   ],
+   [
+    "furnace",
+    "Harden",
+    "840 °C, all through"
+   ],
+   [
+    "quench",
+    "Quench and temper",
+    "oil, then 170 °C"
+   ],
+   [
+    "grind",
+    "Grind",
+    "sides, hole, groove"
+   ],
+   [
+    "clean",
+    "Superfinish",
+    "a fine stone, mirror of 0.05 µm"
+   ]
+  ]
+ },
+ "make-bearing-balls": {
+  "k": "flow",
+  "t": "A ball in six steps",
+  "p": [
+   [
+    "wire",
+    "Cut wire",
+    "a short cylinder"
+   ],
+   [
+    "press",
+    "Press",
+    "a rough ball with a rim"
+   ],
+   [
+    "grind",
+    "File off the rim",
+    "between two plates"
+   ],
+   [
+    "furnace",
+    "Harden",
+    "as the rings"
+   ],
+   [
+    "grind",
+    "Grind",
+    "for hours"
+   ],
+   [
+    "ball",
+    "Lap",
+    "round within 0.1 to 0.5 µm"
+   ]
+  ]
+ },
+ "make-bearing-cage": {
+  "k": "flow",
+  "t": "The cage",
+  "p": [
+   [
+    "roll",
+    "Sheet or granulate",
+    "steel, brass or plastic"
+   ],
+   [
+    "press",
+    "Press or mould",
+    "in a second"
+   ],
+   [
+    "clean",
+    "Deburr",
+    "no sharp edge may scrape"
+   ],
+   [
+    "check",
+    "Check",
+    "size of the pockets"
+   ]
+  ]
+ },
+ "make-bearing-build": {
+  "k": "flow",
+  "t": "Assembly",
+  "p": [
+   [
+    "ring",
+    "Push aside",
+    "inner ring off centre"
+   ],
+   [
+    "ball",
+    "Fill in nine balls",
+    "then spread them"
+   ],
+   [
+    "rivet",
+    "Close the cage",
+    "two halves, rivets"
+   ],
+   [
+    "oil",
+    "Grease and seal",
+    "one third full"
+   ],
+   [
+    "ear",
+    "Listen",
+    "each one, a second long"
+   ],
+   [
+    "shield",
+    "Oil film and paper",
+    "against rust"
+   ]
+  ]
+ },
+ "make-gear-shape": {
+  "k": "flow",
+  "t": "The soft wheel gets its shape",
+  "p": [
+   [
+    "ore",
+    "Alloy steel",
+    "0.2 % carbon, chromium, nickel"
+   ],
+   [
+    "forge",
+    "Forge",
+    "a disk, fibres around the rim"
+   ],
+   [
+    "lathe",
+    "Turn",
+    "hole and rim"
+   ],
+   [
+    "hob",
+    "Hob the teeth",
+    "tool and wheel turn together"
+   ],
+   [
+    "clean",
+    "Chamfer",
+    "break the edges"
+   ]
+  ]
+ },
+ "make-gear-hard": {
+  "k": "flow",
+  "t": "The surface becomes hard, the core stays tough",
+  "p": [
+   [
+    "furnace",
+    "Carburise",
+    "930 °C in carbon gas, hours"
+   ],
+   [
+    "quench",
+    "Quench",
+    "oil, then temper"
+   ],
+   [
+    "grind",
+    "Grind the flanks",
+    "a few hundredths off"
+   ],
+   [
+    "crystal",
+    "Shot peening",
+    "small balls press the root"
+   ],
+   [
+    "check",
+    "Check",
+    "hardness, burn, shape"
+   ]
+  ]
+ },
+ "make-gear-house": {
+  "k": "flow",
+  "t": "Shafts and housing",
+  "p": [
+   [
+    "melt",
+    "Cast the housing",
+    "grey iron damps noise"
+   ],
+   [
+    "heat",
+    "Let it rest",
+    "heat takes the tension out"
+   ],
+   [
+    "drill",
+    "Bore",
+    "all holes in one setting"
+   ],
+   [
+    "lathe",
+    "Turn and grind shafts",
+    "seats within 0.01 mm"
+   ],
+   [
+    "clean",
+    "Wash",
+    "sand is the enemy of bearings"
+   ]
+  ]
+ },
+ "make-gear-build": {
+  "k": "flow",
+  "t": "Assembly and test bench",
+  "p": [
+   [
+    "heat",
+    "Warm the wheels",
+    "slip them on the shafts"
+   ],
+   [
+    "assemble",
+    "Lay in the shafts",
+    "bearings with the right play"
+   ],
+   [
+    "search",
+    "Backlash and paint",
+    "where do the teeth touch?"
+   ],
+   [
+    "bolt",
+    "Close",
+    "seal, tighten crosswise"
+   ],
+   [
+    "oil",
+    "Fill oil",
+    "run without load"
+   ],
+   [
+    "sensor",
+    "Load run",
+    "noise, heat, vibration"
+   ]
+  ]
+ },
+ "make-wind-blade": {
+  "k": "flow",
+  "t": "A blade in seven steps",
+  "p": [
+   [
+    "mould",
+    "Mould",
+    "two halves, each 60 m"
+   ],
+   [
+    "fibre",
+    "Lay the cloth",
+    "glass, carbon beams, foam"
+   ],
+   [
+    "vacuum",
+    "Foil and pump",
+    "suck the air out"
+   ],
+   [
+    "oil",
+    "Resin",
+    "runs in within an hour"
+   ],
+   [
+    "heat",
+    "Cure",
+    "warm, some hours"
+   ],
+   [
+    "assemble",
+    "Glue",
+    "two shells and webs"
+   ],
+   [
+    "clean",
+    "Finish",
+    "grind, paint, lightning cable"
+   ]
+  ]
+ },
+ "make-wind-cast": {
+  "k": "flow",
+  "t": "The heavy iron parts",
+  "p": [
+   [
+    "furnace",
+    "Melt",
+    "iron with a little magnesium"
+   ],
+   [
+    "mould",
+    "Sand mould",
+    "for one piece only"
+   ],
+   [
+    "melt",
+    "Pour",
+    "30 t in a minute"
+   ],
+   [
+    "clock",
+    "Cool",
+    "for days, in the sand"
+   ],
+   [
+    "search",
+    "Ultrasound",
+    "pores?"
+   ],
+   [
+    "drill",
+    "Bore",
+    "seats for bearings and bolts"
+   ]
+  ],
+  "n": "Hub and frame are ductile iron: it bends before it breaks. The main shaft is forged or cast."
+ },
+ "make-wind-tower": {
+  "k": "flow",
+  "t": "Tower and foundation",
+  "p": [
+   [
+    "cut",
+    "Cut plates",
+    "20 to 60 mm steel"
+   ],
+   [
+    "roll",
+    "Roll",
+    "to rings of 4 m"
+   ],
+   [
+    "weld",
+    "Weld",
+    "under powder, inside and outside"
+   ],
+   [
+    "layer",
+    "Paint",
+    "for 20 years of rain"
+   ],
+   [
+    "foundation",
+    "Foundation",
+    "steel basket, then concrete"
+   ],
+   [
+    "clock",
+    "Wait 28 days",
+    "until it is hard"
+   ]
+  ]
+ },
+ "make-wind-nacelle": {
+  "k": "flow",
+  "t": "The nacelle in the hall",
+  "p": [
+   [
+    "assemble",
+    "Frame",
+    "on it everything stands"
+   ],
+   [
+    "bearing",
+    "Main bearing, shaft",
+    "warmed, slipped on"
+   ],
+   [
+    "planetary",
+    "Gearbox",
+    "on rubber blocks"
+   ],
+   [
+    "motor",
+    "Generator",
+    "aligned with laser"
+   ],
+   [
+    "wire",
+    "Cables, oil, cooling",
+    ""
+   ],
+   [
+    "check",
+    "Test run",
+    "driven by a motor at full load"
+   ]
+  ]
+ },
+ "make-wind-build": {
+  "k": "flow",
+  "t": "From the factory to the hill",
+  "p": [
+   [
+    "truck",
+    "Transport",
+    "at night, bends made wider"
+   ],
+   [
+    "crane",
+    "Tower",
+    "three to five pieces"
+   ],
+   [
+    "bolt",
+    "Bolts",
+    "pulled to a fixed tension"
+   ],
+   [
+    "crane",
+    "Nacelle",
+    "80 to 150 t"
+   ],
+   [
+    "wind",
+    "Blades",
+    "one by one, little wind only"
+   ],
+   [
+    "grid",
+    "Cable to the grid",
+    ""
+   ]
+  ]
+ },
+ "make-plane-skin": {
+  "k": "flow",
+  "t": "A body of aluminium",
+  "p": [
+   [
+    "roll",
+    "Sheets",
+    "rolled, stretched flat"
+   ],
+   [
+    "press",
+    "Form",
+    "pulled over a mould"
+   ],
+   [
+    "cut",
+    "Mill thin",
+    "chemically or by tool, where possible"
+   ],
+   [
+    "drill",
+    "Drill",
+    "robots, exact holes"
+   ],
+   [
+    "rivet",
+    "Rivet",
+    "skin, stringers, frames"
+   ],
+   [
+    "layer",
+    "Protect",
+    "chromate or newer coats, sealant"
+   ]
+  ]
+ },
+ "make-plane-carbon": {
+  "k": "flow",
+  "t": "A body of carbon fibre",
+  "p": [
+   [
+    "fibre",
+    "Tape with resin",
+    "kept in a freezer"
+   ],
+   [
+    "layer",
+    "Lay",
+    "a robot head, 30 to 100 layers"
+   ],
+   [
+    "vacuum",
+    "Bag",
+    "air out"
+   ],
+   [
+    "oven",
+    "Autoclave",
+    "180 °C, 7 bar, hours"
+   ],
+   [
+    "search",
+    "Ultrasound",
+    "every square centimetre"
+   ],
+   [
+    "cut",
+    "Cut windows",
+    "with water or diamond"
+   ]
+  ]
+ },
+ "make-plane-wing": {
+  "k": "flow",
+  "t": "A wing box",
+  "p": [
+   [
+    "cut",
+    "Mill the skins",
+    "one plate, stringers included"
+   ],
+   [
+    "tool",
+    "Ribs",
+    "milled or laid"
+   ],
+   [
+    "assemble",
+    "Spars front and back",
+    "the frame closes"
+   ],
+   [
+    "rivet",
+    "Close the box",
+    ""
+   ],
+   [
+    "oil",
+    "Seal the tank",
+    "each rivet head"
+   ],
+   [
+    "float",
+    "Leak test",
+    "with helium or air"
+   ]
+  ]
+ },
+ "make-plane-build": {
+  "k": "flow",
+  "t": "The final hall",
+  "p": [
+   [
+    "assemble",
+    "Join the body",
+    "three or four sections"
+   ],
+   [
+    "plane",
+    "Wings",
+    "a few large bolts"
+   ],
+   [
+    "jet",
+    "Engines, landing gear",
+    ""
+   ],
+   [
+    "wire",
+    "Cables and pipes",
+    "hundreds of kilometres"
+   ],
+   [
+    "code",
+    "Power on",
+    "each system is tested"
+   ],
+   [
+    "check",
+    "Ground tests",
+    "pressure, gear, flaps"
+   ]
+  ]
+ },
+ "make-blade-cast": {
+  "k": "flow",
+  "t": "Growing one crystal",
+  "p": [
+   [
+    "wax",
+    "Wax blade",
+    "with a ceramic core for the channels"
+   ],
+   [
+    "layer",
+    "Ceramic coat",
+    "dipped seven to ten times"
+   ],
+   [
+    "heat",
+    "Melt the wax out",
+    "fire the shell"
+   ],
+   [
+    "vacuum",
+    "Pour",
+    "nickel alloy, vacuum, 1,500 °C"
+   ],
+   [
+    "crystal",
+    "Pull it out slowly",
+    "one crystal grows upward"
+   ],
+   [
+    "clean",
+    "Wash the core out",
+    "cooling channels stay"
+   ]
+  ]
+ },
+ "make-blade-finish": {
+  "k": "flow",
+  "t": "From casting to blade",
+  "p": [
+   [
+    "search",
+    "X-ray",
+    "crystal direction, wall"
+   ],
+   [
+    "grind",
+    "Grind the foot",
+    "a fir tree shape"
+   ],
+   [
+    "drill",
+    "Cooling holes",
+    "laser or spark, hundreds"
+   ],
+   [
+    "layer",
+    "Coats",
+    "metal bond, then ceramic"
+   ],
+   [
+    "balance",
+    "Weigh",
+    "mass and centre"
+   ]
+  ]
+ },
+ "make-engine-disk": {
+  "k": "flow",
+  "t": "The disk",
+  "p": [
+   [
+    "melt",
+    "Powder",
+    "metal sprayed to fine dust"
+   ],
+   [
+    "clean",
+    "Sieve",
+    "no large grain of dirt"
+   ],
+   [
+    "press",
+    "Press hot",
+    "no pores left"
+   ],
+   [
+    "forge",
+    "Forge",
+    "slowly, hot"
+   ],
+   [
+    "search",
+    "Ultrasound",
+    "in all directions"
+   ],
+   [
+    "cut",
+    "Broach the slots",
+    "for the blade feet"
+   ]
+  ]
+ },
+ "make-engine-build": {
+  "k": "flow",
+  "t": "Assembly of an engine",
+  "p": [
+   [
+    "turbineblade",
+    "Blades in the disk",
+    "sorted by weight"
+   ],
+   [
+    "balance",
+    "Balance",
+    "each stage, then the rotor"
+   ],
+   [
+    "assemble",
+    "Modules",
+    "fan, compressor, core, turbine"
+   ],
+   [
+    "bearing",
+    "Bearings",
+    "with oil jets"
+   ],
+   [
+    "wire",
+    "Outside",
+    "pipes, sensors, gearbox"
+   ],
+   [
+    "jet",
+    "Test stand",
+    "full thrust, all limits"
+   ]
+  ]
+ },
+ "make-rocket-tank": {
+  "k": "flow",
+  "t": "A tank",
+  "p": [
+   [
+    "roll",
+    "Plate",
+    "aluminium with lithium"
+   ],
+   [
+    "cut",
+    "Mill",
+    "a grid of ribs stays"
+   ],
+   [
+    "press",
+    "Bend",
+    "three or four shells"
+   ],
+   [
+    "weld",
+    "Friction stir welding",
+    ""
+   ],
+   [
+    "press",
+    "Domes",
+    "spun or pressed"
+   ],
+   [
+    "pressure",
+    "Burst test",
+    "with water, above the flight pressure"
+   ],
+   [
+    "clean",
+    "Clean",
+    "no grease for oxygen"
+   ]
+  ]
+ },
+ "make-rocket-engine": {
+  "k": "flow",
+  "t": "An engine",
+  "p": [
+   [
+    "layer",
+    "Print or cast",
+    "injector, pump housing"
+   ],
+   [
+    "drill",
+    "Chamber",
+    "copper with hundreds of channels"
+   ],
+   [
+    "weld",
+    "Jacket",
+    "nickel around it"
+   ],
+   [
+    "turbineblade",
+    "Turbopump",
+    "balanced at full speed"
+   ],
+   [
+    "pressure",
+    "Leak and flow test",
+    ""
+   ],
+   [
+    "rocket",
+    "Firing",
+    "longer than in flight"
+   ]
+  ]
+ },
+ "make-rocket-build": {
+  "k": "flow",
+  "t": "From the hall to the pad",
+  "p": [
+   [
+    "assemble",
+    "Stages",
+    "engines, tanks, pipes, cables"
+   ],
+   [
+    "rocket",
+    "Stage firing",
+    "held down"
+   ],
+   [
+    "truck",
+    "Transport",
+    "ship, truck or plane"
+   ],
+   [
+    "assemble",
+    "Join",
+    "lying or standing"
+   ],
+   [
+    "satellite",
+    "Cargo",
+    "clean, under the fairing"
+   ],
+   [
+    "pad",
+    "Rehearsal",
+    "fill, count down, empty"
+   ]
+  ]
+ },
+ "make-sat-body": {
+  "k": "flow",
+  "t": "The body",
+  "p": [
+   [
+    "layer",
+    "Honeycomb plates",
+    "skins glued to cells"
+   ],
+   [
+    "assemble",
+    "Central tube",
+    "carbon, carries the launch"
+   ],
+   [
+    "oil",
+    "Tanks and pipes",
+    "titanium, welded"
+   ],
+   [
+    "wire",
+    "Harness",
+    "kilometres of cable"
+   ],
+   [
+    "chip",
+    "Boxes",
+    "computers, radios, all doubled"
+   ],
+   [
+    "clean",
+    "Clean room",
+    "gowns, filtered air"
+   ]
+  ]
+ },
+ "make-sat-power": {
+  "k": "flow",
+  "t": "The solar wing",
+  "p": [
+   [
+    "crystal",
+    "Crystal",
+    "germanium wafer"
+   ],
+   [
+    "layer",
+    "Three cells on top of each other",
+    "each eats another colour"
+   ],
+   [
+    "clean",
+    "Glass cover",
+    "against radiation"
+   ],
+   [
+    "wire",
+    "Strings",
+    "spot welded"
+   ],
+   [
+    "panels",
+    "Panels",
+    "carbon honeycomb"
+   ],
+   [
+    "assemble",
+    "Hinges",
+    "springs, wire that is cut"
+   ]
+  ]
+ },
+ "make-sat-wheel": {
+  "k": "flow",
+  "t": "A reaction wheel is born",
+  "p": [
+   [
+    "lathe",
+    "Flywheel",
+    "steel or aluminium, thin web"
+   ],
+   [
+    "bearing",
+    "Two bearings",
+    "the best of a large batch"
+   ],
+   [
+    "oil",
+    "A few milligrams of oil",
+    "plus a small store"
+   ],
+   [
+    "balance",
+    "Balance",
+    "or it shakes the camera"
+   ],
+   [
+    "vacuum",
+    "Run in vacuum",
+    "for weeks"
+   ],
+   [
+    "signal",
+    "Keep the curves",
+    "friction at each speed"
+   ]
+  ]
+ },
+ "make-sat-test": {
+  "k": "flow",
+  "t": "The road of tests",
+  "p": [
+   [
+    "balance",
+    "Weigh",
+    "mass, centre, inertia"
+   ],
+   [
+    "shake",
+    "Shake",
+    "three directions"
+   ],
+   [
+    "sound",
+    "Sound",
+    "140 dB"
+   ],
+   [
+    "vacuum",
+    "Heat and vacuum",
+    "days or weeks"
+   ],
+   [
+    "radio",
+    "Radio chamber",
+    "antennas, disturbance"
+   ],
+   [
+    "panels",
+    "Unfold",
+    "on the ground"
+   ],
+   [
+    "check",
+    "Look again",
+    "same as before?"
+   ]
+  ]
+ },
+ "make-sat-ship": {
+  "k": "flow",
+  "t": "To the launch site",
+  "p": [
+   [
+    "truck",
+    "Container",
+    "dry, clean, on springs"
+   ],
+   [
+    "plane",
+    "Transport",
+    "recorders count every bump"
+   ],
+   [
+    "check",
+    "Test again",
+    "did it survive the way?"
+   ],
+   [
+    "oil",
+    "Fuel",
+    "people in protective suits"
+   ],
+   [
+    "fairing",
+    "Under the fairing",
+    "clean air blows in"
+   ]
+  ]
+ },
+ "make-launch-before": {
+  "k": "flow",
+  "t": "The last weeks",
+  "p": [
+   [
+    "oil",
+    "Fuel the satellite",
+    "2 t"
+   ],
+   [
+    "assemble",
+    "Clamp on the adapter",
+    ""
+   ],
+   [
+    "fairing",
+    "Close the fairing",
+    ""
+   ],
+   [
+    "truck",
+    "Roll out",
+    ""
+   ],
+   [
+    "pad",
+    "Fill the rocket",
+    "oxygen, fuel"
+   ],
+   [
+    "question",
+    "Go or no go?",
+    "every station"
+   ]
+  ]
+ },
+ "make-launch-wake": {
+  "k": "flow",
+  "t": "The first hours alone",
+  "p": [
+   [
+    "satellite",
+    "Set free",
+    "slow, without spin"
+   ],
+   [
+    "radio",
+    "Hello",
+    "first signal to a ground station"
+   ],
+   [
+    "eye",
+    "Find the Sun",
+    "then the stars"
+   ],
+   [
+    "panels",
+    "Open wings",
+    "first part"
+   ],
+   [
+    "battery",
+    "Charge",
+    "now it can wait"
+   ],
+   [
+    "orbit",
+    "Raise the orbit",
+    "burns at the top"
+   ],
+   [
+    "dish",
+    "Open dishes",
+    ""
+   ],
+   [
+    "check",
+    "Weeks of tests",
+    "then service"
+   ]
+  ]
+ },
+ "make-sub-hull": {
+  "k": "flow",
+  "t": "A hull of rings",
+  "p": [
+   [
+    "roll",
+    "Plate",
+    "tough steel, tested"
+   ],
+   [
+    "press",
+    "Bend",
+    "cold, to a part of a ring"
+   ],
+   [
+    "weld",
+    "Ring",
+    "warm, many layers"
+   ],
+   [
+    "assemble",
+    "Frames",
+    "welded inside"
+   ],
+   [
+    "search",
+    "X-ray, ultrasound",
+    "every seam"
+   ],
+   [
+    "map",
+    "Measure",
+    "is it round?"
+   ],
+   [
+    "weld",
+    "Join the rings",
+    ""
+   ]
+  ]
+ },
+ "make-sub-build": {
+  "k": "flow",
+  "t": "Filling the hull",
+  "p": [
+   [
+    "assemble",
+    "Rooms outside",
+    "decks, pipes, beds"
+   ],
+   [
+    "motor",
+    "Machines on rubber",
+    ""
+   ],
+   [
+    "door",
+    "Push in",
+    "through the open ring"
+   ],
+   [
+    "wire",
+    "Connect",
+    "pipes, cables"
+   ],
+   [
+    "weld",
+    "Close",
+    "the last seam"
+   ],
+   [
+    "pressure",
+    "Pressure test",
+    "with air or water"
+   ]
+  ]
+ },
+ "make-sub-trial": {
+  "k": "flow",
+  "t": "Out to sea",
+  "p": [
+   [
+    "float",
+    "Float out",
+    "the dock is flooded"
+   ],
+   [
+    "balance",
+    "Weigh and trim",
+    "lead bars"
+   ],
+   [
+    "motor",
+    "Machines at the pier",
+    ""
+   ],
+   [
+    "dive",
+    "First dive",
+    "shallow"
+   ],
+   [
+    "pressure",
+    "Deeper in steps",
+    "listen, measure"
+   ],
+   [
+    "check",
+    "Hand over",
+    "with all curves"
+   ]
+  ]
+ },
+ "make-air-cloth": {
+  "k": "flow",
+  "t": "The cloth",
+  "p": [
+   [
+    "fibre",
+    "Weave",
+    "polyester, very even"
+   ],
+   [
+    "layer",
+    "Coat",
+    "gas film and sun shield"
+   ],
+   [
+    "search",
+    "Light table",
+    "every hole shines"
+   ],
+   [
+    "cut",
+    "Cut",
+    "long strips like orange peel"
+   ],
+   [
+    "sew",
+    "Weld the seams",
+    "strip on top"
+   ],
+   [
+    "float",
+    "Blow up with air",
+    "first leak test"
+   ]
+  ]
+ },
+ "make-air-frame": {
+  "k": "flow",
+  "t": "Frame and engines",
+  "p": [
+   [
+    "fibre",
+    "Carbon tubes",
+    "for the triangles"
+   ],
+   [
+    "assemble",
+    "Triangles and long beams",
+    ""
+   ],
+   [
+    "motor",
+    "Side engines",
+    "with a swivel"
+   ],
+   [
+    "fan",
+    "Propellers",
+    ""
+   ],
+   [
+    "person",
+    "Cabin",
+    "windows, seats, instruments"
+   ],
+   [
+    "check",
+    "Load test",
+    "sandbags"
+   ]
+  ]
+ },
+ "make-air-fill": {
+  "k": "flow",
+  "t": "Birth of the ship",
+  "p": [
+   [
+    "airship",
+    "Lay out",
+    "in the hall"
+   ],
+   [
+    "float",
+    "Fill with air",
+    "walk inside"
+   ],
+   [
+    "gas",
+    "Fill helium",
+    "for one or two days"
+   ],
+   [
+    "balance",
+    "Weigh",
+    "almost nothing"
+   ],
+   [
+    "door",
+    "Open the hall",
+    "calm morning"
+   ],
+   [
+    "airship",
+    "First flight",
+    "low and slow"
+   ]
+  ]
  }
 }

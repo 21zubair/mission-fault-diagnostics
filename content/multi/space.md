@@ -54,3 +54,5 @@ Compare it with the measured current: $r=K_ti-\hat\tau$. Growing friction or pla
 Learn normal behaviour, predict the next value, and watch the error. [Hundman et al. 2018](https://doi.org/10.1145/3219819.3219845) did this with an LSTM for SMAP and MSL. Always compare with a simple method such as [T² and SPE](#multi-monitoring). It can be surprisingly close.
 
 **Judge with care.** A popular way of counting, called *point adjustment*, marks a whole event as found if a single point was hit. It makes even random guesses look good. Count events, false alarms and delay instead.
+
+How a satellite is built, tested and launched: [life of a satellite](#make-satellite), [the launch](#make-launch).

@@ -29,6 +29,7 @@
    "icon": "all",
    "sections": [
     "world",
+    "make",
     "manual",
     "plants",
     "anatomy",
@@ -910,6 +911,91 @@
      "title": "Real failures",
      "words": "accidents history incident report fatigue crash helicopter engine turbine bearing lessons learned",
      "related": {}
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "title": "Life of a machine",
+   "icon": "make-all",
+   "blurb": "Eleven chapters: how each machine is made, tested, brought into service, how it works, what fails and how you see it. With schematics, sums and problems.",
+   "topics": [
+    {
+     "id": "all",
+     "title": "The whole way",
+     "words": "manufacturing life cycle production stages bathtub Weibull infant mortality raw material end of life",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "bearing",
+     "title": "Rolling bearing",
+     "words": "bearing manufacturing 52100 100Cr6 steel hardening grinding balls cage lapping superfinishing assembly life L10",
+     "related": {},
+     "group": "Parts"
+    },
+    {
+     "id": "gearbox",
+     "title": "Gearbox",
+     "words": "gear manufacturing hobbing carburising case hardening grinding housing backlash contact pattern test bench",
+     "related": {},
+     "group": "Parts"
+    },
+    {
+     "id": "engine",
+     "title": "Jet engine",
+     "words": "turbine blade single crystal casting investment thermal barrier coating disk powder balancing test stand",
+     "related": {},
+     "group": "Parts"
+    },
+    {
+     "id": "wind",
+     "title": "Wind turbine",
+     "words": "blade manufacturing vacuum infusion resin tower foundation nacelle erection commissioning",
+     "related": {},
+     "group": "On land"
+    },
+    {
+     "id": "aircraft",
+     "title": "Aircraft",
+     "words": "fuselage rivets carbon fibre autoclave wing box static test fatigue test first flight cabin pressure crack growth Breguet",
+     "related": {},
+     "group": "In the air"
+    },
+    {
+     "id": "airship",
+     "title": "Airship",
+     "words": "airship zeppelin blimp envelope helium ballonet lift buoyancy superheat leak",
+     "related": {},
+     "group": "In the air"
+    },
+    {
+     "id": "rocket",
+     "title": "Rocket",
+     "words": "rocket manufacturing tank friction stir welding turbopump staging rocket equation test firing",
+     "related": {},
+     "group": "To space"
+    },
+    {
+     "id": "satellite",
+     "title": "Satellite",
+     "words": "satellite manufacturing clean room vibration test acoustic thermal vacuum reaction wheel solar array battery radiator",
+     "related": {},
+     "group": "To space"
+    },
+    {
+     "id": "launch",
+     "title": "Launch of a satellite",
+     "words": "satellite launch countdown max q stage separation fairing parking transfer geostationary orbit Hohmann apogee commissioning",
+     "related": {},
+     "group": "To space"
+    },
+    {
+     "id": "submarine",
+     "title": "Submarine",
+     "words": "submarine manufacturing pressure hull welding frames buckling ballast trim sea trials diving",
+     "related": {},
+     "group": "At sea"
     }
    ]
   },

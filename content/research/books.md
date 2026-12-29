@@ -34,7 +34,28 @@ A paper teaches one idea, a book teaches the field. These are well-known works, 
 | T. Hastie, R. Tibshirani and J. Friedman, [The Elements of Statistical Learning](https://doi.org/10.1007/978-0-387-84858-7), Springer 2009 | Almost all classical methods. The authors offer a free PDF. | advanced |
 | C. M. Bishop, [Pattern Recognition and Machine Learning](https://doi.org/10.1007/978-0-387-45528-0), Springer 2006 | Probabilities first, then methods. | advanced |
 
-Two books by Yaguo Lei and co-authors connect machine learning with machinery: *Intelligent Fault Diagnosis and Remaining Useful Life Prediction of Rotating Machinery* (2016) and a later book on big data and intelligent diagnosis (2022). [His page](https://gr.xjtu.edu.cn/yaguolei/) lists both.
+An older book by Yaguo Lei, *Intelligent Fault Diagnosis and Remaining Useful Life Prediction of Rotating Machinery* (2016), stands on [his page](https://gr.xjtu.edu.cn/yaguolei/).
+
+## New books on diagnosis and prognosis
+
+Found on 30 December 2026 in the register of publishers. We know titles, authors and years, but have not read them all. So look at the table of contents first.
+
+| Book | About |
+|---|---|
+| Y. Lei, N. Li and X. Li, [Big Data-Driven Intelligent Fault Diagnosis and Prognosis for Mechanical Systems](https://doi.org/10.1007/978-981-16-9131-7), Springer 2023 | learning methods for machines, from diagnosis to remaining life |
+| H. Liu, F. Cheng and Y. Li, [Prognostics and Health Management for Intelligent Electromechanical Systems](https://doi.org/10.1007/978-981-96-7218-9), Springer 2025 | machines with electric drives |
+| D. Goyal, A. Sharma and M. Abou Houran, [Intelligent Machinery Fault Diagnostics and Prognostics](https://doi.org/10.1201/9781003480822), CRC Press 2025 | machines in smart factories |
+| M. Liu, L. Li and F. Yan, [Intelligent Predictive Maintenance](https://doi.org/10.1007/978-981-97-2677-6), Springer 2024 | from forecast to maintenance |
+| S. X. Ding, [Advanced Methods for Fault Diagnosis and Fault-tolerant Control](https://doi.org/10.1007/978-3-662-62004-5), Springer 2021 | the mathematics of model-based diagnosis |
+
+## The machines themselves
+
+For the chapters [life of a machine](#make-all):
+
+| Book | About |
+|---|---|
+| T. Burton et al., [Wind Energy Handbook](https://doi.org/10.1002/9781119451143), 3rd ed., Wiley 2021 | rotor, loads, blades, tower, control |
+| P. Fortescue, G. Swinerd and J. Stark (eds.), [Spacecraft Systems Engineering](https://doi.org/10.1002/9781119971009), Wiley 2011 | each part of a satellite, launch, tests |
 
 ## Standards worth knowing
 

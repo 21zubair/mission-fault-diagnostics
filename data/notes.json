@@ -761,5 +761,47 @@
   "You are judged by the rules of the contest and by nothing else. Read them twice before you begin.",
   "Send something simple in the first week. A finished small entry beats a great one that is not ready.",
   "Only your own work, with sources."
+ ],
+ "make-all": [
+  "Many faults of a machine were made before its first turn.",
+  "A falling failure rate points to making and mounting, not to age."
+ ],
+ "make-bearing": [
+  "Clean, hard steel and a perfect surface: every step serves these two.",
+  "Press only on the ring that has the tight fit."
+ ],
+ "make-gearbox": [
+  "Hard outside, tough inside.",
+  "Record the first vibration at full load. It is the reference for its whole life."
+ ],
+ "make-engine": [
+  "A blade that breaks is caught. A disk is not, so it is changed at a fixed number of flights."
+ ],
+ "make-wind": [
+  "100 million turns in 20 years. No aircraft wing sees so many loads.",
+  "Slow parts need recordings of a minute or more."
+ ],
+ "make-aircraft": [
+  "Cracks are allowed, as long as they are found in time.",
+  "Aluminium shows its dents, carbon hides them."
+ ],
+ "make-airship": [
+  "Take sun, height and fuel out of the lift first. Then you see the leak."
+ ],
+ "make-rocket": [
+  "A rocket is a tank that flies: nine tenths are fuel and oxygen.",
+  "Limits must act within milliseconds."
+ ],
+ "make-satellite": [
+  "Shake it gently before and after the hard test. A changed frequency means something is loose.",
+  "Compare with the same day last year, because the heat follows the Sun."
+ ],
+ "make-launch": [
+  "A false alarm costs a day, a missed fault costs everything.",
+  "An orbit is a fall that never lands."
+ ],
+ "make-submarine": [
+  "The wall does not tear, it folds. Frames prevent it.",
+  "Every dive is a load cycle."
  ]
 }

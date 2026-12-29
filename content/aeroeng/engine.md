@@ -37,3 +37,5 @@ Move the sliders and solve it step by step. The drawing follows your numbers.
 [lab:ask kind=aeroeng-engine]
 
 Go deeper: [the engine in 3D](#machines-aero-engine), [operating manual of the airliner](#manual-airliner), [C-MAPSS data](#datasets-catalogue).
+
+How a turbine blade is grown from one crystal: [life of a jet engine](#make-engine).

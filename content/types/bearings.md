@@ -36,3 +36,5 @@ Only $n$, $d$, $D$ and the contact angle $\phi$ change. For a thrust bearing $\p
 | Plain journal | needs oil at every start | wiping, fatigue of the soft layer, whirl |
 
 [See each fault in 3D](#anatomy-bearing), read [why and when they start](#types-causes), and [calculate the life](#prognosis-life).
+
+How a bearing is made, step by step: [life of a bearing](#make-bearing).

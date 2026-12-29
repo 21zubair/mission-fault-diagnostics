@@ -35,3 +35,5 @@ Move the sliders and solve it step by step. The drawing follows your numbers.
 [lab:ask kind=aeroeng-orbit]
 
 Go deeper: [how spacecraft stay healthy](#world-care), [satellite in the hangar](hangar/#satellite). You have finished the course. Look at the [study plan](#aero-plan) for what comes next.
+
+See the whole way as a film: [launch of a satellite, second by second](#make-launch).

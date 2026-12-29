@@ -55,3 +55,5 @@ After averaging the signal over many shaft turns you get $\bar x$. Remove the re
 | Sideband ratio | $\dfrac{\sum_k A(f_m\pm kf_r)}{A(f_m)}$ | cracks, eccentricity |
 
 A review for helicopter gearboxes is [Samuel and Pines 2005](https://doi.org/10.1016/j.jsv.2004.02.058); for planetary gearboxes see [Lei et al. 2014](https://doi.org/10.1016/j.measurement.2013.11.012).
+
+How a gear is made, step by step: [life of a gearbox](#make-gearbox).

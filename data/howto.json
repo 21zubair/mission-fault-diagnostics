@@ -970,5 +970,17 @@
   "Where is the lowest point on the right, or the highest one for the stages? The dashed line \"best\" marks it.",
   "If being late costs more, the best answer lies earlier than what you believe. The less sure you are, the further.",
   "This fits your answer to the rule of a contest. In a real plant the price of being late sets the shift."
+ ],
+ "mkcalc": [
+  "The curve shows the result for all values of one quantity. The red point is your choice.",
+  "Move one slider at a time. Which one bends the curve most?",
+  "A steep curve means: small errors here cost much.",
+  "These are textbook sums. A real design adds safety and many smaller effects."
+ ],
+ "launch": [
+  "The big picture shows the rocket, later the orbits seen from above the North Pole. The small curves show height and speed.",
+  "Watch the push in the seat: why does it grow while the engine stays the same?",
+  "Tap an event to jump to it.",
+  "The rocket is invented and the film simplified. The equations are real."
  ]
 }
