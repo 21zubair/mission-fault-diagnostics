@@ -10,7 +10,7 @@ Two kinds: contests in which you can take part, and problems that nobody has sol
 | [PHM Society, North America](https://data.phmsociety.org/phm-north-america-2026-conference-data-challenge/) | 2026: life of parts with growing cracks | finished in August 2026; a new one usually starts in spring |
 | [PHM Society, Europe](https://data.phmsociety.org/phm-europe-2026-conference-data-challenge/) | 2026: remaining life of a door drive | finished; data can still be downloaded |
 
-Dates are from the official pages as we found them on 29 December 2026. Only those pages count. More contests from aerospace are under [competitions](#live-compete), calls for papers under [research](#research-calls).
+Dates are from the official pages as we found them on 29 December 2026. Only those pages count. More contests, for all kinds of machines, are under [competitions](#live-compete), calls for papers under [research](#research-calls).
 
 The teams of old contests have written down their ways, and the data stay open. Repeating an old contest is one of the best exercises: you know what is possible.
 

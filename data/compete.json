@@ -1,23 +1,816 @@
-{"note":"Dates read in December 2026 from the pages of the organisers and from spacejobs.now. The official page always counts. d = date, w = what happens. end = true on the last day of the contest.",
-"items":[
-{"n":"PHM Society Data Challenge","by":"PHM Society","who":["university","engineers"],"where":"world","online":true,"kind":"data","t":"Find a fault or the remaining life from real sensor data. Runs with the conferences of the society, open to students and professionals.","u":"https://data.phmsociety.org/","dates":[],"wait":"The call for 2027 was not out yet when we looked."},
-{"n":"Design/Build/Fly","by":"AIAA, Textron Aviation, RTX","who":["university"],"where":"world","kind":"aircraft","t":"Student teams design, build and fly an electric model aircraft for a mission that changes every year.","u":"https://www.aiaa.org/dbf","dates":[{"d":"2026-10-31","w":"entries closed"},{"d":"2027-02-19","w":"design report due"},{"d":"2027-04-15","w":"fly-off begins in Tucson"},{"d":"2027-04-18","w":"fly-off ends","end":true}]},
-{"n":"AIAA Design Competitions","by":"AIAA","who":["university"],"where":"world","online":true,"kind":"aircraft","t":"Design an aircraft, an engine or a spacecraft on paper, alone or in a team. The work is sent in as a report.","u":"https://www.aiaa.org/get-involved/students-educators/Design-Competitions","dates":[{"d":"2027-02-05","w":"letter of intent due"},{"d":"2027-05-14","w":"final report due","end":true}]},
-{"n":"Student Design Competition","by":"Vertical Flight Society","who":["university"],"where":"world","online":true,"kind":"aircraft","t":"Design a helicopter or another aircraft that takes off vertically, following a yearly task.","u":"https://vtol.org/","dates":[{"d":"2027-02-01","w":"last day for questions"},{"d":"2027-05-31","w":"final report due","end":true}]},
-{"n":"UAS Challenge","by":"IMechE","who":["university"],"where":"world","kind":"drones","t":"Build an unmanned aircraft that delivers a load by itself. Registration for 2027 is closed.","u":"https://www.imeche.org/events/challenges/uas-challenge","dates":[{"d":"2027-03-29","w":"design report due"},{"d":"2027-06-28","w":"fly-off begins at Buckminster"},{"d":"2027-07-01","w":"fly-off ends","end":true}]},
-{"n":"UAS4STEM","by":"Academy of Model Aeronautics","who":["school","teachers"],"where":"world","online":true,"kind":"drones","t":"School teams build, program and fly a drone. The first rounds are online.","u":"https://amablog.modelaircraft.org/uas4stem/","dates":[{"d":"2027-01-12","w":"registration closes","reg":true},{"d":"2027-04-14","w":"online round begins"},{"d":"2027-07-26","w":"final begins"},{"d":"2027-07-28","w":"final ends","end":true}]},
-{"n":"Conrad Challenge","by":"Space Center Houston","who":["school","teachers"],"where":"world","online":true,"kind":"ideas","t":"Teams of two to five, 13 to 18 years old, turn an idea into a product. Aerospace and aviation is one of the fields.","u":"https://conrad.spacecenter.org/the-challenge/","dates":[{"d":"2026-10-29","w":"registration closed"},{"d":"2027-01-07","w":"second stage ends"},{"d":"2027-02-26","w":"finalists named"},{"d":"2027-04-21","w":"final in Houston begins"},{"d":"2027-04-24","w":"final ends","end":true}]},
-{"n":"Challenges of Future Engineers","by":"Future Engineers, with NASA and others","who":["school","teachers"],"where":"US","online":true,"kind":"ideas","t":"Several online contests each year for school classes, for example Power to Explore: a moon base with nuclear power.","u":"https://www.futureengineers.org/","dates":[{"d":"2027-02-17","w":"first open contest closes"},{"d":"2027-03-01","w":"second open contest closes","end":true}]},
-{"n":"NASA TechRise","by":"NASA","who":["school","teachers"],"where":"US","online":true,"kind":"space","t":"School teams propose an experiment for a high balloon and build it if they win.","u":"https://www.futureengineers.org/nasatechrise","dates":[{"d":"2026-11-02","w":"entries closed"},{"d":"2027-01-19","w":"winners named","end":true}]},
-{"n":"Formula Student UK","by":"IMechE","who":["university"],"where":"world","kind":"machines","t":"Build and race a small racing car. Much to learn about gearboxes, motors and vibration.","u":"https://www.imeche.org/events/formula-student","dates":[{"d":"2027-01-11","w":"registration closes","reg":true,"end":true}]},
-{"n":"Design Challenge","by":"IMechE","who":["university"],"where":"UK","kind":"machines","t":"First and second year students build a working machine to a given task.","u":"https://www.imeche.org/events/challenges/design-challenge","dates":[{"d":"2027-02-12","w":"registration closes","reg":true,"end":true}]},
-{"n":"IREC","by":"Experimental Sounding Rocket Association","who":["university"],"where":"world","kind":"rockets","t":"The largest rocket contest for universities: fly a load to a set height.","u":"https://www.soundingrocket.org/","dates":[{"d":"2027-03-01","w":"critical design review"},{"d":"2027-06-14","w":"launches begin in Midland"},{"d":"2027-06-19","w":"contest ends","end":true}]},
-{"n":"CanSat Competition","by":"American Astronautical Society","who":["university"],"where":"world","kind":"space","t":"Build a small probe that is carried up by a rocket and measures on its way down.","u":"https://cansatcompetition.com/","dates":[{"d":"2027-06-10","w":"contest begins in Virginia"},{"d":"2027-06-13","w":"contest ends","end":true}]},
-{"n":"University Rover Challenge","by":"The Mars Society","who":["university"],"where":"world","kind":"robots","t":"Rovers do the work of an astronaut in the desert of Utah.","u":"https://urc.marssociety.org/","dates":[{"d":"2027-03-05","w":"report and video due"},{"d":"2027-06-02","w":"final begins"},{"d":"2027-06-05","w":"final ends","end":true}]},
-{"n":"European Rover Challenge","by":"European Space Foundation","who":["university"],"where":"world","online":true,"kind":"robots","t":"Rovers on an artificial Mars in Poland, with a remote class that needs no own rover.","u":"https://roverchallenge.eu/","dates":[],"wait":"The dates for 2027 were not posted when we looked."},
-{"n":"Human Exploration Rover Challenge","by":"NASA","who":["school","university"],"where":"world","kind":"robots","t":"Build a vehicle for two people and drive it over a rough track.","u":"https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/","dates":[{"d":"2027-04-22","w":"event begins in Huntsville"},{"d":"2027-04-24","w":"event ends","end":true}]},
-{"n":"NASA Student Launch","by":"NASA","who":["school","university"],"where":"US","kind":"rockets","t":"Eight months of design, reviews and flight of a rocket with a load.","u":"https://www.nasa.gov/learning-resources/nasa-student-launch/","dates":[{"d":"2027-04-07","w":"launch week begins"},{"d":"2027-04-11","w":"launch week ends","end":true}]},
-{"n":"Lunabotics","by":"NASA","who":["university"],"where":"US","kind":"robots","t":"A robot digs moon soil and builds a wall with it.","u":"https://www.nasa.gov/learning-resources/lunabotics-challenge/","dates":[{"d":"2027-01-15","w":"registration closes","reg":true},{"d":"2027-05-24","w":"event begins"},{"d":"2027-05-27","w":"event ends","end":true}]},
-{"n":"RASC-AL","by":"NASA","who":["university"],"where":"US","kind":"space","t":"Design whole missions to the Moon and Mars, as a paper and a talk.","u":"https://rascal.nianet.org/","dates":[{"d":"2027-02-24","w":"proposal and video due"},{"d":"2027-06-07","w":"forum begins"},{"d":"2027-06-10","w":"forum ends","end":true}]},
-{"n":"Gateways to Blue Skies","by":"NASA","who":["university"],"where":"US","kind":"aircraft","t":"Ideas for cleaner and better aviation, as a paper and a talk. One of the few contests about the operation of aircraft.","u":"https://blueskies.nianet.org/","dates":[{"d":"2027-02-22","w":"proposal and video due","end":true}]}
-]}
+{
+ "note": "Dates read in December 2026 from the pages of the organisers, some from a search result, and from spacejobs.now. The official page always counts. d = date, w = what happens. end = true on the last day of the contest.",
+ "items": [
+  {
+   "n": "PHM Society Data Challenge",
+   "by": "PHM Society",
+   "who": [
+    "university",
+    "engineers"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "data",
+   "t": "Find a fault or the remaining life from real sensor data. Runs with the conferences of the society, open to students and professionals.",
+   "u": "https://data.phmsociety.org/",
+   "dates": [],
+   "wait": "The call for 2027 was not out yet when we looked."
+  },
+  {
+   "n": "Design/Build/Fly",
+   "by": "AIAA, Textron Aviation, RTX",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "aircraft",
+   "t": "Student teams design, build and fly an electric model aircraft for a mission that changes every year.",
+   "u": "https://www.aiaa.org/dbf",
+   "dates": [
+    {
+     "d": "2026-10-31",
+     "w": "entries closed"
+    },
+    {
+     "d": "2027-02-19",
+     "w": "design report due"
+    },
+    {
+     "d": "2027-04-15",
+     "w": "fly-off begins in Tucson"
+    },
+    {
+     "d": "2027-04-18",
+     "w": "fly-off ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "AIAA Design Competitions",
+   "by": "AIAA",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "aircraft",
+   "t": "Design an aircraft, an engine or a spacecraft on paper, alone or in a team. The work is sent in as a report.",
+   "u": "https://www.aiaa.org/get-involved/students-educators/Design-Competitions",
+   "dates": [
+    {
+     "d": "2027-02-05",
+     "w": "letter of intent due"
+    },
+    {
+     "d": "2027-05-14",
+     "w": "final report due",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Student Design Competition",
+   "by": "Vertical Flight Society",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "aircraft",
+   "t": "Design a helicopter or another aircraft that takes off vertically, following a yearly task.",
+   "u": "https://vtol.org/",
+   "dates": [
+    {
+     "d": "2027-02-01",
+     "w": "last day for questions"
+    },
+    {
+     "d": "2027-05-31",
+     "w": "final report due",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "UAS Challenge",
+   "by": "IMechE",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "drones",
+   "t": "Build an unmanned aircraft that delivers a load by itself. Registration for 2027 is closed.",
+   "u": "https://www.imeche.org/events/challenges/uas-challenge",
+   "dates": [
+    {
+     "d": "2027-03-29",
+     "w": "design report due"
+    },
+    {
+     "d": "2027-06-28",
+     "w": "fly-off begins at Buckminster"
+    },
+    {
+     "d": "2027-07-01",
+     "w": "fly-off ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "UAS4STEM",
+   "by": "Academy of Model Aeronautics",
+   "who": [
+    "school",
+    "teachers"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "drones",
+   "t": "School teams build, program and fly a drone. The first rounds are online.",
+   "u": "https://amablog.modelaircraft.org/uas4stem/",
+   "dates": [
+    {
+     "d": "2027-01-12",
+     "w": "registration closes",
+     "reg": true
+    },
+    {
+     "d": "2027-04-14",
+     "w": "online round begins"
+    },
+    {
+     "d": "2027-07-26",
+     "w": "final begins"
+    },
+    {
+     "d": "2027-07-28",
+     "w": "final ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Conrad Challenge",
+   "by": "Space Center Houston",
+   "who": [
+    "school",
+    "teachers"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "ideas",
+   "t": "Teams of two to five, 13 to 18 years old, turn an idea into a product. Aerospace and aviation is one of the fields.",
+   "u": "https://conrad.spacecenter.org/the-challenge/",
+   "dates": [
+    {
+     "d": "2026-10-29",
+     "w": "registration closed"
+    },
+    {
+     "d": "2027-01-07",
+     "w": "second stage ends"
+    },
+    {
+     "d": "2027-02-26",
+     "w": "finalists named"
+    },
+    {
+     "d": "2027-04-21",
+     "w": "final in Houston begins"
+    },
+    {
+     "d": "2027-04-24",
+     "w": "final ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Challenges of Future Engineers",
+   "by": "Future Engineers, with NASA and others",
+   "who": [
+    "school",
+    "teachers"
+   ],
+   "where": "US",
+   "online": true,
+   "kind": "ideas",
+   "t": "Several online contests each year for school classes, for example Power to Explore: a moon base with nuclear power.",
+   "u": "https://www.futureengineers.org/",
+   "dates": [
+    {
+     "d": "2027-02-17",
+     "w": "first open contest closes"
+    },
+    {
+     "d": "2027-03-01",
+     "w": "second open contest closes",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "NASA TechRise",
+   "by": "NASA",
+   "who": [
+    "school",
+    "teachers"
+   ],
+   "where": "US",
+   "online": true,
+   "kind": "space",
+   "t": "School teams propose an experiment for a high balloon and build it if they win.",
+   "u": "https://www.futureengineers.org/nasatechrise",
+   "dates": [
+    {
+     "d": "2026-11-02",
+     "w": "entries closed"
+    },
+    {
+     "d": "2027-01-19",
+     "w": "winners named",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Formula Student UK",
+   "by": "IMechE",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "cars",
+   "t": "Build and race a small racing car. Much to learn about gearboxes, motors and vibration.",
+   "u": "https://www.imeche.org/events/formula-student",
+   "dates": [
+    {
+     "d": "2027-01-11",
+     "w": "registration closes",
+     "reg": true,
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Design Challenge",
+   "by": "IMechE",
+   "who": [
+    "university"
+   ],
+   "where": "UK",
+   "kind": "ideas",
+   "t": "First and second year students build a working machine to a given task.",
+   "u": "https://www.imeche.org/events/challenges/design-challenge",
+   "dates": [
+    {
+     "d": "2027-02-12",
+     "w": "registration closes",
+     "reg": true,
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "IREC",
+   "by": "Experimental Sounding Rocket Association",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "space",
+   "t": "The largest rocket contest for universities: fly a load to a set height.",
+   "u": "https://www.soundingrocket.org/",
+   "dates": [
+    {
+     "d": "2027-03-01",
+     "w": "critical design review"
+    },
+    {
+     "d": "2027-06-14",
+     "w": "launches begin in Midland"
+    },
+    {
+     "d": "2027-06-19",
+     "w": "contest ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "CanSat Competition",
+   "by": "American Astronautical Society",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "space",
+   "t": "Build a small probe that is carried up by a rocket and measures on its way down.",
+   "u": "https://cansatcompetition.com/",
+   "dates": [
+    {
+     "d": "2027-06-10",
+     "w": "contest begins in Virginia"
+    },
+    {
+     "d": "2027-06-13",
+     "w": "contest ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "University Rover Challenge",
+   "by": "The Mars Society",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "robots",
+   "t": "Rovers do the work of an astronaut in the desert of Utah.",
+   "u": "https://urc.marssociety.org/",
+   "dates": [
+    {
+     "d": "2027-03-05",
+     "w": "report and video due"
+    },
+    {
+     "d": "2027-06-02",
+     "w": "final begins"
+    },
+    {
+     "d": "2027-06-05",
+     "w": "final ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "European Rover Challenge",
+   "by": "European Space Foundation",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "robots",
+   "t": "Rovers on an artificial Mars in Poland, with a remote class that needs no own rover.",
+   "u": "https://roverchallenge.eu/",
+   "dates": [],
+   "wait": "The dates for 2027 were not posted when we looked."
+  },
+  {
+   "n": "Human Exploration Rover Challenge",
+   "by": "NASA",
+   "who": [
+    "school",
+    "university"
+   ],
+   "where": "world",
+   "kind": "robots",
+   "t": "Build a vehicle for two people and drive it over a rough track.",
+   "u": "https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/",
+   "dates": [
+    {
+     "d": "2027-04-22",
+     "w": "event begins in Huntsville"
+    },
+    {
+     "d": "2027-04-24",
+     "w": "event ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "NASA Student Launch",
+   "by": "NASA",
+   "who": [
+    "school",
+    "university"
+   ],
+   "where": "US",
+   "kind": "space",
+   "t": "Eight months of design, reviews and flight of a rocket with a load.",
+   "u": "https://www.nasa.gov/learning-resources/nasa-student-launch/",
+   "dates": [
+    {
+     "d": "2027-04-07",
+     "w": "launch week begins"
+    },
+    {
+     "d": "2027-04-11",
+     "w": "launch week ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Lunabotics",
+   "by": "NASA",
+   "who": [
+    "university"
+   ],
+   "where": "US",
+   "kind": "robots",
+   "t": "A robot digs moon soil and builds a wall with it.",
+   "u": "https://www.nasa.gov/learning-resources/lunabotics-challenge/",
+   "dates": [
+    {
+     "d": "2027-01-15",
+     "w": "registration closes",
+     "reg": true
+    },
+    {
+     "d": "2027-05-24",
+     "w": "event begins"
+    },
+    {
+     "d": "2027-05-27",
+     "w": "event ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "RASC-AL",
+   "by": "NASA",
+   "who": [
+    "university"
+   ],
+   "where": "US",
+   "kind": "space",
+   "t": "Design whole missions to the Moon and Mars, as a paper and a talk.",
+   "u": "https://rascal.nianet.org/",
+   "dates": [
+    {
+     "d": "2027-02-24",
+     "w": "proposal and video due"
+    },
+    {
+     "d": "2027-06-07",
+     "w": "forum begins"
+    },
+    {
+     "d": "2027-06-10",
+     "w": "forum ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Gateways to Blue Skies",
+   "by": "NASA",
+   "who": [
+    "university"
+   ],
+   "where": "US",
+   "kind": "aircraft",
+   "t": "Ideas for cleaner and better aviation, as a paper and a talk. One of the few contests about the operation of aircraft.",
+   "u": "https://blueskies.nianet.org/",
+   "dates": [
+    {
+     "d": "2027-02-22",
+     "w": "proposal and video due",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "HUMS 2027 Data Challenge",
+   "by": "Defence Science and Technology Group, Australia",
+   "who": [
+    "university",
+    "engineers"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "data",
+   "t": "Find a fault early in old recordings that known methods could not read convincingly.",
+   "u": "https://www.dst.defence.gov.au/our-technologies/hums-2027-data-challenge",
+   "dates": [
+    {
+     "d": "2027-01-15",
+     "w": "last day to send results",
+     "reg": true,
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "DCASE Challenge",
+   "by": "DCASE community",
+   "who": [
+    "university",
+    "engineers"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "data",
+   "t": "Hear from its sound alone whether a machine is healthy. One task every year is about machine sounds.",
+   "u": "https://dcase.community/challenge2026/index",
+   "dates": [],
+   "wait": "The tasks for 2027 were not out yet when we looked. The data of 2026 are open."
+  },
+  {
+   "n": "Formula Student Germany",
+   "by": "Formula Student Germany",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "cars",
+   "t": "Build and race a small racing car, with electric drive or engine. Places for 2027 are given by a vote with tokens.",
+   "u": "https://www.formulastudent.de/",
+   "dates": [
+    {
+     "d": "2027-01-29",
+     "w": "vote for the places ends",
+     "reg": true
+    },
+    {
+     "d": "2027-08-10",
+     "w": "start in Hockenheim"
+    },
+    {
+     "d": "2027-08-15",
+     "w": "last day",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Shell Eco-marathon",
+   "by": "Shell",
+   "who": [
+    "university",
+    "school"
+   ],
+   "where": "world",
+   "kind": "cars",
+   "t": "Build the car that travels farthest on one unit of energy. Races in the United States, Poland and Brazil.",
+   "u": "https://www.shellecomarathon.com/",
+   "dates": [
+    {
+     "d": "2027-04-06",
+     "w": "race in Indianapolis starts"
+    },
+    {
+     "d": "2027-04-10",
+     "w": "race in Indianapolis ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Chem-E-Car",
+   "by": "AIChE",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "chemistry",
+   "t": "A small car that is driven and stopped by a chemical reaction. For student chapters of the society, with a safety course first.",
+   "u": "https://www.aiche.org/students/chem-e-car-competition/chem-e-car-competition-rules",
+   "dates": [],
+   "wait": "Every region has its own dates. In the American Mid-Atlantic, papers are due on 20 February 2027."
+  },
+  {
+   "n": "International Future Energy Challenge",
+   "by": "IEEE",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "energy",
+   "t": "Student teams build a power converter for a task that changes. In 2027: one that fits many uses.",
+   "u": "https://ias.ieee.org/conferences/international-future-energy-challenge/",
+   "dates": [
+    {
+     "d": "2026-11-15",
+     "w": "proposals closed"
+    },
+    {
+     "d": "2027-07-31",
+     "w": "final in July",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Wireless power student projects",
+   "by": "IEEE WPTCE",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "electronics",
+   "t": "Design a circuit that sends power without a wire. The final is at the conference in Chongqing, China.",
+   "u": "https://www.wptce2027.org/",
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "w": "design proposal due",
+     "reg": true
+    },
+    {
+     "d": "2027-07-02",
+     "w": "conference starts"
+    },
+    {
+     "d": "2027-07-05",
+     "w": "conference ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Clean Energy Workforce Competition (CWC+)",
+   "by": "REpowering Schools",
+   "who": [
+    "university"
+   ],
+   "where": "US",
+   "kind": "energy",
+   "t": "Design, build and test a small wind turbine and plan a clean power plant. Registration for 2027 is closed.",
+   "u": "https://www.repoweringschools.org/collegiate-competition",
+   "dates": [
+    {
+     "d": "2026-10-16",
+     "w": "registration closed"
+    },
+    {
+     "d": "2027-02-26",
+     "w": "video of the running rotor due",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "International Small Wind Turbine Contest",
+   "by": "Hanze University of Applied Sciences",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "energy",
+   "t": "Build a small wind turbine and test it in the wind tunnel of TU Delft.",
+   "u": "https://www.hanze.nl/en/research/centres/entrance-centre-of-expertise-energy/projects/international-small-wind-turbine-contest-iswtc",
+   "dates": [],
+   "wait": "Tests are usually at the end of June. The dates for 2027 were not out when we looked."
+  },
+  {
+   "n": "World KidWind Challenge",
+   "by": "KidWind",
+   "who": [
+    "school",
+    "teachers"
+   ],
+   "where": "world",
+   "kind": "energy",
+   "t": "School teams build a small wind turbine. Regional winners meet in Kansas City in May 2027.",
+   "u": "https://kidwind.org/worlds/2027/competition-elements/",
+   "dates": [],
+   "wait": "The final is in May 2027. The way there goes through a regional contest."
+  },
+  {
+   "n": "Europe–Asia Quantum Bridge Hackathon",
+   "by": "Hanyang University and partners",
+   "who": [
+    "university",
+    "engineers"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "quantum",
+   "t": "Four weeks of quantum computing in small teams, online, with a final in Seoul. Beginners are welcome.",
+   "u": "https://bridge.eaq.events/",
+   "dates": [
+    {
+     "d": "2027-01-03",
+     "w": "applications close",
+     "reg": true
+    },
+    {
+     "d": "2027-01-29",
+     "w": "start"
+    },
+    {
+     "d": "2027-02-26",
+     "w": "final",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Quantum Hackathon Zürich",
+   "by": "Quantum Engineering Commission, ETH Zürich",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "quantum",
+   "t": "A weekend of quantum problems in teams of four, on site.",
+   "u": "https://qec.amiv.ethz.ch/qhack-2027/",
+   "dates": [
+    {
+     "d": "2027-05-07",
+     "w": "start"
+    },
+    {
+     "d": "2027-05-09",
+     "w": "end",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "iQuHACK",
+   "by": "MIT",
+   "who": [
+    "university",
+    "engineers",
+    "school"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "quantum",
+   "t": "The quantum hackathon of MIT, on site and online.",
+   "u": "https://iquhack.mit.edu/",
+   "dates": [],
+   "wait": "Usually at the end of January. The dates for 2027 were not posted when we looked."
+  },
+  {
+   "n": "RoboCup",
+   "by": "RoboCup Federation",
+   "who": [
+    "university",
+    "engineers",
+    "school"
+   ],
+   "where": "world",
+   "kind": "robots",
+   "t": "Robots play football, rescue people and work in a factory. In 2027 in Nuremberg, Germany.",
+   "u": "https://2027.robocup.org/",
+   "dates": [
+    {
+     "d": "2027-06-17",
+     "w": "start in Nuremberg"
+    },
+    {
+     "d": "2027-06-21",
+     "w": "end",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "World Robot Olympiad",
+   "by": "World Robot Olympiad Association",
+   "who": [
+    "school",
+    "teachers"
+   ],
+   "where": "world",
+   "kind": "robots",
+   "t": "Pupils build and program a robot. The way to the final goes through a national contest.",
+   "u": "https://wro-association.org/",
+   "dates": [
+    {
+     "d": "2027-11-04",
+     "w": "final in New Delhi starts"
+    },
+    {
+     "d": "2027-11-06",
+     "w": "final ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Competitions at ICRA",
+   "by": "IEEE Robotics and Automation Society",
+   "who": [
+    "university",
+    "engineers"
+   ],
+   "where": "world",
+   "kind": "robots",
+   "t": "Five contests for research robots at the largest robotics conference, 2027 in Seoul.",
+   "u": "https://2027.ieee-icra.org/contribute/call-for-competition/",
+   "dates": [
+    {
+     "d": "2027-05-25",
+     "w": "start"
+    },
+    {
+     "d": "2027-05-27",
+     "w": "end",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

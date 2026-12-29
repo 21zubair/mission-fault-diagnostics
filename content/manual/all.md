@@ -1,6 +1,6 @@
 # All operating manuals
 
-66 machines, 293 parts. For each machine: the way of the energy, what to do before the start, the start, the run, the stop, and the one thing never to do. For each part: its function, its mechanism, and at least one calculation with numbers that you can change.
+69 machines, 313 parts. For each machine: the way of the energy, what to do before the start, the start, the run, the stop, and the one thing never to do. For each part: its function, its mechanism, and at least one calculation with numbers that you can change.
 
 [lab:manuals]
 

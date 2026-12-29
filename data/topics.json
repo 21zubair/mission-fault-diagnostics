@@ -12,6 +12,13 @@
    ]
   },
   {
+   "title": "News",
+   "icon": "live-news",
+   "sections": [
+    "live"
+   ]
+  },
+  {
    "title": "Machines",
    "icon": "all",
    "sections": [
@@ -28,7 +35,6 @@
    "title": "Aerospace",
    "icon": "aerospace",
    "sections": [
-    "live",
     "aero",
     "subjects"
    ]
@@ -916,18 +922,18 @@
    "id": "live",
    "title": "News and contests",
    "icon": "live-news",
-   "blurb": "Headlines that renew themselves every hour, rocket launches, safety orders and competitions.",
+   "blurb": "Headlines about all kinds of machines that renew themselves every hour, and contests in which you can take part.",
    "topics": [
     {
      "id": "news",
-     "title": "News, every hour",
-     "words": "news today aviation airline airplane space rocket launch airworthiness directive headlines live",
+     "title": "News of all machines",
+     "words": "news today machines factory power energy wind solar battery nuclear chemical electronics chip quantum robot car train ship aviation airline space rocket launch airworthiness directive headlines live",
      "related": {}
     },
     {
      "id": "compete",
      "title": "Competitions",
-     "words": "competition contest challenge students teachers school rover rocket drone data challenge deadline registration",
+     "words": "competition contest challenge students teachers school rover rocket drone robot car energy battery chemistry electronics quantum data challenge hackathon deadline registration",
      "related": {}
     }
    ]
