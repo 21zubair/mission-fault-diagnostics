@@ -187,7 +187,8 @@
     "20,000 t, 90 rpm",
     20000000.0,
     90,
-    "machine-ship"
+    "machine-ship",
+    "r"
    ]
   ],
   "e": [
