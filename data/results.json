@@ -1,0 +1,225 @@
+{
+ "checked": "29 December 2026",
+ "items": [
+  {
+   "f": "Batteries",
+   "t": "How long will a battery live?",
+   "v": "9.1 % error after 100 cycles",
+   "w": "A simple linear model with features of the discharge curve predicts how many cycles a cell will stand, although its capacity has hardly changed yet.",
+   "h": "124 cells of one commercial type, charged fast in the laboratory until they had lost 20 percent. The error counts on cells that were not used for training.",
+   "k": "One cell type and one temperature. Cells in a car live with changing loads.",
+   "s": [
+    [
+     "Severson and others, Nature Energy, 2019",
+     "https://doi.org/10.1038/s41560-019-0356-8"
+    ]
+   ]
+  },
+  {
+   "f": "Quantum",
+   "t": "Which qubit made the error?",
+   "v": "30 % fewer errors",
+   "w": "A transformer network reads the checks of a quantum computer and tells which errors have happened. It made 30 percent fewer errors than a fast standard method and 6 percent fewer than a very slow, exact one.",
+   "h": "Real data of Google's Sycamore processor, 17 and 49 qubits; larger sizes were simulated.",
+   "k": "It was still too slow to correct a fast machine while it runs.",
+   "s": [
+    [
+     "Google DeepMind, 2024",
+     "https://blog.google/technology/google-deepmind/alphaqubit-quantum-error-correction/"
+    ]
+   ]
+  },
+  {
+   "f": "Fusion",
+   "t": "Will the plasma break down?",
+   "v": "Learned on one machine, warned on another",
+   "w": "A network with memory (FRNN) reads the signals of a tokamak and warns before a disruption. Trained mostly on DIII-D in the USA, it could also be used for JET in England.",
+   "h": "Experimental data of the largest tokamaks of the USA and of Europe.",
+   "k": "Moving to a new machine still needs some of its own disruptions, and ITER can stand only few.",
+   "s": [
+    [
+     "Kates-Harbeck and others, Nature, 2019",
+     "https://doi.org/10.1038/s41586-019-1116-4"
+    ],
+    [
+     "US Department of Energy, summary",
+     "https://science.osti.gov/fes/Highlights/2019/FES-2019-04-b"
+    ]
+   ]
+  },
+  {
+   "f": "Chemical plants",
+   "t": "Twenty faults of the Tennessee Eastman plant",
+   "v": "Three faults stay hidden for most methods",
+   "w": "Faults 3, 9 and 15 are so small that they are often left out of comparisons. A graph network of 2026 reaches a mean area under the curve of only 0.77 over all twenty faults. Another paper claims over 96 percent for the three hard ones.",
+   "h": "Simulated plant, 52 measured values. Papers differ in window length, in training runs and in which faults they count.",
+   "k": "A paper that reports 99 percent has often left out the three hard faults. Look for them first.",
+   "s": [
+    [
+     "Graph network on all 20 faults, preprint, 2026",
+     "https://arxiv.org/abs/2611.27698"
+    ],
+    [
+     "Autoencoder ensemble for faults 3, 9 and 15, preprint, 2024",
+     "https://arxiv.org/abs/2404.13941"
+    ]
+   ]
+  },
+  {
+   "f": "Transformers",
+   "t": "What do the gases in the oil say?",
+   "v": "77 % against 40 %",
+   "w": "A small neural network named the fault in 76.8 percent of the cases. Duval's triangle reached 40 percent on the same data, and three ratio methods 32 to 55 percent.",
+   "h": "145 oil samples from the IEC database and from papers, enlarged to 273 with artificial copies; master thesis of G. M. Mokgosi, Johannesburg, 2024.",
+   "k": "Artificial copies make a result too good if they are made before the split. Another study with 639 records reached 81 percent.",
+   "s": [
+    [
+     "Thesis, Johannesburg",
+     "https://wiredspace.wits.ac.za/server/api/core/bitstreams/a044bcf4-ef5b-46e0-9d5b-02be023223ba/content"
+    ],
+    [
+     "Models without code on 639 records, 2026",
+     "https://publisher.uthm.edu.my/ojs/index.php/ijie/article/download/25527/7997/119415"
+    ]
+   ]
+  },
+  {
+   "f": "Solar plants",
+   "t": "Finding warm cells from the air",
+   "v": "Over 90 % found, 2 to 3 % false alarms",
+   "w": "A network marks faulty panels in infrared pictures taken by a drone.",
+   "h": "Nearly 9,000 panels of six real plants. In one of the tests whole plants were kept aside.",
+   "k": "Two or three false alarms among a hundred good panels are many, if a plant has 100,000 panels.",
+   "s": [
+    [
+     "Region-based network, Sensors, 2022",
+     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8838495/"
+    ]
+   ]
+  },
+  {
+   "f": "Valves",
+   "t": "Is the valve sticking?",
+   "v": "96 % simulated, 90 % real",
+   "w": "A wavelet picture of the control loop and a small network tell sticking valves from other causes.",
+   "h": "Simulated loops and real loops from the International Stiction Database.",
+   "k": "The step from simulated to real data costs six points here. The public database has only about a hundred loops.",
+   "s": [
+    [
+     "Hybrid wavelet network, Actuators, 2026",
+     "https://www.mdpi.com/2076-0825/15/5/249"
+    ]
+   ]
+  },
+  {
+   "f": "Nuclear",
+   "t": "Reading kilometres of tube signals",
+   "v": "Software helps, a person decides",
+   "w": "Programs already screen eddy current signals of steam generator tubes. A test of learning models by two US laboratories in 2025 says that they come close to the skill demanded in the official tests.",
+   "h": "Mock-ups with grown cracks. Two numbers count: how many flaws are found and how many false calls are made.",
+   "k": "Rules ask for a proof on known flaws before a program may be used. High accuracy alone is no proof.",
+   "s": [
+    [
+     "PNNL and ORNL for the US regulator, 2025",
+     "https://www.nrc.gov/docs/ML2521/ML25211A181.pdf"
+    ],
+    [
+     "Test of screening software, NUREG/CR-7217",
+     "https://www.nrc.gov/reading-rm/doc-collections/nuregs/contract/cr7217"
+    ]
+   ]
+  },
+  {
+   "f": "Quantum",
+   "t": "A diamond looks into a battery",
+   "v": "0.36 mm resolution",
+   "w": "A sensor of diamond saw a defect at the electrode of a small solid battery from outside, without contact.",
+   "h": "One laboratory set-up in Mainz with small solid-state batteries.",
+   "k": "A demonstration, not yet a tool for the workshop.",
+   "s": [
+    [
+     "Zhang and others, 2021",
+     "https://arxiv.org/abs/2102.11014"
+    ]
+   ]
+  },
+  {
+   "f": "Bearings",
+   "t": "The same method, two ways to split",
+   "v": "Up to 40 points apart",
+   "w": "Six common methods were tested with three ways of splitting the data. The accuracy changed by more than 40 percent, only because of the split.",
+   "h": "Data of McMaster and Paderborn universities.",
+   "k": "This is the most important result on this page. Always ask how the data were split.",
+   "s": [
+    [
+     "McMaster University, study on data leakage, 2024",
+     "https://experts.mcmaster.ca/display/publication3490310"
+    ]
+   ]
+  },
+  {
+   "f": "Bearings",
+   "t": "How many papers split fairly?",
+   "v": "6 of 55",
+   "w": "Of 55 papers on bearing faults from 2020 to 2024 only six kept the test data truly separate.",
+   "h": "Count by other authors, cited in a study of 2025.",
+   "k": "Read results on the CWRU data with special care.",
+   "s": [
+    [
+     "Vieira and others, preprint, 2025",
+     "https://arxiv.org/abs/2509.22267"
+    ]
+   ]
+  }
+ ],
+ "leader": {
+  "rows": [
+   [
+    "soilhelp",
+    6.991e-07,
+    2.2
+   ],
+   [
+    "Song Research",
+    0.0165,
+    4.259
+   ],
+   [
+    "AI_Cube",
+    4.68e-05,
+    5.078
+   ],
+   [
+    "Aion Nexus",
+    0.01125,
+    5.693
+   ],
+   [
+    "Showmaker20",
+    0.005391,
+    7.166
+   ],
+   [
+    "paulnlr",
+    8.887,
+    7.179
+   ],
+   [
+    "J2W",
+    0.004451,
+    7.294
+   ],
+   [
+    "Mehdi_Zarrouky",
+    1.016,
+    9.077
+   ],
+   [
+    "ConditionMonitoringKUL",
+    2.943,
+    11.41
+   ]
+  ],
+  "say": "Seven of these nine teams were nearly perfect or good on the test data and many times worse on the final data. Whoever may try as often as he likes, fits his model to the test. Names and values: <a href=\"https://data.phmsociety.org/phm-2026-conference-data-challenge-final-scores/\" rel=\"noopener\">PHM Society, final scores 2026</a>."
+ }
+}

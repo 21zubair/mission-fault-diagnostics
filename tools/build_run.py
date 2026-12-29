@@ -27,6 +27,7 @@ awacs | 7600 3 | Turbine gas 25 780 | 5 | 105 at 30 m | Thrust kN 90 2 | 8
 sst | 180000 3 | Turbine gas 25 950 | 3 | 145 at 30 m | Thrust kN 560 2.6 | 9
 gyro | 75 3 | Cylinder head 25 110 | 6 | 90 at 5 m | Thrust kN 1.6 2 | 3
 rocket | 25000 3 | Turbine gas 15 700 | 8 | 180 at 30 m | Thrust kN 1000 2 | 2
+shuttle | 170000 3 | Turbine gas -150 680 | 8 | 140 at 500 m | Engine thrust kN 6800 2 | 4
 turbopump | 25000 3 | Turbine gas 15 700 | 8 | 130 at 5 m | Outlet pressure bar 250 2 | 2
 satellite | .02 1 | Wheel bearing 10 25 | .1 | 0 in space | Spin momentum Nms 12 1 | 60
 station | 30 1 | Pump motor 20 35 | .3 | 60 in the cabin | Coolant flow kg/h 3000 1 | 5
@@ -43,6 +44,7 @@ hovercraft | 3000 3 | Cooling water 25 85 | 7 | 100 at 20 m | Cushion pressure k
 tug | 3800 3 | Cooling water 25 85 | 8 | 105 in the engine room | Bollard pull kN 700 2 | 6
 train | 9000 2 | Axle bearing 25 60 | 2 | 90 at 25 m | Speed km/h 300 1 | 40
 ev | 150 2 | Motor winding 25 90 | 1 | 65 inside | Speed km/h 150 1 | 8
+car | 75 3 | Coolant 25 92 | 3 | 72 at 7 m | Road speed km/h 100 1 | 5
 piston | 90 1.3 | Cooling water 25 90 | 5 | 95 at 1 m | Oil pressure bar 4 .6 | 2
 turbo | 60 3 | Turbine gas 25 850 | 2 | 100 at 1 m | Charge pressure bar 1.6 2 | 2
 harvester | 350 1.3 | Cooling water 25 90 | 9 | 90 at 5 m | Threshed grain t/h 45 1 | 6
@@ -61,6 +63,7 @@ pump | 45 3 | Bearing housing 25 60 | 2 | 82 at 1 m | Water flow m³/h 180 1 | 2
 compressor | 75 1 | Oil at the outlet 25 85 | 3 | 72 at 1 m | Air pressure bar 7.5 .3 | 3
 blower | 55 3 | Bearing housing 25 65 | 3 | 90 at 1 m | Air flow m³/h 40000 1 | 5
 motor | 15 1 | Winding 25 95 | 1.5 | 68 at 1 m | Torque Nm 97 .2 | 2
+gearbox | 250 1 | Oil 25 72 | 2.2 | 84 at 1 m | Torque out kN m 11 0.2 | 4
 cnc | 15 1 | Spindle bearing 22 40 | .6 | 75 at 1 m | Cutting speed m/min 380 1 | 3
 robot | 3 1 | Gear oil 22 55 | 1 | 70 at 1 m | Tool speed m/s 2 1 | 1
 conveyor | 250 1 | Gearbox oil 20 70 | 3 | 80 at 1 m | Material t/h 2000 1 | 10

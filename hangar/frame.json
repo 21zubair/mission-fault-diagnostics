@@ -215,5 +215,22 @@
  "missile:Nozzle": "Lets the hot gas out.",
  "Turret": "Turns on the large ring bearing.",
  "Barrel": "Outline only.",
- "Track guards": "Keep mud away from the deck."
+ "Track guards": "Keep mud away from the deck.",
+ "gearbox:Housing, lower half": "Carries the shafts and the oil. It also carries the sound of the teeth to the sensors outside.",
+ "gearbox:Housing, upper half": "The cover. The parting line lies at the height of the shafts, so that they can be lifted out.",
+ "gearbox:Oil bath": "The large wheels dip in and carry the oil up. A sample from here shows iron from teeth and bearings.",
+ "gearbox:Inspection cover": "Open it to see the teeth. Many faults are proved by a look here.",
+ "gearbox:Breather and dipstick": "Lets warm air out and shows the oil level.",
+ "car:Body": "A shell of pressed steel. It bends at the ends and stays stiff around the people.",
+ "car:Cabin and windows": "The stiff cell for the passengers.",
+ "car:Exhaust": "Leads the gas through a catalyst and a silencer. Two oxygen sensors in it judge every burn.",
+ "car:Seats": "Here the driver feels vibration first, between 4 and 20 Hz.",
+ "car:Steering wheel": "A shaking wheel points to the front wheels.",
+ "shuttle:Orbiter": "The part with wings and crew. It came back and flew again.",
+ "shuttle:Delta wings": "They carried it on a steep glide. Their front edge of carbon glowed at 1,650 °C.",
+ "shuttle:Tail fin": "Holds the rudder, which opens like a book to brake.",
+ "shuttle:Payload bay doors": "Open in orbit, because their inner side cools the ship.",
+ "shuttle:External tank": "735 tonnes of liquid oxygen and hydrogen. It was the only part that was lost on every flight.",
+ "shuttle:Solid rocket boosters": "Two tubes of solid fuel. A cold rubber seal in one of them caused the loss of Challenger in 1986.",
+ "shuttle:Heat tiles": "Light blocks of silica. A piece of foam that hit the wing edge caused the loss of Columbia in 2003."
 }

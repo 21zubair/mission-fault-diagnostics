@@ -151,6 +151,19 @@ N Never start it again and again when it does not turn
 - rotor | Aluminium or copper bars in a steel core, joined by rings. The field pulls it along, always a little slower. | torque 15 ; bal 25 2.5
 - bearing | Grease for years. More motors die from bearings than from any other cause. | life 40 1.2 3 ; bpfo 0.23
 - fan | It sits on the shaft behind the cover. At low speed it cools too little. | tip 0.2 ; cool 1.5 15 1005
+@gearbox
+E motor > fast shaft > first pair of wheels > middle shaft > second pair > slow shaft with high torque
+B Oil level at the mark with the machine standing; breather free; coupling guard on; turn it by hand through one full turn of the slow shaft
+S Start without load, listen for an even sound, look for leaks; after ten minutes give half the load, then full load
+R Watch oil temperature below 85 °C, vibration at each bearing and particles in the oil; compare only equal speed and load
+T Take the load off, stop the motor, wait until everything stands; take the oil sample while the oil is still warm
+N Never open the inspection cover while a shaft can turn, even slowly
+- pinion | The small wheel with 17 teeth. It turns fastest, so each of its teeth is loaded 1,480 times a minute. | mesh 45 ; tooth 250 0.102 ; torque 250
+- wheel1 | It has 45 teeth. Three turns of the motor are hardly more than one turn here. | mesh 17 ; tip 0.27
+- pinion2 | It sits on the same shaft as the first large wheel and drives the slowest one. The force on its teeth is much larger. | mesh 47 ; tooth 250 0.16
+- wheel2 | 47 teeth on the slow, thick shaft. It gives the machine behind it 11 kN m. | torque 250 ; tooth 250 0.42
+- bearing | They hold the shafts and take the sideways push of the slanted teeth. | bpfo 0.18 ; life 210 18 3.33 ; dn 80
+- seal | A rubber lip on a polished shaft keeps the oil in. | tip 0.08
 @cnc
 E converter > spindle motor > tool > chips; ball screws move the axes
 B Warm-up program for the spindle, tool clamped and clean, coolant level

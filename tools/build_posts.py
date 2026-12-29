@@ -168,7 +168,7 @@ F chip | rotor | Chipped propeller | overload | A notch in the blade. | It touch
 F demag | motor | One hot motor | heat | This motor gets hotter than the others and must work harder. | Worn bearing, bent shaft, weak magnets. | Feel the four motors after landing; compare their commands in the log.
 F lost | radio | Link breaks | electric | The drone does not answer. | Too far, a hill between, other transmitters. | Signal strength falls first; the drone turns back by itself.
 
-@desk Operator in the control room | rocket turbopump satellite station rover rig tbm wind hydro steam gas nuclear directdrive floating vawt tidal pump compressor blower motor conveyor paper mill kiln elevator washer hdd ct centrifuge dental
+@desk Operator in the control room | rocket turbopump satellite station rover rig tbm wind hydro steam gas nuclear gearbox shuttle directdrive floating vawt tidal pump compressor blower motor conveyor paper mill kiln elevator washer hdd ct centrifuge dental
 T Most machines have no driver. A person presses start, sets a wish such as speed, pressure or temperature, and a small computer called a controller does the rest: it switches the drive, reads the sensors and corrects. Large plants are watched day and night from a room like this. Small ones, like a washing machine, have the same chain in a small box.
 P pilot | Operator | Starts, watches, decides when something is not as usual, and calls maintenance. | |
 P seat | Chair | Shifts are long. | |
@@ -200,7 +200,7 @@ F contact | drive | Burnt switch in the drive | heat | The drive stops or the cu
 F sticky | valve | Valve sticks | wear | The valve moves in jumps, and the flow swings. | Tight packing, dirt, weak air pressure. | Order and position differ; the flow draws a saw-tooth line.
 F estop | stop | Emergency stop does not answer | electric | A contact is stuck. | Never tested. | Test it on a plan: it must stop the machine every time.
 
-@driver Driver: wheel, pedals, rack and brakes | train ev harvester tank piston turbo
+@driver Driver: wheel, pedals, rack and brakes | train ev car harvester tank piston turbo
 T The hands turn a wheel, a small gear pushes a toothed rack, and the front wheels turn. The foot presses oil to the brakes. A train has no steering wheel, because the rails steer; there a lever sets traction and brake. Electric cars add a motor to the rack and brake with the drive motor first.
 P pilot | Driver | Looks far ahead; the hands follow the eyes. | |
 P seat | Seat | | |

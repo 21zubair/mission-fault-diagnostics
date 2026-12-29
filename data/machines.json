@@ -1641,6 +1641,135 @@
    ]
   },
   {
+   "id": "shuttle",
+   "name": "Space Shuttle, as in a museum",
+   "group": "space",
+   "kg": 2030000,
+   "mass": "2,030 t at launch, orbiter 78 t empty",
+   "rpm": 35000,
+   "intro": "A spacecraft with wings that flew 135 times from 1981 to 2011. Three engines, two solid boosters and a large tank brought it up; it glided home without engine power. The turbopumps of its engines were among the most watched rotating machines ever.",
+   "hard": "Each flight had another load and another weather, and there were only a few vehicles. The engine ran at a limit where milliseconds count, so protection had to decide alone.",
+   "learn": [
+    "machines-rotor",
+    "signals-time-frequency",
+    "prognosis-reliability"
+   ],
+   "datasets": [],
+   "find": [
+    "space shuttle",
+    "turbopump",
+    "rocket engine"
+   ],
+   "drawn": false,
+   "parts": [
+    {
+     "id": "fuelpump",
+     "name": "High-pressure hydrogen pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 6,
+     "rpm": 35000,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "crack",
+     "fails": "Cracked turbine blades and discs; unstable whirl of the rotor in early tests.",
+     "found": "Lines below half the speed in test runs; dye tests after every flight."
+    },
+    {
+     "id": "oxpump",
+     "name": "High-pressure oxygen pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 4,
+     "rpm": 28000,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "wear",
+     "fails": "Bearing balls lose size, because liquid oxygen is no oil.",
+     "found": "Vibration at the cage speed, and measuring the balls after the flight."
+    },
+    {
+     "id": "bearing",
+     "name": "Bearings of the pumps",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 12,
+     "rpm": 35000,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "wear",
+     "fails": "Balls and cage wear dry; later engines used ceramic balls.",
+     "found": "High-frequency vibration on the test stand; life limited to a few flights."
+    },
+    {
+     "id": "nozzle",
+     "name": "Nozzle cooled with hydrogen",
+     "icon": "turbine",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 3,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "crack",
+     "fails": "A leak in one of a thousand small cooling tubes.",
+     "found": "A bright streak in the flame; mixture and temperature move."
+    },
+    {
+     "id": "apu",
+     "name": "Auxiliary power unit",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 123,
+     "rpm": 72000,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "crack",
+     "fails": "Blade cracks and leaks of hydrazine.",
+     "found": "Exhaust temperature and speed swings during the last checks."
+    },
+    {
+     "id": "hydraulic",
+     "name": "Hydraulic pump",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 9,
+     "rpm": 3900,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "wear",
+     "fails": "Worn pistons, warm oil.",
+     "found": "Pressure swings, oil temperature."
+    },
+    {
+     "id": "fan",
+     "name": "Cabin fan",
+     "icon": "fan",
+     "type": "blade",
+     "n": 7,
+     "rpm": 11000,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "unbalance",
+     "fails": "Dust and worn bearings.",
+     "found": "Motor current, noise measured by the crew."
+    }
+   ]
+  },
+  {
    "id": "turbopump",
    "name": "Rocket turbopump in detail",
    "group": "space",
@@ -2995,6 +3124,139 @@
      "fault": "spall",
      "fails": "Kerbs and potholes dent the races.",
      "found": "Rumble that changes in curves, and wheel-speed sensor jitter."
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "name": "Car with petrol engine",
+   "group": "land",
+   "kg": 1450,
+   "mass": "0.9 to 2.5 t",
+   "rpm": 2500,
+   "intro": "An engine burns fuel, a gearbox fits its speed to the road, and four wheels carry everything on patches as large as a hand. A modern car has up to a hundred small computers that watch it.",
+   "hard": "Speed, gear, road and driver change every second. Good diagnosis compares only equal moments, for example steady 80 km/h in fourth gear.",
+   "learn": [
+    "signals-order-tracking",
+    "machines-gear",
+    "features-statistical"
+   ],
+   "datasets": [
+    "hust-trans",
+    "fstf"
+   ],
+   "find": [
+    "engine",
+    "vehicle",
+    "car",
+    "automotive"
+   ],
+   "drawn": false,
+   "parts": [
+    {
+     "id": "engine",
+     "name": "Engine",
+     "icon": "piston",
+     "type": "piston",
+     "n": 4,
+     "rpm": 2500,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "wear",
+     "fails": "Misfire by a tired spark plug or injector, worn rings, a stretched chain.",
+     "found": "The crankshaft slows for a moment in one of the four strokes; lines at half the engine speed."
+    },
+    {
+     "id": "clutch",
+     "name": "Clutch and flywheel",
+     "icon": "brake",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 2500,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "wear",
+     "fails": "The lining wears, it slips; springs in the two-mass flywheel tire.",
+     "found": "Engine speed rises without the car getting faster; judder when moving off."
+    },
+    {
+     "id": "gearbox",
+     "name": "Gearbox",
+     "icon": "gear",
+     "type": "gear",
+     "n": 26,
+     "rpm": 2500,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "pitting",
+     "fails": "Pitted teeth and worn synchronizer rings.",
+     "found": "A howl in one gear only; mesh lines with neighbours."
+    },
+    {
+     "id": "shaft",
+     "name": "Drive shafts and differential",
+     "icon": "shaft",
+     "type": "couple",
+     "n": 1,
+     "rpm": 800,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "wear",
+     "fails": "A torn rubber boot lets grease out and sand in; the joint gets play.",
+     "found": "Clicking in tight bends; vibration under load."
+    },
+    {
+     "id": "bearing",
+     "name": "Wheel bearings",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 13,
+     "rpm": 800,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "spall",
+     "fails": "Pits after a hit on a kerb or after water has entered.",
+     "found": "A hum that grows with speed and changes in a bend."
+    },
+    {
+     "id": "wheel",
+     "name": "Wheels and tyres",
+     "icon": "wheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 800,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "unbalance",
+     "fails": "A lost balance weight, a bent rim, uneven wear.",
+     "found": "The steering wheel shakes at about 100 to 120 km/h, once per wheel turn."
+    },
+    {
+     "id": "brake",
+     "name": "Brakes",
+     "icon": "brake",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 800,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "wear",
+     "fails": "Uneven discs, stuck calipers, thin pads.",
+     "found": "Judder while braking; one wheel hotter than the other."
     }
    ]
   },
@@ -4686,6 +4948,124 @@
      "fault": "blade",
      "fails": "A broken blade or blocked grid.",
      "found": "1× vibration and rising temperature."
+    }
+   ]
+  },
+  {
+   "id": "gearbox",
+   "name": "Industrial gearbox",
+   "group": "industry",
+   "kg": 1200,
+   "mass": "50 kg to 60 t",
+   "rpm": 1480,
+   "intro": "It sits between a fast motor and a slow machine and turns speed into torque. Two pairs of gear wheels bring 1,480 turns a minute down to about 214.",
+   "hard": "Several shafts turn at once, and each has its own tones. The slow shaft carries the largest forces but gives the weakest vibration. Load changes look like damage.",
+   "learn": [
+    "machines-gear",
+    "signals-order-tracking",
+    "signals-envelope"
+   ],
+   "datasets": [
+    "seu",
+    "mcc5-gearbox",
+    "phm09"
+   ],
+   "find": [
+    "gearbox",
+    "gear",
+    "helical"
+   ],
+   "drawn": false,
+   "parts": [
+    {
+     "id": "pinion",
+     "name": "Input shaft and pinion",
+     "icon": "gear",
+     "type": "gear",
+     "n": 17,
+     "rpm": 1480,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "pitting",
+     "fails": "Pitting and scuffing on the small wheel, because each of its teeth works most often.",
+     "found": "Lines at 419 Hz and its multiples with neighbours 24.7 Hz apart."
+    },
+    {
+     "id": "wheel1",
+     "name": "First large wheel",
+     "icon": "gear",
+     "type": "gear",
+     "n": 45,
+     "rpm": 559,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "crack",
+     "fails": "A crack at the root of one tooth after an overload.",
+     "found": "One knock per turn of the middle shaft, 9.3 times a second, in the average over many turns."
+    },
+    {
+     "id": "pinion2",
+     "name": "Second pinion",
+     "icon": "gear",
+     "type": "gear",
+     "n": 18,
+     "rpm": 559,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "pitting",
+     "fails": "Pitting at the pitch line, uneven load along the tooth when the shaft bends.",
+     "found": "Lines at 168 Hz with neighbours 9.3 Hz apart."
+    },
+    {
+     "id": "wheel2",
+     "name": "Second large wheel",
+     "icon": "gear",
+     "type": "gear",
+     "n": 47,
+     "rpm": 214,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "wear",
+     "fails": "Slow wear and broken corners of teeth.",
+     "found": "More iron in the oil; larger second and third multiple of 168 Hz."
+    },
+    {
+     "id": "bearing",
+     "name": "Roller bearings",
+     "icon": "roller",
+     "type": "bearing",
+     "n": 16,
+     "rpm": 1480,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "spall",
+     "fails": "Pits in the outer ring; dents from particles of the gears.",
+     "found": "Envelope spectrum of a sensor beside the bearing."
+    },
+    {
+     "id": "seal",
+     "name": "Shaft seals",
+     "icon": "seal",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 1480,
+     "at": [
+      100,
+      60
+     ],
+     "fault": "wear",
+     "fails": "The lip hardens and lets oil out and dust in.",
+     "found": "Oil at the shaft; falling oil level; a warm shaft end."
     }
    ]
   },

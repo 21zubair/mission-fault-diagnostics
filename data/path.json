@@ -1,0 +1,371 @@
+{
+ "tracks": [
+  {
+   "id": "ml",
+   "name": "1. Machine learning",
+   "text": "From a table of features to an answer that you can trust. No code is needed for this track.",
+   "steps": [
+    {
+     "t": "What a machine can learn from",
+     "x": "A model never sees a machine. It sees numbers. Learn first what a window of a signal is and which numbers describe it.",
+     "go": [
+      "flow-overview",
+      "features-map"
+     ],
+     "d": "Change the window length and watch which numbers calm down.",
+     "q": "A longer window gives you…",
+     "a": [
+      "more windows",
+      "steadier features",
+      "a higher sampling rate"
+     ],
+     "r": 1,
+     "why": "More samples in one window average out chance. But you get fewer windows."
+    },
+    {
+     "t": "Learning by making errors smaller",
+     "x": "Follow one step of learning by hand.",
+     "go": [
+      "learning-steps"
+     ],
+     "d": "Press \"Next stage\" four times, then \"50 rounds\".",
+     "q": "What does the learning rate decide?",
+     "a": [
+      "How many layers there are",
+      "How large each correction is",
+      "Which data are used"
+     ],
+     "r": 1,
+     "why": "A large step can jump over the best place, a small one needs very long."
+    },
+    {
+     "t": "The classic methods",
+     "x": "Nearest neighbours, trees, forests, support vectors. On small data they are often as good as deep networks.",
+     "go": [
+      "learning-machine-learning"
+     ],
+     "d": "Compare two methods on the same points.",
+     "q": "Why is a random forest calmer than one tree?",
+     "a": [
+      "It uses deeper trees",
+      "Many different trees vote",
+      "It needs no data"
+     ],
+     "r": 1,
+     "why": "Each tree makes other mistakes. The vote removes a large part of them."
+    },
+    {
+     "t": "A fair test",
+     "x": "The step where most published results go wrong.",
+     "go": [
+      "learning-evaluation",
+      "datasets-choose"
+     ],
+     "d": "Split by window and then by bearing, and compare.",
+     "q": "Ten recordings of one bearing: how do you split them?",
+     "a": [
+      "Half for training, half for testing",
+      "All on the same side",
+      "It does not matter"
+     ],
+     "r": 1,
+     "why": "If the same bearing is on both sides, the model can recognise the bearing instead of the fault."
+    },
+    {
+     "t": "Numbers that judge",
+     "x": "Accuracy is not enough when faults are rare.",
+     "go": [
+      "learning-metrics"
+     ],
+     "d": "Make the fault rare and watch accuracy and recall.",
+     "q": "1 of 100 machines is faulty. A model that always says \"healthy\" has an accuracy of…",
+     "a": [
+      "1 percent",
+      "50 percent",
+      "99 percent"
+     ],
+     "r": 2,
+     "why": "And it finds no fault at all. Look at recall and precision."
+    },
+    {
+     "t": "Choose features",
+     "x": "Many features are copies of each other.",
+     "go": [
+      "features-selection"
+     ],
+     "d": "Take away features one by one until the result falls.",
+     "q": "When must you choose the features?",
+     "a": [
+      "Before the split, on all data",
+      "Inside each fold, on training data only",
+      "After the test"
+     ],
+     "r": 1,
+     "why": "Choosing on all data lets the test data whisper into the training."
+    },
+    {
+     "t": "Your own analysis",
+     "x": "Do the whole way without code.",
+     "go": [
+      "tools-workbench"
+     ],
+     "d": "Load the example, choose the steps, run the ablation.",
+     "q": "An ablation study shows…",
+     "a": [
+      "which part of a method really helps",
+      "how fast the computer is",
+      "the best dataset"
+     ],
+     "r": 0,
+     "why": "You take away one part at a time and see what is lost."
+    }
+   ]
+  },
+  {
+   "id": "dl",
+   "name": "2. Deep learning",
+   "text": "Networks that find their features themselves. Each step has a network that runs in your browser.",
+   "steps": [
+    {
+     "t": "When is it worth it?",
+     "x": "Deep networks need much data. See when they win.",
+     "go": [
+      "learning-deep-learning",
+      "nets-race"
+     ],
+     "d": "Let the networks race with few and with many examples.",
+     "q": "With 50 examples the best first choice is usually…",
+     "a": [
+      "a large transformer",
+      "a simple method with good features",
+      "a network with a hundred layers"
+     ],
+     "r": 1,
+     "why": "Large networks learn 50 examples by heart."
+    },
+    {
+     "t": "Filters that slide",
+     "x": "The convolutional network looks for short patterns, wherever they are.",
+     "go": [
+      "nets-cnn"
+     ],
+     "d": "Look at what the first filters have learned.",
+     "q": "Why does the same filter slide over the whole signal?",
+     "a": [
+      "A knock looks alike at any time",
+      "To need more memory",
+      "Because signals are short"
+     ],
+     "r": 0,
+     "why": "Shared weights save numbers and make the place of the knock unimportant."
+    },
+    {
+     "t": "Networks with memory",
+     "x": "Wear has a history. LSTM and GRU carry it along.",
+     "go": [
+      "nets-lstm",
+      "nets-gru"
+     ],
+     "d": "Close the forget gate and watch the memory.",
+     "q": "What is the task of the forget gate?",
+     "a": [
+      "To delete the data set",
+      "To decide how much of the memory stays",
+      "To stop the training"
+     ],
+     "r": 1,
+     "why": "A value near one keeps the memory, near zero clears it."
+    },
+    {
+     "t": "Attention",
+     "x": "Each moment asks all other moments what is important.",
+     "go": [
+      "nets-transformer",
+      "language-attention"
+     ],
+     "d": "Point at one moment and see where it looks.",
+     "q": "What does attention cost?",
+     "a": [
+      "The effort grows with the square of the length",
+      "Nothing",
+      "It needs labels for every sample"
+     ],
+     "r": 0,
+     "why": "Every moment is compared with every other one."
+    },
+    {
+     "t": "Learning without labels",
+     "x": "Nobody labels healthy data for years. An autoencoder learns what normal looks like.",
+     "go": [
+      "nets-autoencoder",
+      "nets-self"
+     ],
+     "d": "Train on healthy signals and feed in a fault.",
+     "q": "How does an autoencoder report a fault?",
+     "a": [
+      "It names it",
+      "It rebuilds the signal badly",
+      "It switches itself off"
+     ],
+     "r": 1,
+     "why": "It has only learned to rebuild healthy signals."
+    },
+    {
+     "t": "To a new machine",
+     "x": "What was learned on one machine rarely fits the next.",
+     "go": [
+      "learning-transfer",
+      "datasets-heterogeneous"
+     ],
+     "d": "Move from one load to another and see the points drift.",
+     "q": "What does transfer learning try to do?",
+     "a": [
+      "Copy the hard disk",
+      "Use knowledge from one machine on another with few labels",
+      "Remove all noise"
+     ],
+     "r": 1,
+     "why": "For example by making the features of both machines look alike."
+    },
+    {
+     "t": "Why did it decide so?",
+     "x": "A person must be able to check the answer.",
+     "go": [
+      "ai-explainable"
+     ],
+     "d": "See which part of the signal counted.",
+     "q": "An explanation points to a frequency that no part of the machine can make. You should…",
+     "a": [
+      "trust the network",
+      "look for a leak or a bias in the data",
+      "delete the explanation"
+     ],
+     "r": 1,
+     "why": "The network may have learned the test rig, for example a mains hum."
+    }
+   ]
+  },
+  {
+   "id": "ap",
+   "name": "3. Applications",
+   "text": "Take what you have learned to real machines, also to those that do not turn.",
+   "steps": [
+    {
+     "t": "Remaining life",
+     "x": "Not only what is broken, but how long it still runs.",
+     "go": [
+      "prognosis-overview",
+      "prognosis-rul"
+     ],
+     "d": "Predict early and late and compare the errors.",
+     "q": "Which error is worse for an aircraft engine?",
+     "a": [
+      "Predicting too early",
+      "Predicting too late",
+      "Both are equal"
+     ],
+     "r": 1,
+     "why": "Too early costs money, too late can cost lives. Scores therefore punish it more."
+    },
+    {
+     "t": "Battery",
+     "x": "A machine without vibration.",
+     "go": [
+      "plants-electrical"
+     ],
+     "d": "Move the knee and see how wrong the simple rule gets.",
+     "q": "Why is capacity alone a poor warning?",
+     "a": [
+      "It cannot be measured",
+      "It looks good until the knee",
+      "It always rises"
+     ],
+     "r": 1,
+     "why": "Before the knee the curve hardly tells it."
+    },
+    {
+     "t": "Chemical plant",
+     "x": "Many slow signals that hang together.",
+     "go": [
+      "plants-chemical",
+      "multi-monitoring"
+     ],
+     "d": "Make the jacket dirty and watch the valve.",
+     "q": "A controller holds the temperature perfectly. Where does lost cooling show first?",
+     "a": [
+      "In the temperature",
+      "In the opening of the cooling valve",
+      "In the level"
+     ],
+     "r": 1,
+     "why": "The controller hides the fault in its own effort."
+    },
+    {
+     "t": "Transformer",
+     "x": "Gases in oil as a language.",
+     "go": [
+      "plants-electrical"
+     ],
+     "d": "Find a mixture that means \"arc\".",
+     "q": "Acetylene in the oil means above all…",
+     "a": [
+      "an arc or sparks",
+      "a good cooling",
+      "too little load"
+     ],
+     "r": 0,
+     "why": "It needs very high temperatures to form."
+    },
+    {
+     "t": "Electronics",
+     "x": "Heat and cold break solder and wires.",
+     "go": [
+      "plants-electronics"
+     ],
+     "d": "Compare the bus and the crane.",
+     "q": "What uses up life most?",
+     "a": [
+      "Many tiny swings",
+      "A few large swings of temperature",
+      "A constant temperature"
+     ],
+     "r": 1,
+     "why": "Swings count with about the fifth power."
+    },
+    {
+     "t": "Quantum computer",
+     "x": "The machine that must test itself every day.",
+     "go": [
+      "plants-quantum"
+     ],
+     "d": "Measure with 20 and with 2,000 repeats.",
+     "q": "Why are thousands of repeats needed?",
+     "a": [
+      "The computer is slow",
+      "One look gives only 0 or 1",
+      "To warm the chip"
+     ],
+     "r": 1,
+     "why": "Only the share over many repeats shows the lifetime."
+    },
+    {
+     "t": "In service",
+     "x": "From a notebook to a machine that nobody visits.",
+     "go": [
+      "remote-chain",
+      "agents-trust"
+     ],
+     "d": "Follow a value from sensor to decision.",
+     "q": "The model was perfect in spring and bad in autumn. What do you check first?",
+     "a": [
+      "The colour of the screen",
+      "Whether the data have drifted",
+      "The name of the model"
+     ],
+     "r": 1,
+     "why": "Weather, load and repairs change the data. The model must be watched like the machine."
+    }
+   ]
+  }
+ ]
+}

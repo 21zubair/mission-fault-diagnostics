@@ -17,6 +17,7 @@
    "sections": [
     "world",
     "manual",
+    "plants",
     "anatomy",
     "types",
     "machines",
@@ -40,6 +41,7 @@
     "signals",
     "features",
     "learning",
+    "platform",
     "nets",
     "ai",
     "agents",
@@ -579,6 +581,68 @@
      "words": "governor control PID speed valve overspeed trip protection interlock",
      "related": {},
      "group": "The mechanics"
+    }
+   ]
+  },
+  {
+   "id": "plants",
+   "title": "Beyond rotation",
+   "icon": "plants-all",
+   "blurb": "Machines that do not live from turning: chemical, nuclear, electrical, electronic and quantum.",
+   "topics": [
+    {
+     "id": "all",
+     "title": "All families",
+     "words": "press valve reactor column battery transformer chip quantum machines without rotation",
+     "related": {}
+    },
+    {
+     "id": "mechanical",
+     "title": "Presses and valves",
+     "words": "hydraulic press control valve stiction leak force",
+     "related": {}
+    },
+    {
+     "id": "chemical",
+     "title": "Chemical plants",
+     "words": "reactor distillation heat exchanger electrolyser fouling runaway Tennessee Eastman process",
+     "related": {}
+    },
+    {
+     "id": "nuclear",
+     "title": "Nuclear",
+     "words": "pressurized water reactor steam generator tokamak fusion loose part eddy current decay heat",
+     "related": {}
+    },
+    {
+     "id": "electrical",
+     "title": "Electrical",
+     "words": "transformer battery solar inverter circuit breaker Duval gas dissolved state of health",
+     "related": {}
+    },
+    {
+     "id": "electronics",
+     "title": "Electronics",
+     "words": "IGBT power module circuit board solder bond wire capacitor",
+     "related": {}
+    },
+    {
+     "id": "quantum",
+     "title": "Quantum",
+     "words": "qubit superconducting diamond sensor decoherence lifetime",
+     "related": {}
+    },
+    {
+     "id": "compare",
+     "title": "Which method fits?",
+     "words": "compare signals methods families table",
+     "related": {}
+    },
+    {
+     "id": "new",
+     "title": "New research",
+     "words": "new latest papers battery nuclear chemical quantum valve",
+     "related": {}
     }
    ]
   },
@@ -1540,6 +1604,38 @@
     }
    ],
    "icon": "deep-learning"
+  },
+  {
+   "id": "platform",
+   "title": "Learning platform",
+   "icon": "platform-path",
+   "blurb": "Learn machine learning and deep learning step by step, see what was really reached, and take part in contests.",
+   "topics": [
+    {
+     "id": "path",
+     "title": "Learning path",
+     "words": "course steps progress machine learning deep learning questions",
+     "related": {}
+    },
+    {
+     "id": "applications",
+     "title": "Applications",
+     "words": "applications industry battery fusion solar transformer valve",
+     "related": {}
+    },
+    {
+     "id": "results",
+     "title": "Real results",
+     "words": "published results accuracy honest test leakage",
+     "related": {}
+    },
+    {
+     "id": "challenges",
+     "title": "Challenges",
+     "words": "contest competition PHM data challenge open problems HUMS",
+     "related": {}
+    }
+   ]
   },
   {
    "id": "nets",

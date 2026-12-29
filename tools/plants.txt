@@ -1,0 +1,455 @@
+# Machines that do not live from turning. Read by build_plants.py -> data/plants.json
+# @id | group | name | mass | rhythm in words | Wikipedia page
+# I intro, H how it is built, X seen as, D what makes diagnosis hard, O year | origin, Q running values as in build_run.py, E energy path, B S R T N manual, L pages, W search words, d data name | link | text
+# - part | name | rhythm | sound type, hertz, what makes it (rpm=, n= if it turns) | what it does | calculations | fails | found by
+# * drawn piece | text
+%mech | Mechanical, without a rotor | Presses, valves and bridges: force, pressure and movement instead of speed.
+%chem | Chemical plants | Heat, pressure and flow. The process itself is what must stay healthy.
+%atom | Nuclear | Power stations and fusion research. Teaching level only: heat, cooling and how faults are seen.
+%power | Electrical | Transformers, batteries, solar plants and breakers. Current makes heat, and heat makes age.
+%chip | Electronics | Small parts that switch thousands of times a second and break by heating and cooling.
+%quant | Quantum | Machines so sensitive that they need their own diagnosis, and sensors that use exactly this.
+
+@press | mech | Hydraulic press | 5 to 15,000 t | one stroke every few seconds | Hydraulic_press
+I Oil under pressure pushes a ram with the weight of hundreds of cars. The same machine bends car doors, presses powder and forges glowing steel.
+H A strong frame closes the ring of forces. A pump fills the cylinder through valves, the ram goes down on guides, and the tool on the table gives the shape. Pressure and position are measured all the time.
+X body panel presses, forging presses, powder presses, scrap balers
+D Every product has its own pressure curve. A new tool, colder oil or another sheet looks like a fault, so each stroke must be compared with strokes of the same recipe.
+O 1795 | Joseph Bramah patented the hydraulic press in London in 1795. He used what Pascal had described: pressure in a liquid is the same everywhere.
+Q 250 1 | Oil 25 52 | 1.5 | 82 at 1 m | Press force kN 10000 1 | 3
+E electric motor > pump > oil under pressure > cylinder > ram > formed part
+B Oil level, oil temperature above 20 °C, tool bolts tight, light curtain and two-hand control tested
+S Pump on without load; move the ram slowly without a part; close the tool and look at the pressure; then make the first part and measure it
+R Compare the pressure curve of each stroke with the good one; watch oil temperature, stroke time and the drift of the ram while it holds
+T Ram up, safety blocks in, pump off, pressure to zero before anybody reaches in
+N Never reach into the tool without the safety blocks, even if the pump is off
+L flow-overview multi-monitoring learning-machine-learning
+W hydraulic, press, forming
+d Condition monitoring of hydraulic systems | https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems | UCI: 2,205 load cycles of a test rig with 17 sensors; cooler, valve, pump leak and accumulator in several states
+- cylinder | Cylinder and ram | one stroke every few seconds | flow 0.2 the ram moves | Oil pushes on the whole area of the ram. Double the diameter gives four times the force at the same pressure. | ram 250 0.71 ; wall 250 0.71 0.12 | Scratched rod and worn seals; oil leaks past the piston, and the ram sinks while it should hold. | The ram drifts down with closed valves. Pressure falls faster than before in the holding phase.
+- pump | Piston pump | 1,480 rpm, 9 pistons | hum 222 pistons push oil rpm=1480 n=9 | Nine small pistons press oil out one after the other. A tilting plate changes how much. | head 0.0075 2900 0.88 870 ; torque 250 | Worn shoes and valve plate; cavitation when the suction filter is blocked. | More oil in the leakage line of the pump, a longer stroke time, and stronger lines at nine times the speed.
+- valve | Control valve | it switches several times per stroke | click 1.2 the slide hits its stop | A small slide opens and closes the way of the oil within milliseconds. | kv 14 5 0.87 | Dirt or varnish makes the slide stick; the magnet coil burns. | The time between the command and the pressure change grows from about 20 to 60 or 100 milliseconds.
+- accumulator | Pressure accumulator | it fills and empties at every stroke | flow 0.3 gas is squeezed | Nitrogen behind a rubber bladder works like a spring. It gives oil quickly and calms pressure knocks. | wall 210 0.23 0.014 | Gas escapes through the bladder over months. | Pressure swings get larger, and the pump starts more often.
+- frame | Press frame | bends a little at every stroke | click 0.2 load comes and goes | It closes the ring of forces between cylinder and table. | strain 600 206 | Fatigue cracks start at weld corners after millions of strokes. | Strain gauges at the corners, dye tests at each service, sound emission during the load.
+* Crosshead | The upper beam. The cylinder hangs in it and pushes it upwards while the ram pushes down.
+* Columns | Four thick steel columns take the pull between the upper beam and the table.
+* Table | The lower beam. The lower half of the tool is bolted on it.
+* Oil tank | Holds, cools and cleans the oil. Most faults of hydraulics come from dirty oil.
+* Tool | Upper and lower half give the part its shape.
+* Pipes | Bring the oil from the pump to the cylinder and back.
+
+@valve | mech | Control valve with actuator | 20 to 2,000 kg | a small move every few seconds | Control_valve
+I The hand of every process. A controller asks for more or less flow, air pressure moves a stem, and a plug opens or closes the gap. A large refinery has thousands of them.
+H The body holds a seat ring. A plug on a long stem comes down onto it. A rubber diaphragm in a round casing pushes the stem against a spring. A positioner compares the ordered with the real position.
+X refineries, water works, power stations, breweries
+D The controller hides the fault. It pushes until the flow is right, and only the way there shows the friction. Swinging can come from the valve, from the controller or from outside.
+O 1880 | William Fisher built his pump governor in Marshalltown, Iowa, in 1880, one of the first controllers that moved a valve by themselves.
+Q 0.2 1 | Body 25 60 | 0.8 | 70 at 1 m | Flow m³/h 60 1 | 4
+E compressed air > diaphragm and spring > stem > plug > flow
+B Air supply 1.4 to 4 bar and dry; stem straight and clean; packing not leaking; the valve has moved from 0 to 100 percent and back
+S Set the controller to manual, open in small steps, compare order and position at every step, then switch to automatic
+R Draw flow against controller output: a healthy loop is a dot or a thin line, a sticking valve draws a slanted box
+T Manual, close slowly, block the air, let the pressure out on both sides
+N Never loosen the packing or the bonnet while there is pressure in the pipe
+L multi-monitoring signals-map physics-obstacles
+W valve, stiction, control loop
+d DAMADICS actuator benchmark | http://diag.mchtr.pw.edu.pl/damadics/ | Real and simulated data of three control valves in a sugar factory with 19 described faults
+- plug | Plug and seat | moves a millimetre at a time | flow 0.5 liquid rushes through the gap | The gap between plug and seat decides the flow. Its shape makes the flow grow evenly with the travel. | kv 25 4 1 ; leak 3 4 1000 | Sand or bubbles eat the edge; it leaks when closed. | Flow at zero position, a hiss above 20 kHz at the closed valve, more travel for the same flow.
+- stem | Stem and packing | sticks and slips | click 0.1 the stem jumps | The packing keeps the liquid in. If it is too tight, the stem sticks and then jumps: stiction. | ram 1 0.012 | Friction grows because the packing was tightened or has dried. | The position stands still while the order rises, then jumps. The loop swings in a steady rhythm.
+- diaphragm | Diaphragm and spring | breathes with every order | flow 0.2 air moves in and out | Air pushes on a rubber disc against a spring. If the air fails, the spring moves the valve to its safe side. | ram 2 0.35 | The rubber hardens and tears; the spring breaks. | More air is used, the valve moves slowly, and it no longer reaches the end.
+- positioner | Positioner | compares fifty times a second | hum 50 a small jet of air | Compares the ordered with the measured position and lets air in or out. | rc 47 10 | Dirty nozzle, loose feedback lever, drift of the sensor. | Order and position differ by the same amount everywhere, or more and more over the travel.
+* Valve body | The pressure-tight housing that is bolted into the pipe.
+* Bonnet | The upper cover. It guides the stem and holds the packing.
+* Yoke | Two arms carry the actuator. A small scale here shows the travel.
+* Actuator casing | Two round steel shells. The diaphragm is clamped between them.
+* Pipe | Brings the liquid in and takes it away.
+
+@reactor | chem | Stirred tank reactor | 2 to 200 t | about 100 rpm at the stirrer | Continuous_stirred-tank_reactor
+I A vessel in which substances react while a stirrer keeps everything even. Medicines, paints, plastics and food come from it. The dangerous fault is heat that is made faster than it is carried away.
+H A steel vessel with a jacket around it. Water or steam in the jacket cools or heats. A motor on top drives the stirrer through a gearbox and a seal. Sensors watch temperature, pressure, level and pH.
+X paint and resin plants, drug production, biogas and fermenters, waste water treatment
+D Faults show in many signals at once and late, because heat moves slowly. The temperature controller hides lost cooling by opening its valve further, until the valve is fully open.
+O 1942 | Semenov (1928) and Frank-Kamenetskii (1939) explained when a reaction makes more heat than its vessel can lose. Damköhler's numbers from 1936 compare reaction and flow to this day.
+Q 15 2.5 | Contents 25 80 | 2 | 75 at 1 m | Product t/h 4 1 | 6
+E substances > reaction heat > jacket water > cooling tower; the stirrer keeps it even
+B Vessel clean and tight, cooling water flows, relief valve and rupture disc in date, seal liquid full, the recipe checked by two people
+S Fill to the first mark, stirrer on, warm slowly to the start temperature, then add the second substance slowly and watch the temperature answer
+R Compare the heat carried away with the heat made; watch the cooling valve: if it opens more every week at the same product, the jacket is getting dirty
+T Stop the feed first, keep stirring and cooling until the reaction has ended, then cool down and empty
+N Never stop the stirrer or the cooling while the substances still react
+L multi-monitoring multi-space learning-machine-learning
+W chemical, process, reactor, Tennessee Eastman
+d Tennessee Eastman process | https://doi.org/10.7910/DVN/6C3JR1 | Simulated chemical plant with 52 measured values and 20 faults, 500 runs of each (Rieth and others, 2017)
+- stirrer | Stirrer | 100 rpm, 4 blades | flow 6.7 blades pass rpm=100 n=4 | It moves the liquid so that no hot spot stays anywhere. Without it the reaction runs away in one corner. | tip 0.9 ; torque 15 ; iso 2 | Product cakes on the blades, a blade bends, the shaft swings. | Once-per-turn vibration at the bearing below the gearbox, and a changed motor current at the same liquid.
+- jacket | Cooling jacket | water flows all the time | flow 40 water in the jacket | Carries away the heat of the reaction. | duty 12 8 4190 ; lmtd 90 85 20 35 6 | Lime and slime grow on the wall and keep the heat inside. | The heat transfer number falls slowly: same heat, larger temperature difference. The cooling valve opens more.
+- seal | Shaft seal | 100 rpm | flow 1.7 the shaft turns rpm=100 n=1 | Two rings with clean liquid between them keep vapour in and air out. | seal 5 120 6 0.07 | Dry running and crystals on the faces. | The level or pressure in the bottle of seal liquid changes.
+- reaction | The reaction itself | twice as fast for every 10 K | quiet 0 | The higher the temperature, the faster the reaction, and the more heat it makes. This circle must be broken by cooling. | arrh 80 80 10 ; stay 8 4 0.9 | Too much of one substance collects because it was added cold; then all of it reacts at once. | Heat balance: less heat than expected means that something is collecting. Temperature that rises by itself is the last warning.
+- sensors | Temperature and pressure sensors | one value a second | quiet 1 | The controller believes them. Two or three measure the same value, so that a lie is found. | rc 100 100 | Drift, a loose tip, product cakes around the tube. | Compare with the other sensors and with the heat balance. A slow answer to a step means a dirty tube.
+* Vessel | Holds the contents and the pressure. The bottom is round, so that nothing stays in a corner.
+* Head | The upper cover with openings for filling, sensors and the manhole.
+* Baffles | Flat strips on the wall. They stop the liquid from turning as one body.
+* Drive | Motor and gearbox above the head turn the stirrer slowly and strongly.
+* Nozzles | Pipes for feed, product and cooling water.
+* Legs | Carry the vessel. Load cells in them weigh the contents.
+
+@column | chem | Distillation column | 20 to 1,500 t | flows day and night for years | Fractionating_column
+I A tower that separates liquids by their boiling points. Petrol, alcohol, oxygen and drinking spirits come from such towers. They need a large part of the energy of the chemical industry.
+H Inside stand many trays with holes. Vapour rises through the liquid on each tray. At the bottom a reboiler makes the vapour, at the top a condenser turns it into liquid again, and part of it flows back.
+X oil refineries, air separation, alcohol, solvents
+D All trays hang together. A fault at the bottom shows at the top an hour later, and the recipe changes with the crude oil. Nobody can look inside while it runs.
+O 1830 | Aeneas Coffey patented a column still that works without a stop in Dublin in 1830. Merrell Fenske gave the equation for the smallest number of trays in 1932.
+Q 9000 1 | Bottom 25 160 | 0.5 | 72 at 10 m | Product t/h 60 1 | 12
+E steam in the reboiler > rising vapour > trays > condenser > cooling water
+B Tight at all flanges, air pushed out with nitrogen, levels and relief valves tested, cooling water on
+S Fill the bottom, start the condenser, then heat slowly; run with full reflux until the temperatures of the trays stand still; then take product
+R Watch the pressure difference from bottom to top: it rises before the column floods; watch the temperature of two trays, they tell the purity
+T Feed off, heat off, keep the reflux until it is calm, then cool and fill with nitrogen
+N Never let air into a hot column with fuel in it
+L multi-monitoring multi-space flow-overview
+W distillation, process, chemical
+d Tennessee Eastman process | https://doi.org/10.7910/DVN/6C3JR1 | The plant in this data set has a reactor, a separator and a stripping column
+- trays | Trays | bubbles all the time | flow 3 vapour bubbles through | On each tray vapour and liquid meet, and the lighter substance goes up with the vapour. | fenske 0.99 0.01 2.4 | Holes clog, trays break loose after a pressure knock. | The step of temperature between two trays gets smaller. A gamma scan shows where liquid is missing.
+- reboiler | Reboiler | boils without a pause | flow 25 boiling | Steam boils the liquid at the bottom. It makes all the vapour of the column. | duty 4.3 1 2100000 ; lmtd 180 180 150 160 380 | Coke and dirt on the tubes. | More steam pressure is needed for the same heat.
+- condenser | Condenser | cooled all the time | flow 30 water in the tubes | Turns the vapour at the top into liquid. Part of it goes back as reflux and washes the vapour. | duty 215 10 4190 | Leaking tubes, warm cooling water in summer, air inside. | The pressure of the column rises on hot days. Traces of water in the product.
+- flooding | Vapour and liquid load | on the edge at full load | quiet 0 | Too much vapour holds the liquid up. Then the trays fill and the column floods. | stay 40 90 0 | Flooding, foam, or liquid that rains through the holes at low load. | The pressure difference rises fast while the purity falls. Noise in this signal grows some minutes before.
+* Shell | A steel cylinder up to 100 m high. It carries wind and pressure.
+* Skirt | The foot. It brings the weight into the ground and leaves room for the bottom pipe.
+* Platforms and ladder | For people at manholes and valves.
+* Reflux drum | Collects the liquid from the condenser. Its level shows whether the balance is right.
+* Pipes | The thick one brings vapour down to the condenser, the thin ones bring feed, reflux and products.
+
+@exchanger | chem | Shell and tube heat exchanger | 0.1 to 200 t | flows all the time | Shell-and-tube_heat_exchanger
+I Two liquids pass each other, separated by the walls of hundreds of thin tubes. One gives its heat to the other. It has no moving part, and still it is one of the first to need service.
+H A bundle of tubes sits in a round shell. Plates with a cut edge send the outer liquid to and fro across the tubes. End plates hold the tubes, and caps at both ends turn the inner liquid around.
+X power stations, refineries, ships, heating plants, oil coolers of gearboxes
+D Dirt grows slowly, and load, season and flow change the temperatures much more. Only a calculation of the heat transfer number makes days comparable.
+O 1916 | Bundles of tubes in a shell grew up with the condensers of steam engines. Wilhelm Nusselt gave the theory of heat transfer in condensers in 1916.
+Q 2500 1 | Hot side 25 90 | 1 | 65 at 1 m | Heat kW 2500 1 | 5
+E hot liquid > tube wall > cold liquid
+B Both sides filled and without air, vents closed, valves open in the right order
+S Open the cold side first, then let the hot side in slowly, so that the tubes do not get a heat shock
+R Note four temperatures and two flows each day, calculate the heat transfer number, and draw it over the weeks
+T Close the hot side first, then the cold side; empty it if there may be frost
+N Never open the hot side with the cold side closed and full: the liquid expands and can burst the shell
+L features-engineering multi-monitoring prognosis-indicator
+W heat exchanger, fouling
+d Condition monitoring of hydraulic systems | https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems | Its oil cooler runs at 3, 20 and 100 percent of its power, a clean example of lost cooling
+- tubes | Tube bundle | flows all the time | flow 60 liquid in the tubes | The heat goes through thin walls. Many thin tubes have much more surface than one thick pipe. | lmtd 90 60 20 45 65 ; duty 20 30 4190 | Lime, slime and corrosion; holes at the baffles where tubes shake. | The heat transfer number falls. Traces of one liquid in the other mean a hole.
+- baffles | Baffles | tubes tremble in the cross flow | hum 35 tubes tremble | They guide the outer liquid across the tubes and hold the tubes. | wall 10 0.02 0.002 | Holes wear wide, and the tubes begin to knock. | Vibration on the shell between 20 and 100 Hz, which comes only above a certain flow.
+- sheet | Tube sheet | warms at every start | click 0.001 it stretches at every start | A thick plate with hundreds of holes. The tubes are rolled or welded in. | strain 900 200 | Cracks between the holes, leaking tube ends. | Pressure test with air and soap, eddy current probe through each tube.
+- gasket | Gaskets and bolts | loaded at every start | quiet 0 | They keep the caps tight. | leak 1 10 1000 | They dry and lose their force when the machine heats and cools. | Drops at the flange; an ultrasonic microphone hears gas leaks.
+* Shell | Holds the outer liquid and its pressure.
+* Channel head | Shares the inner liquid out to the tubes and turns it around.
+* Nozzles | Four connections: hot in and out, cold in and out.
+* Saddles | Carry the shell. One of them can slide, because the shell grows when it is hot.
+
+@electrolyser | chem | Hydrogen electrolyser | 1 to 100 t | runs with wind and sun | Proton_exchange_membrane_electrolysis
+I It splits water into hydrogen and oxygen with electric current. Its cells are the same idea as in a fuel cell, run backwards.
+H A stack of one hundred or more flat cells is clamped between two end plates. In each cell a thin plastic membrane lets only hydrogen ions pass. Pure water flows in, and gas and water come out into separators.
+X hydrogen filling stations, steel and fertiliser plants, storage of wind power
+D The voltage rises by a few millionths of a volt per hour of ageing and by a hundred times more when temperature or current change. The one must be separated from the other.
+O 1800 | William Nicholson and Anthony Carlisle split water with a battery in London in 1800. General Electric developed cells with a plastic membrane in the 1960s.
+Q 1000 1 | Stack 25 65 | 0.5 | 70 at 1 m | Hydrogen kg/h 18 1 | 3
+E electric current > membrane cells > hydrogen and oxygen; the rest becomes heat
+B Purity of the water, gas sensors tested, all air pushed out with nitrogen, cooling on
+S Water pumps on, warm to 50 °C, then raise the current in steps and look at the voltage of each cell
+R Watch the voltage of every cell at the same current and temperature, the hydrogen in the oxygen, and the purity of the water
+T Lower the current to zero, let the pressure down slowly, flush with nitrogen
+N Never run it when hydrogen is measured in the oxygen above the limit: the mixture can explode
+L prognosis-indicator prognosis-overview multi-monitoring
+W fuel cell, electrolyser, hydrogen
+d IEEE PHM 2014 fuel cell data | https://search-data.ubfc.fr/FR-18008901306731-2021-07-19_IEEE-PHM-Data-Challenge-2014.html | Two fuel cell stacks of the same kind of cell run for about 1,000 hours, with voltages and spectra
+- membrane | Membrane | ages over 60,000 hours | quiet 0 | A plastic film thinner than a hair. It lets hydrogen ions pass and keeps the gases apart. | farad 4000 100 ; cell 1.9 4000 100 | It gets thinner and in the end has a pinhole. | Hydrogen appears in the oxygen. The voltage at small current falls.
+- catalyst | Catalyst layers | works at every ion | quiet 0 | Iridium and platinum make the reaction easy. They are rare, so the layers are thin. | cell 1.8 4000 100 | Metal dissolves when the current goes up and down often. | The voltage rises evenly at all currents, seen in a curve of voltage against current.
+- plates | Flow plates | water and gas pass | flow 20 water and bubbles | Titanium plates bring water in, gas out and carry the current to the next cell. | ohm 4000 0.004 | An oxide layer grows, and the contact gets worse. | The voltage rises with the current: more resistance, seen in an impedance spectrum at high frequency.
+- pump | Water pump | 2,900 rpm, 6 vanes | hum 290 vanes pass rpm=2900 n=6 | Moves pure water, which feeds the cells and cools them. | head 0.008 40 0.6 990 | Bearing damage, blocked filter. | One group of cells gets warmer; vibration at the pump.
+* End plates | Thick steel plates. Long bolts press the stack together, so that nothing leaks.
+* Tie rods | Bolts with springs. The springs keep the force when the stack warms.
+* Separators | Two tanks in which gas and water part. One for hydrogen, one for oxygen.
+* Power leads | Copper bars bring thousands of amperes from the rectifier.
+* Water pipes | Pure water in, water with gas out.
+
+@pwr | atom | Pressurized water reactor | about 5,000 t with its circuit | works for 12 to 24 months without a stop | Pressurized_water_reactor
+I The most common kind of nuclear power station. Fission heats water at such a high pressure that it does not boil. Seen by a diagnosis engineer, it is a very large kettle that must be cooled even after it is switched off.
+H Water flows through the core in a thick steel vessel, then through steam generators and pumps, and back. A pressurizer keeps 155 bar. Control rods drop in from the top and stop the chain reaction. Thick concrete stands around everything.
+X about two thirds of the power reactors of the world
+D Faults are very rare, so there are almost no real examples to learn from. Training data come from simulators, and every alarm must be explained to a licensed person who decides.
+O 1957 | Shippingport in Pennsylvania began to feed the grid in December 1957 as the first full-size station of this kind. The idea came from submarine engines.
+Q 3400000 1 | Hot water 25 325 | 0.5 | 0 at 1 m | Electric power MW 1150 1 | 20
+E fission heat > hot water at 155 bar > steam generator > turbine > generator
+B All safety systems tested, rods free to fall, boron in the water measured, pumps on, water warm and under pressure
+S Take the rods out slowly in a fixed order; count neutrons until the chain reaction holds itself; then raise the power in steps with long pauses
+R Compare the heat balance with the neutron signal; look for loose parts with microphones on the vessel; watch every small leak
+T Rods in: fission stops in seconds. The heat of the decay stays, so pumps and heat removal go on for days
+N Never leave the core without cooling, even long after the stop
+L multi-monitoring ai-explainable prognosis-uncertainty
+W nuclear, reactor, loose part
+d NPPAD, simulated power station accidents | https://doi.org/10.1038/s41597-022-01879-1 | Time series of many simulated accidents of a pressurized water reactor for training models
+- core | Reactor core | heat day and night | quiet 0 | About 200 bundles of thin tubes with uranium oxide. Water flows between them and takes the heat. | duty 18000 33 5700 ; decay 3400 1 | A leaking fuel tube, a bent bundle, dirt from corrosion. | Traces of fission gas in the water. The temperature map at the outlet is uneven.
+- rods | Control rods | moved in small steps | click 1 the latch clicks | They swallow neutrons. If the magnets lose their current, the rods fall in by their own weight. | swing 0.05 3 0.6 | A rod sticks or is not where the display shows it. | Drop time test at every service, coil current of the drive, neutron map.
+- vessel | Pressure vessel | warms at every start | quiet 0 | More than 20 cm of steel. It cannot be replaced, so its age decides the age of the station. | wall 155 4.4 0.22 ; strain 850 190 | Neutrons make the steel brittle over decades. | Samples of the same steel hang inside and are tested every some years.
+- pressurizer | Pressurizer | breathes with the load | flow 0.05 water rises and falls | A tank with heaters and a spray keeps the pressure. It is the only place with a bubble of steam. | wall 155 2.1 0.12 | A relief valve that does not close, a failed heater. | Level and pressure move in opposite directions: water is lost through the top. This was the sign that was misread at Three Mile Island in 1979.
+- pump | Reactor coolant pump | 1,500 rpm | hum 125 blades pass rpm=1500 n=5 | Moves some 6 tonnes of water a second through the core. A heavy flywheel keeps it turning when the current fails. | head 6 90 0.83 740 ; spin 3500 | Seal leakage, a crack in the shaft. | Leak flow and temperature at the seals; vibration at once and twice the turning speed.
+* Containment | A steel and concrete shell more than a metre thick. It holds everything inside if a pipe breaks.
+* Steam generators | Thousands of thin tubes hand the heat to a second circuit, so the turbine gets clean steam.
+* Main coolant pipes | Pipes as wide as a small door frame between vessel, steam generator and pump.
+* Rod drives | Motors and magnets on top of the vessel. They lift the rods and let them fall.
+* Concrete shield | Keeps the radiation away from people.
+
+@steamgen | atom | Steam generator | 300 to 800 t | water boils day and night | Steam_generator_(nuclear_power)
+I A heat exchanger as high as a six-storey house. Hot water from the reactor runs inside thousands of thin tubes and boils clean water outside. The tube wall, about one millimetre, is the border between the two.
+H Three to six thousand tubes bent like an upside-down U stand in a tall vessel. Water boils around them and rises. In the upper, wider part drops are thrown out of the steam.
+X pressurized water reactors, two to four in each station
+D Thousands of tubes must be checked in a few days during a service. A robot pushes a coil through each one and records kilometres of signals, in which one small crack may hide.
+O 1980 | Corroding tubes forced many stations to change their steam generators from the 1980s on. Better alloys and cleaner water made the new ones last much longer.
+Q 850000 1 | Steam 25 285 | 0.8 | 0 at 1 m | Steam t/h 1700 1 | 15
+E hot reactor water > tube wall > boiling water > dry steam > turbine
+B Water level and chemistry right, relief valves tested, warmed slowly together with the reactor
+S Raise the level slowly, open the steam line in small steps, compare steam and feed water
+R Watch the level, the balance of steam and feed water, and the radiation of the steam: the smallest leak shows there first
+T Lower the power, keep the tubes covered with water, cool slowly
+N Never let the tubes fall dry while the other side is hot
+L radar-idea ai-explainable signals-wavelet
+W steam generator, eddy current, tube
+d EPRI and vendor data | https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/steam-gen.html | No open data set known to us; the fact sheet of the US regulator describes damage and inspection
+- tubes | U-tubes | tremble in the flow | hum 40 tubes tremble | Thin walls let the heat through and keep the two waters apart. | wall 85 0.019 0.0011 ; lmtd 325 290 285 285 57000 | Cracks and thinning at the supports and in the bend. | Eddy current coil through every tube; nitrogen-16 or other traces in the steam while it runs.
+- supports | Support plates | hold thousands of tubes | hum 25 tubes knock | Plates with holes hold the tubes against the flow. | strain 100 200 | Dirt closes the gaps, and the flow finds a faster way. | The water level begins to swing, and the pressure difference grows.
+- separators | Steam separators | throw out the drops | flow 15 steam swirls rpm=600 n=1 | Fixed vanes make the steam turn, so that drops fly outwards and run back. | rcf 0.25 | Loose vanes, wet steam. | Moisture measured in the steam, faster wear of the turbine blades.
+- feed | Feed water ring | cold water into hot | flow 8 feed water flows in | Shares cold water around the bundle without shocks of heat. | duty 470 58 4900 | Holes and cracks from mixing of cold and warm water. | Sound sensors and thermometers on the outer wall.
+* Vessel | Two diameters: narrow around the tubes, wide around the separators.
+* Tube sheet | A plate more than half a metre thick. All tubes end in it.
+* Steam outlet | The pipe at the top brings dry steam to the turbine.
+* Channel head | The round bottom. A wall in the middle parts incoming and outgoing water.
+
+@tokamak | atom | Tokamak, fusion research | 100 to 23,000 t | a pulse of seconds to minutes | Tokamak
+I A ring-shaped chamber in which a gas is heated to more than 100 million degrees. Magnets keep it away from the wall. It is a research machine: no fusion power station exists yet.
+H Upright D-shaped coils stand around the ring like the slices of an orange. A coil in the middle drives a current through the plasma. Flat rings outside shape it. The lower part, the divertor, takes the heat and the ash.
+X JET in England (until 2023), EAST in China, DIII-D in the USA, ITER in France under construction
+D The fault comes within thousandths of a second. In a disruption the whole plasma is lost, and a machine can stand only few of them, so few examples can be collected on the large ones.
+O 1958 | The first tokamaks ran in Moscow in the late 1950s, after ideas of Tamm and Sakharov. In 1968 the T-3 machine surprised the world with its temperature.
+Q 50000 1 | Divertor 25 900 | 1 | 95 at 30 m | Plasma current MA 15 1 | 8
+E current in coils > magnetic field and plasma current > hot plasma > heat on the wall
+B Vacuum better than a billionth of air, coils cold, all people out of the hall, protection systems tested
+S Fill a breath of gas, ramp the middle coil, let the plasma current rise in some seconds, then add heating
+R Real-time programs compare hundreds of signals every millisecond and look for the signs of a disruption
+T Lower heating and current slowly together; let the coils and the wall cool before the next pulse
+N Never enter the hall while the coils carry current
+L learning-deep-learning ai-reinforcement ai-explainable
+W fusion, tokamak, disruption, plasma
+d MAST data of the UK fusion laboratory | https://mastapp.site/ | Open data of thousands of plasma pulses of the MAST tokamak
+- plasma | Plasma | swings thousands of times a second | hum 5000 waves run around the ring | Gas so hot that electrons and nuclei part. The magnetic field leads it around the ring. | mag 5.3 | A disruption: the plasma loses its heat in milliseconds and its current a moment later. | Rotating waves slow down and lock, radiation rises, density comes near its limit. Neural networks warn tens of milliseconds before.
+- tfcoils | Toroidal field coils | steady field | hum 50 power supply | They make the strong field along the ring. The new machines use superconductors at 4 K. | mag 11.8 ; carnot 4.5 300 | A quench: one spot gets warm, loses its superconductivity and heats up more. | A voltage of some hundred millivolts where there should be none. The energy is then led out within seconds.
+- divertor | Divertor | glows at every pulse | flow 30 cooling water | Tungsten tiles take the heat and the exhaust. | duty 100 120 4200 ; coffin 700 500 2 | Cracked or melted tiles, a leaking cooling pipe. | Infrared cameras, water traces in the vacuum.
+- solenoid | Central solenoid | one sweep a pulse | hum 100 the current changes | A coil in the middle. Its changing current drives the current in the plasma like a transformer. | mag 13 | Insulation tired by thousands of pulses. | Partial discharge tests, resistance between turns.
+* Vacuum vessel | A steel ring, pumped empty. The first wall inside is covered with tiles.
+* Poloidal coils | Flat rings around the machine. They push and shape the plasma.
+* Cryostat base | The cold magnets stand in a large vacuum flask. Only its base is drawn.
+* Ports | Openings for heating, pumps and hundreds of measuring instruments.
+
+@transformer | power | Power transformer | 5 to 800 t | hums at twice the mains frequency | Transformer
+I It changes high into low voltage without any moving part. A large one works for forty years, costs millions, and a new one can take years to arrive.
+H Two or three pairs of copper coils stand on a core of thin steel sheets in a tank full of oil. The oil insulates and carries the heat to the radiators. Porcelain bushings lead the current out. A tap changer adjusts the voltage step by step.
+X substations, power stations, wind farms, railways
+D The paper on the coils ages where nobody can look. The oil brings news from inside, but only every few weeks, and different rules read the same gases differently.
+O 1885 | Károly Zipernowsky, Ottó Bláthy and Miksa Déri built the first closed-core transformer in Budapest in 1885.
+Q 100000 1 | Top oil 25 75 | 0.4 | 75 at 1 m | Losses kW 300 2 | 3
+E current in the first coil > magnetic field in the core > current in the second coil; one part in 300 becomes heat
+B Oil level, colour of the drying salt, bushings clean, tap position, protection relays tested, earth connected
+S Switch on the high-voltage side without load, listen for an even hum, measure the voltage, then connect the load
+R Watch oil and winding temperature, the gases in the oil and the current of the tap changer motor
+T Take the load off, open the low side, then the high side, then earth both
+N Never go near the bushings before both sides are switched off, tested and earthed
+L remote-scada multi-monitoring learning-machine-learning
+W transformer, dissolved gas, partial discharge
+d Dissolved gas data of IEC TC 10 | https://doi.org/10.1109/57.917529 | Gas values of faulty transformers that were opened and inspected, by Duval and dePablo; the standard benchmark
+- winding | Windings | pulled 100 times a second | hum 100 copper is pulled | Copper wire wrapped in paper. The number of turns decides the voltage. | turns 110 1000 182 40 ; age 104 | Paper gets brittle by heat, turns move after a short circuit nearby. | Furan and carbon oxides in the oil; a sweep of frequencies compared with the fingerprint from the factory.
+- core | Core | grows and shrinks 100 times a second | hum 100 the steel stretches | Thin sheets of silicon steel lead the magnetic field. The field stretches them by a few millionths, and that is the hum. | strain 5 200 | Sheets that touch, or a second earth connection, make a hot spot. | Ethylene and methane in the oil; current in the earth wire of the core; a louder hum.
+- oil | Oil and radiators | circles slowly | flow 0.2 warm oil rises | Warm oil rises, cools in the radiators and sinks. | duty 6 25 2000 | Water, sludge and gas; a stuck pump or fan. | Gas analysis: hydrogen for small discharges, ethylene for heat, acetylene for arcs. The triangle of Duval names the fault.
+- bushing | Bushings | full voltage day and night | hum 50 voltage | Leads the high voltage through the wall of the tank. Many layers of paper and foil share the voltage out. | rc 1000000 0.0005 | Moisture and cracks; it can explode. | Capacitance and loss angle measured at its foot; a warm top in the infrared picture.
+- tap | Tap changer | some moves a day | click 0.01 contacts switch | It adds or takes away turns while the current flows. It is the only part that moves. | arc 40 0.6 40 | Worn contacts, coke, a tired spring. | The current and the sound of each switching compared with earlier ones; acetylene in its own oil.
+* Tank | Welded steel, full of oil.
+* Conservator | The small upper tank gives the oil room to grow when it is warm.
+* Radiators | Thin steel panels in which the oil cools.
+* Base | Rails and beams. A pit below catches the oil.
+
+@battery | power | Lithium-ion battery pack | 5 to 800 kg | one cycle a day | Lithium-ion_battery
+I Hundreds or thousands of cells work together in cars, drones and storage plants. The weakest cell decides for all. Diagnosis asks two questions: how full is it, and how old is it?
+H Cells stand in modules. A cooling plate lies below. Copper bars join them, and a computer, the battery management system, measures the voltage of every group, the current and some temperatures.
+X electric cars, scooters, laptops, storage for solar power
+D Only voltage, current and temperature can be measured from outside. Ageing depends on heat, on fast charging and on how full it stands, and the same type ages differently from cell to cell.
+O 1991 | Sony sold the first lithium-ion cells in 1991. Whittingham, Goodenough and Yoshino received the Nobel Prize in Chemistry for the way there in 2019.
+Q 80 1 | Cells 22 38 | 0 | 0 at 1 m | Current A 220 1 | 1
+E charger > lithium moves into graphite > current out, lithium moves back
+B Look for dents and moisture, temperature between 10 and 35 °C, the voltages of all groups within some hundredths of a volt
+S The computer tests insulation, closes the pre-charge contact first, then the main contacts; then take current gently while it is cold
+R Watch the spread between the cells, the warmest cell and the inner resistance; between 20 and 80 percent it ages slowest
+T Main contacts open; store it half full and cool
+N Never charge a cell that is frozen, swollen or was once empty to zero; never open a pack
+L prognosis-rul prognosis-models learning-machine-learning
+W battery, lithium, state of health
+d Fast-charging data of 124 cells | https://doi.org/10.1038/s41560-019-0356-8 | Severson and others, 2019: cells cycled until failure, for predicting life from the first 100 cycles
+d NASA battery data | https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/ | Small cells charged and discharged until they lost 30 percent, with impedance
+- cells | Cells | one cycle a day | quiet 0 | Lithium moves between two layers and stores energy. | pack 60 3.7 96 ; fade 0.45 1000 ; ohm 220 1.2 | A skin grows on the graphite and eats lithium. Metal needles can grow when it is charged cold and fast. | Less charge between the same two voltages; the peaks of dQ/dV move and shrink.
+- busbars | Bars and welds | shaken on every road | quiet 0 | Copper and aluminium bars join the cells. | ohm 220 0.1 | A cracked weld heats up. | One group shows a larger voltage drop under load; a warm spot in the infrared picture.
+- cooling | Cooling plate | pump runs with load | flow 50 coolant flows | Keeps the cells between 20 and 40 °C and close to each other. | duty 0.15 5 3500 | Blocked channel, air, a leak. | The difference between the warmest and the coldest cell grows.
+- bms | Management system | one look every 100 ms | quiet 10 | Measures, balances the cells and opens the contacts in danger. | rc 100 1 | Drift of a sensor, a wrong count of the charge. | Voltage at rest does not fit the counted charge.
+* Housing | A tight box of aluminium or steel. It keeps out water and stones.
+* Modules | Groups of cells that can be changed as a whole.
+* Contactors and fuse | Two large relays and a fuse disconnect the pack.
+* Vent | Lets hot gas out in one direction if a cell fails.
+
+@solar | power | Solar plant with inverter | 100 kg to 100,000 t | follows the sun | Photovoltaic_power_station
+I Panels turn light into direct current, and an inverter makes alternating current for the grid. Nothing seems to happen, and so faults stay hidden for months.
+H Sixty or more silicon cells in a row form a panel. Panels in a row form a string. A tracker turns them to the sun. The inverter finds the best working point several times a second.
+X roofs, solar farms, water pumps in the desert, satellites
+D The weather changes the power a hundred times more than a fault. Clouds, dust and shadows must be separated from broken cells, often without any light sensor nearby.
+O 1954 | Chapin, Fuller and Pearson showed the first useful silicon solar cell at Bell Laboratories in 1954. It turned six percent of the light into power.
+Q 5 1 | Panel 20 55 | 0 | 45 at 1 m | Direct current A 11 1 | 2
+E sunlight > cells > direct current > inverter > grid
+B Panels clean and without shadow, cables fixed, insulation measured, switches off
+S Close the switch of the grid first, then that of the panels; the inverter tests the insulation and starts by itself
+R Compare neighbouring strings at the same minute, and compare the power with the light and the temperature
+T Switch off the grid side, then the panels; the panels keep their voltage as long as there is light
+N Never pull a plug under load: direct current makes an arc that does not go out by itself
+L remote-scada sensing-heat learning-machine-learning
+W photovoltaic, solar, inverter
+d PVDAQ, solar plants of the NREL | https://data.openei.org/submissions/4568 | Years of measurements of real solar plants in the USA
+- cells | Cells and panels | one warm day after the other | quiet 0 | Light sets electrons free, and the inner field of the cell pulls them to one side. | pv 1000 26 0.2 ; coffin 60 40 2 | Cracks from hail or feet, hot spots, a yellow foil. | Infrared picture from a drone: a warm cell. The curve of current against voltage has a step.
+- diodes | Bypass diodes | work only in shadow | quiet 0 | They lead the current around a dark part of the panel. | junction 45 8 5 | One burns through and takes a third of the panel away. | The voltage of the string is lower by a third of a panel; warm box at the back.
+- inverter | Inverter | switches 16,000 times a second | hum 100 power pulses | Fast switches cut the direct current into pieces that together look like a sine wave. | loss 16 3 ; junction 45 60 0.6 | Dried capacitors and tired switches. | More ripple on the direct voltage, more heat, messages of the inverter.
+- tracker | Tracker | one turn a day | quiet 0 rpm=0.0007 n=1 | A motor turns the row to the sun. | lever 3000 0.15 | It sticks, and the row looks the wrong way. | The power curve of the day is a hill and not a table.
+* Panels | Glass in front, foil or glass behind, an aluminium frame around.
+* Torque tube | The long tube on which a row of panels turns.
+* Posts | Steel posts driven into the ground.
+* Cables | Bring the direct current to the inverter.
+* Transformer | Lifts the voltage to that of the grid.
+
+@breaker | power | High-voltage circuit breaker | 0.5 to 10 t | sleeps for months, works in 50 ms | Circuit_breaker
+I The emergency brake of the grid. It may stand still for a year and must then cut a current of 40,000 amperes in a twentieth of a second.
+H Two contacts stand in a chamber filled with gas or vacuum. A strong spring pulls them apart. The gas blows out the arc when the alternating current passes through zero. Rods and levers join spring and contacts.
+X substations, power stations, railways, factories
+D It hardly ever moves, so there are few data. The best chance is the one movement that happens: each opening is recorded and compared.
+O 1901 | Early breakers had their contacts in oil. J. N. Kelman built one of the first for high voltage in California around 1901. Gas and vacuum took over from the 1950s on.
+Q 0.5 1 | Contacts 25 55 | 0 | 95 at 10 m | Current A 3150 1 | 1
+E spring > levers > contacts part > arc > gas blows it out at the zero of the current
+B Gas pressure, spring charged, control voltage, position shown right
+S Close it by remote control, look at the position and the current of all three phases
+R Watch gas pressure, the temperature of the contacts and how often the spring motor runs
+T Open by remote control, check that all three phases are open, open the disconnector, then earth
+N Never stand near it while it switches, and never touch the spring drive while it is charged
+L signals-time-frequency features-statistical features-entropy
+W circuit breaker, switchgear
+d No open data set known to us | https://en.wikipedia.org/wiki/Circuit_breaker | Papers mostly use recordings of their own test benches
+- contacts | Contacts | part some times a year | click 0.05 the arc burns | They carry the current and take the arc. | ohm 3150 0.04 ; arc 500 40 12 | The arc eats metal at every cut. | Resistance measured with 100 A; the sum of cut currents tells the age.
+- spring | Spring drive | 50 ms of work | click 0.02 the spring jumps | A motor charges the spring, a small latch lets it go. | lever 20000 0.05 ; swing 0.12 3 60 | Dry grease, a tired spring, a slow latch. | The curve of travel against time and the current of the trip coil change; vibration of one switching compared with earlier ones.
+- gas | Gas chamber | under pressure for decades | quiet 0 | Gas at 6 bar holds the voltage and cools the arc. | wall 6 0.35 0.008 | A slow leak at a seal. | The pressure, corrected for the temperature, falls over months; a gas camera shows where.
+- coil | Trip coil | 20 ms of current | click 0.05 the armature hits | A magnet that releases the latch. | rc 0.05 200 | A stuck armature. | The dip in its current comes later than before.
+* Insulators | Porcelain or silicone. The ribs keep rain and dirt from making a path.
+* Support column | Holds the chamber far above the ground. A rod runs inside.
+* Drive box | Spring, motor, latch and control.
+* Frame | Carries the three phases.
+
+@converter | chip | Power module of a converter | 0.2 to 2 kg | switches 10,000 times a second | Insulated-gate_bipolar_transistor
+I Between the grid or a battery and every modern motor sits such a module. It switches hundreds of amperes thousands of times a second. In wind turbines the converter is among the parts that fail most often.
+H Thin silicon or silicon carbide chips are soldered on a ceramic plate with copper. Thin wires join them on top. Below comes a copper base, thermal paste and the cooler.
+X electric cars, wind turbines, trains, solar inverters, drives in factories
+D The chip is some millimetres large and hidden under gel. Its temperature can only be calculated. The signs of ageing, some millivolts, stand beside hundreds of volts.
+O 1980 | Jayant Baliga at General Electric showed the insulated-gate bipolar transistor around 1980. Motors with exact speed control became cheap through it.
+Q 150 1 | Chip 40 125 | 0 | 60 at 1 m | Current A 300 1 | 0.5
+E direct current > fast switches > pulses > motor current
+B Cooling flows, capacitors empty before you touch, gate signals tested at low voltage
+S Charge the capacitors slowly through a resistor, close the main contact, then start with small current
+R Watch cooler temperature, the voltage of the switched-on chip and the ripple of the capacitors
+T Pulses off, main contact open, wait until the capacitors are empty, and measure it
+N Never touch the bars after switching off before the voltage was measured
+L prognosis-models prognosis-life learning-comparison
+W IGBT, inverter, power electronics
+d NASA IGBT accelerated ageing | https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/ | Transistors aged with heat until they failed, with currents and voltages
+- chip | Chips | 10,000 times a second | hum 10000 it switches | They open and close the way of the current. Each time a little energy becomes heat. | loss 10 45 ; junction 60 450 0.12 | Too hot, too much voltage, a gate that ages. | The voltage in the open state and the gate threshold drift.
+- wires | Bond wires | bend with every load change | quiet 0 | Aluminium wires thinner than a millimetre carry the current to the chip. | coffin 80 40 5 | They lift off the chip, one after the other. | The voltage in the open state jumps up in small steps. Five percent more is the usual limit.
+- solder | Solder layers | stretch with every load change | quiet 0 | Hold the chip and bring the heat down. | coffin 60 30 2.5 ; junction 60 450 0.15 | Cracks grow from the edge, and the heat finds less way. | The thermal resistance rises. Twenty percent more is the usual limit.
+- capacitor | Capacitor bank | charged 20,000 times a second | hum 20000 ripple current | Smooths the direct voltage. | ohm 60 1.5 ; age 104 | The liquid inside dries out over the years. | Less capacitance and more resistance, seen as more ripple.
+* Base plate | Copper. It spreads the heat over the cooler.
+* Heat sink | Fins or channels with water.
+* Terminals | Screws for direct current and the three motor phases.
+* Ceramic substrate | Insulates the current and lets the heat through.
+* Gate driver board | Turns the small signals of the computer into strong pulses for the chips.
+
+@board | chip | Electronic control unit | 50 g to 5 kg | millions of steps a second | Electronic_control_unit
+I The computer in a machine: a printed circuit board with processor, memory, power supply and plugs. When it fails, the mechanic often finds nothing, because the fault hides when it is warm or dry.
+H Copper paths in several layers of glass fibre join hundreds of parts. Small balls of solder hold the processor. Coils and capacitors make clean low voltages. A tight box keeps out water.
+X cars, aircraft, wind turbines, machine tools, your phone
+D Many faults come and go with heat, moisture and shaking. In up to half of the cases a removed box is found without a fault on the test bench.
+O 1936 | Paul Eisler made a radio with printed wires in London around 1936. Mass production began in the 1940s.
+Q 0.02 1 | Processor 25 70 | 0 | 0 at 1 m | Supply current A 1.5 1 | 0.5
+E battery or mains > small power supply > processor > signals to the machine
+B Touch earth before you touch the board; look at plugs, bent pins and green copper; right voltage
+S Connect with a current limit, compare the current at rest with a good board, then start the program
+R Read the error memory with time and temperature; warm and cool single parts to bring the fault back
+T Let the program save, then switch off; wait before you pull plugs
+N Never pull or push plugs under voltage
+L engineering-electronics signals-time-frequency learning-machine-learning
+W electronics, circuit board, ECU
+d PCB defect pictures | https://robotics.pkusz.edu.cn/resources/dataset/ | Peking University: 1,386 pictures with six kinds of defects of printed boards
+- solder | Solder balls | stretch with every warm day | quiet 0 | They carry the processor and all its signals. | coffin 100 40 2 | Cracks at the corner balls after thousands of warm and cold days. | Resistance peaks shorter than a millionth of a second; X-ray; a grey cut under the microscope.
+- caps | Capacitors | charged 100,000 times a second | hum 9000 it stretches with the voltage | Keep the voltage calm. | rc 0.01 100 ; age 98 | Ceramic ones crack when the board bends, wet ones dry out. | More ripple, a warm spot, a short circuit in the supply.
+- copper | Copper paths | carry current | quiet 0 | Thin copper, a third of a hair thick. | ohm 1.5 20 | Corrosion, needles between two paths in moist air, a cracked hole. | Insulation resistance in moist heat, a measurement of the pulse echo along the path.
+- chip | Processor | millions of steps a second | quiet 0 | Compares sensors with the program and gives orders. | junction 45 3 12 | Static shock, ageing transistors, a flipped bit by a cosmic ray. | Self-tests, a watchdog that restarts it, a second processor that compares.
+- plug | Plugs | shaken all day | click 25 contacts rub | They join the board with the machine. | ohm 10 5 | The contacts rub by some thousandths of a millimetre, and a dark layer grows. | Short drops of the signal while the plug is moved.
+* Circuit board | Layers of glass fibre with copper between them.
+* Housing | Metal box. It keeps out water and carries the heat away.
+* Coils | Store energy for a moment in the small power supplies.
+* Screw points | Hold the board. Too few of them, and it swings.
+
+@quantum | quant | Superconducting quantum computer | 1 to 3 t | gates of some ten nanoseconds | Superconducting_quantum_computing
+I The golden chandelier is a refrigerator. At its lowest and coldest end sits a chip with quantum bits, more than a hundred times colder than space. Every qubit drifts, so the machine measures and tunes itself all day.
+H Round plates hang below each other, each one colder: 50 K, 4 K, 1 K, 0.1 K and about 0.015 K. Coaxial cables with filters bring microwave pulses down. Amplifiers bring the weak answer up. In use, cans of metal close around all of it.
+X research laboratories and cloud services of several companies
+D Looking at a qubit destroys its state, so every value is an average over thousands of runs. Properties jump from hour to hour because of defects of atomic size in the material.
+O 1999 | Yasunobu Nakamura, Yuri Pashkin and Jaw-Shen Tsai showed the first controlled superconducting qubit in 1999. The idea of the cooling with two kinds of helium is from Heinz London, 1951.
+Q 25 1 | Chip plate 20 -273 | 0.1 | 70 at 1 m | Helium flow mmol/s 1 1 | 30
+E compressor > pulse tube cooler > mixture of two kinds of helium > cold plate > microwave pulses > qubits
+B Vacuum tight, helium mixture complete, cables tested at room temperature, all shields closed
+S Pump the vacuum for hours; the pulse tube cools to 4 K in one or two days; then circulate the mixture until 15 mK; then find each qubit by its frequency
+R Measure the lifetime of each qubit, its frequency and its reading error every day, and tune again
+T Stop the mixture and collect it, warm slowly for a day or more before opening
+N Never open a shield while it is cold: air freezes inside
+L ai-quantum signals-fourier prognosis-uncertainty
+W quantum
+d No standard data set known to us | https://en.wikipedia.org/wiki/Quantum_error_correction | Operators publish calibration values of their machines, for example in their cloud services
+- chip | Qubit chip | about 5 GHz | quiet 0 | Small circuits without resistance that behave like single atoms. A microwave pulse turns their state. | photon 5 15 ; coh 40 100 | Lifetime falls suddenly, the frequency jumps, neighbours disturb each other. | Lifetime and echo measured again and again; the error of known gate sequences.
+- mixer | Mixing chamber | helium flows for months | flow 0.5 helium flows | Light helium moves into heavy helium and takes heat with it, like water that evaporates. | photon 5 50 ; carnot 0.015 300 | A blocked line or a leak in the vacuum. | The temperature rises by some thousandths of a degree, the pressure before the blockage grows.
+- pulsetube | Pulse tube cooler | 1.4 beats a second | click 1.4 helium pulses | Pressure waves in helium cool to 4 K. It is the heartbeat that you hear beside the machine. | carnot 4 300 | A worn rotary valve, dirty helium. | Vibration at 1.4 Hz and its multiples reaches the chip; the 4 K plate gets warmer.
+- lines | Cables and filters | microwaves | quiet 0 | They bring pulses down and take heat noise out, step by step. | photon 5 4000 ; ohm 0.002 50000 | A loose plug after cooling, because metals shrink differently. | The echo of a short pulse shows the place.
+- amp | Amplifiers | listen to single photons | quiet 0 | They lift the answer of the qubits above the noise. | photon 6 4000 | Its working point drifts. | The two clouds of points for 0 and 1 come closer together.
+* 50 K plate | The first and warmest plate. It takes the most heat.
+* 4 K plate | As cold as liquid helium.
+* Still plate | About one kelvin. Here helium evaporates.
+* Cold plate | A tenth of a kelvin.
+* Support rods | Thin rods of steel or carbon that lead little heat.
+* Top flange | At room temperature. All cables and pumps enter here.
+
+@nvsensor | quant | Quantum sensor with diamond | 0.1 to 50 kg | light and microwaves at 2.87 GHz | Nitrogen-vacancy_center
+I A diamond with a small error in its crystal measures magnetic fields. It sees the current in a battery or a motor through the wall, without contact. For fault diagnosis it is a very new sensor.
+H Green laser light shines on a small diamond. It glows red. Microwaves make it darker at one exact frequency, and a magnetic field moves this frequency. A light sensor reads the glow.
+X battery research, current maps of chips, materials testing, medicine research
+D The laser, the temperature and the field of the earth all move the signal. The machine around it is magnetically loud. Two sensors and a difference help.
+O 1997 | Jörg Wrachtrup and colleagues in Chemnitz showed single centres of this kind in 1997. Sensors for magnetic fields followed from 2008 on.
+Q 0.05 1 | Diamond 22 35 | 0 | 0 at 1 m | Line shift kHz 28 1 | 0.3
+E green laser > diamond glows red > microwaves darken it > light sensor > magnetic field
+B Laser protection, lenses clean, zero field measured in a shielded box
+S Laser on until it is warm and steady; sweep the microwaves and find the two dark lines; then follow the slope of one line
+R Compare with a second sensor far away; measure the zero again every few minutes
+T Microwaves off, laser off, cap on
+N Never look into the laser
+L measure-catalogue sensing-map ai-quantum
+W quantum sensor, magnetic, diamond
+d No standard data set known to us | https://en.wikipedia.org/wiki/Nitrogen-vacancy_center | A field for your own measurements
+- diamond | Diamond | glows red | quiet 0 | One nitrogen atom beside an empty place in the crystal works like a tiny compass. | zeeman 1 ; zeeman 50 | Strain in the crystal, dirt on the surface. | The dark lines get wider and less deep.
+- laser | Green laser | steady light | quiet 0 | Sets all the tiny compasses to the same start. | ohm 0.5 2000 | Its power falls and swings. | A second light sensor beside the beam sees the same swing.
+- antenna | Microwave antenna | 2.87 GHz | quiet 0 | A small loop turns the compasses at one exact frequency. | zeeman 10 | A cracked solder joint. | The dark lines are flat although the glow is good.
+- detector | Light sensor | thousands of values a second | hum 1000 light is modulated | Counts the red light behind a filter. | rc 10 0.001 | Offset and noise grow with heat. | The value with the laser off is no longer zero.
+* Optical bench | A stiff plate. Everything on it must stay in place to a thousandth of a millimetre.
+* Lenses and filter | Focus the green light and let only the red through.
+* Housing | Keeps out light and dust.
+* Battery under test | The sensor sees the current inside this cell from outside.

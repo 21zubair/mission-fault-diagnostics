@@ -262,5 +262,17 @@
  "tank": [
   "1916",
   "Many of the British Mark I tanks of 1916 stopped with mechanical trouble. In 1967 Sweden put a gas turbine beside a diesel, and the T-80 (1976) and M1 (1980) use a gas turbine as main engine."
+ ],
+ "gearbox": [
+  "Antiquity",
+  "The Antikythera mechanism, a Greek calendar computer from before the birth of Christ, has more than thirty bronze gear wheels. Leonhard Euler described the involute tooth in the 18th century."
+ ],
+ "car": [
+  "1886",
+  "Carl Benz applied for the patent of his motor car with a petrol engine on 29 January 1886."
+ ],
+ "shuttle": [
+  "1981",
+  "Columbia flew first on 12 April 1981. Atlantis ended the programme in July 2011 after 135 flights."
  ]
 }

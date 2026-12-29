@@ -223,6 +223,20 @@ N Never let the pump run without liquid
 - turbine | Hot gas from a small burner drives it. It starts cold and is at full power in a second. | tip 0.3 ; drop 30 900 0.6
 - bearing | Balls run in liquid oxygen or fuel: no oil, no grease. A soft plastic cage gives a trace of lubrication. | dn 65 ; bpfo 0.22
 - seal | It keeps fuel and oxygen apart on one shaft, with helium between them. | seal 5 70 3 0.05 ; tip 0.07
+@shuttle
+E hydrogen and oxygen > pumps > combustion chamber > nozzle > thrust; on the way home height becomes speed
+B Weeks of checks; the tank is filled in the last hours, and cold hydrogen cools the pumps; computers compare each other; ice on the tank is inspected
+S The three main engines start one after the other 6.6 seconds before lift-off and are watched for some seconds; only if all are healthy the solid boosters are lit, for they cannot be stopped
+R After about 2 minutes the boosters fall off; engines throttle down when the air is thickest; after 8.5 minutes the engines stop and the tank is dropped
+T Turn backwards and brake with small engines; belly forwards into the air, glowing for some minutes; glide in wide curves; one try to land at about 350 km/h
+N Never start with a warning that nobody understands
+- fuelpump | It presses liquid hydrogen to more than 400 bar. It was as large as a car engine and had about 50 megawatts. | tip 0.3 ; head 1 50000 0.76 71 ; hoop 0.12 8190
+- oxpump | It presses liquid oxygen. If metal rubs in oxygen, it burns, so the smallest contact is a danger. | tip 0.17 ; torque 17000
+- bearing | They ran in the liquid that is pumped, without any oil. | dn 45 ; bpfo 0.2
+- nozzle | Hydrogen flows through more than a thousand small tubes in its wall and cools it, before it is burned. The nozzle can swivel by some degrees to steer. | jet 470 4440 0
+- apu | Three small turbines drove the hydraulic pumps for rudder, flaps and engine swivel. | tip 0.14 ; torque 100
+- hydraulic | It gives oil at 200 bar to all moving surfaces. | head 0.004 2400 0.88 850 ; torque 90
+- fan | Warm air does not rise without weight, so fans must bring fresh air to every sleeper. | tip 0.12 ; head 0.1 20 0.4 1.2
 @turbopump
 E hot gas > turbine > shaft > pump wheels > pressure
 B Cool down, dry, turn the shaft by hand and measure the torque

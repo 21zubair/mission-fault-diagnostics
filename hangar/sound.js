@@ -3,7 +3,7 @@
 const JET = new Set(['airliner', 'fighter', 'wing', 'cargo', 'bizjet', 'sst', 'missile', 'rocket']), SPACE = new Set(['satellite', 'station', 'rover']), G = .22;
 export const inSpace = id => SPACE.has(id);
 /* the most audible frequency of a part at full speed, and what makes it */
-export function tone(p) { const r = p.rpm / 60; return { blade: [r * p.n, 'blades pass'], impeller: [r * p.n, 'vanes pass'], gear: [r * p.n, 'teeth meet'], piston: [r * p.n / 2, 'cylinders fire'], motor: [r * p.n, 'magnet poles pass'], bearing: [r * p.n / 2 * (1 - G), 'balls roll over one spot'], journal: [r, 'the shaft turns'], couple: [r, 'the shaft turns'], rotor: [r, 'it turns'] }[p.type]; }
+export function tone(p) { if (p.pace) return [p.hz, p.does || 'no sound']; const r = p.rpm / 60; return { blade: [r * p.n, 'blades pass'], impeller: [r * p.n, 'vanes pass'], gear: [r * p.n, 'teeth meet'], piston: [r * p.n / 2, 'cylinders fire'], motor: [r * p.n, 'magnet poles pass'], bearing: [r * p.n / 2 * (1 - G), 'balls roll over one spot'], journal: [r, 'the shaft turns'], couple: [r, 'the shaft turns'], rotor: [r, 'it turns'] }[p.type]; }
 /* a list of { part, k, f, g, … }: k 'hum' (pure tones), 'beat' (rushing air that swells f times a second), 'rush' (steady air), 'fire' (explosions) */
 export function voices(parts, id) {
   const V = [], quiet = f => f < 5000 ? 1 : f < 15000 ? (5000 / f) ** 2 : 0, add = (p, k, f, g, o = {}) => { if (g > 0 && f > .4) V.push({ part: p.id, k, f, g, ...o }); }, jet = JET.has(id);
@@ -15,6 +15,11 @@ export function voices(parts, id) {
       case 'gear': add(p, 'hum', f, quiet(f) * (f < 20 ? 0 : .07), { h: [1, .35, .12], side: r }); break;
       case 'piston': add(p, 'fire', f, .6, { n: p.n, turn: r / 2 }); break;
       case 'motor': add(p, 'hum', Math.min(f, 2 * f), quiet(f) * (f > 30 ? .1 : 0), { h: [1, .45, .2, .1] }); if (/^(motor|pump|blower|conveyor|compressor|steam|gas|nuclear|wind|floating|tidal|hydro|directdrive)$/.test(id)) add(p, 'hum', 100, .1, { h: [1, .5, .3, .12], still: true }); break;
+      /* machines that do not live from turning: a hum that does not follow the load, flowing liquid, single clicks */
+      case 'hum': add(p, 'hum', f, .12 * quiet(f), { h: [1, .5, .28, .12], still: true }); break;
+      case 'flow': add(p, f > 1 ? 'beat' : 'rush', f > 1 ? f : 620, .1, { lo: 180, hi: 900 }); break;
+      case 'click': if (f > .5) add(p, 'beat', f, .12, { lo: 700, hi: 2600 }); break;
+      case 'quiet': break;
       case 'bearing': add(p, 'rush', 3200, .012); break;
       case 'journal': case 'couple': case 'rotor': if (r > 18) add(p, 'hum', r, r > 400 ? .03 : .09, { h: [1, .4, .18, .08] }); else if (r > .8) add(p, 'beat', r, .05, { lo: 150, hi: 700 }); break;
     }
@@ -24,7 +29,7 @@ export function voices(parts, id) {
   return V;
 }
 /* what a damaged part adds */
-export function fault(p) { const [f] = tone(p), r = p.rpm / 60; return { bearing: { k: 'click', f, tone: 2900, g: .5 }, gear: { k: 'click', f: r, tone: Math.min(4000, Math.max(300, f)), g: .55 }, piston: { k: 'limp', f: r / 2, g: .8 }, motor: { k: 'swell', f: 1.4, g: .75 }, blade: { k: 'swell', f: Math.min(r, 9), g: .7 }, impeller: { k: 'crackle', f: 2400, g: .4 }, journal: { k: 'growl', f: r * .45, g: .5 }, couple: { k: 'growl', f: r * 2, g: .45 }, rotor: { k: 'swell', f: Math.min(r, 11), g: .7 } }[p.type]; }
+export function fault(p) { const [f] = tone(p), r = p.rpm / 60; return { hum: { k: 'swell', f: 3, g: .8 }, flow: { k: 'crackle', f: 1900, g: .4 }, click: { k: 'click', f: 2.2, tone: 900, g: .5 }, quiet: { k: 'crackle', f: 5200, g: .22 }, bearing: { k: 'click', f, tone: 2900, g: .5 }, gear: { k: 'click', f: r, tone: Math.min(4000, Math.max(300, f)), g: .55 }, piston: { k: 'limp', f: r / 2, g: .8 }, motor: { k: 'swell', f: 1.4, g: .75 }, blade: { k: 'swell', f: Math.min(r, 9), g: .7 }, impeller: { k: 'crackle', f: 2400, g: .4 }, journal: { k: 'growl', f: r * .45, g: .5 }, couple: { k: 'growl', f: r * 2, g: .45 }, rotor: { k: 'swell', f: Math.min(r, 11), g: .7 } }[p.type]; }
 
 export class Engine {
   constructor(ctx) { this.ctx = ctx; this.s = 0; this.out = ctx.createGain(); this.out.gain.value = 0; this.swell = ctx.createGain(); const c = ctx.createDynamicsCompressor(); c.threshold.value = -20; c.ratio.value = 5; this.view = ctx.createAnalyser(); this.view.fftSize = 8192; this.view.smoothingTimeConstant = .7; this.vol = ctx.createGain(); this.vol.gain.value = .35; this.swell.connect(this.out).connect(c).connect(this.view); c.connect(this.vol).connect(ctx.destination); this.parts = []; this.live = []; }

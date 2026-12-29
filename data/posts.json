@@ -952,6 +952,8 @@
     "steam",
     "gas",
     "nuclear",
+    "gearbox",
+    "shuttle",
     "directdrive",
     "floating",
     "vawt",
@@ -1156,6 +1158,7 @@
    "machines": [
     "train",
     "ev",
+    "car",
     "harvester",
     "tank",
     "piston",

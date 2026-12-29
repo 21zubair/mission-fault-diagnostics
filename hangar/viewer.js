@@ -4,11 +4,12 @@ import { smooth, studio, metal, holo, floor } from './concept.js';
 import * as A from './air.js';
 import * as B from './sea-land-energy.js';
 import * as C from './industry-home.js';
+import * as E from './plants.js';
 import * as P from './components.js';
 import { units } from './units.js';
 import { Glow } from './glow.js';
 import { posts } from './operator.js';
-export const MODELS = { ...A.models, ...B.models, ...C.models };
+export const MODELS = { ...A.models, ...B.models, ...C.models, ...E.models };
 for (const k in P.components) MODELS['part-' + k] = P.components[k];     // close-ups of single components
 for (const k in posts) MODELS['part-' + k] = posts[k];                  // people at their controls
 for (const k in units) MODELS['part-' + k] = units[k];                   // complete assemblies from single pieces
@@ -61,7 +62,7 @@ export class Viewer {
       i.fill.color.copy(s ? c.clone().lerp(this.col.bg, hot ? .1 : .35) : this.col.bg); if (s) i.line.opacity *= .55; i.fill.emissive = s ? new THREE.Color(0) : this.col.bg; if (!s) i.fill.color.set(0);
       if (real) { const r = i.real ||= metal(i), m = r.m, g = dark ? .16 + .12 * r.shade : .55 + .22 * r.shade; r.person ? m.color.set(dark ? '#8fa0b4' : '#5b7390') : r.glass ? m.color.setRGB(.02, .05, .07) : r.part ? m.color.copy(this.col.part).lerp(new THREE.Color('#c9ced6'), .45) : m.color.setRGB(g * .96, g, g * 1.05); m.emissive.copy(c); m.emissiveIntensity = hot ? .55 : r.part ? (dark ? .1 : .02) : 0; i.line.opacity = hot ? .9 : p ? .1 : on ? .03 : .07; i.line.color.copy(hot ? this.col.hot : dark ? this.col.line : this.col.bg.clone().multiplyScalar(.25)); }
       if (ho) { const h = i.holo ||= holo(); h.uniforms.c.value.copy(c); h.uniforms.k.value = hot ? 1.7 : (p ? 1.4 : 1.25) * (on ? .5 : 1); i.line.opacity = hot ? .9 : (p ? .5 : .2) * (on ? .6 : 1); }
-      if (i.ghost && !hot) i.line.opacity *= .35; if (away) i.line.opacity *= fancy ? .5 : this.spotList.length ? .3 : .16; for (const h of i.objs) h.traverse(o => { if (o.isMesh) { o.visible = !x && !away && !i.ghost; const g = o.userData.grid ||= o.geometry; o.geometry = fancy ? smooth(g) : g; o.material = real ? i.real.m : ho ? i.holo : i.fill; } o.renderOrder = hot ? 2 : p ? 1 : 0; });
+      if (i.ghost && !hot) i.line.opacity *= x && !this.unit ? 1 : .35; if (away) i.line.opacity *= fancy ? .5 : this.spotList.length ? .3 : .16; for (const h of i.objs) h.traverse(o => { if (o.isMesh) { o.visible = !x && !away && !i.ghost; const g = o.userData.grid ||= o.geometry; o.geometry = fancy ? smooth(g) : g; o.material = real ? i.real.m : ho ? i.holo : i.fill; } o.renderOrder = hot ? 2 : p ? 1 : 0; });
     }
     this.tags.querySelectorAll('button:not(.wv-spot)').forEach(b => b.classList.toggle('on', !!on && b.dataset.k === on.key)); this.lines.querySelectorAll('path').forEach(b => b.classList.toggle('on', !!on && b.dataset.k === on.key)); this.kick();
   }
@@ -112,7 +113,7 @@ export class Viewer {
     if (Math.abs(this.zoomTo - this.zoomNow) > .001) { this.zoomNow += (this.zoomTo - this.zoomNow) * (calm ? 1 : Math.min(1, dt * 7 * (this.ease || 1))); again = true; }
     if (this.now.distanceTo(this.goal) > 1e-4) { this.now.lerp(this.goal, calm ? 1 : Math.min(1, dt * 6 * (this.ease || 1))); again = true; } if (this.film && !this.busy) { this.q.premultiply(Q.setFromAxisAngle(Y, dt * this.film)); again = true; } this.place(); this.m.root.position.copy(this.mid).add(this.now).negate();
     for (const k of [0, 1]) if (Math.abs(this.leanTo[k] - this.lean[k]) > 1e-3) { this.lean[k] += (this.leanTo[k] - this.lean[k]) * Math.min(1, dt * 9); again = true; } this.rig.quaternion.copy(this.q); if (this.lean[0] || this.lean[1]) this.rig.quaternion.premultiply(Q.setFromAxisAngle(Y, this.lean[0])).premultiply(Q.setFromAxisAngle(X, this.lean[1])); if (this.over?.any) again = true; const asp = this.W / this.H, tan = Math.tan(this.eye.fov * Math.PI / 360), R = this.half, small = this.W < 560, wide = Math.hypot(R.x, R.z) * (1 + (this.unit ? 1.5 : .75) * this.open), tall = (R.y + .38 * Math.hypot(R.x, R.z)) * (1 + .8 * this.open), part = this.id.startsWith('part-'), pad = this.unit ? 1 - .12 * this.open : part && !small ? 1.22 : this.opt.pad || (small ? 1.12 : this.labels ? 1.06 : 1.04), dist = Math.max(wide * pad / (tan * asp), tall * (this.unit ? 1.08 : part && !small ? 1.34 : 1.12) / tan) + Math.hypot(R.x, R.z) * .22;
-    this.eye.aspect = asp; this.eye.position.z = dist / this.zoomNow; this.eye.near = dist / 200 / Math.max(1, this.zoomNow); this.eye.far = dist * 8; this.eye.setViewOffset(this.W, this.H, 0, part && !small ? 14 : this.opt.shift || 0, this.W, this.H); this.eye.updateProjectionMatrix(); this.eye.updateMatrixWorld();
+    this.eye.aspect = asp; this.eye.position.z = dist * (this.opt.away || 1) / this.zoomNow; this.eye.near = dist / 200 / Math.max(1, this.zoomNow); this.eye.far = dist * 8; this.eye.setViewOffset(this.W, this.H, 0, (part && !small ? 14 : 0) + (this.opt.shift || 0), this.W, this.H); this.eye.updateProjectionMatrix(); this.eye.updateMatrixWorld();
     if (this.mode === 'holo') for (const i of this.items()) if (i.holo) i.holo.uniforms.t.value = this.time; const show = () => { this.gl.render(this.scene, this.eye); if (this.over?.any) this.over.render(this.gl, now / 1000, this.col); }, dark = this.col.bg.getHSL({}).l < .4; if (this.glow && this.hd > 1 && dark && (this.mode === 'holo' || this.mode === 'xray' || this.mode === 'blue')) { this.glow.size(Math.floor(this.W * this.hd), Math.floor(this.H * this.hd)); this.glow.render(show, this.mode === 'holo' ? .55 : .3, this.mode === 'holo' ? .72 : 0); } else show(); if (this.glow && again) this.pace(now); this.placeTags(); if (this.seen !== false && !document.hidden && again) this.kick(); else this.last = 0;
   }
   /* keeps the movement smooth: when frames take too long, the picture is drawn with fewer points */

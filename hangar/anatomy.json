@@ -328,5 +328,20 @@
   "how": "The engine sits in the rear on most types, sometimes in the front. It drives a gearbox that also steers: it lets one track run faster than the other. Final drives reduce the speed once more, and toothed sprockets pull the tracks. The road wheels carry the weight on sprung arms, and the upper part turns on one very large ball bearing. The model shows only the outline and the turning parts, as a museum panel would.",
   "examples": "museum tanks, armoured recovery vehicles, and civil relatives such as bulldozers",
   "wiki": "Tank"
+ },
+ "gearbox": {
+  "how": "A cast housing in two halves holds three shafts in roller bearings. On the fast shaft a small wheel with 17 teeth drives a large one with 45; on the middle shaft 18 teeth drive 47. The wheels dip into oil and throw it on teeth and bearings. Slanted teeth make it quiet.",
+  "examples": "conveyors, mills, cranes, ship drives, extruders",
+  "wiki": "Transmission_(mechanical_device)"
+ },
+ "car": {
+  "how": "The engine stands across or along the front. A clutch joins it to the gearbox, a differential shares the power between two wheels, and shafts with joints follow the springs. Discs behind the wheels turn movement into heat.",
+  "examples": "small cars, saloons, vans",
+  "wiki": "Car"
+ },
+ "shuttle": {
+  "how": "The orbiter carries crew and load between two doors of 18 m length. Its three main engines burn hydrogen and oxygen from the outer tank. Two solid boosters give most of the thrust for the first two minutes and are fished out of the sea. About 24,000 tiles protect the belly from the heat of the return.",
+  "examples": "Discovery, Atlantis and Endeavour in museums in the USA",
+  "wiki": "Space_Shuttle"
  }
 }

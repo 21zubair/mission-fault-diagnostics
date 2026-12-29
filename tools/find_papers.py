@@ -5,7 +5,7 @@
   python tools/find_papers.py --days 45    # look further back
 
 A robot runs this every morning (.github/workflows/find-papers.yml).
-Sources: Crossref (journals) and arXiv (preprints); find_more.py adds datasets and calls for papers. Uses only the Python standard library.
+Sources: Crossref (journals) and arXiv (preprints); find_more.py adds datasets and calls for papers, find_plants.py papers on machines that do not turn. Uses only the Python standard library.
 To change what is found, edit SEARCHES, MACHINE, TASK and NOT below.
 """
 import argparse, datetime, json, re, sys, time, urllib.parse, urllib.request
@@ -140,8 +140,14 @@ def main(days):
     except Exception as e:
         print("Datasets and calls were left as they are |", e)
         data, calls = doc.get("datasets", []), doc.get("calls", [])
-    new = dict(updated=today.isoformat() if papers != old else doc.get("updated", today.isoformat()), papers=papers, datasets=data, calls=calls)
-    if any(new[k] != doc.get(k, []) for k in ("papers", "datasets", "calls")):
+    import find_plants   # chemical, nuclear, electrical, electronic and quantum machines
+    try:
+        plants = find_plants.more(doc.get("plants", {}), crossref, since, today, rows=min(1000, max(60, 6 * days)))
+    except Exception as e:
+        print("The new machine families were left as they are |", e)
+        plants = doc.get("plants", {})
+    new = dict(updated=today.isoformat() if papers != old else doc.get("updated", today.isoformat()), papers=papers, datasets=data, calls=calls, plants=plants)
+    if any(new[k] != doc.get(k, []) for k in ("papers", "datasets", "calls", "plants")):
         FILE.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Looked at {len(found)} results since {since}. {len(fresh)} new, {len(papers)} listed.")
     for p in fresh:

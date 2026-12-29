@@ -35,6 +35,7 @@ ids = {d["id"] for d in data["datasets"]}
 labs = set(re.findall(r"define\('([\w-]+)'", "".join(f.read_text(encoding="utf-8") for f in (root / "assets/js/labs").glob("*.js")))) | {"spectrogram", "orders"}
 routes = {f"{s['id']}-{t['id']}" for s in topics["sections"] for t in s["topics"]}
 machine_ids = {m["id"] for m in read("data/machines.json")["machines"]}
+plants = read("data/plants.json"); every_id = machine_ids | {m["id"] for m in plants["machines"]}
 types = read("data/types.json")
 models = (root / "assets/js/anatomy/types.js").read_text(encoding="utf-8")
 icons = (root / "assets/js/art.js").read_text(encoding="utf-8")
@@ -79,7 +80,7 @@ for s in topics["sections"]:
         if page.exists():
             text = page.read_text(encoding="utf-8")
             for r in re.findall(r"\]\(#([\w-]+)\)", text):
-                need(r in routes or r.removeprefix("machine-") in machine_ids or r.removeprefix("manual-") in machine_ids, f"{page}: broken link #{r}")
+                need(r in routes or r.removeprefix("machine-") in every_id or r.removeprefix("manual-") in every_id, f"{page}: broken link #{r}")
             for a, b in re.findall(r"^\[lab:([\w-]+) kind=([\w-]+)\]", text, re.M):
                 need(a != "gallery" or b in types, f"{page.name}: unknown kind {b}")
             for l in re.findall(r"^\[lab:([\w-]+)", text, re.M):
@@ -91,7 +92,7 @@ for l in read("data/programme.json")["levels"]:
 
 fleet = read("data/machines.json")
 art = (root / "assets/js/art.js").read_text(encoding="utf-8")
-wires = "".join((root / "hangar" / f).read_text(encoding="utf-8") for f in ("air.js", "sea-land-energy.js", "industry-home.js"))
+wires = "".join((root / "hangar" / f).read_text(encoding="utf-8") for f in ("air.js", "sea-land-energy.js", "industry-home.js", "plants.js"))
 anatomy = read("hangar/anatomy.json")
 faults = {f["id"] for f in fleet["faults"]}
 for m in fleet["machines"]:
@@ -106,6 +107,19 @@ for m in fleet["machines"]:
         need(r in routes, f"machine {m['id']}: unknown page {r}")
     for p in m["parts"]:
         need(p["fault"] in faults, f"machine {m['id']}: unknown fault {p['fault']}")
+
+sys.path.insert(0, str(root / "tools"))
+import build_plants, build_lessons
+need(not machine_ids & {m["id"] for m in plants["machines"]}, "plants.json: an id is also in machines.json")
+need(build_plants.build((root / "tools/plants.txt").read_text(encoding="utf-8")) == plants, "plants.json is not up to date: python3 tools/build_plants.py")
+for m in plants["machines"]:
+    need(re.search(rf"^  {m['id']}\(m\)", wires, re.M), f"{m['id']}: no 3D model"); need((root / "hangar/thumbs" / f"{m['id']}.webp").exists(), f"{m['id']}: no picture")
+    need(all(r in routes for r in m["learn"]), f"{m['id']}: unknown page in learn"); need(all(u.startswith("http") for _, u, _ in m["data"]), f"{m['id']}: data without a link")
+parts_of = {m["id"]: {p["id"] for p in m["parts"]} for m in fleet["machines"] + plants["machines"]}
+need(build_lessons.build((root / "tools/lessons.txt").read_text(encoding="utf-8"), parts_of) == read("data/lessons.json"), "lessons.json is not up to date: python3 tools/build_lessons.py")
+for t in read("data/path.json")["tracks"]:
+    for x in t["steps"]: need(all(g in routes for g in x["go"]) and 0 <= x["r"] < len(x["a"]) and x["why"], f"path.json: {x['t']}")
+for i in read("data/results.json")["items"]: need(i["s"] and all(u.startswith("https://") for _, u in i["s"]) and i["h"] and i["k"], f"results.json: {i['t']}")
 
 anatomy = read("data/anatomy.json")
 for c in anatomy["components"]:

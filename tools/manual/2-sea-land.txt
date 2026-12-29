@@ -137,6 +137,20 @@ N Never touch orange cables
 - bearing | Fast ball bearings, often with ceramic balls that stop electric currents. | dn 55 ; bpfo 0.22
 - gearbox | Two stages divide the motor speed by about nine. Without engine noise every tooth is heard. | mesh 75 ; tooth 150 0.06
 - hub | A double-row ball bearing with seal and speed sensor in one piece. | life 60 5 3 ; road 0.66
+@car
+E fuel > engine > clutch > gearbox > differential > wheels > road
+B Walk around it: tyres, lights, spots of oil below; seat, mirrors, belt; brake pedal firm; gear in neutral
+S Clutch down, turn the key or press the button, wait until the oil lamp goes out within some seconds; first gear, look, let the clutch come slowly while you give a little fuel, release the parking brake
+R Change up at about 2,000 to 2,500 rpm; watch the coolant temperature at 90 °C; keep two seconds to the car in front; listen when something changes
+T Brake gently, clutch down just before it stands, neutral, parking brake, engine off, first gear in
+N Never let the engine run in a closed garage: the gas kills without smell
+- engine | Four pistons work one after the other: suck, squeeze, burn, push out. Only one of the four strokes gives power. | piston 0.086 ; gas 0.082 70 ; fuel 0.005 43 0.33
+- clutch | A disc with lining is pressed between flywheel and cover. The pedal opens it, so that gears can be changed. | spin 0.14 ; torque 75
+- gearbox | Pairs of wheels with different numbers of teeth. A sleeve locks one pair at a time to the shaft. | mesh 34 ; tooth 75 0.08
+- shaft | Two shafts with ball joints follow the wheels up and down. The differential lets the outer wheel turn faster in a bend. | shear 75 0.025 0 ; torque 37
+- bearing | Two rows of balls carry a quarter of the car and all side forces. | bpfo 0.2 ; life 60 5 3
+- wheel | It carries the car on air. 20 grams missing at the rim are enough to feel it. | road 0.63 ; force 0.02 0.19
+- brake | Pads grip a disc that turns with the wheel. One hard stop from 100 km/h heats the discs by about 200 degrees. | brake 1450 27.8 3.5 ; tip 0.28
 @piston
 E fuel > burning gas > piston > crankshaft > work
 B Oil and coolant level, belt, leaks

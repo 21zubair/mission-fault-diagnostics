@@ -250,6 +250,7 @@ dcase
 dcmu
 debonding
 decentrali
+decoherence
 decomp
 deconv
 deconvolution
@@ -309,6 +310,7 @@ ejust
 elasto
 elec
 electrochemiluminescence
+electrolyser
 elif
 embrittlement
 emotor
@@ -340,6 +342,7 @@ euromechsol
 evelope
 evtol
 exergy
+extruders
 eyeng
 facebookresearch
 facewear
@@ -941,6 +944,7 @@ overfitting
 overspeed
 overtemperature
 ownsignal
+oxpump
 pada
 paderborn
 padwear
@@ -1067,6 +1071,7 @@ rcmde
 rcmfe
 rdet
 realload
+reboiler
 recp
 refbrowse
 refpeople
@@ -1234,6 +1239,7 @@ stemwear
 stepless
 stft
 stickdrift
+stiction
 stockwear
 streser
 stringify
@@ -1327,6 +1333,7 @@ tmag
 tmast
 tmech
 tnnls
+tokamak
 tonguefault
 toothbreak
 toothcrack

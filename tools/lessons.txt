@@ -1,0 +1,222 @@
+# Operating lessons, step by step, for the machines most people ask about. Read by build_lessons.py -> data/lessons.json
+# @machine, then: phase | speed 0 to 1 | part or - | what you do | why, or what you see | equations
+# Teaching texts of the general idea. They replace no flight school, no maker's manual and no safety training.
+@airliner
+before | 0 | fan | Walk around the aircraft. Look at each fan blade edge, into the intake and at the tail pipe. | A stone or a bird can bend a blade. A bent blade is out of balance, and the forces at full speed are huge. | force 5 0.55
+before | 0 | - | In the cockpit read the logbook and the messages of the last flight, then check the oil quantity. | An engine that used more oil than usual is telling you something about its bearings and seals. |
+before | 0 | agb | Start the small auxiliary turbine in the tail. | It gives electric current and compressed air, so the large engines can be started without help from the ground. |
+start | 0.15 | comp | Ask for clearance, switch on the red beacon, then open the start valve of one engine. | Air turns the high-pressure spool. First there must be airflow, only then fuel. | tip 0.6
+start | 0.3 | turb | At about 20 percent speed bring in ignition and fuel, and watch the exhaust temperature. | It rises fast, reaches a peak and falls back. If it does not stop rising, shut the fuel off at once: a hot start. | expand 3.5 1650 0.9 41
+start | 0.35 | bearing | Check that the oil pressure comes and that the engine settles at idle. Then start the other engine. | Oil jets must reach the bearings within seconds, because they already turn thousands of times a minute. | dn 150
+start | 0.4 | - | Set the flaps for take-off, test the flight controls and taxi to the runway. | Flaps give more lift at low speed. |
+run | 1 | fan | On the runway push both levers a little, wait until both engines are even, then set take-off thrust. | The fans now move hundreds of kilograms of air each second. Most of the thrust comes from them, not from the hot core. | jet 450 290 70
+run | 1 | - | Hold the centre line. Speeds are called out: up to V1 you may still stop; at VR pull the nose up gently. | V1 is calculated for every take-off from weight, runway and weather. |
+run | 0.85 | comp | Wheels up, then flaps in step by step, and reduce to climb thrust. | The engine records a snapshot of temperatures, speeds and vibration. Comparing them over months shows wear. | press 12 380 0.88 40
+run | 0.75 | bearing | In cruise the autopilot flies. Watch fuel, temperatures, oil and vibration. | At constant speed small changes are easy to see. This is the best moment for diagnosis. | bpfo 0.13
+stop | 0.4 | - | Descend with engines near idle, flaps out, wheels down, and touch down on the main wheels first. | Drag and flaps make it slow enough. |
+stop | 0.5 | fan | Open the thrust reversers and brake. | The air of the fan is sent forwards. |
+stop | 0.2 | turb | At the gate let the engines idle for some minutes, then cut the fuel. | The turbine cools evenly, so that the shaft does not bend. | tip 0.75
+never | 0 | - | Never walk near a running engine, not even at idle. | The intake pulls people in from several metres, and the hot stream behind throws them over. |
+@trainer
+before | 0 | prop | Run your hand along the propeller edges with the ignition off, and look for nicks. | A nick is the start of a crack, because the pull at the blade root is very large. | force 6 0.45
+before | 0 | - | Drain a little fuel from each tank into a glass, check the oil, and move all controls. | Water collects at the lowest point and would stop the engine. |
+before | 0 | - | Sit down, belts on, brakes set, and read the checklist aloud. | Pilots do not trust their memory. |
+start | 0.35 | crank | Mixture rich, call "clear prop", look around, then turn the key. | The starter turns the crankshaft until the first cylinder fires. | torque 120
+start | 0.35 | piston | Within 30 seconds the oil pressure must be in the green. If not, stop the engine. | Without oil the pistons and bearings seize within a minute. | piston 0.098
+start | 0.7 | mag | Before the runway set 1,800 rpm and switch off one magneto after the other. | The speed may fall a little. If it falls much, one spark system is sick. | mesh 18
+run | 1 | prop | Line up, full throttle, keep straight with the pedals. | The propeller pulls to one side, and the wheel in the nose or the rudder must correct it. | disc 2500 1.9 1.2
+run | 1 | - | At the right speed pull gently until the nose rises, and let it climb by itself. | Lift grows with the square of the speed. |
+run | 0.85 | piston | In cruise reduce the power, and lean the mixture until the engine runs best. | The air is thinner higher up, so less fuel is needed. | fuel 0.007 43 0.28
+stop | 0.5 | - | Fly the approach at a steady speed, flaps out, eyes on the point where you want to land. | Speed is life: too slow and the wing stalls. |
+stop | 0.3 | - | Just above the ground close the throttle and hold the nose up until the wheels touch. | The aircraft lands because it runs out of lift. |
+stop | 0 | mag | Parked, pull the mixture out until the engine stops, then switch the magnetos off and take the key. | This way no fuel stays in the cylinders, and a turned propeller cannot fire. |
+never | 0 | prop | Never treat a standing propeller as safe. | With a broken ignition wire a warm engine can fire when somebody moves it. |
+@heli
+before | 0 | rotor | Climb up and look at the rotor head, the blade roots and the blades. | All the lift goes through a few bolts and bearings, and nothing here has a spare. | force 60 3.8
+before | 0 | gearbox | Check the oil of the main gearbox and the message of the chip detector. | A magnet in the oil catches iron flakes. They come before the noise. | tooth 1200 0.18
+before | 0 | tail | Check the tail rotor and make sure that nobody stands near it. | It turns so fast that nobody can see it. | tip 2.6
+start | 0.3 | engine | Rotor brake on or off as the maker says, start the first engine and watch its temperature. | The gas generator runs first. The free turbine and the rotor follow. | press 14 288 0.8 5
+start | 0.6 | gearbox | Release the rotor and bring it slowly to full speed. | During the run-up the slow blades can flap in the wind and the machine can rock. | mesh 108
+run | 0.8 | rotor | Raise the collective lever slowly with the left hand until the machine gets light. | The lever changes the angle of all blades together: more lift, more torque. | hover 6000 7 1
+run | 0.85 | tail | At the same time press a pedal to keep the nose straight. | The body wants to turn against the rotor. The tail rotor holds it. | disc 3500 2.6 1.2
+run | 0.85 | rotor | Hover at two metres and hold the place with very small movements of the stick. | The stick tilts the rotor by changing the blade angle once per turn. | tip 14
+run | 0.9 | - | Push the stick a little forwards. The nose drops, and the machine flies away. | Part of the lift now pulls forwards. Above some 30 km/h fresh air makes the rotor better, and less power is needed. |
+run | 0.85 | shaft | In cruise look at torque, temperatures and the vibration monitor. | Computers compare the gear signals of every flight with earlier ones. | crit 1.6 0.09 0.08
+stop | 0.7 | - | Come in against the wind, slow down, hover, and lower the lever gently until the skids or wheels carry the weight. | Sinking fast without forward speed lets the rotor fall into its own wake. |
+stop | 0.2 | engine | Lever down, engines at idle for two minutes, then fuel off and rotor brake. | The hot turbine must cool evenly. |
+never | 0 | rotor | Never walk to a helicopter from behind or upright uphill. | The tail rotor is invisible, and in gusts the main blades come down low. |
+@quad
+before | 0 | rotor | Turn each propeller by hand and look at edges and screws. | A chipped blade shakes the sensors, and the drone drifts. | force 0.004 0.06
+before | 0 | - | Look at the map: is flying allowed here? Then battery in, and place the drone on flat ground away from people. | Rules differ by country and place. |
+start | 0 | - | Switch on the remote control first, then the drone. | So the drone always hears its master from the first second. |
+start | 0.3 | motor | Wait for satellites and compass, then start the motors with the sticks. | All four must sound the same. | inv 14
+run | 0.6 | rotor | Raise the left stick and hover at two metres for half a minute. | If it leans in still air, one motor or propeller is weak. | hover 0.9 0.12 4
+run | 0.7 | rotor | Move the right stick: forwards, sideways. The left one turns it. | The computer only changes four speeds. Two propellers turn left, two right, so the torques cancel. | tip 0.24
+run | 0.65 | bearing | Watch battery and distance. Turn back at half the charge. | The way home may be against the wind. | bpfo 0.22
+stop | 0.2 | - | Land slowly with a quarter of the charge left, motors off, battery out. | An empty lithium cell is damaged for ever. |
+stop | 0 | motor | Touch the four motors. | One that is hotter than the others has a bad bearing or winding. |
+never | 0 | rotor | Never fly over people and never catch a drone with the hand. | Even small blades cut. |
+@tank
+before | 0 | - | This is a museum vehicle. Close the area, one person guides from outside with hand signs, hatches locked. | The driver sees very little. The guide is the eye. |
+before | 0 | fan | Check oil, coolant, air filter and the tension of the tracks. | A tired filter lets dust into the engine, and dust grinds it down within hours. | head 12 300 0.6 1.1
+before | 0 | roadwheel | Look at the road wheels and feel the hubs. | A hub that was hot on the last drive has a dry bearing. | life 200 35 3.33
+start | 0.3 | engine | Gear in neutral, brake locked, pre-heat if it is cold, then the starter. | Oil pressure must rise at once. | piston 0.165
+start | 0.35 | turbo | Let it idle for some minutes until oil and coolant are warm. | The turbocharger floats on oil and must not be pushed cold. | press 2.8 300 0.75 1
+run | 0.55 | gearbox | On the sign of the guide take first gear, release the brake and roll slowly. | The gearbox turns speed into the high torque that the tracks need. | tooth 900 0.2
+run | 0.6 | sprocket | Steer: to turn left, the left track runs slower than the right one. | There is no steering wheel angle as in a car. The vehicle skids around, and that needs very much power. | torque 450
+run | 0.7 | finaldrive | Drive straight at even speed and listen. | The final drives carry the highest torque of the vehicle. A regular knock tells of a tooth. | mesh 85
+stop | 0.25 | engine | Stop on the sign, brake locked, neutral, and idle for three minutes. | The turbocharger cools while oil still flows. |
+stop | 0 | roadwheel | Engine off, block the tracks, and feel all hubs and final drives with the back of the hand. | One hot hub among cold ones is the simplest diagnosis there is. |
+never | 0 | - | Never stand in front of, behind or beside a tracked vehicle with its engine running. | It can turn on the spot without warning. |
+@ev
+before | 0 | - | Unplug the cable, look at the tyres, belt on. | The car will not drive with the plug in. |
+start | 0 | - | Foot on the brake, press the start button and wait for the word READY. | You hear nothing. Only the display tells you that it is alive. The computer has tested the insulation and closed the contacts of the battery. |
+start | 0.1 | motor | Choose D, look around, release the brake and press the pedal gently. | Full torque is there from standstill. | torque 150
+run | 0.5 | motor | Drive at town speed. | The inverter makes a current whose frequency follows the speed exactly. | inv 8
+run | 0.9 | gearbox | On the motorway listen for a high whine. | It is the tooth mesh of the single gear. In a quiet car it is easy to hear. | mesh 75
+run | 0.6 | motor | Take the foot off the pedal: the car slows, and the meter shows charging. | The motor is now a generator. The brakes are used so seldom that they can rust. |
+run | 0.7 | bearing | Watch the battery between 20 and 80 percent. | There it ages slowest. | dn 55
+stop | 0 | - | Stop, choose P, press the button, plug in if you need it. | Charge fast only when you travel. |
+never | 0 | - | Never touch orange cables and never open the battery. | They carry several hundred volts. |
+@car
+before | 0 | wheel | Walk around the car: tyres, lights, oil spots, children. | Low pressure makes a tyre hot until it bursts. | road 0.63
+before | 0 | - | Set seat and mirrors, belt on, foot brake firm, gear in neutral. | You must reach the pedals without stretching. |
+start | 0.3 | engine | Clutch down, start the engine, and watch the oil lamp. | It must go out within some seconds. If not, switch off: the bearings have no oil. | piston 0.086
+start | 0.35 | clutch | First gear. Let the clutch come slowly until the car begins to pull, and give a little fuel. | For a moment two discs rub and become equally fast. This is where a clutch wears. | spin 0.14
+run | 0.45 | - | Mirror, shoulder, parking brake off, and go. | Look first where you want to drive. |
+run | 0.9 | gearbox | At about 2,500 rpm: foot off the gas, clutch, second gear, clutch slowly, gas. | A higher gear lets the engine turn slower at the same speed. | mesh 34
+run | 0.8 | shaft | Take a bend. | The differential lets the outer wheel run faster. A clicking now means a dry joint. | torque 37
+run | 1 | bearing | Drive steady 80 km/h in fourth gear, radio off, and listen. | A hum that changes in bends is a wheel bearing. A shaking wheel is unbalance. | bpfo 0.2
+stop | 0.4 | brake | Brake gently and evenly. Clutch down just before the engine would stall. | All movement becomes heat in the discs. | brake 1450 27.8 3.5
+stop | 0 | - | Parking brake, engine off, first gear in, look before you open the door. | The gear holds the car if the brake fails. |
+never | 0 | - | Never let the engine run in a closed garage. | Its gas has no smell and kills. |
+@motor
+before | 0 | stator | Lock the switch, then measure the insulation between winding and frame. | After a long wet winter a low value warns you before the bang. |
+before | 0 | bearing | Turn the shaft by hand. | It must turn softly. A rough feeling is a damaged ring. | bpfo 0.23
+before | 0 | - | Remove tools, fix the guard, unlock the switch, tell the people. | A key that lies on the shaft becomes a bullet. |
+start | 0.3 | stator | Switch on for one second only, and look which way it turns. | If two phases are changed, it runs backwards. | slip 4 50
+start | 0.6 | rotor | Now start it. The current is six times the normal one until it has its speed. | The rotor stands, so the field cuts its bars at full speed. | torque 15
+run | 1 | rotor | Read the speed with a strobe light, first without and then with load. | With load it turns a little slower. The difference, the slip, makes the torque. | slip 4 50
+run | 1 | stator | Measure the current of all three phases. | They should differ by less than some percent. | cool 1.5 40 1005
+run | 1 | bearing | Put a vibration sensor on each bearing housing. | Now you have the healthy fingerprint to compare with later. | life 40 1.2 3
+run | 1 | fan | After an hour measure the temperature of the frame. | A blocked cover or a slow converter means too little air. | tip 0.2
+stop | 0 | - | Switch off, let it run down, and listen to the last turns. | In the quiet you hear a rubbing seal or a rough bearing best. |
+never | 0 | - | Never start it again and again when it does not turn. | Each try heats the rotor by many degrees, and the bars break. |
+@gearbox
+before | 0 | seal | Look for oil on the floor and read the oil level with the machine standing. | Too little oil runs dry, too much foams and gets hot. | tip 0.08
+before | 0 | - | Lock the drive, then turn the input by hand through one full turn of the output. | You feel tight spots, and you hear whether something is loose. |
+before | 0 | - | Close all covers, fix the coupling guard, unlock. | Turning shafts catch sleeves. |
+start | 0.4 | pinion | Start without load and listen from all sides. | The first pair of wheels gives the highest tone: teeth times turns. | mesh 45
+start | 0.7 | wheel1 | Let it run for ten minutes and look for leaks. | The oil must be warm and thin enough to reach the upper bearings. | mesh 17
+run | 0.9 | pinion2 | Give half the load, then all of it, in steps. | Teeth bend under load, so the sound changes a little. A sudden change is a warning. | tooth 250 0.16
+run | 1 | wheel2 | Compare the torque in with the torque out. | Speed is divided by almost seven, torque is multiplied by it, minus a few percent of heat. | torque 250
+run | 1 | bearing | Record vibration at each bearing at full load, and note the exact speed. | Later you can compare only the same speed and load. | bpfo 0.18 ; life 210 18 3.33
+run | 1 | - | Take an oil sample while it runs or just after. | Iron tells of gears and rings, copper of cages, silicon of dust. |
+stop | 0 | - | Take the load off, stop, lock, and wait until everything stands. | Heavy machines behind it can turn it backwards. |
+never | 0 | wheel1 | Never put a hand through the inspection opening before the drive is locked. | |
+@shuttle
+before | 0 | - | Three days before: the countdown begins. The fuel cells are filled and the computers tested. Four of them compare each other, a fifth has other software. | If one computer lies, the others vote it out. |
+before | 0 | nozzle | In the last hours fill the tank: oxygen at minus 183 °C, hydrogen at minus 253 °C. | Cold hydrogen also flows through pumps and engines, so that they do not crack at the start. |
+before | 0.05 | apu | Five minutes before: start the three auxiliary turbines and swing nozzles and rudder. | They give the oil pressure for every movement. | tip 0.14
+start | 0.6 | fuelpump | 6.6 seconds before: start the three main engines, one after the other. | The pumps reach their speed within a few seconds. Computers look at every engine many times a second. | tip 0.3
+start | 1 | oxpump | If all three are healthy: light both boosters and open the bolts. | Solid fuel cannot be switched off. This is the moment without return. | tip 0.17
+run | 0.67 | nozzle | Within the first minute reduce the engines for a short time. | Here the air presses strongest, because speed grows and the air is still thick. | jet 470 4440 0
+run | 1 | - | After two minutes drop the empty boosters. | They fall into the sea on parachutes and are used again. |
+run | 0.9 | fuelpump | Throttle back in the last minute, so that nobody weighs more than three times his weight. Stop the engines after eight and a half minutes. | The ship is nearly empty now and gets faster easily. | head 1 50000 0.76 71
+run | 0 | - | Drop the tank, fire the small engines, open the doors of the bay. | The inside of the doors is the radiator. |
+stop | 0 | - | For the way home turn backwards and brake with the small engines for some minutes. | A little slower, and the path dips into the air on the other side of the earth. |
+stop | 0 | - | Nose up, belly first, into the air. | The air in front glows. Tiles keep the heat outside. |
+stop | 0 | hydraulic | Glide in wide curves, lower the wheels at the last moment, land without engine power. | There is only one try. | head 0.004 2400 0.88 850
+never | 0 | - | Never explain a strange sign away because it went well before. | Both accidents had shown their signs on earlier flights. |
+@ship
+before | 0 | engine | Hours before: warm oil and cooling water of the main engine and turn it slowly with the turning gear. | A cold engine of a thousand tonnes would crack when it is loaded. | piston 2.5
+before | 0 | gen | Start a second generator. | Leaving the harbour needs current for thrusters and winches, and one may fail. | slip 8 60
+start | 0.2 | engine | Blow the engine through with air with open cocks, close them, then start it with air at 30 bar. | Water in a cylinder would show now and not break a rod. | gas 0.9 180
+run | 0.35 | prop | Dead slow ahead with a pilot on the bridge. | Near the ground the propeller sucks the stern down. | disc 2000000 9 1025
+run | 0.85 | shaft | At sea raise the speed over an hour or more. | Pass the forbidden speeds quickly, where the shaft twists most. | shear 32000 0.75 0
+run | 0.9 | bearing | Watch the temperature of the bearing in the stern tube. | The heavy propeller hangs on it. At slow speed the oil film is thin. | film 750 1500 700 120 750
+run | 0.9 | engine | Once a day measure the pressure in every cylinder. | One weak cylinder makes all others work harder and the shaft swing. | fuel 1.6 42 0.5
+stop | 0.3 | - | Reduce the speed an hour before the harbour. | A large ship needs several kilometres to stop. |
+stop | 0 | engine | Finished with engine: air off, oil and water go on for half an hour, turning gear in. | The heat must leave slowly and evenly. |
+never | 0 | - | Never open the crankcase of a hot engine at once after an alarm. | Oil mist can explode when fresh air comes in. |
+@train
+before | 0 | wheel | Walk along the train: wheels, brake discs, couplings, doors. | A flat spot on a wheel hits rail and bearing at every turn. | road 0.92
+before | 0 | - | Test the brakes with the pressure gauge before the first metre. | The brake must come by itself when a pipe breaks. |
+start | 0 | motor | Raise the current collector and close the main switch. | 25,000 volts go to the transformer below the floor. |
+start | 0.2 | motor | Signal green, doors closed: release the brakes and push the lever gently. | Steel on steel slips easily. Sand helps on wet leaves. | torque 550
+run | 0.8 | gearbox | Speed up to the line speed. | Each axle has a small gearbox. Its tone tells its condition. | mesh 69
+run | 1 | axlebox | Hold the speed. Sensors at the track and in the train watch the axle bearings. | A hot bearing can break the axle, so the train is stopped before. | bpfo 0.14 ; life 900 85 3.33
+stop | 0.4 | motor | Brake early with the motors. | They give the current back to the wire. | inv 4
+stop | 0 | wheel | Use the discs only for the last part, and stop at the mark. | A long train needs kilometres to stop. | brake 57000 83 100
+never | 0 | - | Never pass a red signal because you believe you know the reason. | |
+@wind
+before | 0 | - | Tell the control room, switch the turbine to local, lock the rotor before you climb in. | From far away somebody could start it. |
+before | 0 | gearbox | In the nacelle check oil level, filter and the smell. | Burnt oil smells sharp. | mesh 94
+start | 0.1 | yaw | Unlock. The yaw drive turns the nacelle into the wind. | An angle costs power and bends the blades at every turn. | lever 200000 1.5
+start | 0.3 | rotor | Above 3 m/s wind the blades turn their edge into the wind and the rotor begins to move. | The blades work like wings. | tip 90
+run | 0.8 | gen | At the right speed the converter joins the generator to the grid. | Now the torque comes onto gears and bearings. | torque 2400
+run | 1 | rotor | Up to about 12 m/s the power grows with the third power of the wind. | Twice the wind means eight times the power. | wind 90 11 0.42 1.225
+run | 1 | bearing | Above that the blades turn away a little and hold the power constant. | The main bearing turns so slowly that vibration shows little. Temperature and grease show more. | dn 850
+stop | 0.1 | rotor | Stop: the blades turn flat, and the air brakes the rotor within some turns. | The disc brake only holds it at the end. | force 8000 15
+never | 0 | - | Never stay in the nacelle in a thunderstorm or with strong wind. | |
+@pump
+before | 0 | impeller | Open the suction valve fully, close the pressure valve, and let the air out at the top. | Air in the wheel means no pressure and a dry seal. |
+before | 0 | seal | Check that liquid reaches the seal and turn the shaft by hand. | Dry seal faces crack within seconds. | seal 6 45 4 0.07
+start | 0.7 | motor | Start the motor and look at the pressure gauge. | A pump with a closed valve needs the least power. | torque 22
+run | 0.9 | impeller | Open the pressure valve slowly within a minute until the flow is right. | Follow the curve of the pump: more flow, less pressure. | head 0.028 60 0.78 1000
+run | 1 | impeller | Listen. It should hum and not crackle. | Crackling like gravel is cavitation: the pressure at the inlet is too low. | tip 0.21
+run | 1 | bearing | Feel or measure bearings, vibration and motor current. | Write the values down. Tomorrow they are worth more than today. | bpfo 0.22
+stop | 0 | coupling | Close the pressure valve, then stop the motor. | The column of liquid must not turn the pump backwards. | torque 22
+never | 0 | impeller | Never run it against a closed valve for more than a minute or two. | The liquid boils in the housing. |
+@pwr
+before | 0 | pump | Fill the circuit, bring it to pressure with the heaters and warm it with the work of the pumps. | Cold water at a cold wall under pressure would be a danger for old steel. | head 6 90 0.83 740
+before | 0 | rods | Test that every control rod falls in time. | It is the most important brake. |
+start | 0.05 | rods | Pull the rods out in small steps and count neutrons after each. | The count settles higher and higher. When it keeps rising by itself, the chain reaction carries itself. |
+start | 0.3 | core | Raise the power slowly, with long pauses at fixed levels. | The fuel grows when it is hot and must not press on its tubes too fast. | duty 18000 33 5700
+run | 1 | pressurizer | Watch pressure and level together. | A bubble of steam at the top is the spring of the whole circuit. | wall 155 2.1 0.12
+run | 1 | core | Compare the heat in the water with the neutron signal. | Two ways to the same number. If they disagree, one sensor drifts. |
+run | 1 | pump | Listen with sensors at vessel and pumps. | A loose screw in the stream knocks, and the time between sensors tells where. | spin 3500
+stop | 0.02 | rods | Drop the rods. The fission ends in about two seconds. | The heat does not end. |
+stop | 0.01 | core | Go on cooling for days. | The fresh ash of fission keeps giving heat. Fukushima in 2011 showed what happens without it. | decay 3400 1 ; decay 3400 24
+never | 0 | - | Never switch cooling off because an instrument looks good. | At Three Mile Island in 1979 one lamp was misread. |
+@reactor
+before | 0 | - | Check that the vessel is empty, clean and tight, and that cooling water flows. | |
+before | 0 | seal | Fill the seal liquid and test the relief valve. | | seal 5 120 6 0.07
+start | 0.5 | stirrer | Fill the first liquid, then start the stirrer. | A stirrer that starts late mixes everything at once. | tip 0.9
+start | 0.6 | jacket | Warm with the jacket to the start temperature. | | lmtd 90 85 20 35 6
+run | 0.9 | reaction | Add the second substance slowly. | The reaction must keep up. If it is too cold, the substance collects, and later all of it reacts at once. | arrh 80 80 10
+run | 1 | jacket | Switch the jacket to cooling and hold the temperature. | Heat made and heat carried away must be equal. | duty 12 8 4190
+run | 1 | sensors | Compare all thermometers and the heat balance. | A dirty sensor answers late. | rc 100 100
+stop | 0.6 | reaction | Stop the feed. Go on stirring and cooling until no more heat comes. | | stay 8 4 0.9
+stop | 0 | stirrer | Cool down, empty, clean. | |
+never | 0 | reaction | Never stop stirrer or cooling while the reaction runs. | Within minutes the temperature can run away. |
+@transformer
+before | 0 | oil | Look at oil level, leaks and the colour of the drying salt. | Pink or white instead of blue or orange means that it is full of water. |
+before | 0 | bushing | Test the insulation, clean the bushings, remove all earth cables. | A forgotten earth cable is a short circuit. | rc 1000000 0.0005
+start | 0.1 | core | Switch on the high-voltage side without load and listen. | For some seconds it hums loudly: the core is over-magnetized. Then the hum gets even. | strain 5 200
+start | 0.3 | tap | Measure the voltage and choose the right step. | Each step changes the ratio by one or two percent. | arc 40 0.6 40
+run | 0.8 | winding | Connect the load. | High voltage in, high current out. | turns 110 1000 182 40
+run | 1 | winding | Watch the hottest spot. | Six degrees more, and the paper ages twice as fast. | age 104 ; age 110
+run | 1 | oil | Take an oil sample now and then, and have the gases measured. | Every fault inside leaves its own mixture of gases. |
+stop | 0 | - | Take the load off, open both sides, test for voltage, then earth. | |
+never | 0 | - | Never go near the bushings before both sides are switched off, tested and earthed. | |
+@battery
+before | 0 | - | Look for dents, water and smell. Measure the voltage of all groups. | One group that is lower than the others is the weak one. | 
+start | 0 | bms | The management system tests insulation, closes the pre-charge contact, then the main contacts. | Without pre-charge a huge current would weld the contacts. | rc 100 1
+run | 0.6 | cells | Take current out. | The voltage falls at once by the inner resistance, then slowly with the charge. | ohm 220 1.2
+run | 0.8 | cooling | Watch the warmest and the coldest cell. | They should stay within five degrees. | duty 0.15 5 3500
+run | 0.8 | cells | Charge again: fast up to about 80 percent, then slower. | At the end lithium finds no free places and can settle as metal. | pack 60 3.7 96
+run | 0.8 | cells | Once a year measure the capacity with a slow full cycle. | That is the true age. | fade 0.45 1000
+stop | 0 | busbars | Contacts open. Store it half full and cool. | |
+never | 0 | - | Never charge a frozen, swollen or flooded pack. | It can burn, and the fire makes its own oxygen. |
+@quantum
+before | 0 | lines | At room temperature measure every cable. | Later nobody can reach them for months. |
+before | 0 | - | Close all shields and pump the vacuum for some hours. | Gas would carry heat in. |
+start | 0.4 | pulsetube | Start the pulse tube cooler and wait one or two days. | It beats 1.4 times a second and brings the upper plates to 50 K and 4 K. | carnot 4 300
+start | 0.7 | mixer | Let the helium mixture circulate until the lowest plate reaches about 15 mK. | Light helium goes into heavy helium and takes heat with it. | photon 5 50 ; photon 5 15
+run | 1 | chip | Find the frequency of every qubit by sweeping microwaves. | Each is a little different and has to be found again after each cooling. |
+run | 1 | chip | Turn a qubit with a short pulse, wait, and read it. Repeat this thousands of times. | The longer you wait, the fewer are still excited. That curve is the lifetime. | coh 40 100
+run | 1 | amp | Separate the answers for 0 and 1. | Two clouds of points that overlap mean reading errors. | photon 6 4000
+run | 1 | - | Tune, compute, and measure all of it again tomorrow. | Quantum computers are never finished with their own diagnosis. |
+stop | 0 | - | Collect the helium, stop the cooler, warm up slowly. | |
+never | 0 | - | Never open it while it is cold. | Air would freeze inside. |
