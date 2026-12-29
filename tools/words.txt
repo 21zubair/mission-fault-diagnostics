@@ -819,6 +819,7 @@ json
 jspi
 jsvi
 jsyst
+judgeq
 jzhang
 kaist
 kalman
@@ -1156,6 +1157,7 @@ parameterless
 params
 parey
 partstree
+pastwin
 patcog
 patrec
 paulnlr
@@ -1357,6 +1359,7 @@ rser
 rspa
 rtqichen
 rueng
+rulelab
 rulm
 rulwind
 runout

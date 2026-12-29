@@ -1,5 +1,15 @@
 [
  {
+  "d": "2026-12-30",
+  "t": "The mission team has new names and portraits: Commander Allahbachayo, Sorath, Sohni, Komal, Sachal, Abdul Jabbar, Mehran",
+  "r": "tools-mission"
+ },
+ {
+  "d": "2026-12-30",
+  "t": "Prepare for a contest: a plan for each contest, be the judge, a practice contest against three robots, what won before",
+  "r": "live-prepare"
+ },
+ {
   "d": "2026-12-29",
   "t": "Live Earth: a stealth globe with every active satellite at its true height, ships and measuring robots at sea, wind turbines and power plants on land, and the work that can take place now",
   "r": "sensing-satellite"
@@ -48,20 +58,5 @@
   "d": "2026-12-29",
   "t": "Sounds of the world: quiet music and nature from every continent, also without instruments",
   "r": "tools-sounds"
- },
- {
-  "d": "2026-12-29",
-  "t": "One course on fault diagnosis and prognosis: 38 chapters with one example machine, mystery faults and one year in charge",
-  "r": "university-courses"
- },
- {
-  "d": "2026-12-29",
-  "t": "More than a hundred further scientists with their papers",
-  "r": "research-people"
- },
- {
-  "d": "2026-12-29",
-  "t": "News and contests for all kinds of machines",
-  "r": "live-news"
  }
 ]

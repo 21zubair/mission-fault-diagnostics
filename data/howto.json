@@ -958,5 +958,17 @@
   "Small numbers are good, and dark here means small.",
   "Every row improves to the right: history helps each model.",
   "A long history means that the model is silent for new engines."
+ ],
+ "duel": [
+  "Left above: the wave of this round. Left below: how the ringing swells, with marks at one, two and three hits per turn. Right: open recordings, stage to the right, one line for each load.",
+  "Where does the dashed line of this round cross the curve of its load? Below that point stands the stage.",
+  "A higher load lifts the curves: the same damage is louder. RMS hardly changes with the stage, the hits per turn do.",
+  "The stages 5, 7, 9 and 10 have no dots. There you must read between and beyond them, as in the contest of 2023."
+ ],
+ "rulelab": [
+  "Left: what one answer costs, or brings, for each size of the error. Right: the mean over many forecasts if you move all of them.",
+  "Where is the lowest point on the right, or the highest one for the stages? The dashed line \"best\" marks it.",
+  "If being late costs more, the best answer lies earlier than what you believe. The less sure you are, the further.",
+  "This fits your answer to the rule of a contest. In a real plant the price of being late sets the shift."
  ]
 }

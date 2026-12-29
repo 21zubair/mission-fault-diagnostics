@@ -4,12 +4,12 @@
   'use strict';
   const rng = seed => { let a = (seed >>> 0) || 1; const u = () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; u.pick = L => L[Math.floor(u() * L.length)]; u.mix = L => { const o = L.slice(); for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(u() * (i + 1));[o[i], o[j]] = [o[j], o[i]]; } return o; }; u.in = (a, b) => a + (b - a) * u(); return u; };
   const TEAM = [
-    { id: 'vib', code: 'Echo', job: 'Vibration', min: 3, can: 'Sensor on the housing, spectrum and envelope' },
-    { id: 'heat', code: 'Ember', job: 'Heat', min: 2, can: 'Infrared camera from a safe distance' },
-    { id: 'ear', code: 'Whisper', job: 'Sound', min: 2, can: 'Microphone and ultrasound probe' },
-    { id: 'oil', code: 'Rust', job: 'Oil', min: 4, can: 'Particles, water and age of the oil' },
-    { id: 'volt', code: 'Volt', job: 'Electric', min: 3, can: 'Motor current and shaft voltage' },
-    { id: 'eye', code: 'Scope', job: 'Looking inside', min: 7, can: 'Endoscope, dye and strobe light. Slow, but shows the damage' }
+    { id: 'vib', code: 'Sorath', job: 'Vibration', min: 3, can: 'Sensor on the housing, spectrum and envelope' },
+    { id: 'heat', code: 'Sohni', job: 'Heat', min: 2, can: 'Infrared camera from a safe distance' },
+    { id: 'ear', code: 'Komal', job: 'Sound', min: 2, can: 'Microphone and ultrasound probe' },
+    { id: 'oil', code: 'Sachal', job: 'Oil', min: 4, can: 'Particles, water and age of the oil' },
+    { id: 'volt', code: 'Abdul Jabbar', job: 'Electric', min: 3, can: 'Motor current and shaft voltage' },
+    { id: 'eye', code: 'Mehran', job: 'Looking inside', min: 7, can: 'Endoscope, dye and strobe light. Slow, but shows the damage' }
   ];
   /* which damage is plausible at which kind of part */
   const BY = { bearing: ['spall', 'lube', 'loose', 'electric', 'wear'], gear: ['pitting', 'crack', 'wear', 'misalign', 'lube'], rotor: ['unbalance', 'misalign', 'crack', 'loose', 'rub'], couple: ['misalign', 'loose', 'unbalance', 'crack'], motor: ['electric', 'unbalance', 'loose', 'misalign'], blade: ['blade', 'unbalance', 'crack', 'rub'], impeller: ['cavitation', 'unbalance', 'blade', 'rub'], journal: ['whirl', 'rub', 'lube', 'wear'], piston: ['wear', 'loose', 'lube', 'crack'] };

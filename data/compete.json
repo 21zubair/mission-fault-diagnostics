@@ -512,9 +512,24 @@
    "u": "https://www.dst.defence.gov.au/our-technologies/hums-2027-data-challenge",
    "dates": [
     {
+     "d": "2026-10-31",
+     "w": "registration closed"
+    },
+    {
      "d": "2027-01-15",
-     "w": "last day to send results",
-     "reg": true,
+     "w": "last day to send results"
+    },
+    {
+     "d": "2027-02-10",
+     "w": "slides due"
+    },
+    {
+     "d": "2027-02-22",
+     "w": "conference in Melbourne begins"
+    },
+    {
+     "d": "2027-02-24",
+     "w": "conference ends",
      "end": true
     }
    ],
