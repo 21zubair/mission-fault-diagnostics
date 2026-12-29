@@ -123,48 +123,80 @@
  "world-all": {
   "k": "map",
   "t": "Where the machines stand",
+  "ax": [
+   "heavier",
+   "faster"
+  ],
+  "log": 1,
   "p": [
    [
-    "ball",
-    "Dental turbine",
-    "light, 400,000 rpm",
-    12,
-    12
+    "dental",
+    "Dental drill",
+    "50 g, 350,000 rpm",
+    0.05,
+    350000,
+    "machine-dental",
+    "r"
    ],
    [
-    "motor",
-    "Motor, pump",
-    "the workhorses",
-    38,
-    50
+    "hdd",
+    "Disk drive",
+    "600 g, 7,200 rpm",
+    0.6,
+    7200,
+    "machine-hdd",
+    "l"
    ],
    [
     "jet",
     "Jet engine",
-    "heavy and fast",
-    62,
-    30
+    "3 t, 14,500 rpm",
+    3000,
+    14500,
+    "machine-airliner",
+    "r"
+   ],
+   [
+    "motor",
+    "Large motor",
+    "1 t, 1,480 rpm",
+    1000,
+    1480,
+    "machine-motor",
+    "l"
+   ],
+   [
+    "rover",
+    "Mars rover",
+    "900 kg, 10 rpm",
+    900,
+    10,
+    "machine-rover"
    ],
    [
     "wind",
     "Wind turbine",
-    "heavy and slow",
-    82,
-    80
+    "400 t, 14 rpm",
+    400000,
+    14,
+    "machine-wind"
    ],
    [
     "ship",
-    "Ship engine",
-    "very heavy, 100 rpm",
+    "Cargo ship",
+    "20,000 t, 90 rpm",
+    20000000.0,
     90,
-    66
+    "machine-ship"
    ]
   ],
-  "n": "Fast machines give clear lines in a second. Slow ones need minutes of recording. The places are only rough.",
-  "ax": [
-   "heavier",
-   "slower"
-  ]
+  "e": [
+   0.9,
+   0.88,
+   "Nothing stands here:",
+   "such a wheel would burst"
+  ],
+  "n": "Typical values, each step ten times more. Fast machines show clear lines after one second. Slow ones need minutes of recording. Tap a machine to open it."
  },
  "world-parts": {
   "k": "flow",
@@ -776,35 +808,36 @@
     "motor",
     "Watch now",
     "fails often, hurts much",
-    82,
-    18
+    80,
+    20
    ],
    [
     "jet",
     "Watch, and keep a spare",
     "rare, but very dear",
     22,
-    18
+    22
    ],
    [
     "bolt",
     "Repair the cause",
     "often, but cheap",
-    82,
-    80
+    80,
+    78
    ],
    [
     "fan",
     "Run to failure",
     "rare and cheap",
     22,
-    80
+    78
    ]
   ],
   "ax": [
    "fails more often",
-   "costs less when it stops"
-  ]
+   "costs more when it stops"
+  ],
+  "n": "Begin with the machines under \"Watch now\". The ones under \"Run to failure\" need no sensor."
  },
  "smart-data": {
   "k": "flow",
@@ -1469,34 +1502,34 @@
     "bearing",
     "Known fault, steady speed",
     "solved",
-    14,
-    82
+    12,
+    86
    ],
    [
     "split",
     "New load",
     "much work, slow progress",
-    42,
-    42
+    38,
+    52
    ],
    [
     "fan2",
     "Honest range of the life",
     "open",
-    66,
-    24
+    62,
+    36
    ],
    [
     "question",
     "Machine never seen",
     "wide open",
-    86,
+    90,
     14
    ]
   ],
   "ax": [
    "harder",
-   "more often solved"
+   "less often solved"
   ]
  },
  "research-start": {
