@@ -19,7 +19,13 @@ for p in papers["papers"]:
     need(p["title"], f"paper {p['id']}: no title")
     for t in p["topics"]:
         need(t in papers["topics"], f"paper {p['id']}: unknown topic {t}")
-latest = read("data/latest.json")["papers"]
+calls, robot = read("data/calls.json"), read("data/latest.json")
+for c in calls["items"] + robot.get("calls", []):
+    need(c["n"] and c["kind"] in ("conf", "issue") and re.match(r"https?://", c["u"]) and all(re.fullmatch(r"\d{4}-\d\d-\d\d", x["d"]) and x["w"] for x in c["dates"]) and (c["dates"] or c.get("wait")), f"call {c['n']}")
+need(len({c["u"] + c["n"] for c in calls["items"]}) == len(calls["items"]), "calls.json: a call is listed twice")
+for d in robot.get("datasets", []):
+    need(d["title"] and d["url"].startswith("https://") and re.fullmatch(r"\d{4}-\d\d-\d\d", d["date"]), f"new dataset {d['title']}")
+latest = robot["papers"]
 need(len({p["url"].lower() for p in latest}) == len(latest), "latest.json: a paper is listed twice")
 for p in latest:
     need(p["title"] and p["url"].startswith("https://"), f"new paper {p['title']}: title or link")

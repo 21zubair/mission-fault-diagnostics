@@ -825,6 +825,7 @@ neunet
 neuraloperator
 neuro
 neuromorphic
+newdatashort
 nist
 nitrided
 nleng

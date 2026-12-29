@@ -9384,5 +9384,723 @@
    ],
    "found": "2026-12-26"
   }
- ]
+ ],
+ "datasets": [
+  {
+   "title": "WTG3 tower-top vibration and SCADA records of one onshore wind turbine tower (107 m)",
+   "by": "Nguyen, Nguyen, Le",
+   "url": "https://doi.org/10.5281/zenodo.25674869",
+   "date": "2026-12-28",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 205.7,
+   "machines": [
+    "wind-turbine"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "MCC5-THU analysis and code: Supplementary Archives S1–S3 for \"The Role of Window Selection in Time–Order Fusion for Intelligent Gearbox Fault Diagnosis under Variable Speed and Load\"",
+   "by": "Nguyen, Do, Vu",
+   "url": "https://doi.org/10.5281/zenodo.25693116",
+   "date": "2026-12-28",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.0,
+   "machines": [
+    "gearbox"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Data from a motor fault diagnosis platform based on a three-phase asynchronous motor",
+   "by": "Wang",
+   "url": "https://doi.org/10.5281/zenodo.25709725",
+   "date": "2026-12-28",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 126.6,
+   "machines": [
+    "motor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Experimental Helical Gearbox Fault Vibration Dataset Acquired at 5120 Hz Under Variable Speeds Across Two Trials",
+   "by": "Babu, M Pandiyan",
+   "url": "https://doi.org/10.5281/zenodo.25650960",
+   "date": "2026-12-27",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 671.1,
+   "machines": [
+    "gearbox"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "A validated simulation of inertial sensor and motor controller faults in a small-scale electric vehicle for testing deep learning fault classifiers: code and data",
+   "by": "S Jansirani, M Saravanan",
+   "url": "https://doi.org/10.5281/zenodo.24581600",
+   "date": "2026-12-26",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 175.9,
+   "machines": [
+    "motor"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "MACHINE LEARNING-BASED FAULT DIAGNOSIS AND PREDICTIVE ANALYTICS FOR IMPROVING THE PERFORMANCE OF CRITICAL INDUSTRIAL MACHINERY IN SAUDI ARABIAS OIL AND GAS INDUSTRY",
+   "by": "Shafique",
+   "url": "https://doi.org/10.21474/IJAR01/24678",
+   "date": "2026-12-23",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.7,
+   "machines": [],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Tapper Rolling Element Bearing Vibration Dataset @ 20KHz",
+   "by": "Anwarsha, Babu",
+   "url": "https://doi.org/10.5281/zenodo.25405524",
+   "date": "2026-12-19",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 256.3,
+   "machines": [
+    "bearing"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Good fault ranking without reliable alarms: commissioning sensitivity in motor-current and vibration monitoring of a centrifugal pump at held-out speeds. Reproducibility data and code",
+   "by": "Gyawu, Gyawu",
+   "url": "https://doi.org/10.5281/zenodo.25277155",
+   "date": "2026-12-16",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 1.7,
+   "machines": [
+    "motor",
+    "pump"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "ESTOGU: A Multimodal Motor Condition Monitoring Dataset for Fault Diagnosis in Electrical Machines",
+   "by": "Demir, Örüklü, Khadir",
+   "url": "https://doi.org/10.5281/zenodo.25292003",
+   "date": "2026-12-16",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.0,
+   "machines": [
+    "motor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Comparing Convolutional and Spiking Neural Networks for Bearing Fault Diagnosis Toward Predictive Maintenance Support",
+   "by": "Adharsh",
+   "url": "https://doi.org/10.5281/zenodo.25228188",
+   "date": "2026-12-15",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.4,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Experimental results for noise-induced spectral feature instability in vibration-based bearing fault diagnosis",
+   "by": "Zhilin, Jiajun",
+   "url": "https://doi.org/10.5281/zenodo.25180852",
+   "date": "2026-12-14",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.1,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Accelerated Degradation Vibration Dataset of a Two-Stage Planetary Gearbox Under Variable Speed and Torque Conditions",
+   "by": "Ismail, Gardner",
+   "url": "https://doi.org/10.5281/zenodo.24981437",
+   "date": "2026-12-14",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 35524.8,
+   "machines": [
+    "gearbox",
+    "planetary"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "GLO Bearing Fault Detection",
+   "by": "Zschetzsche",
+   "url": "https://doi.org/10.5281/zenodo.25047778",
+   "date": "2026-12-10",
+   "at": "Zenodo",
+   "licence": "CC BY-NC-4.0",
+   "mb": 387.2,
+   "machines": [
+    "bearing"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Reproducibility package for: Agreement Is Not Reliability: A Cross-Condition Reproducibility Audit of Machine-Learning Bearing Fault Diagnosis",
+   "by": "Wang",
+   "url": "https://doi.org/10.5281/zenodo.24948511",
+   "date": "2026-12-07",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 318.3,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Prospectively Frozen Protocols, Per-Seed Results, and Audit Code for: Rethinking Input Normalization in Cross-Condition Bearing Fault Diagnosis",
+   "by": "hong",
+   "url": "https://doi.org/10.5281/zenodo.24750339",
+   "date": "2026-12-02",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 14.6,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Acoustic data for bearing fault classification",
+   "by": "R Subha",
+   "url": "https://doi.org/10.5281/zenodo.24555467",
+   "date": "2026-11-28",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 697.9,
+   "machines": [
+    "bearing"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Multi-Sensor Condition Monitoring and Fault Diagnosis Dataset for Three-Phase Rotating Machinery",
+   "by": "G Saravanarajan",
+   "url": "https://doi.org/10.5281/zenodo.24523494",
+   "date": "2026-11-25",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.0,
+   "machines": [],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "BALTECH WS-3060 Multi-Point Triaxial Vibration Dataset of a Double-Row Self-Aligning Ball Bearing with Seeded Ball, Outer-Race and Cage Faults",
+   "by": "Golovkina, Kozynchenko, Yurchik",
+   "url": "https://doi.org/10.5281/zenodo.24426808",
+   "date": "2026-11-22",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.0,
+   "machines": [
+    "bearing"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Frozen experiment outputs for: Sensor-Anchored Cross-Dimension Attention for Remaining Useful Life Prediction of Turbofan Engines: A Diagnosis-Driven Redesign",
+   "by": "Chan Tack, Pakhrin",
+   "url": "https://doi.org/10.5281/zenodo.24233550",
+   "date": "2026-11-14",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 58.1,
+   "machines": [
+    "aero-engine"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Vibration and Acoustic Signals for Detection of Rotor Imbalance",
+   "by": "R Subha, S Poornima",
+   "url": "https://doi.org/10.5281/zenodo.24129992",
+   "date": "2026-11-11",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 251.6,
+   "machines": [
+    "rotor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Supplementary material for: Few-shot bearing fault diagnosis is easier than it looks: a leakage audit of window-level evaluation protocols",
+   "by": "Zhang, Yang",
+   "url": "https://doi.org/10.5281/zenodo.23935544",
+   "date": "2026-11-04",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 50.6,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Multi-sensor centrifugal pump fault dataset: offline recordings, window features and logged edge features",
+   "by": "Saunboon, Inkeaw, Sriboonruang",
+   "url": "https://doi.org/10.5281/zenodo.23876928",
+   "date": "2026-11-03",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 2992.4,
+   "machines": [
+    "pump"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Reproduction package for: Fine-Tuned Language-Model Reports in Pump Condition Monitoring Repeat Rule-Engine Verdicts Despite Contradictory Vibration Values, and Report-to-Engine Audits Miss Rule-Engine Errors",
+   "by": "Lee, Shin, Chang",
+   "url": "https://doi.org/10.5281/zenodo.23749703",
+   "date": "2026-10-29",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 10.4,
+   "machines": [
+    "pump"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Reproducibility package for: Stacked Probability Fusion of Handcrafted Features for Bearing Fault Diagnosis under Limited Data and Signal Degradation",
+   "by": "Dong, Wang",
+   "url": "https://doi.org/10.5281/zenodo.23688732",
+   "date": "2026-10-27",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.6,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Large-to-Small Transfer Learning for Early Bearing Fault Diagnosis",
+   "by": "Hamani, Kuchar, Kacor",
+   "url": "https://doi.org/10.5281/zenodo.23686441",
+   "date": "2026-10-27",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 77.4,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Spectral Contrast Polarity Dataset for Bearing Degradation Analysis (XJTU-SY)",
+   "by": "Muñoz Gutiérrez, Wotawa",
+   "url": "https://doi.org/10.5281/zenodo.23615823",
+   "date": "2026-10-24",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 180.9,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Processed CWRU and Paderborn Bearing Fault Diagnosis Datasets for MS-EMA-ResNet",
+   "by": "Chen",
+   "url": "https://doi.org/10.5281/zenodo.23477173",
+   "date": "2026-10-19",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 118.9,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "WTB-CDD: Wind Turbine Blade Composite Degradation Dataset",
+   "by": "Li, Zhang",
+   "url": "https://doi.org/10.5281/zenodo.23393035",
+   "date": "2026-10-16",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 1279.4,
+   "machines": [
+    "wind-turbine"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "When synthetic fault samples fail to transfer: a leakage-free evaluation of data augmentation in few-shot bearing fault diagnosis - data and code",
+   "by": "Zhang",
+   "url": "https://doi.org/10.5281/zenodo.23329722",
+   "date": "2026-10-13",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 42.9,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Supplementary and Reproducibility Materials for \"Evaluation Granularity in Motor-Current Bearing Fault Diagnosis\"",
+   "by": "Yalcin, Aydin",
+   "url": "https://doi.org/10.5281/zenodo.23285175",
+   "date": "2026-10-10",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.5,
+   "machines": [
+    "bearing",
+    "motor"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Bearing End-Face Defect Dataset",
+   "by": "D L",
+   "url": "https://doi.org/10.5281/zenodo.23113358",
+   "date": "2026-10-04",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 471.3,
+   "machines": [
+    "bearing"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "COMPREHENSIVE VIBRATION DIAGNOSIS OF SPINDLE BEARING DEFECTS IN COTTON HARVESTERS",
+   "by": "Boydullaev, Centre",
+   "url": "https://doi.org/10.5281/zenodo.22901362",
+   "date": "2026-09-22",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 2.1,
+   "machines": [
+    "bearing",
+    "rotor"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Data for a publication - Bearing Fault Datasets",
+   "by": "Rekem",
+   "url": "https://doi.org/10.5281/zenodo.22705535",
+   "date": "2026-09-11",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 184.0,
+   "machines": [
+    "bearing"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Transfer Learning-Based Fault Diagnosis of Wind Turbine High-Speed Shaft Bearings Using CWRU Pretraining and Pub-lic Run-to-Failure Data",
+   "by": "Zhang",
+   "url": "https://doi.org/10.5281/zenodo.21803216",
+   "date": "2026-08-05",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 4.5,
+   "machines": [
+    "bearing",
+    "wind-turbine",
+    "rotor"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Measurement-to-Protection Readiness in Induction Motor Condition Monitoring: Aggregate Data, Figures, and PRL Pilot Validation",
+   "by": "Akbarov",
+   "url": "https://doi.org/10.5281/zenodo.21458897",
+   "date": "2026-07-20",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.1,
+   "machines": [
+    "motor"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Bearing Database - Combined Failure (Test 2)",
+   "by": "Soto-Ocampo, Cano-Moreno, Maroto",
+   "url": "https://doi.org/10.5281/zenodo.20761127",
+   "date": "2026-06-19",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.0,
+   "machines": [
+    "bearing"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Needle bearing endurance test data for early fault detection",
+   "by": "Seferli, Windelberg, Bierig",
+   "url": "https://doi.org/10.5281/zenodo.20742913",
+   "date": "2026-06-18",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 36696.9,
+   "machines": [
+    "bearing"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Turbofan Engine Sensor Fault Detection and Isolation Benchmark Dataset",
+   "by": "Yildirim, Bolemant, Nöthen",
+   "url": "https://doi.org/10.5281/zenodo.20053482",
+   "date": "2026-05-06",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 254.0,
+   "machines": [
+    "aero-engine"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "UTDTB v5: Universal Turbofan Digital Twin Benchmark for Physics-Informed Prognostics",
+   "by": "S Guru Prasaath",
+   "url": "https://doi.org/10.5281/zenodo.19654819",
+   "date": "2026-04-19",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 398.2,
+   "machines": [
+    "aero-engine"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Wind turbine fault diagnosis dataset (FAST– NREL 5MW)",
+   "by": "Perez-Perez, Valencia-Palomo, Puig",
+   "url": "https://doi.org/10.5281/zenodo.18718184",
+   "date": "2026-02-21",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 87.7,
+   "machines": [
+    "wind-turbine"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Acoustic Microphone Recordings of a Mechanical Spindle Under Various Fault Conditions",
+   "by": "Hanna, Maiamba, Rey",
+   "url": "https://doi.org/10.5281/zenodo.18713020",
+   "date": "2026-02-20",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 193.4,
+   "machines": [
+    "rotor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Rotating Machinery Vibration Dataset for Bearing and Unbalance Faults (ISAC Lab Dataset)",
+   "by": "Chaibakhsh, Pedram",
+   "url": "https://doi.org/10.5281/zenodo.17653852",
+   "date": "2025-11-20",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 496.0,
+   "machines": [
+    "bearing"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "The WEICan Data used in the paper \"An accumulation method for early fault warning and its application to wind turbine systems\"",
+   "by": "Ding, Sheng, Rodgers",
+   "url": "https://doi.org/10.5281/zenodo.17109803",
+   "date": "2025-09-13",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 719.8,
+   "machines": [
+    "wind-turbine"
+   ],
+   "extra": true,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Induction motor fault detection dataset - Startup currents for mains powered motors.",
+   "by": "Baranowski, Jarzyna, Rad",
+   "url": "https://doi.org/10.5281/zenodo.17048028",
+   "date": "2025-09-03",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 11.3,
+   "machines": [
+    "motor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Vibrations signals of a ball bearing fault during different operating conditions",
+   "by": "Vlachou, Karakatsanis, Vologiannidis",
+   "url": "https://doi.org/10.5281/zenodo.16842422",
+   "date": "2025-08-13",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 3.8,
+   "machines": [
+    "bearing"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Wind Turbine SCADA Data For Early Fault Detection",
+   "by": "Gück, Roelofs",
+   "url": "https://doi.org/10.5281/zenodo.15846963",
+   "date": "2025-07-09",
+   "at": "Zenodo",
+   "licence": "CC BY-SA-4.0",
+   "mb": 5503.4,
+   "machines": [
+    "wind-turbine"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "NOVIC+ Motor compound fault dataset (part 3)",
+   "by": "Yi, Jung, Jang",
+   "url": "https://doi.org/10.5281/zenodo.15743374",
+   "date": "2025-06-26",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 5927.7,
+   "machines": [
+    "motor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "NOVIC+ Motor compound fault dataset (part 2)",
+   "by": "Yi, Jung, Jang",
+   "url": "https://doi.org/10.5281/zenodo.15743009",
+   "date": "2025-06-26",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 47643.0,
+   "machines": [
+    "motor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "NOVIC+ Motor compound fault dataset (part 1)",
+   "by": "Yi, Jung, Jang",
+   "url": "https://doi.org/10.5281/zenodo.15743425",
+   "date": "2025-06-26",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 28013.2,
+   "machines": [
+    "motor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Lenze Motor Bearing Fault Dataset (Lenze-MB)",
+   "by": "Wißbrock, Müller",
+   "url": "https://doi.org/10.5281/zenodo.14762423",
+   "date": "2025-02-23",
+   "at": "Zenodo",
+   "licence": "CC BY-NC-4.0",
+   "mb": 3221.6,
+   "machines": [
+    "bearing",
+    "motor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "MATLAB Codes for: Integrating Learning-Driven Model Behavior and Data Representation for Enhanced Remaining Useful Life Prediction in Rotating Machinery",
+   "by": "Tarek",
+   "url": "https://doi.org/10.5281/zenodo.13933312",
+   "date": "2024-10-15",
+   "at": "Zenodo",
+   "licence": "CC BY-4.0",
+   "mb": 0.9,
+   "machines": [],
+   "extra": true,
+   "found": "2026-12-29"
+  }
+ ],
+ "calls": []
 }

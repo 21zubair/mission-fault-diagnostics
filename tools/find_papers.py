@@ -5,7 +5,7 @@
   python tools/find_papers.py --days 45    # look further back
 
 A robot runs this every morning (.github/workflows/find-papers.yml).
-Sources: Crossref (journals) and arXiv (preprints). Uses only the Python standard library.
+Sources: Crossref (journals) and arXiv (preprints); find_more.py adds datasets and calls for papers. Uses only the Python standard library.
 To change what is found, edit SEARCHES, MACHINE, TASK and NOT below.
 """
 import argparse, datetime, json, re, sys, time, urllib.parse, urllib.request
@@ -120,7 +120,8 @@ def merge(old, found, library, today):
 def main(days):
     today = datetime.datetime.now(datetime.timezone.utc).date()
     since = (today - datetime.timedelta(days)).isoformat()
-    old = json.loads(FILE.read_text(encoding="utf-8"))["papers"] if FILE.exists() else []
+    doc = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {}
+    old = doc.get("papers", [])
     found, failed = [], []
     jobs = [("Crossref: " + w, lambda w=w: list(crossref(w, since, min(1000, max(100, 10 * days))))) for w in SEARCHES] + [("arXiv", lambda: list(arxiv(since)))]
     for what, job in jobs:
@@ -133,8 +134,15 @@ def main(days):
     if len(failed) == len(jobs):
         sys.exit("No source answered. Nothing was changed; the next run looks again.")
     papers, fresh = merge(old, found, ap.load()["papers"], today)
-    if papers != old:
-        FILE.write_text(json.dumps({"updated": today.isoformat(), "papers": papers}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    import find_more   # new datasets and calls for papers go into the same file
+    try:
+        data, calls = find_more.more(doc, *find_more.known(), today)
+    except Exception as e:
+        print("Datasets and calls were left as they are |", e)
+        data, calls = doc.get("datasets", []), doc.get("calls", [])
+    new = dict(updated=today.isoformat() if papers != old else doc.get("updated", today.isoformat()), papers=papers, datasets=data, calls=calls)
+    if any(new[k] != doc.get(k, []) for k in ("papers", "datasets", "calls")):
+        FILE.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Looked at {len(found)} results since {since}. {len(fresh)} new, {len(papers)} listed.")
     for p in fresh:
         print(" +", p["date"], p["source"], "|", p["title"])

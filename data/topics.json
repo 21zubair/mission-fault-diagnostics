@@ -2349,6 +2349,12 @@
      "related": {}
     },
     {
+     "id": "new",
+     "title": "New datasets",
+     "words": "new newest latest datasets uploaded today Zenodo Mendeley Data IEEE DataPort Figshare open data bearing gearbox motor pump",
+     "related": {}
+    },
+    {
      "id": "choose",
      "title": "Which one should I use?",
      "words": "recommend choose benchmark",
@@ -2732,7 +2738,7 @@
     {
      "id": "people",
      "title": "Top scientists",
-     "words": "leading top scientists authors papers Isermann Randall Antoni McFadden Yaguo Lei Ruqiang Yan Frank Jardine Zio Pecht Zuo",
+     "words": "top leading scientists authors papers Robert Randall Jerome Antoni Agnes Muszynska Ming Zuo Yaguo Lei Ruqiang Yan Robert Gao Andrew Jardine Jianjing Zhang Antonino-Daviu Adam Glowacz Wade Smith Isermann McFadden",
      "related": {},
      "group": "Papers and articles"
     },
@@ -2749,6 +2755,13 @@
      "words": "trends open problems 2026",
      "related": {},
      "group": "Papers and articles"
+    },
+    {
+     "id": "calls",
+     "title": "Call for papers",
+     "words": "call for papers cfp special issue conference deadline submission abstract upcoming 2027 where to publish ICPHM SDEMPED SAFEPROCESS PHM",
+     "related": {},
+     "group": "Where they appear"
     },
     {
      "id": "books",

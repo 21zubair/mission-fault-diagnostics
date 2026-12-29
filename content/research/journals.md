@@ -1,6 +1,6 @@
 # Journals and conferences
 
-Where the field publishes. The list helps you to search, and to choose a place for your own work.
+Where the field publishes. The list helps you to search, and to choose a place for your own work. Open deadlines are under [call for papers](#research-calls).
 
 ## Journals
 

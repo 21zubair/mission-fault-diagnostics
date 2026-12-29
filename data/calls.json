@@ -1,0 +1,462 @@
+{
+ "checked": "2026-12-29",
+ "note": "Read from the pages of the organisers and journals. t = subject in one line, d = date, w = what is due, star = close to the centre of this website.",
+ "items": [
+  {
+   "n": "IEEE International Conference on Prognostics and Health Management (ICPHM 2027)",
+   "kind": "conf",
+   "by": "IEEE",
+   "when": "7 to 9 June 2027",
+   "where": "Alexandria, Virginia, United States",
+   "u": "https://phmconf.org/",
+   "dates": [
+    {
+     "d": "2027-02-01",
+     "w": "Full draft paper"
+    },
+    {
+     "d": "2027-04-15",
+     "w": "Poster abstract"
+    }
+   ],
+   "t": "All of prognostics and health management: signals, learning, remaining life, maintenance.",
+   "star": true
+  },
+  {
+   "n": "IEEE Symposium on Diagnostics for Electrical Machines, Power Electronics and Drives (SDEMPED 2027)",
+   "kind": "conf",
+   "by": "IEEE",
+   "when": "24 to 27 August 2027",
+   "where": "Tallinn, Estonia",
+   "u": "https://ieee-sdemped.org/authors/important-dates",
+   "dates": [
+    {
+     "d": "2027-02-01",
+     "w": "Proposal for a special session or tutorial"
+    },
+    {
+     "d": "2027-05-02",
+     "w": "Paper"
+    }
+   ],
+   "t": "Faults of motors, generators, converters and drives. Held every second year.",
+   "star": true
+  },
+  {
+   "n": "IFAC Symposium on Fault Detection, Supervision and Safety for Technical Processes (SAFEPROCESS 2027)",
+   "kind": "conf",
+   "by": "IFAC",
+   "when": "29 June to 2 July 2027",
+   "where": "Delft, Netherlands",
+   "u": "https://conferences.ifac-control.org/safeprocess2027/",
+   "dates": [
+    {
+     "d": "2026-11-09",
+     "w": "Paper"
+    },
+    {
+     "d": "2027-01-31",
+     "w": "Abstract of a dissemination paper"
+    }
+   ],
+   "t": "Fault detection and safe control. Theme of 2027: AI for safety.",
+   "star": true
+  },
+  {
+   "n": "Annual Conference of the PHM Society (PHM 2027)",
+   "kind": "conf",
+   "by": "PHM Society",
+   "when": "27 to 29 September 2027",
+   "where": "Long Beach, California, United States",
+   "u": "https://phm2027.phmsociety.org/key-dates/",
+   "dates": [
+    {
+     "d": "2026-12-20",
+     "w": "Abstract"
+    },
+    {
+     "d": "2027-04-18",
+     "w": "Full paper, for accepted abstracts"
+    }
+   ],
+   "t": "Prognostics and health management. Also has a data challenge and a doctoral symposium.",
+   "star": true
+  },
+  {
+   "n": "Asia Pacific Conference of the PHM Society (PHM-AP 2027)",
+   "kind": "conf",
+   "by": "PHM Society",
+   "when": "December 2027",
+   "where": "Singapore",
+   "u": "https://phmap2027.com/",
+   "dates": [
+    {
+     "d": "2027-06-30",
+     "w": "Abstract, possible from 15 January"
+    },
+    {
+     "d": "2027-08-15",
+     "w": "Paper"
+    }
+   ],
+   "t": "Prognostics and health management, with papers, case studies and posters.",
+   "star": true
+  },
+  {
+   "n": "International Workshop on Structural Health Monitoring (IWSHM 2027)",
+   "kind": "conf",
+   "by": "Stanford University",
+   "when": "31 August to 2 September 2027",
+   "where": "Stanford, California, United States",
+   "u": "https://iwshm2027.stanford.edu/call_for_paper",
+   "dates": [
+    {
+     "d": "2027-02-01",
+     "w": "Abstract"
+    }
+   ],
+   "t": "Sensors, damage detection and prognosis for structures, aircraft and blades."
+  },
+  {
+   "n": "European Safety and Reliability Conference (ESREL 2027)",
+   "kind": "conf",
+   "by": "ESRA, ETH Zürich",
+   "when": "6 to 10 June 2027",
+   "where": "Zürich, Switzerland",
+   "u": "https://esrel2027prd.ethz.ch/",
+   "dates": [
+    {
+     "d": "2026-12-15",
+     "w": "Abstract (late ones are still accepted, says the page)"
+    },
+    {
+     "d": "2027-02-15",
+     "w": "Full paper or extended abstract"
+    }
+   ],
+   "t": "Reliability, risk, maintenance and prognosis."
+  },
+  {
+   "n": "ESREL World 2027",
+   "kind": "conf",
+   "by": "ESRA",
+   "when": "23 to 26 April 2027",
+   "where": "Chongqing, China",
+   "u": "https://esra.website/news-events/",
+   "dates": [
+    {
+     "d": "2026-12-31",
+     "w": "Abstract"
+    }
+   ],
+   "t": "Reliability and safety, the sister event of ESREL."
+  },
+  {
+   "n": "International Congress on Sound and Vibration (ICSV33)",
+   "kind": "conf",
+   "by": "IIAV",
+   "when": "4 to 9 July 2027",
+   "where": "Bangkok, Thailand",
+   "u": "https://www.icsv33.org/",
+   "dates": [
+    {
+     "d": "2026-12-31",
+     "w": "Abstract"
+    }
+   ],
+   "t": "Acoustics and vibration of every kind, also machines and condition monitoring."
+  },
+  {
+   "n": "ASME Turbo Expo 2027",
+   "kind": "conf",
+   "by": "ASME",
+   "when": "",
+   "where": "",
+   "u": "https://event.asme.org/Turbo-Expo",
+   "dates": [
+    {
+     "d": "2026-10-15",
+     "w": "Abstract of a paper"
+    },
+    {
+     "d": "2027-01-07",
+     "w": "Abstract of a poster"
+    }
+   ],
+   "t": "Gas and steam turbines, wind energy, rotor dynamics and engine health."
+  },
+  {
+   "n": "International Conference on System Reliability and Safety Engineering (SRSE 2027)",
+   "kind": "conf",
+   "by": "",
+   "when": "28 to 31 May 2027",
+   "where": "Shanghai, China",
+   "u": "https://www.iconf.org/conference/srse2027",
+   "dates": [
+    {
+     "d": "2027-01-05",
+     "w": "Paper"
+    }
+   ],
+   "t": "Reliability, maintenance, prognostics and health management."
+  },
+  {
+   "n": "International Conference on Condition Monitoring and Asset Management (CM 2027)",
+   "kind": "conf",
+   "by": "BINDT",
+   "when": "14 to 16 September 2027",
+   "where": "Newcastle upon Tyne, United Kingdom",
+   "u": "https://www.bindt.org/COMADIT/CM-Events/",
+   "dates": [],
+   "t": "Condition monitoring in research and industry.",
+   "wait": "No deadline for abstracts was given when we looked."
+  },
+  {
+   "n": "IEEE International Instrumentation and Measurement Technology Conference (I2MTC 2027)",
+   "kind": "conf",
+   "by": "IEEE",
+   "when": "17 to 20 May 2027",
+   "where": "Chongqing, China",
+   "u": "https://i2mtc.ieee-ims.org/2027",
+   "dates": [
+    {
+     "d": "2026-12-18",
+     "w": "Full paper"
+    },
+    {
+     "d": "2027-02-01",
+     "w": "Student contest and three-minute dissertation"
+    }
+   ],
+   "t": "Sensors, measurement and diagnosis."
+  },
+  {
+   "n": "Reliability, Safety and Resilience of Aviation Systems in Transition",
+   "kind": "issue",
+   "by": "Reliability Engineering & System Safety",
+   "when": "",
+   "where": "",
+   "u": "https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety/about/call-for-papers",
+   "dates": [
+    {
+     "d": "2027-12-31",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Reliability and safety of new aviation systems.",
+   "star": true
+  },
+  {
+   "n": "Reliability of complex systems with multi-source uncertain information",
+   "kind": "issue",
+   "by": "Reliability Engineering & System Safety",
+   "when": "",
+   "where": "",
+   "u": "https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety/special-issues",
+   "dates": [
+    {
+     "d": "2027-02-28",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Joining uncertain information from several sources.",
+   "star": true
+  },
+  {
+   "n": "Fleet-Level Prognostics and Health Management: From Individual Assets to Populations",
+   "kind": "issue",
+   "by": "Results in Engineering",
+   "when": "",
+   "where": "",
+   "u": "https://www.sciencedirect.com/browse/calls-for-papers",
+   "dates": [
+    {
+     "d": "2027-06-30",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Learning from many machines instead of one.",
+   "star": true
+  },
+  {
+   "n": "Dynamic Analysis and Fault Diagnosis of Rotating Machinery",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/TUY8065PVM",
+   "dates": [
+    {
+     "d": "2027-08-31",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Fault mechanisms, dynamic models and reliable diagnosis."
+  },
+  {
+   "n": "Advances in Dynamics and Fault Diagnosis of Bearing-Rotor Systems",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/2988O33207",
+   "dates": [
+    {
+     "d": "2027-04-30",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Bearings and rotors: from the physics to the signal."
+  },
+  {
+   "n": "Data-Driven and AI-Based Fault Diagnosis for Industrial Dynamic Systems",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/PX9UQAXJSB",
+   "dates": [
+    {
+     "d": "2027-04-30",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Learning methods with use in industry."
+  },
+  {
+   "n": "Recent Advances in Machinery Condition Monitoring and Fault Diagnosis: From Typical Algorithms to the Era of AI Blooming",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/13549299XX",
+   "dates": [
+    {
+     "d": "2027-04-30",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Classical and new algorithms."
+  },
+  {
+   "n": "Mechanical Systems Condition Monitoring and Fault Diagnosis",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/3S1JB1949Y",
+   "dates": [
+    {
+     "d": "2027-02-28",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Vibration, sound emission, ultrasound, learning and digital twins."
+  },
+  {
+   "n": "Monitoring, Diagnostics, and Prognostics of Aero-Engines",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/9PO4NMS78E",
+   "dates": [
+    {
+     "d": "2027-02-28",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Sensors, fault detection and remaining life of engines."
+  },
+  {
+   "n": "Weak Signal Detection and Fault Diagnosis",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/01CTO89G57",
+   "dates": [
+    {
+     "d": "2027-02-28",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Finding early, faint faults."
+  },
+  {
+   "n": "Advanced Techniques for Fault Detection, Diagnosis, and Prognostics in Machinery, 2nd Edition",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/89513TT6P7",
+   "dates": [
+    {
+     "d": "2027-01-31",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Early detection, diagnosis and prognosis."
+  },
+  {
+   "n": "Intelligent Predictive Maintenance and Machine Condition Monitoring",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/RT6R5R02AC",
+   "dates": [
+    {
+     "d": "2027-01-31",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Trains, wind turbines, engines, bearings, gears, rotors."
+  },
+  {
+   "n": "Intelligent Fault Diagnosis and Predictive Maintenance Systems: Advanced Methods for Industrial Equipment and Dynamic Operating Conditions",
+   "kind": "issue",
+   "by": "Machines",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/machines/special_issues/I2S90932T7",
+   "dates": [
+    {
+     "d": "2027-01-31",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Remaining useful life of industrial equipment."
+  },
+  {
+   "n": "Dynamic Modeling for Mechanical Fault Diagnosis",
+   "kind": "issue",
+   "by": "Symmetry",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/symmetry/special_issues/6RE1Q997V5",
+   "dates": [
+    {
+     "d": "2027-08-31",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Models of faulty machines."
+  },
+  {
+   "n": "Intelligent Control and Diagnostic Processes in Mechanical and Mechatronic Systems",
+   "kind": "issue",
+   "by": "Processes",
+   "when": "",
+   "where": "",
+   "u": "https://www.mdpi.com/journal/processes/special_issues/110931E0KC",
+   "dates": [
+    {
+     "d": "2027-01-31",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Control, monitoring and fault prediction."
+  }
+ ]
+}
