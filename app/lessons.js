@@ -147,14 +147,14 @@ window.LESSONS = [
     ['Which feature does not change when the sensor gain changes?', ['Crest factor', 'RMS', 'Peak value', 'Signal energy'], 'Crest factor is peak divided by RMS, so the gain cancels.']] },
 { id: 'features-entropy', title: 'Entropy, step by step', lab: 'entropy',
   hook: 'Entropy measures how unpredictable something is. Every method answers one question differently: what do we count?',
-  act: 'Keep "Dispersion" and switch the signal from pure tone to white noise. Watch the bars even out and the value rise.',
+  act: 'Choose "Permutation" and switch the signal from pure tone to white noise. Then try the other four. Watch the bars even out and the value rise.',
   cards: [
     ['Shannon first', '$$H=-\\sum_i p_i \\ln p_i$$\n\nA voltage has no outcomes until **you** define them. Cut the amplitude range into bins. An outcome is then "this sample fell into bin 2".'],
-    ['Count patterns instead', '**Permutation:** the order of neighbours. Fast, but blind to size.\n**Sample:** how often similar pieces stay similar. Slow, and undefined for short records.\n**Fuzzy:** the same with a soft limit.\n**Dispersion:** classes of size, read as patterns. Fast, keeps size and order.'],
-    ['Dispersion entropy in four moves', '**1.** Send each sample through the normal curve\n**2.** Give it a class from 1 to $c$\n**3.** Read $m$ neighbouring classes as one pattern\n**4.** Count the patterns and apply Shannon\n\nThere are $c^m$ patterns, so the record must be much longer than that.'],
+    ['Six things you can count', '**Amplitudes** in bins\n**Order** of neighbours: permutation, slope, bubble\n**Repetition** of pieces: approximate, sample, fuzzy\n**Classes** read as words: symbolic, dispersion, Lempel–Ziv\n**Distances and directions:** distribution, diversity, phase\n**Energy shares:** spectrum, wavelet bands, modes'],
+    ['Why there are hundreds', 'You choose **what to look at** (signal, envelope, one band), **what to count**, the **formula**, **how many time scales** and **how many sensors**. Each combination has its own name.\n\nA new name is not yet a better method. Test it on the same windows as the simple ones.'],
     ['Higher does not mean worse', 'A healthy bearing sounds like noise and has **high** entropy. A single spall repeats and **lowers** it. Spread damage raises it again. Always compare with the healthy state.']],
   quiz: [
-    ['Dispersion entropy with m = 3 and c = 6: how many patterns are possible?', ['216', '18', '729', '36'], '6³ = 216. A record of a few hundred samples would be too short.'],
+    ['Each sample gets one of c = 6 classes, and m = 3 neighbours form a pattern. How many patterns are possible?', ['216', '18', '729', '36'], '6³ = 216. A record of a few hundred samples would be too short.'],
     ['Which entropy cannot tell a big impact from a small ripple of the same order?', ['Permutation entropy', 'Dispersion entropy', 'Sample entropy', 'Shannon entropy of amplitude bins'], 'It keeps only the order of the neighbours and drops their size.'],
     ['What are the "outcomes" when you use Shannon entropy on a vibration signal?', ['Whatever bins or patterns you define', 'The names of the faults', 'The exact times at which you sample', 'The number of sensors'], 'A continuous signal has no natural outcomes, so the choice is yours and must be reported.'],
     ['A single early spall usually does what to entropy, compared with healthy?', ['Lowers it, because the impacts repeat', 'Raises it to the maximum', 'Makes it negative', 'Raises it, because every fault adds noise'], 'Repetition means the signal is more predictable.']] },

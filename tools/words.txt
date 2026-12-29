@@ -368,6 +368,8 @@ engappai
 engfailanal
 enginerul
 ensembling
+entlist
+entmap
 entropies
 entropyhub
 envread
@@ -1345,6 +1347,7 @@ severities
 shao
 shap
 shapelet
+sharex
 sharma
 shellcrack
 shen

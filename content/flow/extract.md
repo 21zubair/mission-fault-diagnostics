@@ -10,8 +10,8 @@ Every dot is one real window. The circle is the window you see on the left. A go
 
 - **RMS** follows the load as well as the damage. Its groups are wide.
 - **Kurtosis** and **crest factor** react to impacts, whatever their size.
-- **Frequency centre** and **dispersion entropy** describe the form of the signal, not its size.
-- **The envelope line** asks for one precise fault. It is the only one here that can tell outer from inner race by physics.
+- **Frequency features** and **entropies** describe the form of the signal, not its size.
+- **The envelope lines** ask for one precise fault. They are the only group here that can tell outer from inner race by physics.
 
 > **Worked example: kurtosis by hand.** Window A: 1, −1, 1, −1. Mean 0, variance 1, fourth moment 1: kurtosis 1. Window B: 0, 0, 0, 2, 0, 0, 0, −2. Mean 0, variance $8/8=1$, fourth moment $32/8=4$: kurtosis 4. Both have the same RMS of 1. Only kurtosis sees that B is quiet with two hits.
 

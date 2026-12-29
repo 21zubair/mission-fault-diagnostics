@@ -55,7 +55,7 @@ These are starting points from experience in the field, not laws. Your own data 
 
 ### Settings of the entropies
 
-- **Window length.** Patterns of length $m$ with $c$ classes have $c^m$ forms. Take a window with far more samples than forms. Dispersion entropy with $m=3$, $c=4$ has 64 forms, so 2,048 samples are plenty.
+- **Window length.** Patterns of length $m$ with $c$ classes have $c^m$ forms. Take a window with far more samples than forms. With $m=3$ and $c=4$ there are 64 forms, so 2,048 samples are plenty.
 - **Scales.** Scale 5 leaves one fifth of the samples. Do not go so far that fewer than a few hundred remain.
 - **Compare fairly.** Give each entropy the same windows, the same classifier and the same tests.
 

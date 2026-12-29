@@ -44,7 +44,7 @@
         const box = el('div', {}); c.options.forEach(([val, name]) => { const i = el('input', { type: 'radio', name: uid, id: uid + '-' + val, value: val, onchange: () => { L.v[c.id] = val; changed(c.id); } }); i.checked = val === c.value; box.append(el('label', {}, i, el('span', { text: name }))); });
         bar.append(el('fieldset', { class: 'seg' }, el('legend', { text: c.label }), box));
       } else if (c.type === 'select') {
-        const s = el('select', { id: uid, onchange: () => { L.v[c.id] = s.value; changed(c.id); } }, ...c.options.map(([v, n]) => el('option', { value: v, text: n }))); s.value = c.value; bar.append(el('label', { class: 'ctl' }, el('span', { text: c.label }), s));
+        const s = el('select', { id: uid, onchange: () => { L.v[c.id] = s.value; changed(c.id); } }, ...c.options.map(([v, n]) => Array.isArray(n) ? el('optgroup', { label: v }, ...n.map(([a, b]) => el('option', { value: a, text: b }))) : el('option', { value: v, text: n }))); s.value = c.value; L['set_' + c.id] = v => { s.value = v; L.v[c.id] = v; changed(c.id); }; bar.append(el('label', { class: 'ctl' }, el('span', { text: c.label }), s));
       } else {
         const f = c.fmt || (v => v + (c.unit ? ' ' + c.unit : '')), o = el('output', { text: f(c.value) }), i = el('input', { type: 'range', id: uid, min: c.min, max: c.max, step: c.step, oninput: () => { L.v[c.id] = +i.value; o.textContent = f(+i.value); i.setAttribute('aria-valuetext', f(+i.value)); changed(c.id); } }); i.value = c.value; i.setAttribute('aria-valuetext', f(c.value));
         L['set_' + c.id] = v => { i.value = v; L.v[c.id] = v; o.textContent = f(v); };

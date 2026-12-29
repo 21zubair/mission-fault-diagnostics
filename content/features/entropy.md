@@ -1,69 +1,59 @@
 # Basic entropies
 
-Entropy measures how unpredictable something is. For a machine, a change in entropy means the signal has become more regular or more random than it used to be. Watch each method count its patterns.
+Entropy measures how unpredictable something is. For a machine, a change in entropy means the signal has become more regular or more random than it used to be. Watch five of them count. There are hundreds more; this page shows the few ideas behind them.
 
 [lab:entropy]
 
-## 1. Shannon entropy
+## The idea behind all of them
 
 If outcome $i$ has probability $p_i$, then
 
 $$H = -\sum_i p_i \ln p_i$$
 
-**What are the outcomes of a vibration signal?** A voltage is continuous, so it has no outcomes until *you* define them. You cut the amplitude range into $c$ bins; an outcome is "this sample fell into bin $i$". Different bins give a different entropy. Every method below is a different answer to the same question: what do we count? The maximum is $\ln c$, reached when all outcomes are equally likely. Dividing by it gives a value between 0 and 1.
+**What are the outcomes of a vibration signal?** A voltage is continuous, so it has no outcomes until *you* define them. Every entropy is a different answer to one question: **what do we count?** The maximum is $\ln c$, reached when all $c$ outcomes are equally likely. Dividing by it gives a value between 0 and 1.
 
 *Example.* 8 samples fall into three bins 4, 2 and 2 times. $H = -(0.5\ln0.5 + 2\cdot0.25\ln0.25) = 1.04$. Divided by $\ln 3 = 1.10$ gives 0.95.
 
-## 2. Permutation entropy
+## Six things you can count
 
-Take $m$ neighbours and record only their order. For $m=3$ there are $3! = 6$ possible orders. Count them and apply Shannon's formula. It is fast and immune to any stretching of the amplitude axis. The price: it cannot tell a big impact from a small ripple with the same order, and equal values need a tie rule.
+**1. Amplitudes.** Cut the amplitude range into bins. An outcome is "this sample fell into bin $i$". Simple, but blind to time: shuffle the samples and nothing changes. *Shannon entropy of amplitudes.*
 
-## 3. Approximate and sample entropy
+**2. The order of neighbours.** Take $m$ neighbours and record only their order. For $m=3$ there are $3! = 6$ possible orders. Fast, and immune to any stretching of the amplitude axis. The price: a big impact and a small ripple can look the same. *Permutation, weighted permutation, slope, increment and bubble entropy.* The later ones bring part of the size back.
 
-Do not count patterns, count **repetitions**. $B$ is the number of pairs of length-$m$ pieces that stay within a tolerance $r$; $A$ is the number that still agree for $m+1$ points.
+**3. Repetition.** $B$ is the number of pairs of length-$m$ pieces that stay within a tolerance $r$; $A$ is the number that still agree for $m+1$ points.
 
 $$\text{SampEn}(m, r) = -\ln\frac{A}{B}$$
 
-Approximate entropy came first but compares each piece with itself, which biases it towards regularity. Sample entropy removes that. Common settings are $m=2$ and $r$ between 0.1 and 0.25 times the standard deviation. Cost grows with $N^2$, and short records may give $A=0$, which leaves the value undefined.
+Common settings are $m=2$ and $r$ between 0.1 and 0.25 times the standard deviation. The cost grows with $N^2$, and short records may give $A=0$. A soft limit such as $\exp(-(d/r)^2)$ repairs that. *Approximate, sample, fuzzy and range entropy.*
 
-## 4. Fuzzy entropy
+**4. Classes and words.** Give each sample one of $c$ letters and read $m$ letters as one word. There are $c^m$ words, so the record must be much longer than that. The methods differ in how a sample gets its letter: by the median, by equal shares, by the normal curve, by the steps between samples. Fast, and they see size **and** order. *Lempel–Ziv complexity, symbolic dynamic entropy, dispersion entropy and its relatives.*
 
-The hard limit $r$ makes a pair count fully or not at all. Fuzzy entropy uses a smooth weight, for example $\exp(-(d/r)^2)$, after removing the local mean of each piece. The value changes smoothly with $r$ and is defined for short records.
+**5. Distances and directions.** Treat each piece as a point in space. Count the distances between all points, or the angles from one point to the next. *Distribution, diversity, phase and cosine similarity entropy.*
 
-## 5. Dispersion entropy
+**6. Shares of energy.** Let the outcomes be the lines of a spectrum, the bands of a wavelet, or the modes of a decomposition. *Spectral, wavelet and energy entropy.*
 
-1. Map every sample through the normal distribution curve to a value between 0 and 1:
+## All of them in one table
 
-$$y_i = \frac{1}{\sigma\sqrt{2\pi}}\int_{-\infty}^{x_i} e^{-(t-\mu)^2/2\sigma^2}\,dt$$
+[lab:entlist]
 
-2. Turn it into a class from 1 to $c$: $\; z_i = \mathrm{round}(c\,y_i + 0.5)$.
-3. Read $m$ neighbouring classes as one pattern. There are $c^m$ of them.
-4. Count the patterns and apply Shannon's formula; divide by $\ln c^m$ to normalise.
+## Why there are hundreds of names
 
-It keeps amplitude **and** order, costs only $O(N)$, and works on short signals. Make sure the record is much longer than the number of patterns, $N \gg c^m$. With $m=3$ and $c=6$ that is 216 patterns.
+What you look at, what you count, the formula, the time scales and the sensors are **five separate choices**. Every combination gets its own name in the literature.
 
-## Every entropy can be extended in three ways
+[lab:entmap]
 
-Dispersion entropy is only one of many. What you count, and how you look at the signal, are **two separate choices**. Every cell of this table is a published method:
+The extensions have their own pages: [multiscale](#features-multiscale), [hierarchical](#features-hierarchical), [multivariate](#features-multivariate).
 
-| What is counted | One scale | [Multiscale](#features-multiscale) | [Hierarchical](#features-hierarchical) | [Multivariate](#features-multivariate) |
+## Which family for which signal?
+
+| You count | Sees amplitude | Sees order | Cost | Watch out for |
 |---|---|---|---|---|
-| **Repetitions, hard limit:** sample entropy | [2000](https://doi.org/10.1152/ajpheart.2000.278.6.H2039) | [2002](https://doi.org/10.1103/PhysRevLett.89.068102) | [2011](https://doi.org/10.1016/j.cam.2011.06.007) | [2011](https://doi.org/10.1103/PhysRevE.84.061918) |
-| **Repetitions, soft limit:** fuzzy entropy | [2007](https://doi.org/10.1109/TNSRE.2007.897025) | [2017](https://doi.org/10.1007/s11517-017-1647-5) | [2021](https://doi.org/10.3390/e23091128) | [2017](https://doi.org/10.1016/j.physa.2016.07.077) |
-| **Order patterns:** permutation entropy | [2002](https://doi.org/10.1103/PhysRevLett.88.174102) | [2016](https://doi.org/10.1016/j.bspc.2015.08.004) | [2022](https://doi.org/10.3390/e24030310) | [2012](https://doi.org/10.3390/e14071186) |
-| **Classes of amplitude:** dispersion entropy | [2016](https://doi.org/10.1109/LSP.2016.2542881) | [2017](https://doi.org/10.1109/TBME.2017.2679136) | [2021](https://doi.org/10.1155/2021/8824901) | [2019](https://doi.org/10.3390/e21090913) |
-
-The year is the year of the linked paper. Some of these papers add a further idea of their own.
-
-## Which one?
-
-| | Sees amplitude | Sees order | Cost | Watch out for |
-|---|---|---|---|---|
-| Shannon | yes | no | $N$ | bin choice |
-| Permutation | no | yes | $N$ | equal values, lost amplitude |
-| Sample | yes | yes | $N^2$ | undefined for short records |
-| Fuzzy | yes | yes | $N^2$ | slow, membership function |
-| Dispersion | yes | yes | $N$ | $c^m$ must stay small |
+| Amplitudes | yes | no | $N$ | bin choice |
+| Order of neighbours | partly | yes | $N$ | equal values |
+| Repetition | yes | yes | $N^2$ | undefined or slow |
+| Classes and words | yes | yes | $N$ | $c^m$ must stay small |
+| Distances, directions | partly | yes | $N$ to $N^2$ | number of bins |
+| Energy shares | in bands | no | $N\log N$ | choice of bands |
 
 ## Reading the value on a machine
 

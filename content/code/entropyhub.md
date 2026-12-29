@@ -330,10 +330,15 @@ Reference: [Other Functions](https://www.entropyhub.xyz/matlab/Functions/matOthe
 
 ## Which one should I try first?
 
-1. **Dispersion entropy**, multiscale or hierarchical: fast, sees size and order.
-2. **Fuzzy or sample entropy** when windows are short and time does not matter.
-3. **Spectral entropy** as a cheap view from the frequency side.
-4. A **multivariate** version once single channels work.
+None is best everywhere. Start with one from each family and compare them on the same windows:
+
+| Your situation | Families to try |
+|---|---|
+| Long windows, many of them | patterns: permutation, slope, symbolic dynamic, dispersion. Their time grows only with $N$ |
+| Short windows | repetitions with a soft limit (fuzzy), distances (distribution) |
+| A cheap first look | energy shares: spectral entropy |
+| Slow and fast faults together | the same entropy, [multiscale](#features-multiscale) or [hierarchical](#features-hierarchical) |
+| Several sensors | a [multivariate](#features-multivariate) version, once single channels work |
 
 Compare them on your own data with an honest split. Trying twenty functions and reporting the best one is a search, so choose on validation data and report on test data.
 

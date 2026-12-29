@@ -29,7 +29,7 @@ Watch how the numbers move while a bearing wears out.
 ## Further families
 
 - **Frequency:** the height of the fault lines, compared with their surroundings. Best when speed and bearing are known.
-- **Entropy:** how predictable is the order of the values? Hits and wear change it. The site explains [permutation, dispersion and further entropies](#features-entropy) step by step.
+- **Entropy:** how predictable is the order of the values? Hits and wear change it. There are hundreds of kinds; the site explains [what they count](#features-entropy) and how they are built.
 - **Learned:** a network finds the number itself, chapter [27](#course-deep).
 
 ## What makes an indicator good?
