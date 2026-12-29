@@ -1,0 +1,261 @@
+[
+ {
+  "id": "rp",
+  "n": "Reliable Plant",
+  "k": "trade",
+  "m": "plant",
+  "u": "https://www.reliableplant.com/rss"
+ },
+ {
+  "id": "ml",
+  "n": "Machinery Lubrication",
+  "k": "trade",
+  "m": "plant",
+  "u": "https://www.machinerylubrication.com/rss/"
+ },
+ {
+  "id": "sd",
+  "n": "ScienceDaily",
+  "k": "science",
+  "m": "plant",
+  "u": "https://www.sciencedaily.com/rss/matter_energy/engineering.xml"
+ },
+ {
+  "id": "mm",
+  "n": "MIT News",
+  "k": "science",
+  "m": "plant",
+  "u": "https://news.mit.edu/topic/mitmechanical-engineering-rss.xml"
+ },
+ {
+  "id": "pw",
+  "n": "POWER Magazine",
+  "k": "trade",
+  "m": "power",
+  "u": "https://www.powermag.com/feed/"
+ },
+ {
+  "id": "pv",
+  "n": "pv magazine",
+  "k": "trade",
+  "m": "power",
+  "u": "https://www.pv-magazine.com/feed/"
+ },
+ {
+  "id": "es",
+  "n": "Energy-Storage.news",
+  "k": "trade",
+  "m": "power",
+  "u": "https://www.energy-storage.news/feed/"
+ },
+ {
+  "id": "wp",
+  "n": "Windpower Engineering",
+  "k": "trade",
+  "m": "power",
+  "u": "https://www.windpowerengineering.com/feed/"
+ },
+ {
+  "id": "wn",
+  "n": "World Nuclear News",
+  "k": "trade",
+  "m": "atom",
+  "u": "https://www.world-nuclear-news.org/rss"
+ },
+ {
+  "id": "ia",
+  "n": "IAEA",
+  "k": "trade",
+  "m": "atom",
+  "u": "https://www.iaea.org/feeds/topnews"
+ },
+ {
+  "id": "ce",
+  "n": "Chemical Engineering",
+  "k": "trade",
+  "m": "chem",
+  "u": "https://www.chemengonline.com/feed/"
+ },
+ {
+  "id": "pr",
+  "n": "Processing Magazine",
+  "k": "trade",
+  "m": "chem",
+  "u": "https://www.processingmagazine.com/rss"
+ },
+ {
+  "id": "ss",
+  "n": "IEEE Spectrum",
+  "k": "trade",
+  "m": "chip",
+  "u": "https://spectrum.ieee.org/feeds/topic/semiconductors.rss"
+ },
+ {
+  "id": "ee",
+  "n": "EE Times",
+  "k": "trade",
+  "m": "chip",
+  "u": "https://www.eetimes.com/feed/"
+ },
+ {
+  "id": "qi",
+  "n": "The Quantum Insider",
+  "k": "trade",
+  "m": "quant",
+  "u": "https://thequantuminsider.com/feed/"
+ },
+ {
+  "id": "qr",
+  "n": "Quantum Computing Report",
+  "k": "trade",
+  "m": "quant",
+  "u": "https://quantumcomputingreport.com/feed/"
+ },
+ {
+  "id": "sr",
+  "n": "IEEE Spectrum",
+  "k": "trade",
+  "m": "robot",
+  "u": "https://spectrum.ieee.org/feeds/topic/robotics.rss"
+ },
+ {
+  "id": "rr",
+  "n": "The Robot Report",
+  "k": "trade",
+  "m": "robot",
+  "u": "https://www.therobotreport.com/feed/"
+ },
+ {
+  "id": "ms",
+  "n": "Marine Insight",
+  "k": "trade",
+  "m": "sea",
+  "u": "https://www.marineinsight.com/feed/"
+ },
+ {
+  "id": "sp",
+  "n": "Splash247",
+  "k": "trade",
+  "m": "sea",
+  "u": "https://splash247.com/feed/"
+ },
+ {
+  "id": "rt",
+  "n": "RailTech",
+  "k": "trade",
+  "m": "road",
+  "u": "https://www.railtech.com/feed/"
+ },
+ {
+  "id": "ek",
+  "n": "Electrek",
+  "k": "trade",
+  "m": "road",
+  "u": "https://electrek.co/feed/"
+ },
+ {
+  "id": "sf",
+  "n": "Simple Flying",
+  "k": "air",
+  "m": "air",
+  "u": "https://simpleflying.com/feed/"
+ },
+ {
+  "id": "at",
+  "n": "AeroTime",
+  "k": "air",
+  "m": "air",
+  "u": "https://www.aerotime.aero/feed"
+ },
+ {
+  "id": "le",
+  "n": "Leeham News",
+  "k": "air",
+  "m": "air",
+  "u": "https://leehamnews.com/feed/"
+ },
+ {
+  "id": "fr",
+  "n": "Flightradar24",
+  "k": "air",
+  "m": "air",
+  "u": "https://www.flightradar24.com/blog/feed/"
+ },
+ {
+  "id": "ea",
+  "n": "EASA",
+  "k": "air",
+  "m": "air",
+  "u": "https://www.easa.europa.eu/en/newsroom-and-events/news/feed.xml"
+ },
+ {
+  "id": "na",
+  "n": "NASA Aeronautics",
+  "k": "science",
+  "m": "air",
+  "u": "https://www.nasa.gov/aeronautics/feed/"
+ },
+ {
+  "id": "mi",
+  "n": "MIT News",
+  "k": "science",
+  "m": "air",
+  "u": "https://news.mit.edu/rss/topic/aeronautics"
+ },
+ {
+  "id": "cs",
+  "n": "US Chemical Safety Board",
+  "k": "safety",
+  "m": "chem",
+  "u": "https://www.csb.gov/rss"
+ },
+ {
+  "id": "nr",
+  "n": "US Nuclear Regulatory Commission",
+  "k": "safety",
+  "m": "atom",
+  "u": "https://www.nrc.gov/public-involve/rss?feed=news"
+ },
+ {
+  "id": "rz",
+  "n": "Robotics and Automation News",
+  "k": "trade",
+  "m": "robot",
+  "u": "https://roboticsandautomationnews.com/feed/"
+ },
+ {
+  "id": "se",
+  "n": "IEEE Spectrum",
+  "k": "trade",
+  "m": "power",
+  "u": "https://spectrum.ieee.org/feeds/topic/energy.rss"
+ },
+ {
+  "id": "pt",
+  "n": "Power Transmission Engineering",
+  "k": "trade",
+  "m": "plant",
+  "u": "https://www.powertransmission.com/rss"
+ },
+ {
+  "id": "hy",
+  "n": "Hydro Review",
+  "k": "trade",
+  "m": "power",
+  "u": "https://www.hydroreview.com/feed/"
+ },
+ {
+  "id": "rg",
+  "n": "Railway Gazette",
+  "k": "trade",
+  "m": "road",
+  "u": "https://www.railwaygazette.com/rss"
+ },
+ {
+  "id": "qw",
+  "n": "Physics World",
+  "k": "science",
+  "m": "quant",
+  "u": "https://physicsworld.com/c/quantum/feed/"
+ }
+]

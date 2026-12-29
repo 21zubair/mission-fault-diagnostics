@@ -26,6 +26,9 @@ need(len({c["u"] + c["n"] for c in calls["items"]}) == len(calls["items"]), "cal
 for d in robot.get("datasets", []):
     need(d["title"] and d["url"].startswith("https://") and re.fullmatch(r"\d{4}-\d\d-\d\d", d["date"]), f"new dataset {d['title']}")
 latest = robot["papers"]
+feeds = read("data/feeds.json")
+need(len({f["id"] for f in feeds}) == len(feeds) and all(f["u"].startswith("https://") and f["n"] and f["m"] and f["k"] for f in feeds), "feeds.json")
+need(set(robot.get("news", {})) <= {f["id"] for f in feeds} and all(len(x) == 3 and x[1].startswith("https://") for L in robot.get("news", {}).values() for x in L), "latest.json: news")
 need(len({p["url"].lower() for p in latest}) == len(latest), "latest.json: a paper is listed twice")
 for p in latest:
     need(p["title"] and p["url"].startswith("https://"), f"new paper {p['title']}: title or link")

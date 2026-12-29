@@ -7,7 +7,7 @@ import datetime, re, time
 
 KEEP_DAYS, KEEP_MAX = 120, 60   # for each family
 TASK = r"fault|diagnos|prognos|remaining useful|\bRUL\b|condition monitoring|health (monitoring|management|indicator|assess|state|index)|state.of.health|anomal|defect|degradation|failure predict|predictive maintenance|leak(age)? detect|ag(e)?ing (state|estimat|assess|predict|diagnos)|lifetime predict"
-NOT = r"^(retract|corrigend|errat|correction|editorial|withdrawn|expression of concern|comment on|reply to)|retraction|patient|clinical|cancer|cardi[ao]|cardiac|heart|diabet|tumou?r|seism|earthquake|geolog|crop|leaf|plant disease|plant diagnos|disease|gene\b|protein|mitral|aortic|software defect|breast|brain|covid|pharmac"
+NOT = r"^(retract|corrigend|errat|correction|editorial|withdrawn|expression of concern|comment on|reply to)|retraction|patient|clinical|cancer|cardi[ao]|cardiac|heart|diabet|tumou?r|seism|earthquake|geolog|crop|leaf|plant disease|plant diagnos|disease|gene\b|protein|mitral|aortic|software defect|breast|brain|covid|pharmac|bremsstrahlung|spectr(a|um) of the|x-ray diagnostics|plasma diagnostics"
 FAMILIES = {
     "mech": (["control valve stiction fault diagnosis", "hydraulic system fault diagnosis", "pipeline leak detection machine learning"], r"\bvalves?\b|stiction|hydraulic|pipelines?|\bpress(es)?\b|stamping|crane|actuators?|weld"),
     "chem": (["chemical process fault detection diagnosis", "Tennessee Eastman process fault", "heat exchanger fouling prediction", "electrolyzer fuel cell degradation diagnosis"], r"chemical (process|plant|reactor|industr)|tennessee eastman|industrial process|process (monitoring|industr)|distillation|heat exchanger|fouling|stirred tank|electroly[sz]er|fuel cell|refiner"),
