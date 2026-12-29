@@ -130,7 +130,7 @@ The signals and sounds of the machine atlas, the mechanisms and the 3D anatomy a
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open http://127.0.0.1:8000. Before you push: `python tools/validate.py`, `python tools/check_app.py` and `node --test tests/*.test.js`.
+Then open http://127.0.0.1:8000. Before you push: `python tools/stamp.py`, `python tools/validate.py`, `python tools/check_app.py` and `node --test tests/*.test.js`.
 
 Once a month, and after every weekly check, the workflow **Maintain the library** opens every outside link (`tools/check_links.py`); its log lists dead and moved ones. `tools/check_words.py` lists words that no dictionary knows.
 
