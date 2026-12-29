@@ -111,6 +111,7 @@ beforeend
 beler
 bently
 bevelc
+bewarea
 bibtex
 bicoheren
 bicoherence
@@ -141,6 +142,8 @@ breguet
 brinell
 brinelling
 brito
+brug
+bruggie
 brushless
 bspc
 btype
@@ -428,6 +431,7 @@ filename
 filterpy
 finaldrive
 firtree
+flac
 flowlab
 flowmeasinst
 flowsheets
@@ -503,6 +507,7 @@ groupby
 gsup
 gudhi
 guet
+guqin
 gyrodrift
 gyrodynes
 gyroplanes
@@ -805,6 +810,7 @@ kidozh
 kilonewtons
 kimm
 kiwisolver
+klank
 knccez
 knosys
 kolmogorov
@@ -813,6 +819,7 @@ kpeters
 kriging
 kurtogram
 kvejxbg
+kvgarlic
 kymatio
 lacasa
 laminarity
@@ -913,6 +920,7 @@ mechmachtheory
 medk
 medoids
 mehran
+melanophrys
 memd
 mesi
 metadata
@@ -1087,6 +1095,7 @@ oubi
 oubo
 oubr
 overfit
+overfits
 overfitting
 overspeed
 overtemperature
@@ -1576,6 +1585,7 @@ vacd
 valuemax
 valuemin
 valuenow
+vanaf
 vanecrack
 vawt
 vecer

@@ -50,9 +50,9 @@ This table is the heart of the game, and useful outside it. No single measuremen
 
 ## Music
 
-The game brings its own background music: three pieces with a military mood (Night patrol, Convoy, Countdown) and three with a detective mood (Case file, Fingerprint, Cold case). "Fits the machine" chooses for you, and Countdown takes over in the last twelve minutes. Choose another piece or "Off" at the top of the game. On all other pages you find the same pieces under **Look**, "Background music".
+The game brings its own background music: three pieces with a military mood (Night patrol, Convoy, Countdown) and three with a detective mood (Case file, Fingerprint, Cold case). "Fits the machine" chooses for you, and Countdown takes over in the last twelve minutes. Choose another piece or "Off" at the top of the game. These six were composed for this site and are played by a program.
 
-All of it was composed for this site and is played by a program, without recordings.
+You can also play with any other piece from [Sounds of the world](#tools-sounds). If you tick "Only sounds without instruments" there, the game plays rain, sea or wind, and no fanfare at the end.
 
 ## What is real and what is not
 

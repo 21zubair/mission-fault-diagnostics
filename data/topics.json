@@ -2998,6 +2998,12 @@
      "related": {}
     },
     {
+     "id": "sounds",
+     "title": "Sounds of the world",
+     "words": "music background sound calm soothing halal without instruments nature rain sea wind birds oud guqin guitar continents Africa Asia Europe America Oceania licence",
+     "related": {}
+    },
+    {
      "id": "guide",
      "title": "A full study without code",
      "words": "guide instructions step by step no code no matlab no python feature selection sequence domain ablation study how to paper",

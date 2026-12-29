@@ -17,7 +17,8 @@ function choose() {
 
 /* ---------- music: a military or a detective piece that fits the machine, until the visitor chooses another or none ---------- */
 const FIT = { air: 'patrol', space: 'patrol', sea: 'convoy', land: 'convoy', energy: 'casefile', industry: 'fingerprint', home: 'coldcase' }; let tune = store.get('mfd-game-music', 'auto');
-const fits = (m, late) => tune !== 'auto' ? tune : late ? 'countdown' : ['tank', 'missile'].includes(m.id) ? 'convoy' : FIT[m.group] || 'casefile', music = (m, late) => { if (tune === 'off') return window.Music?.pause(); Look.tune.play(fits(m, late)).then(() => window.Music?.tense(late ? 1 : 0)); };
+const CALM = { air: 'trees', space: 'polar', sea: 'sea', land: 'rain', energy: 'brook', industry: 'rain', home: 'dawn' }; /* for visitors who want no instruments */
+const fits = (m, late) => tune !== 'auto' ? tune : Look.tune.pure ? CALM[m.group] || 'rain' : late ? 'countdown' : ['tank', 'missile'].includes(m.id) ? 'convoy' : FIT[m.group] || 'casefile', music = (m, late) => { if (tune === 'off') return window.Music?.pause(); Look.tune.play(fits(m, late)).then(() => window.Music?.tense(late ? 1 : 0)); };
 { const s = document.querySelector('#tune select'); s.innerHTML = '<option value="auto">Fits the machine</option>' + Look.tune.options() + '<option value="off">Off</option>'; s.value = tune; if (!s.value) s.value = tune = 'auto'; s.onchange = () => { tune = s.value; store.set('mfd-game-music', tune); if (G && G.on) music(G.m, !G.free && G.t > 48); else if (tune === 'auto' || tune === 'off') Look.tune.back(); else Look.tune.play(tune); }; }
 
 /* ---------- playing ---------- */
