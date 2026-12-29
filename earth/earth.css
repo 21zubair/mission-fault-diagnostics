@@ -3,6 +3,7 @@
 .bar{display:flex;align-items:center;gap:8px 26px;padding:0 18px;min-height:58px;border-bottom:1px solid var(--line);flex:none;position:relative;z-index:5;background:var(--bg)}.home{display:flex;align-items:center;gap:6px;color:var(--ink);text-decoration:none;font-weight:600;line-height:1.05;font-size:17px;min-height:44px;flex:none}.home svg{width:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.bar h1,[data-theme=stealth] .bar h1{font-size:24px;margin:0;line-height:1.1}[data-theme=stealth] .bar h1{font-size:30px}
 .earth main{position:relative;display:block;flex:1;min-height:0;overflow:hidden;background:#04060c}
 #map{position:absolute;inset:0;background:radial-gradient(1px 1px at 12% 22%,#fff9,#0000),radial-gradient(1px 1px at 78% 14%,#fff8,#0000),radial-gradient(1.4px 1.4px at 63% 81%,#fff9,#0000),radial-gradient(1px 1px at 31% 88%,#fff7,#0000),radial-gradient(1.4px 1.4px at 91% 62%,#fff8,#0000),radial-gradient(1px 1px at 46% 7%,#fff8,#0000),#04060c}
+#map.planet{background:#02050a}
 #wait{position:absolute;left:324px;right:0;top:46%;text-align:center;color:#dff3f2;font-size:18px;margin:0;pointer-events:none}
 #left,#info{position:absolute;top:14px;max-height:calc(100% - 28px);overflow-y:auto;background:color-mix(in srgb,var(--bg) 94%,transparent);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:16px;line-height:1.45}#left{left:14px;width:296px;display:grid;gap:12px}#info{right:14px;width:400px;padding:14px 18px 18px}
 #left p,#info p{margin:0}
