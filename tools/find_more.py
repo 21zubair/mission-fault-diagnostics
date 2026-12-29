@@ -16,10 +16,10 @@ BACK_FIRST, BACK, KEEP, KEEP_MAX = 900, 45, 1100, 600      # days: first run, la
 AGENT = "mission-fault-diagnostics (https://github.com/21zubair/mission-fault-diagnostics)"
 # What a title must name: a machine (from find_papers.py), and one of these.
 DATA = r"fault|diagnos|prognos|remaining useful life|\bRUL\b|condition monitoring|health|degradation|anomal|defect|failure|wear\b|run.to.failure|vibration|acoustic|scada|unbalance|imbalance|crack|pitting|spall"
-NOTDATA = (r"load[- ]bearing|bearing (joint|capacity|wall|ring gear drawing)|\bbat(s|ch)?\b|knee|\bhip\b|spin(e|al)|\bsoil|\bpiles?\b|foundation|blade in|natural vibration|vessel|heat pump|microbial|protein|gene\b|mouse|mice|human|patient|seism|"
-           r"battery|photovoltaic|solar|\bfish|insect|\bbird|muscle|cardi|vocal|tooth decay|dental|orthodon|heavy.duty truck tyre|child|gear hobbing|fishing gear|landing gear noise|logistics|freight|damping|damper|suppression|mitigat|aerodynamic|assembly robot")
+NOTDATA = (r"load[- ]bearing|(fe|graphite|water|gas|oil|iron|coal|sand|al|co2)-bearing|gouge|fault zone|clay|mineral|bibliometric|\bqa\b|bearing (joint|capacity|wall|ring gear drawing)|\bbat(s|ch)?\b|knee|\bhip\b|spin(e|al)|\bsoil|\bpiles?\b|foundation|blade in|natural vibration|vessel|heat pump|microbial|protein|gene\b|mouse|mice|human|patient|seism|"
+           r"battery|photovoltaic|solar|\bfish|insect|\bbird|muscle|cardi|vocal|tooth decay|dental|orthodon|heavy.duty truck tyre|child|gear hobbing|fishing gear|landing gear noise|logistics|freight|damping|damper|attitude|hydrate|grid.forming|loosening of dental|converter fault|suppression|mitigat|aerodynamic|assembly robot")
 # Files that belong to a paper (results, code), not recordings of a machine
-EXTRA = r"reproduc|frozen|study package|processed|predictive analytics|comprehensive|spectral contrast|supplement|supporting information|\bcodes?\b|scripts?\b|results|audit|protocol|figures?\b|source data for|data for a publication|package|benchmark results|neural networks? for|transfer learning|a review|survey|framework|approach|method for|toward|: [a-z]+ing [a-z]+ (in|of) "
+EXTRA = r"reproduc|replicat|experiment outputs|analysis outputs|supporting data|latency|decisions and|transformer with|transformer network|enabled framework|optimizing|sparse domain|learning$|sensor fusion$|re-evaluation|benchmark arrays|disentangle|emulator|frozen|study package|processed|predictive analytics|comprehensive|spectral contrast|supplement|supporting information|\bcodes?\b|scripts?\b|results|audit|protocol|figures?\b|source data for|data for a publication|package|benchmark results|neural networks? for|transfer learning|a review|survey|framework|approach|method for|toward|: [a-z]+ing [a-z]+ (in|of) "
 ISSUES = {"Machines": "https://www.mdpi.com/journal/machines/special_issues?page_no={}"}
 CALL = r"fault|diagnos|prognos|condition monitoring|health (monitoring|management)|predictive maintenance|reliab|rotating|vibration|machine(ry)? (dynamics|monitoring)|maintenance"
 NOTCALL = r"public health|medical|clinical|cancer|disease|nurs|patient|software reliab|dependab|cyber|network(s|ing)? (and|security)|human reliab|mental|health ?care|hospital"
@@ -56,6 +56,9 @@ def allowed(url):
     return r.can_fetch(AGENT, url)
 
 
+clean = lambda s: ap.plain(s).strip().strip('"“”').strip()
+
+
 def wanted(title):
     return not fp.hit(NOTDATA, title) and not fp.hit(fp.NOT, title) and fp.hit("|".join(fp.MACHINE.values()) + "|" + fp.GENERAL, title) and fp.hit(DATA, title)
 
@@ -81,7 +84,7 @@ def zenodo(words, since):
     q = urllib.parse.urlencode({"q": f"title:({words}) AND created:[{since} TO *]", "type": "dataset", "sort": "mostrecent", "size": 25})
     for h in json.loads(get("https://zenodo.org/api/records?" + q))["hits"]["hits"]:
         m = h["metadata"]
-        yield dict(title=ap.plain(m["title"]), by=people([c["name"] for c in m.get("creators", [])]), url="https://doi.org/" + h["doi"], date=h["created"][:10],
+        yield dict(title=clean(m["title"]), by=people([c["name"] for c in m.get("creators", [])]), url="https://doi.org/" + h["doi"], date=h["created"][:10],
                    at="Zenodo", licence=licence((m.get("license") or {}).get("id")), mb=round(sum(f.get("size", 0) for f in h.get("files", [])) / 1e6, 1))
 
 
@@ -92,7 +95,7 @@ def datacite(words, since):
         if not a.get("titles"):
             continue
         pub, right = a.get("publisher") or "", (a.get("rightsList") or [{}])[0]
-        yield dict(title=ap.plain(a["titles"][0].get("title") or ""), by=people([c.get("name") or c.get("familyName") for c in a.get("creators") or []]), url="https://doi.org/" + r["id"].lower(),
+        yield dict(title=clean(a["titles"][0].get("title") or ""), by=people([c.get("name") or c.get("familyName") for c in a.get("creators") or []]), url="https://doi.org/" + r["id"].lower(),
                    date=a["created"][:10], at=pub.get("name", "") if isinstance(pub, dict) else pub, licence=licence(right.get("rightsIdentifier") or right.get("rights")), mb=0)
 
 
@@ -116,7 +119,9 @@ def merge_data(old, found, known, today):
         urls.add(d["url"].lower()); names.add(key(d["title"]))
         fresh.append(dict(d, machines=[m for m, p in fp.MACHINE.items() if fp.hit(p, d["title"])][:4], extra=fp.hit(EXTRA, d["title"]), found=today.isoformat()))
     limit = (today - datetime.timedelta(KEEP)).isoformat()
-    return sorted((d for d in old + fresh if d["date"] >= limit and d["url"].lower() not in known), key=lambda d: (d["date"], d["title"]), reverse=True)[:KEEP_MAX], fresh
+    for d in old:                          # when the word lists change, older entries are judged again
+        d["title"] = clean(d["title"]); d["extra"] = fp.hit(EXTRA, d["title"])
+    return sorted((d for d in old + fresh if d["date"] >= limit and d["url"].lower() not in known and wanted(d["title"]) and d["at"] != "Unpublished"), key=lambda d: (d["date"], d["title"]), reverse=True)[:KEEP_MAX], fresh
 
 
 def date(s):
@@ -180,7 +185,13 @@ def more(doc, known_data, known_calls, today, say=print, pause=3):
     say(f"Datasets: {len(new)} new, {len(data)} listed.")
     for d in new[:60]:
         say(f" + {d['date']} {d['at']} | {d['title'][:140]}{' (material of a paper)' if d['extra'] else ''}")
-    wiki = lambda w: wikicfp(fetch("http://www.wikicfp.com/cfp/servlet/tool.search?" + urllib.parse.urlencode({"q": w, "year": "f"})))
+    def wiki(w):
+        page = fetch("http://www.wikicfp.com/cfp/servlet/tool.search?" + urllib.parse.urlencode({"q": w, "year": "f"}))
+        L = list(wikicfp(page))
+        if not L:                          # helps to repair the reading when the site changes its form
+            i = page.find("showcfp")
+            say(f"   WikiCFP sent {len(page)} characters, {page.count('showcfp')} events: {' '.join(page[max(0, i - 300):i + 700].split())}")
+        return L
     jobs = [(f"WikiCFP, {w}", lambda w=w: wiki(w)) for w in ("fault diagnosis", "condition monitoring", "prognostics", "reliability")] + \
            [(f"{j}, page {i}", lambda j=j, u=u, i=i: issues(fetch(u.format(i)), j, "https://www.mdpi.com")) for j, u in ISSUES.items() for i in range(1, 7)]
     calls, new = merge_calls(calls, ask(jobs, say, pause), known_calls, today)

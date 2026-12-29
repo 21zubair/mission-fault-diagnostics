@@ -9881,7 +9881,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "MCC5-THU analysis and code: Supplementary Archives S1–S3 for \"The Role of Window Selection in Time–Order Fusion for Intelligent Gearbox Fault Diagnosis under Variable Speed and Load\"",
+   "title": "MCC5-THU analysis and code: Supplementary Archives S1–S3 for \"The Role of Window Selection in Time–Order Fusion for Intelligent Gearbox Fault Diagnosis under Variable Speed and Load",
    "by": "Nguyen, Do, Vu",
    "url": "https://doi.org/10.5281/zenodo.25693116",
    "date": "2026-12-28",
@@ -9937,21 +9937,6 @@
    "found": "2026-12-29"
   },
   {
-   "title": "Simulation models, code and test data: post-fault drivetrain loads of a grid-forming Type-IV wind turbine",
-   "by": "Kusumawardana, Habibi",
-   "url": "https://doi.org/10.5281/zenodo.25633491",
-   "date": "2026-12-25",
-   "at": "Zenodo",
-   "licence": "CC BY-4.0",
-   "mb": 0,
-   "machines": [
-    "gearbox",
-    "wind-turbine"
-   ],
-   "extra": true,
-   "found": "2026-12-29"
-  },
-  {
    "title": "MACHINE LEARNING-BASED FAULT DIAGNOSIS AND PREDICTIVE ANALYTICS FOR IMPROVING THE PERFORMANCE OF CRITICAL INDUSTRIAL MACHINERY IN SAUDI ARABIAS OIL AND GAS INDUSTRY",
    "by": "Shafique",
    "url": "https://doi.org/10.21474/IJAR01/24678",
@@ -9978,20 +9963,6 @@
     "rotor"
    ],
    "extra": false,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Simulation data and code for connectome-based aircraft attitude control under structural vibration and rotor faults",
-   "by": "Xu",
-   "url": "https://doi.org/10.17632/fxxx4mcwmw.1",
-   "date": "2026-12-22",
-   "at": "Mendeley Data",
-   "licence": "",
-   "mb": 0,
-   "machines": [
-    "rotor"
-   ],
-   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -10061,7 +10032,7 @@
    "machines": [
     "bearing"
    ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -10189,7 +10160,7 @@
    "machines": [
     "rotor"
    ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -10300,7 +10271,7 @@
    "machines": [
     "bearing"
    ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -10506,7 +10477,7 @@
    "machines": [
     "bearing"
    ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -10520,7 +10491,7 @@
    "machines": [
     "bearing"
    ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -10580,7 +10551,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "Code and data for \"Audio Representations and Noise Augmentation for Cross-Motor BLDC Fault Classification: Robustness and False-Alarm Trade-offs\"",
+   "title": "Code and data for \"Audio Representations and Noise Augmentation for Cross-Motor BLDC Fault Classification: Robustness and False-Alarm Trade-offs",
    "by": "Ayar",
    "url": "https://doi.org/10.5281/zenodo.23961747",
    "date": "2026-11-04",
@@ -10707,7 +10678,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"Measured Latency and Energy of 144 INT8 Bearing-Fault Networks on an ESP32-S3 with Calibrated INA219 Profiling\"",
+   "title": "Measured Latency and Energy of 144 INT8 Bearing-Fault Networks on an ESP32-S3 with Calibrated INA219 Profiling",
    "by": "Gupta",
    "url": "https://doi.org/10.21227/fhr8-rd61",
    "date": "2026-10-18",
@@ -10717,7 +10688,7 @@
    "machines": [
     "bearing"
    ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -10749,7 +10720,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "Supplementary and Reproducibility Materials for \"Evaluation Granularity in Motor-Current Bearing Fault Diagnosis\"",
+   "title": "Supplementary and Reproducibility Materials for \"Evaluation Granularity in Motor-Current Bearing Fault Diagnosis",
    "by": "Yalcin, Aydin",
    "url": "https://doi.org/10.5281/zenodo.23285175",
    "date": "2026-10-10",
@@ -10759,20 +10730,6 @@
    "machines": [
     "bearing",
     "motor"
-   ],
-   "extra": true,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Data and Code for “Acoustic Pathway Transition Identifies Critical Cementation Loss Associated with Mechanical Degradation in Hydrate-Bearing Sand during Depressurization”",
-   "by": "Zhou, Zhou, Wu",
-   "url": "https://doi.org/10.6084/m9.figshare.32586435.v5",
-   "date": "2026-10-09",
-   "at": "figshare",
-   "licence": "CC BY-4.0",
-   "mb": 0,
-   "machines": [
-    "bearing"
    ],
    "extra": true,
    "found": "2026-12-29"
@@ -10831,7 +10788,7 @@
     "gearbox",
     "wind-turbine"
    ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -10901,7 +10858,7 @@
    "machines": [
     "bearing"
    ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -10915,7 +10872,7 @@
    "machines": [
     "rotor"
    ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -11017,7 +10974,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "Simulation code and generated datasets for \"Physics-Guided Sparse Domain Adaptation for Rotor Fault-Severity Estimation and Remaining Useful Life Prognostics\"",
+   "title": "Simulation code and generated datasets for \"Physics-Guided Sparse Domain Adaptation for Rotor Fault-Severity Estimation and Remaining Useful Life Prognostics",
    "by": "Kant",
    "url": "https://doi.org/10.17632/fzst734cks.1",
    "date": "2026-09-01",
@@ -11071,6 +11028,18 @@
    "found": "2026-12-29"
   },
   {
+   "title": "Multi-Speed Raw Triaxial Vibration Dataset for Rotating Machinery",
+   "by": "Cardoso",
+   "url": "https://doi.org/10.21227/4a36-r029",
+   "date": "2026-08-25",
+   "at": "IEEE DataPort",
+   "licence": "CC BY-4.0",
+   "mb": 0,
+   "machines": [],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
    "title": "LIMAN-C: Three-Phase Induction-Motor Current Measurements under Multiple Fault and Load Conditions",
    "by": "Khizhik, Ali, Ryzhikov",
    "url": "https://doi.org/10.17632/kccmrf3864.1",
@@ -11081,18 +11050,6 @@
    "machines": [
     "motor"
    ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "\"Multi-Speed Raw Triaxial Vibration Dataset for Rotating Machinery\"",
-   "by": "Cardoso",
-   "url": "https://doi.org/10.21227/4a36-r029",
-   "date": "2026-08-25",
-   "at": "IEEE DataPort",
-   "licence": "CC BY-4.0",
-   "mb": 0,
-   "machines": [],
    "extra": false,
    "found": "2026-12-29"
   },
@@ -11184,7 +11141,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"Data used to develop a pre-deployment reliability audit framework for bearing fault diagnosis models\"",
+   "title": "Data used to develop a pre-deployment reliability audit framework for bearing fault diagnosis models",
    "by": "Tian",
    "url": "https://doi.org/10.21227/xa3e-1h70",
    "date": "2026-07-17",
@@ -11222,20 +11179,6 @@
    "machines": [
     "bearing",
     "motor"
-   ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Bibliometric AI-Based Vibration Analysis for Pump and Rotating Machinery Monitoring: Global Research Trends and Themes from 1989 to 2026",
-   "by": "Khalid",
-   "url": "https://doi.org/10.17632/9m4njg7m82.1",
-   "date": "2026-07-12",
-   "at": "Mendeley Data",
-   "licence": "",
-   "mb": 0,
-   "machines": [
-    "pump"
    ],
    "extra": false,
    "found": "2026-12-29"
@@ -11325,34 +11268,6 @@
    "found": "2026-12-29"
   },
   {
-   "title": "Deformation and electrical conductivity of graphite-bearing fault gouge from the Longmenshan fault zone",
-   "by": "Guo",
-   "url": "https://doi.org/10.5281/zenodo.20725090",
-   "date": "2026-06-17",
-   "at": "Zenodo",
-   "licence": "CC BY-4.0",
-   "mb": 0,
-   "machines": [
-    "bearing"
-   ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Data and Code for “Acoustic Pathway Transition Identifies Critical Cementation Loss Associated with Mechanical Degradation in Hydrate-Bearing Sand during Depressurization-Induced Dissociation”",
-   "by": "Zhou, Zhou, Wu",
-   "url": "https://doi.org/10.6084/m9.figshare.32586435.v3",
-   "date": "2026-06-17",
-   "at": "figshare",
-   "licence": "CC BY-4.0",
-   "mb": 0,
-   "machines": [
-    "bearing"
-   ],
-   "extra": true,
-   "found": "2026-12-29"
-  },
-  {
    "title": "bearing fault diagnosis cwru results",
    "by": "mdsajjadullah",
    "url": "https://huggingface.co/datasets/mdsajjadullah/bearing-fault-diagnosis-cwru-results",
@@ -11395,7 +11310,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"Bearing Fault L Dataset\"",
+   "title": "Bearing Fault L Dataset",
    "by": "Liang",
    "url": "https://doi.org/10.21227/9r03-5q43",
    "date": "2026-05-20",
@@ -11465,7 +11380,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"QIT-Bearing: A Multi-Sensor Bearing Fault Dataset Under Variable Working Conditions\"",
+   "title": "QIT-Bearing: A Multi-Sensor Bearing Fault Dataset Under Variable Working Conditions",
    "by": "Wang",
    "url": "https://doi.org/10.21227/b2et-hc48",
    "date": "2026-04-28",
@@ -11562,20 +11477,6 @@
    "found": "2026-12-29"
   },
   {
-   "title": "Formation of hydroxyl radical mediated by oxygenation of reduced Fe-bearing aluminosilicate clay minerals: Implications for straw degradation",
-   "by": "张 存昊",
-   "url": "https://doi.org/10.17632/dkkbv9mpn4.1",
-   "date": "2026-04-06",
-   "at": "Mendeley Data",
-   "licence": "",
-   "mb": 0,
-   "machines": [
-    "bearing"
-   ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
    "title": "nasa turbofan degradation FD001",
    "by": "Samvik",
    "url": "https://huggingface.co/datasets/Samvik/nasa_turbofan_degradation_FD001",
@@ -11633,6 +11534,20 @@
    "found": "2026-12-29"
   },
   {
+   "title": "Experimental Video for Causal Feature Graph Learning for Domain Generalization in Axial Piston Pump Fault Diagnosis",
+   "by": "Liang, Gao, Yang",
+   "url": "https://doi.org/10.21227/46qn-kg56",
+   "date": "2026-03-16",
+   "at": "IEEE DataPort",
+   "licence": "CC BY-4.0",
+   "mb": 0,
+   "machines": [
+    "pump"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
    "title": "Experimental Vibration Dataset for Rolling Bearing Outer Race Fault Diagnosis under Variable Load Conditions",
    "by": "santos, Souto, Duarte",
    "url": "https://doi.org/10.17632/95ybrwzhm8",
@@ -11642,20 +11557,6 @@
    "mb": 0,
    "machines": [
     "bearing"
-   ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "\"Experimental Video for Causal Feature Graph Learning for Domain Generalization in Axial Piston Pump Fault Diagnosis\"",
-   "by": "Liang, Gao, Yang",
-   "url": "https://doi.org/10.21227/46qn-kg56",
-   "date": "2026-03-16",
-   "at": "IEEE DataPort",
-   "licence": "CC BY-4.0",
-   "mb": 0,
-   "machines": [
-    "pump"
    ],
    "extra": false,
    "found": "2026-12-29"
@@ -11745,6 +11646,20 @@
    "found": "2026-12-29"
   },
   {
+   "title": "Example Dataset of Five Typical Fault Types in Industrial Rotor Systems",
+   "by": "Wang",
+   "url": "https://doi.org/10.21227/1p64-7m10",
+   "date": "2026-02-10",
+   "at": "IEEE DataPort",
+   "licence": "CC BY-4.0",
+   "mb": 0,
+   "machines": [
+    "rotor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
    "title": "A multi-condition acoustic dataset of ball bearings for fault diagnosis-normal bearing",
    "by": "Xu, Wang, Huang",
    "url": "https://doi.org/10.17632/j99rf8rsrz",
@@ -11759,21 +11674,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"Example Dataset of Five Typical Fault Types in Industrial Rotor Systems\"",
-   "by": "Wang",
-   "url": "https://doi.org/10.21227/1p64-7m10",
-   "date": "2026-02-10",
-   "at": "IEEE DataPort",
-   "licence": "CC BY-4.0",
-   "mb": 0,
-   "machines": [
-    "rotor"
-   ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "\"Fault Diagnosis Method Using Feature Fusion of Geometric Properties in Compressor Indicator Diagrams\"",
+   "title": "Fault Diagnosis Method Using Feature Fusion of Geometric Properties in Compressor Indicator Diagrams",
    "by": "li",
    "url": "https://doi.org/10.21227/5y2e-m067",
    "date": "2026-01-12",
@@ -11889,7 +11790,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"High-Speed Bearing Fault Dataset\"",
+   "title": "High-Speed Bearing Fault Dataset",
    "by": "Chen, Jiao",
    "url": "https://doi.org/10.21227/bbfq-6451",
    "date": "2025-11-26",
@@ -11917,7 +11818,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"An Uncertainty-Aware Combined Multistable Stochastic Resonance Bayesian Neural Network for Gearbox Fault Diagnosis in Noisy Envi\"",
+   "title": "An Uncertainty-Aware Combined Multistable Stochastic Resonance Bayesian Neural Network for Gearbox Fault Diagnosis in Noisy Envi",
    "by": "Qin",
    "url": "https://doi.org/10.21227/gr74-3659",
    "date": "2025-11-11",
@@ -11931,7 +11832,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "Minimal runnable package for “An Interpretable Vibration-Enhanced BRB Model for Rolling Bearing Fault Diagnosis”",
+   "title": "Minimal runnable package for “An Interpretable Vibration-Enhanced BRB Model for Rolling Bearing Fault Diagnosis",
    "by": "Fan",
    "url": "https://doi.org/10.6084/m9.figshare.30574868",
    "date": "2025-11-09",
@@ -11973,7 +11874,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"Bearing Fault Prediction Dataset\"",
+   "title": "Bearing Fault Prediction Dataset",
    "by": "Wang",
    "url": "https://doi.org/10.21227/9bwp-d534",
    "date": "2025-10-01",
@@ -11987,7 +11888,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "The WEICan Data used in the paper \"An accumulation method for early fault warning and its application to wind turbine systems\"",
+   "title": "The WEICan Data used in the paper \"An accumulation method for early fault warning and its application to wind turbine systems",
    "by": "Ding, Sheng, Rodgers",
    "url": "https://doi.org/10.5281/zenodo.17109803",
    "date": "2025-09-13",
@@ -12085,10 +11986,24 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"EV Starter Motor Fault Detection Using DWT Skewness and Kurtosis\"",
+   "title": "EV Starter Motor Fault Detection Using DWT Skewness and Kurtosis",
    "by": "Ganguly, Chattopadhyay",
    "url": "https://doi.org/10.21227/r41x-k977",
    "date": "2025-07-03",
+   "at": "IEEE DataPort",
+   "licence": "CC BY-4.0",
+   "mb": 0,
+   "machines": [
+    "motor"
+   ],
+   "extra": false,
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Three Phase Induction Motor Stator Fault Data",
+   "by": "GOH",
+   "url": "https://doi.org/10.21227/0kwj-g017",
+   "date": "2025-06-26",
    "at": "IEEE DataPort",
    "licence": "CC BY-4.0",
    "mb": 0,
@@ -12141,20 +12056,6 @@
    "found": "2026-12-29"
   },
   {
-   "title": "\"Three Phase Induction Motor Stator Fault Data\"",
-   "by": "GOH",
-   "url": "https://doi.org/10.21227/0kwj-g017",
-   "date": "2025-06-26",
-   "at": "IEEE DataPort",
-   "licence": "CC BY-4.0",
-   "mb": 0,
-   "machines": [
-    "motor"
-   ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
    "title": "Fault Identification Technology of Wind Turbine Blade Damage Sound Source Localization and Multimodal Data Fusion Based on Voiceprint Monitoring",
    "by": "Wang",
    "url": "https://doi.org/10.6084/m9.figshare.29400839.v1",
@@ -12169,7 +12070,7 @@
    "found": "2026-12-29"
   },
   {
-   "title": "Supporting Data and Code for \"The Influence of Rotor-Stator Contact on the Nonlinear Vibration of an Asymmetrical Rotor\"",
+   "title": "Supporting Data and Code for \"The Influence of Rotor-Stator Contact on the Nonlinear Vibration of an Asymmetrical Rotor",
    "by": "Fasihi",
    "url": "https://doi.org/10.18150/d9enwt",
    "date": "2025-06-22",
@@ -12194,35 +12095,7 @@
     "wind-turbine",
     "rotor"
    ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "cwru bearing fault qa 128",
-   "by": "wutZYH",
-   "url": "https://huggingface.co/datasets/wutZYH/cwru-bearing-fault-qa-128",
-   "date": "2025-05-28",
-   "at": "Hugging Face",
-   "licence": "",
-   "mb": 0,
-   "machines": [
-    "bearing"
-   ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "cwru bearing fault qa",
-   "by": "wutZYH",
-   "url": "https://huggingface.co/datasets/wutZYH/cwru-bearing-fault-qa",
-   "date": "2025-05-23",
-   "at": "Hugging Face",
-   "licence": "",
-   "mb": 0,
-   "machines": [
-    "bearing"
-   ],
-   "extra": false,
+   "extra": true,
    "found": "2026-12-29"
   },
   {
@@ -12358,20 +12231,6 @@
    "found": "2026-12-29"
   },
   {
-   "title": "Exemplary simulated vibration signals corresponding to increasing bearing damage",
-   "by": "Kuzio, Żuławiński, Agnieszka",
-   "url": "https://doi.org/10.13140/rg.2.2.15272.89606",
-   "date": "2025-02-15",
-   "at": "Unpublished",
-   "licence": "",
-   "mb": 0,
-   "machines": [
-    "bearing"
-   ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
    "title": "Dataset of Vibration, Temperature, and Speed Measurements for Spherical Roller Bearings with Single, Dual, and Multi-Bearing Defects Under Variable Loads and Speeds",
    "by": "Di Maggio, Giorio, Delprete",
    "url": "https://doi.org/10.5281/zenodo.14856938",
@@ -12381,20 +12240,6 @@
    "mb": 0,
    "machines": [
     "bearing"
-   ],
-   "extra": false,
-   "found": "2026-12-29"
-  },
-  {
-   "title": "vibration with local damage in two stage gearbox",
-   "by": "Zimroz",
-   "url": "https://doi.org/10.13140/rg.2.2.27282.36808",
-   "date": "2025-02-11",
-   "at": "Unpublished",
-   "licence": "",
-   "mb": 0,
-   "machines": [
-    "gearbox"
    ],
    "extra": false,
    "found": "2026-12-29"
