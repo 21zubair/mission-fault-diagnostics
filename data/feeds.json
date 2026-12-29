@@ -183,10 +183,10 @@
  },
  {
   "id": "hy",
-  "n": "Hydro Review",
+  "n": "Renewable Energy World",
   "k": "trade",
   "m": "power",
-  "u": "https://www.hydroreview.com/feed/"
+  "u": "https://www.renewableenergyworld.com/feed/"
  },
  {
   "id": "qw",
@@ -203,25 +203,11 @@
   "u": "https://www.plantengineering.com/feed/"
  },
  {
-  "id": "ef",
-  "n": "Efficient Plant",
-  "k": "trade",
-  "m": "plant",
-  "u": "https://www.efficientplantmag.com/feed/"
- },
- {
   "id": "mw",
   "n": "Maintworld",
   "k": "trade",
   "m": "plant",
-  "u": "https://www.maintworld.com/rss"
- },
- {
-  "id": "en",
-  "n": "The Engineer",
-  "k": "trade",
-  "m": "plant",
-  "u": "https://www.theengineer.co.uk/rss"
+  "u": "https://maintworld.com/feed/"
  },
  {
   "id": "rj",
@@ -229,20 +215,6 @@
   "k": "trade",
   "m": "road",
   "u": "https://www.railjournal.com/feed/"
- },
- {
-  "id": "gr",
-  "n": "Global Railway Review",
-  "k": "trade",
-  "m": "road",
-  "u": "https://www.globalrailwayreview.com/feed/"
- },
- {
-  "id": "pi",
-  "n": "Process Industry Informer",
-  "k": "trade",
-  "m": "chem",
-  "u": "https://www.processindustryinformer.com/feed/"
  },
  {
   "id": "ne",

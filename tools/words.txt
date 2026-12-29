@@ -251,6 +251,7 @@ corrmap
 coulombic
 coupf
 coupm
+courseplan
 crackgrowth
 crazypad
 crit

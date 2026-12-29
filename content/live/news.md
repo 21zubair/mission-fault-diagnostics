@@ -8,15 +8,16 @@ Fresh headlines about machines of every kind: turbines, factories, reactors, chi
 
 | Machines | Sources |
 |---|---|
-| Rotating machines, factories | Reliable Plant, Machinery Lubrication, Power Transmission Engineering, ScienceDaily, MIT News |
-| Power and energy | POWER Magazine, pv magazine, Energy-Storage.news, Windpower Engineering, Hydro Review, IEEE Spectrum |
-| Nuclear | World Nuclear News, the International Atomic Energy Agency, the US Nuclear Regulatory Commission |
-| Chemistry | Chemical Engineering, Processing Magazine, and the US Chemical Safety Board, which investigates accidents |
+| Rotating machines, factories | ScienceDaily, MIT News, Plant Engineering, Maintworld |
+| Power and energy | POWER Magazine, pv magazine, Energy-Storage.news, IEEE Spectrum, Renewable Energy World |
+| Nuclear | World Nuclear News, IAEA, Neutron Bytes |
+| Chemistry | Chemical Engineering |
 | Electronics | IEEE Spectrum, EE Times |
 | Quantum | The Quantum Insider, Quantum Computing Report, Physics World |
 | Robots | IEEE Spectrum, The Robot Report, Robotics and Automation News |
-| Cars, trains, ships | Electrek, RailTech, Railway Gazette, Marine Insight, Splash247 |
-| Aircraft | Simple Flying, AeroTime, Leeham News, Flightradar24, EASA, NASA, and the [airworthiness directives](https://www.federalregister.gov/) of the FAA |
+| Cars and trains | Electrek, International Railway Journal |
+| Ships | Marine Insight, Splash247 |
+| Aircraft | Simple Flying, AeroTime, Leeham News, Flightradar24, EASA, NASA Aeronautics, MIT News, and the [airworthiness directives](https://www.federalregister.gov/) of the FAA |
 | Space | [Spaceflight News API](https://www.spaceflightnewsapi.net/) and [Launch Library 2](https://thespacedevs.com/llapi) |
 | New papers | [Crossref](https://www.crossref.org/), searched every night for each kind of machine |
 

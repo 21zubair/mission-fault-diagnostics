@@ -53,7 +53,7 @@ T Manual, close slowly, block the air, let the pressure out on both sides
 N Never loosen the packing or the bonnet while there is pressure in the pipe
 L multi-monitoring signals-map physics-obstacles
 W valve, stiction, control loop
-d DAMADICS actuator benchmark | http://diag.mchtr.pw.edu.pl/damadics/ | Real and simulated data of three control valves in a sugar factory with 19 described faults
+d DAMADICS actuator benchmark | https://iair.mchtr.pw.edu.pl/Damadics | Real and simulated data of three control valves in a sugar factory with 19 described faults
 - plug | Plug and seat | moves a millimetre at a time | flow 0.5 liquid rushes through the gap | The gap between plug and seat decides the flow. Its shape makes the flow grow evenly with the travel. | kv 25 4 1 ; leak 3 4 1000 | Sand or bubbles eat the edge; it leaks when closed. | Flow at zero position, a hiss above 20 kHz at the closed valve, more travel for the same flow.
 - stem | Stem and packing | sticks and slips | click 0.1 the stem jumps | The packing keeps the liquid in. If it is too tight, the stem sticks and then jumps: stiction. | ram 1 0.012 | Friction grows because the packing was tightened or has dried. | The position stands still while the order rises, then jumps. The loop swings in a steady rhythm.
 - diaphragm | Diaphragm and spring | breathes with every order | flow 0.2 air moves in and out | Air pushes on a rubber disc against a spring. If the air fails, the spring moves the valve to its safe side. | ram 2 0.35 | The rubber hardens and tears; the spring breaks. | More air is used, the valve moves slowly, and it no longer reaches the end.
@@ -236,7 +236,7 @@ T Lower heating and current slowly together; let the coils and the wall cool bef
 N Never enter the hall while the coils carry current
 L learning-deep-learning ai-reinforcement ai-explainable
 W fusion, tokamak, disruption, plasma
-d MAST data of the UK fusion laboratory | https://mastapp.site/ | Open data of thousands of plasma pulses of the MAST tokamak
+d MAST data of the UK fusion laboratory | https://ukaea.github.io/fair-mast/ | Open data of thousands of plasma pulses of the MAST tokamak
 - plasma | Plasma | swings thousands of times a second | hum 5000 waves run around the ring | Gas so hot that electrons and nuclei part. The magnetic field leads it around the ring. | mag 5.3 | A disruption: the plasma loses its heat in milliseconds and its current a moment later. | Rotating waves slow down and lock, radiation rises, density comes near its limit. Neural networks warn tens of milliseconds before.
 - tfcoils | Toroidal field coils | steady field | hum 50 power supply | They make the strong field along the ring. The new machines use superconductors at 4 K. | mag 11.8 ; carnot 4.5 300 | A quench: one spot gets warm, loses its superconductivity and heats up more. | A voltage of some hundred millivolts where there should be none. The energy is then led out within seconds.
 - divertor | Divertor | glows at every pulse | flow 30 cooling water | Tungsten tiles take the heat and the exhaust. | duty 100 120 4200 ; coffin 700 500 2 | Cracked or melted tiles, a leaking cooling pipe. | Infrared cameras, water traces in the vacuum.
@@ -288,7 +288,7 @@ N Never charge a cell that is frozen, swollen or was once empty to zero; never o
 L prognosis-rul prognosis-models learning-machine-learning
 W battery, lithium, state of health
 d Fast-charging data of 124 cells | https://doi.org/10.1038/s41560-019-0356-8 | Severson and others, 2019: cells cycled until failure, for predicting life from the first 100 cycles
-d NASA battery data | https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/ | Small cells charged and discharged until they lost 30 percent, with impedance
+d NASA battery data | https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/ | Small cells charged and discharged until they lost 30 percent, with impedance
 - cells | Cells | one cycle a day | quiet 0 | Lithium moves between two layers and stores energy. | pack 60 3.7 96 ; fade 0.45 1000 ; ohm 220 1.2 | A skin grows on the graphite and eats lithium. Metal needles can grow when it is charged cold and fast. | Less charge between the same two voltages; the peaks of dQ/dV move and shrink.
 - busbars | Bars and welds | shaken on every road | quiet 0 | Copper and aluminium bars join the cells. | ohm 220 0.1 | A cracked weld heats up. | One group shows a larger voltage drop under load; a warm spot in the infrared picture.
 - cooling | Cooling plate | pump runs with load | flow 50 coolant flows | Keeps the cells between 20 and 40 °C and close to each other. | duty 0.15 5 3500 | Blocked channel, air, a leak. | The difference between the warmest and the coldest cell grows.
@@ -364,7 +364,7 @@ T Pulses off, main contact open, wait until the capacitors are empty, and measur
 N Never touch the bars after switching off before the voltage was measured
 L prognosis-models prognosis-life learning-comparison
 W IGBT, inverter, power electronics
-d NASA IGBT accelerated ageing | https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/ | Transistors aged with heat until they failed, with currents and voltages
+d NASA IGBT accelerated ageing | https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/ | Transistors aged with heat until they failed, with currents and voltages
 - chip | Chips | 10,000 times a second | hum 10000 it switches | They open and close the way of the current. Each time a little energy becomes heat. | loss 10 45 ; junction 60 450 0.12 | Too hot, too much voltage, a gate that ages. | The voltage in the open state and the gate threshold drift.
 - wires | Bond wires | bend with every load change | quiet 0 | Aluminium wires thinner than a millimetre carry the current to the chip. | coffin 80 40 5 | They lift off the chip, one after the other. | The voltage in the open state jumps up in small steps. Five percent more is the usual limit.
 - solder | Solder layers | stretch with every load change | quiet 0 | Hold the chip and bring the heat down. | coffin 60 30 2.5 ; junction 60 450 0.15 | Cracks grow from the edge, and the heat finds less way. | The thermal resistance rises. Twenty percent more is the usual limit.

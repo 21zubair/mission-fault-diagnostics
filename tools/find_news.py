@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 FEEDS = json.loads((Path(__file__).resolve().parent.parent / "data/feeds.json").read_text(encoding="utf-8"))
+NOT = re.compile(r"vacanc|job opening|we are hiring|webinar|sponsored|discount|giveaway|black friday|best .{0,30} deals", re.I)   # adverts and jobs
 KEEP, EACH = 45, 18      # days, headlines of one feed
 name = lambda e: e.tag.rsplit("}", 1)[-1]
 clean = lambda s: re.sub(r"\s+", " ", html.unescape(html.unescape(re.sub(r"<[^>]+>", "", s or "")))).strip()
@@ -54,7 +55,7 @@ def merge(old, new, now):
     out, seen = [], set()
     for t, u, d in sorted(new + old, key=lambda x: -x[2]):
         k = t.lower()[:70]
-        if k in seen or u in seen or not now - KEEP * 86400 < d < now + 86400:
+        if NOT.search(t) or k in seen or u in seen or not now - KEEP * 86400 < d < now + 86400:
             continue
         seen |= {k, u}; out.append([t, u, d])
     return out[:EACH]
