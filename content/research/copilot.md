@@ -8,7 +8,7 @@ Tell it your machine, your signals, your time and your aim. It suggests open que
 
 ## What it is, and what it is not
 
-It is **not** a chatbot with a language model. It matches your words with what this site has collected: [32 research gaps](#research-gaps), [122 data sets](#datasets-catalogue), the [newest papers](#research-latest) and the [calls for papers](#research-calls). So it cannot invent a paper. But it also cannot answer free questions, and it only knows English words.
+It is **not** a chatbot with a language model. It matches your words with what this site has collected: [research gaps](#research-gaps), [data sets](#datasets-catalogue), the [newest papers](#research-latest) and the [calls for papers](#research-calls). So it cannot invent a paper. But it also cannot answer free questions, and it only knows English words.
 
 - **Nothing that you write leaves your browser.** Your idea stays yours.
 - The order of the ideas comes from simple rules: aim, machine, signals, time, experience. It is a suggestion, not a judgement.
