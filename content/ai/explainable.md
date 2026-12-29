@@ -42,3 +42,9 @@ An explanation is useful when it matches physics. If the network looks at the li
 - Two methods can give two different explanations for one answer.
 - Features that depend on each other share or shift the credit.
 - Test an explanation: remove the marked part of the signal. If the answer does not change, the explanation was wrong.
+
+## What new methods have done so far
+
+[lab:progress kind=trust]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps).

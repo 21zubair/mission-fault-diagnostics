@@ -39,3 +39,9 @@ Recent studies in [the library](#research-library) measure this effect on well-k
 3. A simple physical baseline and a simple learning baseline.
 4. Same tuning budget for every method.
 5. Code, split files and seeds published.
+
+## What new methods have done so far
+
+[lab:progress kind=honest]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps).

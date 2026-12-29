@@ -22,3 +22,9 @@ A feature turns thousands of samples into one number. People have invented hundr
 2. Envelope: the first features that know the machine.
 3. Entropy at one scale, then its three extensions: [multiscale](#features-multiscale), [hierarchical](#features-hierarchical), [multivariate](#features-multivariate).
 4. [Build](#features-engineering), [choose](#features-selection) and [test](#features-list) your own set.
+
+## What new methods have done so far
+
+[lab:progress kind=features]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps). How window and noise change each feature: [parameter studies](#params-features).

@@ -37,7 +37,7 @@ These meanings follow the usual terms of the field, as in [Isermann 1997](https:
 | Condition-based | when a sign appears | long P–F interval | needs diagnosis |
 | Predictive | when the predicted life gets short | expensive machines | needs prognosis |
 
-[The hazard lab](#prognosis-reliability) shows with numbers when a schedule helps and when it does harm.
+All four with their price, and the whole way as a flowchart: [intelligent maintenance](#smart-overview). [The hazard lab](#prognosis-reliability) shows with numbers when a schedule helps and when it does harm.
 
 ## Where it is used
 

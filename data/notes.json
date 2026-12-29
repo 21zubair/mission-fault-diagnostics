@@ -1,0 +1,764 @@
+{
+ "agents-build": [
+  "Few tools, clear names, and a limit for the number of steps."
+ ],
+ "agents-idea": [
+  "An agent should call tools that calculate, not calculate in words.",
+  "Every step must be written down."
+ ],
+ "agents-newest": [
+  "Most of these papers are weeks old. Few have been repeated by others."
+ ],
+ "agents-team": [
+  "Copies of the same model make the same mistakes. Different tools help more."
+ ],
+ "agents-trust": [
+  "Let it read everything and change nothing until a person agrees.",
+  "Texts from outside can carry hidden orders."
+ ],
+ "ai-architectures": [
+  "A new design must beat a well-tuned old one, not a badly tuned one."
+ ],
+ "ai-explainable": [
+  "An explanation tells what the model used, not what is true.",
+  "Good sign: the line that an engineer would look for."
+ ],
+ "ai-physics": [
+  "Give the simple method the same knowledge, then compare.",
+  "A wrong equation makes the network wrong with certainty."
+ ],
+ "ai-quantum": [
+  "No advantage for fault diagnosis has been shown so far, as far as we know.",
+  "Ask: real quantum computer or simulation?"
+ ],
+ "ai-reinforcement": [
+  "Learning by trying needs a simulator. Nobody lets a real turbine fail a thousand times.",
+  "The costs that you set decide what it learns."
+ ],
+ "ai-twin": [
+  "A twin that is never compared with the machine is a film.",
+  "The gap between both is the measurement."
+ ],
+ "anatomy-tree": [
+  "Know the piece before you look for its fault."
+ ],
+ "code-start": [
+  "Run it once unchanged. Then change one thing."
+ ],
+ "course-start": [
+  "One machine goes with you through the whole course. Get to know it well."
+ ],
+ "datasets-catalogue": [
+  "Look at the licence before you publish.",
+  "Look whether whole bearings can be kept apart. This decides what your result can mean."
+ ],
+ "datasets-choose": [
+  "One set shows that a method works. Three sets show that it is not luck.",
+  "Begin with a small, clean one and end with one from a real plant."
+ ],
+ "datasets-fusion": [
+  "Fusion has helped only if it beats the best single sensor by more than the scatter."
+ ],
+ "datasets-heterogeneous": [
+  "First one clock and one scale, then learning.",
+  "Keep the raw data as they are."
+ ],
+ "datasets-match": [
+  "Advice from simple rules, not a test result."
+ ],
+ "datasets-multimodal": [
+  "Were all kinds recorded at the same moment? If not, you join two experiments."
+ ],
+ "datasets-multivariate": [
+  "Always show the best single channel beside the joint result."
+ ],
+ "datasets-new": [
+  "Found by a robot. Nobody has checked them yet."
+ ],
+ "engineering-map": [
+  "You need a little of each field, and one of them in depth."
+ ],
+ "features-atlas": [
+  "A feature that wins on one recording can lose on the next. Look at all columns.",
+  "Use the page as a list of ideas, not as a ranking."
+ ],
+ "features-borrowed": [
+  "An idea from another field needs a reason why it should fit a machine."
+ ],
+ "features-engineering": [
+  "Divide by the healthy value of the same machine. Often this helps more than a new feature."
+ ],
+ "features-entropy": [
+  "Entropy measures disorder, not damage. A fault can raise it or lower it.",
+  "Give all settings with every value: pattern length, tolerance, classes, window.",
+  "Compare several entropies with the same effort."
+ ],
+ "features-envelope": [
+  "The strongest evidence for a bearing, because it names the part.",
+  "Allow one to three percent for slip."
+ ],
+ "features-fractal": [
+  "These values need long, clean signals. In short windows they mostly measure noise."
+ ],
+ "features-frequency": [
+  "The centre of the spectrum also moves with speed and mount.",
+  "Give bands in multiples of the shaft speed when the speed changes."
+ ],
+ "features-hierarchical": [
+  "Averaging throws away the fast part. The hierarchy keeps it.",
+  "Each level halves the number of samples."
+ ],
+ "features-list": [
+  "A long list is for looking up. For a diagnosis three to ten features are enough."
+ ],
+ "features-machine": [
+  "Gear features need an average in step with the shaft. Without a speed signal they mean little.",
+  "Motor features live from the slip. Measure it."
+ ],
+ "features-map": [
+  "Hundreds of features exist. **No family is best everywhere.**",
+  "Take a few from different families before you take many from one."
+ ],
+ "features-multiscale": [
+  "At large scales only few samples are left. Below about 200 the values are chance.",
+  "A curve over scales says more than its mean."
+ ],
+ "features-multivariate": [
+  "Does it use the link between channels, or only the sum? Shuffle one channel and look.",
+  "Scale the channels first, or the loudest decides."
+ ],
+ "features-selection": [
+  "Choose inside the training part, never before.",
+  "Report how often the same features are chosen."
+ ],
+ "features-statistical": [
+  "RMS grows late and steadily. Kurtosis grows early and falls again.",
+  "Always look at both together."
+ ],
+ "features-timefreq": [
+  "Two maps with other window lengths can give other values for the same signal."
+ ],
+ "flow-acquire": [
+  "A window should hold at least one full turn, better five.",
+  "Overlap only in the training part."
+ ],
+ "flow-clean": [
+  "Repair as little as possible, and write down what you did.",
+  "Do not remove the hits together with the spikes: they are the fault."
+ ],
+ "flow-extract": [
+  "A feature is good when it moves with the damage and **not** with speed, load or sensor.",
+  "Look at the scatter between machines before you look at the mean."
+ ],
+ "flow-overview": [
+  "Clean **before** you cut, scale **after** you split.",
+  "Each step throws something away. Know what."
+ ],
+ "flow-select": [
+  "Selecting with all data and testing afterwards is a leak, even if the classifier is trained correctly.",
+  "Two good features that say the same count as one."
+ ],
+ "graphs-build": [
+  "The way of linking the sensors decides more than the network.",
+  "Links from correlation change with the speed."
+ ],
+ "graphs-idea": [
+  "Draw the machine as a graph by hand first. If you cannot, the network cannot either."
+ ],
+ "graphs-kinds": [
+  "Simple graph first. Special kinds only if the simple one fails for a reason that you know."
+ ],
+ "graphs-test": [
+  "Our honest result: here the graph did not help. Such results should be published too."
+ ],
+ "intro-approaches": [
+  "No approach is best. **Rules** need experience, **models** need physics, **data** need examples of faults.",
+  "In a plant the three are mixed. Say which one gives the alarm and which one gives the reason."
+ ],
+ "intro-data": [
+  "Count **machines**, not windows. A thousand windows of one bearing are one example.",
+  "A score without the way of splitting the data says nothing."
+ ],
+ "intro-knowledge": [
+  "Rules can be read and corrected by the people in the plant.",
+  "Starting probabilities are assumptions. Write them down."
+ ],
+ "intro-model": [
+  "The difference between model and machine is the signal.",
+  "A wrong model gives an alarm in a healthy machine."
+ ],
+ "intro-what": [
+  "**A fault is not a failure.** The machine still runs, but not as it should. All the time that we win lies between the two.",
+  "Three questions in this order: is something wrong, what is it, how long will it hold."
+ ],
+ "intro-worked": [
+  "Look, count, calculate, compare, decide. Never begin with the last step.",
+  "Two signs that agree are worth more than one strong sign."
+ ],
+ "language-attention": [
+  "A long question arrow makes the choice sharp, a short one makes it even."
+ ],
+ "language-bert": [
+  "It fills gaps. For names of faults it still needs labelled reports."
+ ],
+ "language-kgraph": [
+  "A graph of causes can be checked line by line. That is its strength.",
+  "A missing link means not written down, not impossible."
+ ],
+ "language-llm": [
+  "It knows how sentences go on, not whether they are true.",
+  "Ask for the source and open it."
+ ],
+ "language-text": [
+  "Repair reports are full of short forms and typing errors. Clean them first."
+ ],
+ "learning-comparison": [
+  "Equal data, equal split, equal time for tuning. Otherwise nothing is compared.",
+  "If the difference is smaller than the scatter, say so."
+ ],
+ "learning-deep-learning": [
+  "A network learns whatever separates the classes: the fault, the recording, or the day.",
+  "Few machines: use features. Many machines: try the raw signal."
+ ],
+ "learning-evaluation": [
+  "**Split by machine, bearing or recording. Never by window.**",
+  "Scaling, selection and tuning belong inside the training part.",
+  "Report mean, scatter and the worst case."
+ ],
+ "learning-federated": [
+  "Sharing weights is not the same as privacy. Weights can give away something about the data.",
+  "Ask who gains, and who loses by taking part."
+ ],
+ "learning-foundation-models": [
+  "Was the test set part of the training? If nobody can say, the score is worth little.",
+  "Compare with a small model that was trained on the task."
+ ],
+ "learning-machine-learning": [
+  "Start with a simple model. It tells you how hard the task is.",
+  "If a simple model reaches 99 percent, look for a leak."
+ ],
+ "learning-metrics": [
+  "Accuracy lies when healthy samples are many. Show recall and precision for each fault.",
+  "Say what a missed fault costs and what a false alarm costs."
+ ],
+ "learning-pattern": [
+  "Draw the data before you train. Two good features on paper beat a black box.",
+  "Far from the data every border is an invention."
+ ],
+ "learning-results": [
+  "One run is an anecdote. Show at least five.",
+  "A pretty map of features is no proof."
+ ],
+ "learning-stack": [
+  "Each stage is judged by the next one. Save the result of every stage."
+ ],
+ "learning-steps": [
+  "Learning means making the error on **examples** small. What counts is the error on new machines.",
+  "Watch both curves."
+ ],
+ "learning-trainer": [
+  "Five minutes every day beat one long evening."
+ ],
+ "learning-transfer": [
+  "Always show the result **without** transfer beside it. Transfer can harm.",
+  "No labels on the new machine means: you cannot tune there either."
+ ],
+ "live-compete": [
+  "Only the page of the organiser counts."
+ ],
+ "live-news": [
+  "News are headlines. Open the source before you repeat them."
+ ],
+ "machines-aero-engine": [
+  "Two shafts, two families of lines, and sums and differences of both."
+ ],
+ "machines-bearing": [
+  "Learn four frequencies: outer race, inner race, ball, cage."
+ ],
+ "machines-gear": [
+  "Sidebands name the wheel: their distance is its speed."
+ ],
+ "machines-models": [
+  "A model explains. It does not replace the measurement."
+ ],
+ "machines-planetary": [
+  "Sidebands are normal here. Compare with the healthy state."
+ ],
+ "machines-rotor": [
+  "Once per turn has many causes. Use phase and speed to tell them apart."
+ ],
+ "machines-wind-turbine": [
+  "Slow at the front, fast at the back: two kinds of measurement in one machine."
+ ],
+ "manual-all": [
+  "For learning. For your own machine only the manual of the maker counts."
+ ],
+ "materials-damage": [
+  "Most rotating parts die of fatigue: many small loads, not one large one."
+ ],
+ "materials-map": [
+  "Strength alone says little. Ask also: how does it break, slowly or at once?"
+ ],
+ "measure-acquisition": [
+  "The filter against folding must sit **before** the converter. Afterwards it is too late.",
+  "Sampling rate decides the highest frequency, record length decides how close two lines may stand."
+ ],
+ "measure-catalogue": [
+  "Ask in this order: which quantity, which range, which frequency, which place, which price."
+ ],
+ "measure-contact": [
+  "Choose the quantity by speed: **displacement** for slow, **velocity** for middle, **acceleration** for fast vibration.",
+  "A sensor near its resonance shows too much."
+ ],
+ "measure-exercises": [
+  "Write the units at every step. Most mistakes are factors of 1,000 or of 2π."
+ ],
+ "measure-history": [
+  "Most sensors of today use effects that were known before 1900. New are the size, the price and the radio."
+ ],
+ "measure-idea": [
+  "What is lost at the sensor never comes back. No program repairs a bad measurement.",
+  "The whole chain counts: place, mount, cable, filter, converter. The weakest part decides."
+ ],
+ "measure-kinds": [
+  "Ask first: does it repeat, does it change, is it chance? The answer chooses the tool.",
+  "The Fourier transform assumes that nothing changes inside the window."
+ ],
+ "measure-mounting": [
+  "Mount in the same place, in the same way, every time. Otherwise you compare mountings and not machines.",
+  "A magnet halves the useful range or worse. A hand is good for a first look only."
+ ],
+ "multi-fusion": [
+  "Join late if sensors may fail, early if the link itself is the sign.",
+  "Test with each sensor taken away."
+ ],
+ "multi-monitoring": [
+  "Two alarms with two meanings: too far along the known pattern, or away from the pattern.",
+  "The bars name sensors, not causes."
+ ],
+ "multi-overview": [
+  "Many sensors, few directions: most of them say the same."
+ ],
+ "multi-regimes": [
+  "Find the condition first, then look for the fault."
+ ],
+ "multi-space": [
+  "The clouds can move because the machine is warm, not because it is broken."
+ ],
+ "nets-autoencoder": [
+  "It finds what is **new**, not what is broken.",
+  "Set the limit on healthy data that it has not seen."
+ ],
+ "nets-cnn": [
+  "The first filter should cover one to three swings of the ringing.",
+  "More layers need more machines, not more windows."
+ ],
+ "nets-gat": [
+  "The weights of the links can be read, but they are no proof of a cause."
+ ],
+ "nets-gcn": [
+  "A graph helps only if the links are true. Compare with neighbours chosen at random.",
+  "Two or three rounds are enough."
+ ],
+ "nets-generative": [
+  "Made signals can only mix what the real ones contain.",
+  "Check them: are the fault frequencies right?"
+ ],
+ "nets-gru": [
+  "Fewer weights than an LSTM and mostly as good. Try it first."
+ ],
+ "nets-kan": [
+  "Curves can be read only while the network is small."
+ ],
+ "nets-lstm": [
+  "Feed features per time step, not thousands of raw samples.",
+  "For steady short recordings a CNN is simpler."
+ ],
+ "nets-mamba": [
+  "Made for long signals. For 1,024 samples a CNN is enough.",
+  "Young method: check claims with your own test."
+ ],
+ "nets-map": [
+  "Choose the network by the **form of the data**: signal, sequence, sensors with links, or table.",
+  "The newest network is seldom the reason for a better result."
+ ],
+ "nets-more": [
+  "Save energy only counts if it was measured on a real chip."
+ ],
+ "nets-race": [
+  "The order can change with another starting value. Repeat it."
+ ],
+ "nets-rnn": [
+  "The simple form forgets quickly. Use LSTM or GRU for long histories."
+ ],
+ "nets-self": [
+  "Good pretraining is judged with few labels on **other** machines.",
+  "The tricks used in training must not destroy the fault: a cut signal can lose its hits."
+ ],
+ "nets-tcn": [
+  "The view must cover one period of the fault. Calculate it before you train."
+ ],
+ "nets-transformer": [
+  "Without pretraining it needs very much data.",
+  "Attention is a hint and no reason."
+ ],
+ "params-acquisition": [
+  "Count turns, not samples.",
+  "5 dB more noise needs about three times the window."
+ ],
+ "params-clean": [
+  "A clean recording forgives every band. Test with noise.",
+  "Too narrow is worse than too wide."
+ ],
+ "params-design": [
+  "Fix the split before you choose the settings.",
+  "The same number of tries for the new method and for the old one."
+ ],
+ "params-features": [
+  "Choose window and noise first, then the feature.",
+  "Long patterns need long windows."
+ ],
+ "params-models": [
+  "For trees, the split changes the score more than any setting.",
+  "One more independent recording is worth more than a week of tuning."
+ ],
+ "params-networks": [
+  "Learning rate first.",
+  "Repeat the best setting with other starting values before you believe it."
+ ],
+ "params-overview": [
+  "The usual value is where you **begin**, not where you end.",
+  "A setting with a wide flat top is safe. A sharp peak is luck."
+ ],
+ "params-prognosis": [
+  "Write the upper limit of the target beside every error.",
+  "Judge the last third of the life separately."
+ ],
+ "params-selection": [
+  "A ranking that scores each feature alone can be worse than chance: its best eight are eight twins.",
+  "The ranking must never see the test data."
+ ],
+ "physics-flow": [
+  "The live flow is a teaching picture with thick air. Trust directions, not numbers."
+ ],
+ "physics-rotation": [
+  "Force grows with the square of the speed. Ten percent faster is 21 percent more force."
+ ],
+ "physics-strength": [
+  "Look for the sharp corner. There the crack begins."
+ ],
+ "plants-all": [
+  "The same three questions, other signs: gas in oil, pressure, voltage, errors of a chip."
+ ],
+ "platform-challenges": [
+  "Lock the test data away before you begin."
+ ],
+ "platform-path": [
+  "Do not only read. Each step has something to try."
+ ],
+ "platform-results": [
+  "A result without its test is a story."
+ ],
+ "prognosis-engines": [
+  "The simulated engines are kind: no sensor breaks, no part is changed.",
+  "Say whether the target was capped."
+ ],
+ "prognosis-indicator": [
+  "Good: rises steadily, hardly jumps, is alike for all machines.",
+  "Smooth only with past values."
+ ],
+ "prognosis-life": [
+  "L10 means that one in ten has failed. It is no guarantee for a single bearing."
+ ],
+ "prognosis-maintenance": [
+  "The best forecast is worth nothing without a spare part and a free crane.",
+  "Compare the cost with changing parts at fixed times."
+ ],
+ "prognosis-models": [
+  "Take the simplest curve that fits the physics."
+ ],
+ "prognosis-overview": [
+  "A forecast without a range is not a forecast.",
+  "First detect, then name, then predict. In this order."
+ ],
+ "prognosis-reliability": [
+  "Changing early helps only against wear, not against chance."
+ ],
+ "prognosis-rul": [
+  "The failure limit decides the result as much as the model does.",
+  "Repeat the forecast every day. It gets better by itself."
+ ],
+ "prognosis-scores": [
+  "Too late is worse than too early. Use a score that knows this.",
+  "Show the error over time, not only the mean."
+ ],
+ "prognosis-uncertainty": [
+  "A 90 percent range must hold the truth in 90 of 100 cases. Count it.",
+  "The load of tomorrow is often the largest doubt."
+ ],
+ "radar-idea": [
+  "Radar sees movement, not damage. The rest is the same diagnosis as before."
+ ],
+ "radar-micro": [
+  "Only movement towards the radar is seen. Stand in the right place."
+ ],
+ "radar-vibration": [
+  "The echo of a wall changes the numbers. Look at the circle first."
+ ],
+ "real-files": [
+  "Copy the data, never change the original."
+ ],
+ "real-load": [
+  "The same damage gives other values at another load.",
+  "Set a limit for each load, or a feature that ignores it."
+ ],
+ "real-shift": [
+  "Light to heavy is not the same as heavy to light. Test both ways."
+ ],
+ "remote-centre": [
+  "An alarm without a name of a person who acts is noise."
+ ],
+ "remote-chain": [
+  "Every link can lose data. Know what happens when it does."
+ ],
+ "remote-data": [
+  "Send features always, raw data when something happens."
+ ],
+ "remote-link": [
+  "Measure the link at the machine with the doors shut."
+ ],
+ "remote-loss": [
+  "Never fill a gap with zeros."
+ ],
+ "remote-scada": [
+  "Ten-minute means hide fast faults and show slow ones well."
+ ],
+ "research-calls": [
+  "Know the fee before you send."
+ ],
+ "research-frontiers": [
+  "Our reading of the papers, not a formal survey. Check it with your own."
+ ],
+ "research-gaps": [
+  "A good gap has two possible answers, and both are useful.",
+  "Take one whose data you can open today."
+ ],
+ "research-latest": [
+  "New papers are not better papers. Look how they were tested."
+ ],
+ "research-library": [
+  "Read the method and the test first, the introduction last."
+ ],
+ "research-open": [
+  "**Never pay for a place on a paper.**",
+  "Real calls say before you start what counts as a contribution."
+ ],
+ "research-people": [
+  "The number of citations measures attention, not truth."
+ ],
+ "research-progress": [
+  "Newer is not better. Ask how both were tested."
+ ],
+ "sensing-heat": [
+  "Shiny metal lies. Put matt tape on it."
+ ],
+ "sensing-laser": [
+  "Aim where the surface moves towards you."
+ ],
+ "sensing-map": [
+  "Without contact does not mean without error: distance, dust and angle count."
+ ],
+ "sensing-satellite": [
+  "Good for the ground under the plant, not for the machine itself."
+ ],
+ "sensing-sound": [
+  "Ask first whose sound it is. A second microphone helps."
+ ],
+ "sensing-video": [
+  "Light and a firm stand matter more than the number of pixels."
+ ],
+ "signals-decomposition": [
+  "The method gives as many parts as you order, also from noise.",
+  "Check each part: does it belong to a piece of the machine?"
+ ],
+ "signals-envelope": [
+  "Speed and geometry first. Without them a line has no name.",
+  "Look for the line, two multiples, and for inner race faults the neighbours one shaft speed away.",
+  "If nothing is seen, try another band before you say healthy."
+ ],
+ "signals-fourier": [
+  "A line is evidence only together with its multiples and its history.",
+  "The spectrum has no memory of **when** something happened."
+ ],
+ "signals-map": [
+  "Begin with the simplest method that shows the fault. Go on only if it fails.",
+  "Every method finds something. Test it on a healthy signal as well."
+ ],
+ "signals-order-tracking": [
+  "Changing speed smears every line. Count turns and not seconds.",
+  "A wrong speed value moves all lines. Check it with a line that you know."
+ ],
+ "signals-time-frequency": [
+  "Sharp in time and sharp in frequency at once is impossible. Choose what you need.",
+  "Take the same colour scale when you compare two maps."
+ ],
+ "signals-wavelet": [
+  "The choice of the wavelet matters less than people think. The choice of the band matters more.",
+  "The edges of the map are not reliable."
+ ],
+ "tools-benchmark": [
+  "Change the split before you change the method."
+ ],
+ "tools-guide": [
+  "The result is a way to begin, not a verdict."
+ ],
+ "tools-signal": [
+  "Give speed and bearing data if you know them. Then the lines get names."
+ ],
+ "tools-status": [
+  "Counted from titles only. A method in the text but not in the title is missing."
+ ],
+ "tools-workbench": [
+  "If every class has only one recording, no fair test exists. The tool tells you so."
+ ],
+ "university-courses": [
+  "Work through one course to its end before you open the next."
+ ],
+ "world-faults": [
+  "Read the real cases. Each one began with a small sign."
+ ],
+ "sensors-all": [
+  "**No sensor sees everything.** Learn for each one what it does not see.",
+  "Trust the data sheet of the real sensor, not a usual value."
+ ],
+ "sensors-principles": [
+  "Every sensor also changes the machine a little: keep it **below a tenth of the weight** of the part.",
+  "At the end divide by everything that you multiplied: sensitivity and gain."
+ ],
+ "sensors-metrics": [
+  "**Precise is not accurate.** Averaging removes scatter, never a wrong centre.",
+  "A larger range usually means more noise."
+ ],
+ "sensors-response": [
+  "Use a vibration sensor only **up to a third of its resonance**.",
+  "To compare two signals, use the same type of sensor and the same filters."
+ ],
+ "sensors-choose": [
+  "The first sign decides: crack waves, then vibration, then particles, then heat.",
+  "Two different good sensors beat four equal ones."
+ ],
+ "sensors-vibration": [
+  "Movement shows slow things, velocity the middle, **acceleration the fast ones**.",
+  "The mounting decides more than the price of the sensor."
+ ],
+ "sensors-movement": [
+  "Shafts in oil film bearings are watched **at the shaft**, not at the housing.",
+  "Record the runout at slow speed and subtract it."
+ ],
+ "sensors-speed": [
+  "**One pulse per turn** is the cheapest useful sensor there is.",
+  "At low speed measure the time between pulses, at high speed count them."
+ ],
+ "sensors-sound": [
+  "Twice the pressure is 6 dB, two equal machines are 3 dB.",
+  "Acoustic emission needs grease and bare metal under the sensor."
+ ],
+ "sensors-heat": [
+  "Temperature is honest, but **late**.",
+  "Subtract the air and look at the load before you call it a fault."
+ ],
+ "sensors-electric": [
+  "Measure the motor **under load**, and long enough: at least 10 s.",
+  "Work on open cabinets is only for trained people."
+ ],
+ "sensors-force": [
+  "Always use two or four gauges in a bridge, or you measure the weather.",
+  "Load explains why a part gets tired. Vibration only shows that it is."
+ ],
+ "sensors-flow": [
+  "Flow, pressure and speed must fit together. If not, something is worn.",
+  "A wrong wind by 5 % makes the power wrong by 16 %."
+ ],
+ "sensors-oil": [
+  "The **sum over weeks** counts, not a single particle.",
+  "The metal tells the part."
+ ],
+ "sensors-picture": [
+  "Same place, same light, same distance, and a ruler in the picture.",
+  "Movements far smaller than a pixel can be measured."
+ ],
+ "sensors-circuits": [
+  "Neighbours in a bridge subtract, opposite arms add.",
+  "A line with 0 mA or a bias near 24 V means a broken cable, not a quiet machine."
+ ],
+ "sensors-calibration": [
+  "Look at **what is left after the fit**: a pattern means a wrong model.",
+  "Swap two sensors. If the fault moves along, the sensor is broken."
+ ],
+ "sensors-smart": [
+  "Send features always, raw data only when something is strange.",
+  "Two radio sensors need a common clock before you compare their phase."
+ ],
+ "smart-overview": [
+  "Most recordings end at \"healthy\". That is the normal case.",
+  "**Without the last box, learning, the system never gets better.**"
+ ],
+ "smart-live": [
+  "The fault line leaves the healthy range long before the RMS.",
+  "A forecast becomes useful some days after the alarm, not at the alarm."
+ ],
+ "smart-example": [
+  "Check the resolution first: 74.0 and 74.9 Hz need five seconds.",
+  "The cause is worth more than the bearing."
+ ],
+ "smart-equations": [
+  "Put units behind every letter. They must cancel."
+ ],
+ "smart-roadmap": [
+  "One machine that you know well teaches more than ten datasets."
+ ],
+ "smart-kinds": [
+  "**Predictive is not always best.** A cheap lamp may burn out.",
+  "If failures are random, a calendar does not help."
+ ],
+ "smart-choose": [
+  "Begin with the machine that hurts, not with the one that is easy to reach.",
+  "Look at every fault with severity above 8, whatever its total."
+ ],
+ "smart-data": [
+  "A recording without speed, load and unit is nearly worthless.",
+  "Repair the data before you try a better model."
+ ],
+ "smart-health": [
+  "Learn healthy **from this machine**, at all its usual loads.",
+  "Ask for 3 of 5 values above the limit before you call somebody."
+ ],
+ "smart-diagnose": [
+  "A good system may say **\"I do not know\"**.",
+  "Show the picture with the marked line, or nobody will believe the name."
+ ],
+ "smart-forecast": [
+  "Start after the alarm. Always give an interval.",
+  "Growth by a fixed percentage is a straight line on a logarithmic scale."
+ ],
+ "smart-decide": [
+  "A forecast has value only if it can change a decision.",
+  "If people can be hurt, there is no expected cost, only a limit."
+ ],
+ "smart-work": [
+  "Lock the energy and try to start before you touch anything.",
+  "The repair is finished when the indicator is healthy again. Then begin a new baseline."
+ ],
+ "smart-learn": [
+  "The feedback must take less than two minutes.",
+  "Being right for the third time at the same pump is not a success: remove the cause."
+ ],
+ "smart-start": [
+  "Five machines, twelve weeks, one person who wants it.",
+  "First ask the people who repair."
+ ],
+ "live-prepare": [
+  "Write the one sentence that a stranger should remember, before you begin.",
+  "Only your own work, with sources."
+ ]
+}

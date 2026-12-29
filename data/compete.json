@@ -14,7 +14,8 @@
    "t": "Find a fault or the remaining life from real sensor data. Runs with the conferences of the society, open to students and professionals.",
    "u": "https://data.phmsociety.org/",
    "dates": [],
-   "wait": "The call for 2027 was not out yet when we looked."
+   "wait": "The call for 2027 was not out yet when we looked.",
+   "form": "data"
   },
   {
    "n": "Design/Build/Fly",
@@ -44,7 +45,8 @@
      "w": "fly-off ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "AIAA Design Competitions",
@@ -67,7 +69,8 @@
      "w": "final report due",
      "end": true
     }
-   ]
+   ],
+   "form": "design"
   },
   {
    "n": "Student Design Competition",
@@ -90,7 +93,8 @@
      "w": "final report due",
      "end": true
     }
-   ]
+   ],
+   "form": "design"
   },
   {
    "n": "UAS Challenge",
@@ -116,7 +120,8 @@
      "w": "fly-off ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "UAS4STEM",
@@ -149,7 +154,8 @@
      "w": "final ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "Conrad Challenge",
@@ -185,7 +191,8 @@
      "w": "final ends",
      "end": true
     }
-   ]
+   ],
+   "form": "project"
   },
   {
    "n": "Challenges of Future Engineers",
@@ -209,7 +216,8 @@
      "w": "second open contest closes",
      "end": true
     }
-   ]
+   ],
+   "form": "project"
   },
   {
    "n": "NASA TechRise",
@@ -233,7 +241,8 @@
      "w": "winners named",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "Formula Student UK",
@@ -252,7 +261,8 @@
      "reg": true,
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "Design Challenge",
@@ -271,7 +281,8 @@
      "reg": true,
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "IREC",
@@ -297,7 +308,8 @@
      "w": "contest ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "CanSat Competition",
@@ -319,7 +331,8 @@
      "w": "contest ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "University Rover Challenge",
@@ -345,7 +358,8 @@
      "w": "final ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "European Rover Challenge",
@@ -359,7 +373,8 @@
    "t": "Rovers on an artificial Mars in Poland, with a remote class that needs no own rover.",
    "u": "https://roverchallenge.eu/",
    "dates": [],
-   "wait": "The dates for 2027 were not posted when we looked."
+   "wait": "The dates for 2027 were not posted when we looked.",
+   "form": "build"
   },
   {
    "n": "Human Exploration Rover Challenge",
@@ -382,7 +397,8 @@
      "w": "event ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "NASA Student Launch",
@@ -405,7 +421,8 @@
      "w": "launch week ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "Lunabotics",
@@ -432,7 +449,8 @@
      "w": "event ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "RASC-AL",
@@ -458,7 +476,8 @@
      "w": "forum ends",
      "end": true
     }
-   ]
+   ],
+   "form": "project"
   },
   {
    "n": "Gateways to Blue Skies",
@@ -476,7 +495,8 @@
      "w": "proposal and video due",
      "end": true
     }
-   ]
+   ],
+   "form": "project"
   },
   {
    "n": "HUMS 2027 Data Challenge",
@@ -497,7 +517,8 @@
      "reg": true,
      "end": true
     }
-   ]
+   ],
+   "form": "data"
   },
   {
    "n": "DCASE Challenge",
@@ -512,7 +533,8 @@
    "t": "Hear from its sound alone whether a machine is healthy. One task every year is about machine sounds.",
    "u": "https://dcase.community/challenge2026/index",
    "dates": [],
-   "wait": "The tasks for 2027 were not out yet when we looked. The data of 2026 are open."
+   "wait": "The tasks for 2027 were not out yet when we looked. The data of 2026 are open.",
+   "form": "data"
   },
   {
    "n": "Formula Student Germany",
@@ -539,7 +561,8 @@
      "w": "last day",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "Shell Eco-marathon",
@@ -562,7 +585,8 @@
      "w": "race in Indianapolis ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "Chem-E-Car",
@@ -575,7 +599,8 @@
    "t": "A small car that is driven and stopped by a chemical reaction. For student chapters of the society, with a safety course first.",
    "u": "https://www.aiche.org/students/chem-e-car-competition/chem-e-car-competition-rules",
    "dates": [],
-   "wait": "Every region has its own dates. In the American Mid-Atlantic, papers are due on 20 February 2027."
+   "wait": "Every region has its own dates. In the American Mid-Atlantic, papers are due on 20 February 2027.",
+   "form": "build"
   },
   {
    "n": "International Future Energy Challenge",
@@ -597,7 +622,8 @@
      "w": "final in July",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "Wireless power student projects",
@@ -624,7 +650,8 @@
      "w": "conference ends",
      "end": true
     }
-   ]
+   ],
+   "form": "project"
   },
   {
    "n": "Clean Energy Workforce Competition (CWC+)",
@@ -646,7 +673,8 @@
      "w": "video of the running rotor due",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "International Small Wind Turbine Contest",
@@ -659,7 +687,8 @@
    "t": "Build a small wind turbine and test it in the wind tunnel of TU Delft.",
    "u": "https://www.hanze.nl/en/research/centres/entrance-centre-of-expertise-energy/projects/international-small-wind-turbine-contest-iswtc",
    "dates": [],
-   "wait": "Tests are usually at the end of June. The dates for 2027 were not out when we looked."
+   "wait": "Tests are usually at the end of June. The dates for 2027 were not out when we looked.",
+   "form": "build"
   },
   {
    "n": "World KidWind Challenge",
@@ -673,7 +702,8 @@
    "t": "School teams build a small wind turbine. Regional winners meet in Kansas City in May 2027.",
    "u": "https://kidwind.org/worlds/2027/competition-elements/",
    "dates": [],
-   "wait": "The final is in May 2027. The way there goes through a regional contest."
+   "wait": "The final is in May 2027. The way there goes through a regional contest.",
+   "form": "build"
   },
   {
    "n": "Europe–Asia Quantum Bridge Hackathon",
@@ -702,7 +732,8 @@
      "w": "final",
      "end": true
     }
-   ]
+   ],
+   "form": "hack"
   },
   {
    "n": "Quantum Hackathon Zürich",
@@ -724,7 +755,8 @@
      "w": "end",
      "end": true
     }
-   ]
+   ],
+   "form": "hack"
   },
   {
    "n": "iQuHACK",
@@ -740,7 +772,8 @@
    "t": "The quantum hackathon of MIT, on site and online.",
    "u": "https://iquhack.mit.edu/",
    "dates": [],
-   "wait": "Usually at the end of January. The dates for 2027 were not posted when we looked."
+   "wait": "Usually at the end of January. The dates for 2027 were not posted when we looked.",
+   "form": "hack"
   },
   {
    "n": "RoboCup",
@@ -764,7 +797,8 @@
      "w": "end",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "World Robot Olympiad",
@@ -787,7 +821,8 @@
      "w": "final ends",
      "end": true
     }
-   ]
+   ],
+   "form": "build"
   },
   {
    "n": "Competitions at ICRA",
@@ -810,7 +845,433 @@
      "w": "end",
      "end": true
     }
+   ],
+   "form": "build"
+  },
+  {
+   "n": "Best paper awards of PHM 2027 in Karlsruhe",
+   "by": "Prognostics and System Health Management Conference",
+   "who": [
+    "university",
+    "engineers"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "data",
+   "form": "paper",
+   "t": "Two papers on prognosis and health management win a cash prize. You can come to Karlsruhe or present online.",
+   "u": "https://phmic.org/",
+   "dates": [
+    {
+     "d": "2027-01-15",
+     "w": "draft of the full paper due",
+     "reg": true
+    },
+    {
+     "d": "2027-06-01",
+     "w": "conference begins"
+    },
+    {
+     "d": "2027-06-04",
+     "w": "conference ends",
+     "end": true
+    }
    ]
+  },
+  {
+   "n": "Student posters at ASME Turbo Expo 2027",
+   "by": "ASME, gas turbine institute",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "aircraft",
+   "form": "poster",
+   "t": "One poster for each student on gas turbines: flow, heat, blades, monitoring, repair. Prizes.",
+   "u": "https://event.asme.org/Events/media/library/resources/turbo/Turbo-2027-Student-Poster-Competition-Guidelines.pdf",
+   "dates": [
+    {
+     "d": "2027-01-07",
+     "w": "abstract due",
+     "reg": true
+    },
+    {
+     "d": "2027-02-15",
+     "w": "draft of the poster due",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "SusTech 2027 student poster contest",
+   "by": "IEEE",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "energy",
+   "form": "poster",
+   "t": "Technology for a clean world. All posters are shown online, so nobody has to travel. An accepted poster costs 50 US dollars.",
+   "u": "https://ieee-sustech.org/2026/sustech-2027-student-poster-contest/",
+   "dates": [
+    {
+     "d": "2027-02-15",
+     "w": "abstract due",
+     "reg": true
+    },
+    {
+     "d": "2027-04-18",
+     "w": "posters shown online",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Student poster contest of LACCEI 2027",
+   "by": "Latin American and Caribbean Consortium of Engineering Institutions",
+   "who": [
+    "university",
+    "school"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "ideas",
+   "form": "poster",
+   "t": "Engineering research and teaching. Schools have a contest of their own.",
+   "u": "https://laccei.org/laccei2027/",
+   "dates": [
+    {
+     "d": "2027-02-27",
+     "w": "poster due",
+     "reg": true,
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Student posters at the ASNT Research Symposium",
+   "by": "American Society for Nondestructive Testing",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "data",
+   "form": "poster",
+   "t": "Finding cracks without breaking the part. Every student with a poster takes part, two win.",
+   "u": "https://www.asnt.org/events/research-symposium-2026/present",
+   "dates": [],
+   "wait": "The call for 2027 was not out when we looked. In 2026 proposals closed on 27 February."
+  },
+  {
+   "n": "International Student Contest on measurement",
+   "by": "IEEE Instrumentation and Measurement Society",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "sensors",
+   "form": "project",
+   "t": "Build an instrument in a team of one to four and show it live. 3,000, 2,000 and 1,000 US dollars, and money for travel.",
+   "u": "https://ieee-ims.org/award/education-award/international-student-contest",
+   "dates": [
+    {
+     "d": "2027-02-01",
+     "w": "entry due",
+     "reg": true,
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "MYOSA student competition at IEEE Sensors",
+   "by": "IEEE Sensors Council",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "sensors",
+   "form": "project",
+   "t": "An idea with a small sensor kit, then a working prototype at the conference.",
+   "u": "https://2026.ieee-sensorsconference.org/launchpad/myosa-student-competition",
+   "dates": [],
+   "wait": "This is the page of 2026. The one for 2027 was not out when we looked."
+  },
+  {
+   "n": "Expedite Design Challenge 2027",
+   "by": "Siemens",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "online": true,
+   "free": true,
+   "kind": "ideas",
+   "form": "design",
+   "t": "Teams of three to eight design and model a product or process that saves resources, with free software and a mentor. There is also a track for single learners.",
+   "u": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
+   "dates": [
+    {
+     "d": "2027-01-28",
+     "w": "team and idea due",
+     "reg": true
+    },
+    {
+     "d": "2027-05-31",
+     "w": "final in May, online",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Student Manufacturing Design Competition",
+   "by": "ASME and SME",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "ideas",
+   "form": "design",
+   "t": "A new design of a machine, tool or product, told in 1,500 to 3,000 words with drawings. 1,000, 750 and 500 US dollars.",
+   "u": "https://event.asme.org/MSEC/Program/Student-Manufacturing-Design-Competition",
+   "dates": [
+    {
+     "d": "2027-03-15",
+     "w": "report due",
+     "reg": true
+    },
+    {
+     "d": "2027-04-20",
+     "w": "finalists named"
+    },
+    {
+     "d": "2027-06-22",
+     "w": "final in Corvallis, Oregon",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "3D Printed Aircraft Competition",
+   "by": "University of Texas at Arlington",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "aircraft",
+   "form": "design",
+   "t": "Design an aircraft, print it, fly it as long as you can. One class with fixed wings, one with rotors.",
+   "u": "https://cdn.prod.web.uta.edu/-/media/project/website/engineering/mechanical-and-aerospace-department/design-print-fly/2027/rules-3dpac-27.pdf",
+   "dates": [
+    {
+     "d": "2027-01-31",
+     "w": "registration closes",
+     "reg": true
+    },
+    {
+     "d": "2027-07-17",
+     "w": "flight day in Arlington",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "3D Printing Competition: a bridge",
+   "by": "American Society of Civil Engineers",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "ideas",
+   "form": "design",
+   "t": "Design and print a bridge. Judged by load for its weight, stiffness, time to build and the talk.",
+   "u": "https://www.asce.org/communities/student-members/conferences/asce-3d-printing-competition",
+   "dates": [],
+   "wait": "The rules for 2027 are out. The dates depend on the student symposium of your region."
+  },
+  {
+   "n": "IAM3D: additive manufacturing challenge",
+   "by": "ASME",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "ideas",
+   "form": "design",
+   "t": "Use 3D printing to make something better: lighter, simpler, easier to repair.",
+   "u": "https://efests.asme.org/competitions/asme-innovative-additive-manufacturing-3d-challeng",
+   "dates": [],
+   "wait": "Held at the regional EFx events. Each has its own date."
+  },
+  {
+   "n": "Student competition in engineering simulation",
+   "by": "NAFEMS Americas",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "ideas",
+   "form": "project",
+   "t": "300 words about a project with real simulation: strength, flow, fields or motion. For the last two years of a bachelor. Finalists send a video.",
+   "u": "https://www.nafems.org/students/student-awards/americas/",
+   "dates": [
+    {
+     "d": "2027-02-26",
+     "w": "abstract due",
+     "reg": true
+    },
+    {
+     "d": "2027-05-07",
+     "w": "video of the finalists due"
+    },
+    {
+     "d": "2027-06-30",
+     "w": "winner named",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Signal Processing Cup 2027",
+   "by": "IEEE Signal Processing Society",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "data",
+   "form": "data",
+   "t": "Read pulse and breathing from the video of a face: the same methods as for machine signals. Teams of 3 to 10 with a supervisor.",
+   "u": "https://signalprocessingsociety.org/community-involvement/signal-processing-cup",
+   "dates": [
+    {
+     "d": "2026-10-25",
+     "w": "registration closed"
+    },
+    {
+     "d": "2027-01-16",
+     "w": "second phase due"
+    },
+    {
+     "d": "2027-05-16",
+     "w": "final at ICASSP begins"
+    },
+    {
+     "d": "2027-05-21",
+     "w": "final ends",
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Student paper competition in structural health monitoring",
+   "by": "ASCE Engineering Mechanics Institute",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "data",
+   "form": "paper",
+   "t": "Monitoring, identification and control of structures. You need an accepted abstract at the conference.",
+   "u": "https://cdn.asce.org/asce-conferences/emi-conference.org/s3fs-public/2022-01/2026-EMI%20SHMC%20Competition.pdf",
+   "dates": [],
+   "wait": "These are the rules of 2026. Those for 2027 were not out when we looked."
+  },
+  {
+   "n": "EngineerGirl and EngineerTeen writing contest",
+   "by": "National Academy of Engineering, United States",
+   "who": [
+    "school",
+    "teachers"
+   ],
+   "where": "world",
+   "online": true,
+   "free": true,
+   "kind": "ideas",
+   "form": "essay",
+   "t": "For pupils from grade 3 to 12, girls and boys. A new topic each year on how engineers change the world. In 2026: a picture and a text about it.",
+   "u": "https://www.engineergirl.org/128750/EngineerGirl-Writing-Contest",
+   "dates": [],
+   "wait": "The date for 2027 was not posted when we looked. In 2026 it closed on 1 February."
+  },
+  {
+   "n": "Minds Underground essay competitions 2027",
+   "by": "Minds Underground",
+   "who": [
+    "school"
+   ],
+   "where": "world",
+   "online": true,
+   "kind": "ideas",
+   "form": "essay",
+   "t": "Essays in more than 20 subjects, engineering among them, for ages 8 to 18, in English. Look at the rules for a fee.",
+   "u": "https://www.mindsunderground.com/minds-underground-competitions",
+   "dates": [
+    {
+     "d": "2027-04-03",
+     "w": "essay due",
+     "reg": true,
+     "end": true
+    }
+   ]
+  },
+  {
+   "n": "Jeanie S. McCoy essay contest on friction and lubrication",
+   "by": "Society of Tribologists and Lubrication Engineers",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "ideas",
+   "form": "essay",
+   "t": "For women who study engineering or science and want to work on friction, wear and lubrication. Essay and a letter from a teacher. In the last round it was 5,000 US dollars.",
+   "u": "https://stle.submittable.com/submit/333849/2025-2026-stle-jeanie-s-mccoy-scholarship-application",
+   "dates": [],
+   "wait": "A list of scholarships names 1 December 2026 as the last date. Prepare for the next winter."
+  },
+  {
+   "n": "Robert B. Oliver manuscript on nondestructive testing",
+   "by": "ASNT Foundation",
+   "who": [
+    "university"
+   ],
+   "where": "US",
+   "kind": "data",
+   "form": "essay",
+   "t": "An original text that develops one idea of testing without damage. For students of testing courses.",
+   "u": "https://foundation.asnt.org/funding/ndt-scholarships/robert-b-oliver-scholarship",
+   "dates": [],
+   "wait": "Read the date on the page. We found different ones."
+  },
+  {
+   "n": "Simulink Student Challenge: a video",
+   "by": "MathWorks",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "online": true,
+   "free": true,
+   "kind": "ideas",
+   "form": "video",
+   "t": "Three to five minutes that show what you have built or simulated. 1,000, 500 and 300 US dollars.",
+   "u": "https://www.mathworks.com/academia/students/competitions/student-challenge/simulink-student-challenge.html",
+   "dates": [],
+   "wait": "The page showed the round that closed in January 2026. A news page names 5 March 2027 for the next one. Check it."
+  },
+  {
+   "n": "Graduate student video competition",
+   "by": "ASME",
+   "who": [
+    "university"
+   ],
+   "where": "world",
+   "kind": "ideas",
+   "form": "video",
+   "t": "Explain your master or doctoral project so that a first-year student understands it.",
+   "u": "https://efests.asme.org/competitions/old-guard-competitions-(2)",
+   "dates": [],
+   "wait": "Dates come with the regional events of ASME."
   }
  ]
 }

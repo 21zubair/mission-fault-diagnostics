@@ -34,3 +34,7 @@ The teams of old contests have written down their ways, and the data stay open. 
 3. Try a simple method first and write its result down.
 4. Only then try the network.
 5. Open the locked data once. Publish that number, whatever it is.
+
+## Look for a gap of your own
+
+[32 research gaps](#research-gaps), each with why it matters, what is missing, how to begin and which data fit.

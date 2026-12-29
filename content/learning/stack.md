@@ -24,3 +24,9 @@ Nobody needs all of them. A good system takes **one or two methods from each sta
 4. Mean and scatter over several seeds.
 
 The searchable list with filters is [here](#tools-methods), the 208 features are in the [feature atlas](#features-atlas).
+
+## What new methods have done so far
+
+[lab:progress kind=classic]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps). How far each setting matters: [parameter studies](#params-models).

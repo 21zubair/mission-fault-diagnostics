@@ -58,3 +58,9 @@ The [table of 389 methods](#tools-status) counts papers for each one.
 3. **One change at a time.** Otherwise you do not know what helped.
 4. **Clean on the training data only**, then use the same settings on the test data.
 5. **Compare with something simple.** If envelope and forest reach the same result, take them.
+
+## What new methods have done so far
+
+[lab:progress kind=signal]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps). Which setting for which method: [parameter studies](#params-clean).

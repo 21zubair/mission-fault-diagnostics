@@ -1,6 +1,6 @@
 # From forecast to decision
 
-Nobody buys a forecast. A plant buys fewer stops. This page turns a probability into a date.
+Nobody buys a forecast. A plant buys fewer stops. This page turns a probability into a date. The whole way around it, step by step: [intelligent maintenance](#smart-overview).
 
 ## Four ways to maintain
 

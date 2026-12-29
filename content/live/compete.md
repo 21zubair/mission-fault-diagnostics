@@ -1,8 +1,10 @@
 # Competitions
 
-Contests about machines of every kind: data, cars, robots, energy, chemistry, electronics, quantum computers, aircraft and rockets. For students, schools, teachers and engineers. Dates that have passed move to the end by themselves.
+Contests of every kind around machines, their faults and their life: data challenges, posters, essays, papers, 3D design and printing, videos, projects, and machines that you build and run. For students, schools, teachers and engineers. Choose the kind of work first. Dates that have passed move to the end by themselves.
 
 [lab:aerocompete]
+
+How to make a poster, an essay, a 3D model or a data entry that wins: [prepare for a contest](#live-prepare).
 
 ## Before you register
 
@@ -14,6 +16,7 @@ Contests about machines of every kind: data, cars, robots, energy, chemistry, el
 
 | You liked | Try |
 |---|---|
+| [Sensors](#sensors-all) | the student contest of the measurement society, MYOSA |
 | [Datasets](#datasets-catalogue) and [learning from data](#learning-machine-learning) | the data challenges of HUMS, DCASE and the PHM Society |
 | [chemical plants](#plants-chemical) | Chem-E-Car |
 | [electrical machines](#plants-electrical) and [electronics](#plants-electronics) | the International Future Energy Challenge, wireless power |

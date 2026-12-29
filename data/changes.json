@@ -1,6 +1,41 @@
 [
  {
   "d": "2026-12-29",
+  "t": "Open calls: co-authors, articles, posters, for students, teachers and researchers",
+  "r": "research-open"
+ },
+ {
+  "d": "2026-12-29",
+  "t": "Data and papers by kind: several channels, several signals, fusion",
+  "r": "datasets-fusion"
+ },
+ {
+  "d": "2026-12-29",
+  "t": "Parameter studies: every setting, tried out on real recordings",
+  "r": "params-overview"
+ },
+ {
+  "d": "2026-12-29",
+  "t": "32 research gaps, and what new methods have done so far",
+  "r": "research-gaps"
+ },
+ {
+  "d": "2026-12-29",
+  "t": "Contests for posters, essays, papers, 3D design and videos, and how to prepare",
+  "r": "live-compete"
+ },
+ {
+  "d": "2026-12-29",
+  "t": "Intelligent maintenance: clickable flowchart, live pipeline, 74 equations, road of learning, one case by hand",
+  "r": "smart-overview"
+ },
+ {
+  "d": "2026-12-29",
+  "t": "Sensor study: 42 sensors with moving drawings, equations, data sheets, circuits and calibration",
+  "r": "sensors-all"
+ },
+ {
+  "d": "2026-12-29",
   "t": "Under every graph: how to read it. All features in every list",
   "r": "signals-envelope"
  },
@@ -23,20 +58,5 @@
   "d": "2026-12-29",
   "t": "News and contests for all kinds of machines",
   "r": "live-news"
- },
- {
-  "d": "2026-12-29",
-  "t": "Learning platform with real published results",
-  "r": "platform-path"
- },
- {
-  "d": "2026-12-29",
-  "t": "Presses, reactors, transformers, chips and quantum computers",
-  "r": "plants-all"
- },
- {
-  "d": "2026-12-29",
-  "t": "The hangar speaks: each machine and part explained, with lessons",
-  "r": "manual-all"
  }
 ]

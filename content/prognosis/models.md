@@ -67,3 +67,9 @@ Networks shine with hundreds of lives, as in [C-MAPSS and N-CMAPSS](#datasets-ca
 [out:prognosis]
 
 Read the table from top to bottom: all forecasts improve as the end comes closer. The particle range is narrow, yet at hour 220 it does **not** contain the true 90 hours. The model is too sure of itself. How to notice that is the topic of the page [Judging a forecast](#prognosis-uncertainty).
+
+## What new methods have done so far
+
+[lab:progress kind=life]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps). Window, limit and noise, tried out: [parameter studies](#params-prognosis).

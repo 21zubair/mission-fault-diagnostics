@@ -1,146 +1,962 @@
 {
-"acquire":["1: time runs to the right, voltage goes up; the dots are the samples. 2: the numbers that are stored. 3: two seconds of signal, cut into windows.", "Do the dots follow the ringing of the wave, or do they jump over it?", "Few dots per swing: the ringing is lost, and no later step brings it back. A long window holds more turns and separates closer lines.", "Overlapping windows share samples. Never put one in training and its neighbour in the test."],
-"aelab":["Left: rounds of training to the right, error up. Right: one dot is one window, its rebuilding error grows to the right.", "Do the faulty dots lie to the right of the alarm limit, and the healthy dots to the left?", "The network learned only healthy signals. What it rebuilds badly is new to it.", "New is not the same as broken: another speed or load also raises the error."],
-"agentteam":["To the right: how many agents vote. Up: share of right answers. One curve is voting only, the other adds a check by calculation.", "Where does the curve become flat? How far apart are the two curves?", "The flat part is the shared mistake: more agents of the same kind do not remove it.", "This is a simulation with assumed error rates, not a measurement of real agents."],
-"atlas":["In the small graph every column is one recording, sorted by damage and load. Each dot is one window, its height is the value of the feature.", "Do blue, orange and green columns stand at different heights?", "Different heights: this feature tells the states apart. A slope inside one colour: the feature also reacts to load.", "A feature that is good on this bearing can fail on another machine."],
-"attcalc":["Left: words as arrows. The red arrow is the question. Right: score, scaled score and share for each word.", "Which arrow points in the same direction as the question?", "Same direction: high score, and a large share of the answer comes from that word.", "The arrows are drawn by hand in two dimensions. Real models use hundreds."],
-"attention":["Left: the signal, cut into 32 patches. Right: each row is a patch that asks, each column a patch that answers. Dark means much attention.", "Dark columns and a pattern that repeats.", "Patches with an impact listen to other patches with an impact, however far apart they are.", "Attention shows where the model looked. It does not prove why it decided."],
-"backprop":["Left: circles are neurons, the numbers on the lines are weights. Upper right: steps to the right, error up. Lower right: every dot is a window, the colour is the opinion of the network.", "Does the error fall smoothly, stay flat or jump?", "Smooth and falling: the step size fits. Jumping: the steps are too large. Flat: too small, or nothing left to learn.", "A small error on the training data says nothing yet about new data."],
-"bearing":["Upper graph: time in shaft turns, acceleration up. Lower graph: frequency to the right, strength of the envelope up. Dashed lines are calculated from the geometry.", "A line that stands exactly on BPFO, BPFI or BSF, and its multiples 2×, 3×.", "Line on BPFO: outer ring. Line on BPFI with neighbours one shaft speed away: inner ring.", "Balls slip a little, so a real line can stand up to one or two percent beside the calculated place."],
-"bench":["Rows are groups of features, columns are classifiers. The number is the macro F1, the small number its spread. Darker is better.", "Compare whole rows and whole columns, not single cells.", "Rows differ more than columns: the choice of features matters more than the choice of the classifier.", "Change the split. A table that is good for a random split can fall apart at a new load."],
-"bert":["Bars: the best words for the gap, with their probability. Boxes: the sentence; the darker a word, the more the chosen word takes from it.", "How much ahead is the first word?", "One long bar: the model is sure. Many short bars: it is guessing.", "Sure is not the same as right. The model knows which words stand together, not what is true."],
-"chain":["Left: grey is the real vibration, colour is what is stored. Right: the spectrum of the stored signal.", "Places where colour leaves grey: cut tops, slow drift, missing sharp hits, new lines.", "Each fault of the chain has its own mark. Cut tops give extra multiples, a drift gives a hill near zero.", "A fault of the measurement can look like a fault of the machine. Check the chain first."],
-"classify":["One feature to the right, one up. Dots are bearings, the coloured areas are what the classifier would answer at each place.", "Dots that lie in an area of another colour.", "These are the errors. Clear groups with simple borders: good features. Ragged borders: the classifier learned the noise.", "With 121 features to choose from, the best pair on few bearings is partly luck. Test it on new ones."],
-"clean":["Left: the signal before and after cleaning. Right: spectrum with a logarithmic scale, grey before, colour after. The table compares with the recording without dirt.", "Which part of the grey spectrum disappears with which step?", "RMS and fault line should come close to the column Truth. Then the step has removed dirt and kept the fault.", "A spike filter that is too strict also removes the hits of a damaged bearing."],
-"cnnlook":["From top to bottom: input, answers of the first layer, of the second layer, averages, and the three classes. Dark means a strong answer.", "Do dark places stand where the signal has hits?", "Then the filters react to the hits and not to the noise.", "Filters differ from training to training. Do not explain a single one too much."],
-"compare":["Left: noise to the right, score up, a line for each set of features, a bar for the spread. Right: every single run at one noise level.", "Do the bars of two lines overlap?", "Overlap: with five runs you cannot say which one is better. A gap at every noise level is a real difference.", "The simulated bearings are easier than real ones. Read the order, not the height."],
-"conv":["Top: the signal with the kernel passing over it. Middle: the answer at each place. Bottom: the largest answer of each group.", "Where does the answer jump up?", "There the signal looks like the kernel. This is all that a convolution does.", "Large pooling groups make the picture calm, but the exact moment of the hit is lost."],
-"converter":["Left: grey is the voltage, colour the stored steps. Right: the difference, with a much finer scale.", "The height of the steps compared with the signal.", "A small signal in a large range uses few steps. One more bit halves the step and gives 6 dB.", "A signal that fills the whole range has no room left for a sudden hit."],
-"corrmap":["Left: every cell compares two sensors. Blue means they rise together, orange means one falls when the other rises, pale means no link. Right: the two chosen sensors, one dot for each flight.", "Blocks of one colour, and how the cloud changes from the first to the last flights.", "A narrow cloud: one sensor could be predicted from the other. A cloud that moves away: the engine has changed.", "Sensors that both follow wear are linked, but none is the cause of the other."],
-"crackgrowth":["Left: load cycles to the right, crack length up, one curve for each sample. Right: how often each remaining life occurs.", "The bend: long almost flat, then steep. And the width of the hill on the right.", "Most of the life passes while the crack is small. The width shows how uncertain a forecast is.", "Material scatter here is an assumption. Plan with the left edge of the hill, not with the middle."],
-"cycles":["Left: chip temperature over a day. Right: how much life each size of temperature swing uses.", "Compare the many small swings with the few large ones.", "A few large swings can use most of the life, because damage grows with a high power of the swing.", "The numbers of the life model are assumed. Real modules need the curve of their maker."],
-"dga":["The three sides give the shares of methane, ethylene and acetylene, together 100 percent. The dot is your oil sample, the areas are kinds of faults.", "In which area does the dot lie, and how close to a border?", "T areas mean heat, D areas mean discharge, PD means partial discharge.", "The triangle always gives an answer, also for a healthy transformer. Use it only when the gases are above normal or rise."],
-"diagnose":["Step 1: time to the right, acceleration up. Later steps show the numbers beside the healthy ones, the spectrum in dB and the envelope spectrum.", "In step 1: spikes, and whether they come at equal distances. In step 4: lines on the dashed places.", "Equal distances mean something that turns or rolls. The line that fits names the part.", "Decide only when two steps agree."],
-"diffuse":["Top: pure noise. Middle: the signal at this step. Bottom: what the model believes to be the clean signal.", "When does the lower curve take its form?", "The rough shape comes first, details later. The model removes a little noise each time.", "A signal that looks right can still have wrong fault frequencies. Check made-up signals before you train with them."],
-"egt":["Flights to the right, margin to the temperature limit up. The line is the trend, the red area below zero is not allowed.", "Where the line and its band reach zero, and the steps upwards.", "The crossing point is the forecast. A step upwards is an engine wash or a repair, not healing.", "The band gets wider with distance. A forecast far beyond the data is weak."],
-"embed":["Each dot is one bearing. Dots that are alike lie close together. The axes have no unit and no meaning.", "Are the groups separate? Do single dots lie in the wrong group?", "Separate groups: the features contain the information. This is a picture of the features, not a result.", "In t-SNE the size of a group and the distance between groups mean nothing. Try several values of perplexity."],
-"eng:brayton":["Right: entropy to the right, temperature up. The points 1 to 4 are the four places in the engine.", "The height of point 3 and the distance between the upper and the lower curve.", "The wider the gap between the two curves, the more work is left over. Dirt in the compressor moves point 2 to the right and up.", "A simple cycle with constant values for air, not a real engine."],
-"eng:field":["Left: the coils and the arrow of the magnetic field. Right: the three currents over time.", "The arrow turns when the three currents follow each other by a third of a period.", "If one phase is missing, the field no longer turns evenly and the motor shakes.", "The slip is drawn larger than it is."],
-"eng:pid":["Time to the right. Thick line: the speed, thin line: the wish, small curve: the voltage.", "How high the first overshoot is, how long it swings, and where it stays at the end.", "A gap that stays needs more I. Swinging needs less P or some D.", "A good controller hides a fault: the speed looks right while the voltage grows. Watch both."],
-"eng:race":["Two bars: time for the direct calculation and for the fast one, for the same number of samples.", "How the ratio changes when you double the samples.", "The direct way needs four times the steps, the fast way only a little more than twice.", "The times assume a billion steps per second. The result of both is the same."],
-"eng:rc":["Left: voltage before and after the filter. Right: frequency as a power of ten to the right, what passes in dB up. The red line is the corner.", "The bend at the corner and the slope after it.", "Left of the corner everything passes. Right of it each tenfold frequency loses 20 dB.", "One stage falls slowly. A converter needs a steeper filter in front."],
-"eng:scheme":["Place to the right, height up. Black: the true block. Blue: the block as the computer has moved it.", "Are the corners round, or do they swing?", "Round corners: the scheme invents friction. Swinging: it keeps the height but makes false waves.", "A nice picture of a flow can be wrong in this way. Repeat it with finer cells."],
-"eng:triangle":["The arrows are speeds seen from the blade: its own turning, the wind, and the sum of both.", "The angle between the sum and the blade.", "A small angle gives good lift. A large angle lets the flow break away.", "The real rotor slows the wind and turns it a little."],
-"eng:venturi":["The columns show the pressure at three places, the dots show the speed.", "Where the pipe is narrow the dots run and the column is low.", "Speed is paid for with pressure. Too low a pressure lets water boil: cavitation.", "Friction is left out here, so the last column is as high as the first."],
-"eng:vib":["Right: speed to the right, movement up. The red line is the speed now.", "The peak, and on which side of it the machine runs.", "At the peak each push comes at the right moment. More damping makes the peak lower and wider.", "A real machine has several peaks. Changing the mount moves them."],
-"engine":["Frequency to the right, strength up. N1 and N2 are the two shafts, the dashed lines are the bearing between them.", "Lines at N1, N2, and at sums and differences of both.", "The bearing between the shafts feels only the difference of the two speeds. Its lines lie elsewhere than for a fixed bearing.", "A drawing of where to look, not a recording."],
-"enginerul":["Left: flights to the right, remaining flights up; green is the target, blue the prediction. Right: truth to the right, prediction up, one dot for each engine.", "On the right: dots above the diagonal line.", "Above the line the program is too optimistic, which is dangerous. Below it, parts are changed too early.", "A flat target at the beginning is a choice: a healthy engine does not show its end."],
-"entropy":["Left: the signal with the piece that is being read. Right: how often each pattern occurs, or how many pieces are alike.", "Are the bars equally high, or do a few stand out?", "Equal bars: disorder, entropy near 1. A few high bars: order, a low value.", "Pattern length, classes and tolerance change the number. Compare only values with the same settings."],
-"envelope":["1: the raw signal. 2: its spectrum with the chosen band. 3: the filtered signal and the line over its tops. 4: the spectrum of that line.", "In graph 4: does a line stand on BPFO, BPFI or BSF, with multiples?", "How often it rings names the part. How high it rings does not matter.", "A wrong band shows nothing, although the fault is there. Try another band before you say healthy."],
-"envread":["Frequency to the right, strength of the envelope up. Dashed lines are the places of the two rings.", "The height of a line compared with the floor beside it.", "Ten times the floor is clear. Two times is not yet a reason to act.", "Always read the line together with its multiples."],
-"evidence":["Bars: the probability of each fault now. Thin mark: before any sign was seen.", "How far a bar moved from its mark after each answer.", "A sign that fits only one fault moves the bars much. A sign that fits all faults moves nothing.", "The starting values are assumed. With other starting values the same signs give another result."],
-"extract":["The drawing shows what the chosen feature looks at. On the right every dot is one real window; the ring is the window that you see.", "Do the three clouds on the right stand at different heights?", "Clouds that do not touch: this feature alone could decide. Clouds that overlap: it needs a partner.", "The scale of some features is logarithmic: equal steps mean equal factors."],
-"fade":["Load cycles to the right, capacity up. The dashed line is today, the thin red line is the end of life at 80 percent.", "The knee: the point where the curve suddenly falls faster.", "Until the knee a simple root rule fits well. After it the rule is far too optimistic.", "From the capacity alone the knee cannot be seen early."],
-"families":["Each bar is one family of features used alone. Length is the macro F1.", "Families close to the last bar, which uses all features.", "A small family that reaches the same score is worth more: less to calculate, easier to explain.", "One bearing type and one test rig. The order can change on your data."],
-"faulttree":["Read from the top down. OR: one cause is enough. AND: all causes must come together.", "The branches that hang only on OR gates.", "They carry the risk. A second protection makes an AND gate, and the probability becomes small.", "The multiplication holds only if causes are independent. One lost power supply can stop pump and alarm together."],
-"featcalc":["Each row is a feature with its mean for healthy and faulty, and a bar for the distance between the two.", "The bars longer than 3.", "The bar counts steps of scatter. Above 3 the two groups hardly touch.", "The bar changes with the comparison. Choose another load and look which bars stay long."],
-"fedavg":["Left: the bars show which classes each farm has seen. Right: rounds to the right, accuracy up.", "How close the shared model comes to the line with all data pooled.", "Close together: sharing weights was enough. A gap grows when the farms see different faults.", "Simulated farms. Weights can still leak something about the data."],
-"flowlab":["Colour shows speed, spin or pressure of the air. Little arrows show the direction.", "The place where the flow leaves the surface, and the wake behind the body.", "Fast air means low pressure and pulls. A wide wake means much drag.", "The computer uses thick air, so that it is quick enough. Trust the direction of an effect, not its number."],
-"ftable":["Each row is a feature: mean for healthy, outer race and inner race. The bar is the smaller distance of healthy to the two faults.", "Long bars, and whether outer and inner race also differ from each other.", "A long bar finds a fault. Different numbers for the two races also name it.", "A dash or a formula means: not calculated here, because it needs another sensor or a longer signal."],
-"fuzzy":["Upper graphs: the measured value to the right, how true a word is (0 to 1) up. Lower graph: the areas of the active rules.", "Where the black line cuts two curves at once.", "Both words are partly true, and both rules speak. The centre of the area is the answer.", "The borders come from experts. Another expert draws them elsewhere."],
-"gear":["Upper graph: three turns of the small wheel. Lower graph: frequency around the mesh line, strength in dB.", "The lines left and right of the mesh line, and their distance.", "The distance is the speed of the damaged wheel. Many equal neighbours: one cracked tooth. High multiples: even wear.", "A few low neighbours are normal in every gearbox. Compare with the healthy state."],
-"gnnstep":["Circles are sensors with their value, the thickness of a line is its weight.", "How the value spreads from the faulty place with every round.", "After two rounds a sensor knows its neighbours' neighbours.", "Too many rounds make all values equal, and the place of the fault is lost."],
-"gpt":["Bars: the words that could come next, with their probability. Written words are coloured by doubt.", "Strong colours in the text.", "There the model had several good choices. Low temperature takes the first bar, high temperature takes more risks.", "A fluent sentence can be nonsense."],
-"graphbuild":["Left: sensors and their connections. Right: every cell is the correlation of two sensors; a frame means connected.", "Frames that join groups of another colour.", "Too low a limit connects everything. Too high a limit leaves sensors alone.", "At changing speed all sensors rise together, and correlation joins what does not belong together."],
-"graphpass":["Upper part: sensors and what each one knows. Lower graph: layers to the right, difference between the sensors up.", "How fast the lower curve falls.", "Each layer carries the news one step further. When the curve reaches zero, all sensors say the same.", "More layers are not better."],
-"graphtest":["Bars: balanced accuracy of six networks. The black line is the spread of the repetitions. 50 percent is guessing.", "Is a graph network longer than the simple ones, by more than its black line?", "Here it is not. The simple network that looks at each arm alone wins.", "One drone and 28 flights. On another machine the graph can help."],
-"hazard":["Left: age to the right, failures among those still alive up. Right: age of replacement to the right, cost compared with running to failure up.", "Left: does the curve rise, stay level or fall? Right: the lowest point.", "Rising means wear, and a planned change can pay. Level means chance, and changing early only costs money.", "The lowest point is flat. A few hundred hours more or less hardly matter."],
-"hier":["Top: the whole signal. Each step down splits into a slow half (L) and a fast half (H). The number is damaged minus healthy.", "The box with the strongest colour.", "There the fault shows most. Read its letters: H at the first step means the upper half of all frequencies.", "Every step halves the number of samples. Deep boxes have few, and their numbers scatter."],
-"indicator":["Upper left: days to the right, indicator up. Upper right: three marks for the indicator. Below: one envelope spectrum per day, and the chosen day.", "A line in the map that grows stronger from day to day.", "A good indicator rises steadily (monotonic, trend) and does not jump (robust).", "One turbine. An indicator chosen because it fits this one failure must be proved on others."],
-"kanlab":["Each curve belongs to one feature: its value to the right, its vote for the chosen class up.", "Where the curve is high, and where it bends.", "A high place says: this value speaks for the class. A flat curve: the feature is not used.", "At the ends there are few data. The curve there is a guess."],
-"kgraph":["Four columns: piece, fault, cause, sign. A line says that the two belong together.", "Choose a sign and follow the lines to the left.", "The faults that remain are your candidates. A sign with many lines names no fault alone.", "The links come from the texts of this website. A missing line only means: not written down."],
-"knock":["Two sensors at the ends of a pipe. Time in milliseconds to the right.", "The difference between the two first movements.", "The sensor that hears first is nearer. Time difference times speed of sound gives the place.", "A wrong speed of sound moves the result, except in the middle."],
-"leader":["Each line is a team. Blue: score on the test data that could be tried often. Red: score on the final data. Left is better, each step is ten times.", "The length of the line between blue and red.", "A long line: the method was fitted to the test. A short line: it holds on new data.", "The scale is logarithmic. A short distance on the right is a large number."],
-"leakage":["Left: each colour is a class, each small cluster one bearing. Right: the accuracy of two ways to split.", "The gap between the two bars.", "The gap is not skill. The program has recognised the bearing, not the fault.", "If a paper does not say how it was split, assume the left bar."],
-"life":["Left: running time to the right, share of good bearings up. Right: load to the right, life compared with now up.", "L10: here one bearing in ten has failed.", "Double load leaves an eighth of the life for balls and about a tenth for rollers.", "Only fatigue. Dirt, rust and electric current end many bearings earlier."],
-"lifefeat":["Left: the vibration now. Right: three features over the life, the red line is now.", "Which curve moves first, and which one falls again.", "Kurtosis and crest factor warn early and then fall back. RMS comes late but keeps rising.", "A falling kurtosis can mean that the damage grows. Never read it alone."],
-"loadshift":["Bars: macro F1 of eight classifiers on the test part.", "Switch between random windows and a change of load, and see how far the bars fall.", "A small fall: the features do not depend on the load. A large fall: they learned the load.", "A random split puts neighbours of one recording into both parts and is always too good."],
-"mask":["Upper graph: what the model gets, with gaps. Lower graph: its guess in colour, the truth in grey.", "Does the colour lie on the grey?", "A machine repeats itself, so gaps can be filled. Noise cannot be filled.", "Good filling does not yet mean good diagnosis."],
-"match":["Rows are datasets, columns are methods. Two ticks: very good, one: good, circle: possible, cross: no.", "Read a column from top to bottom if you have a method, a row if you have the data.", "Point at a sign to read the reason.", "The signs follow simple rules that we wrote. They are advice, not a test result."],
-"matrank":["Bars: the chosen property for each material, best on top. Colours are material families.", "Change the property and watch which materials change their place.", "No material is best in everything. Strength for its weight favours fibres, heat favours nickel alloys and ceramics.", "Typical values. A real part needs its data sheet."],
-"mech:crank":["Right: crank angle to the right, force on the piston up. Gas, mass and the sum of both.", "The angle of the highest sum, and where the curve crosses zero.", "The gas pushes once in two turns, the mass pulls in every turn. A change of sign knocks in worn bearings.", "A simplified pressure curve, not a measured one."],
-"mech:governor":["Left: speed over time. Right: opening of the valve over time.", "The dip after the load step, and whether both curves come to rest.", "A sticking valve shows as small swings that never end.", "Speed can look fine while the valve is already worn out by moving all the time."],
-"mech:planet":["Right: speed of sun, planets, carrier and ring. Bars below zero turn the other way.", "Which bar is at zero: this part stands still.", "Hold another part, and the same wheels give another ratio.", "All fault frequencies change with it."],
-"mech:pump":["Left: flow to the right, head up; pump curve, pipe curve and the working point where they meet. Right: efficiency.", "How far the working point lies from the top of the efficiency curve.", "Near the top the pump runs calmly. Far away it shakes, and seals and bearings suffer.", "A moved working point can come from the pipe as well as from the pump."],
-"metrics":["Left: the confusion matrix, rows are the truth and columns the answer. Middle: precision, recall and F1. Right: ROC and precision-recall curves.", "Large numbers beside the diagonal: which two states are mixed up?", "Low recall means missed faults, low precision means false alarms.", "With many healthy samples the accuracy looks good even if faults are missed. Look at each class."],
-"mission":["The same mission in four graphs: speed and load, map of the envelope, and two alarm methods.", "In the last two graphs: do the alarm dots come during the flight or only at takeoff?", "The fixed limit reacts to the power of the engine. The line that follows the shaft reacts to the bearing.", "Simulated flight with an added fault."],
-"mount":["Right: frequency to the right, reading divided by the true vibration up.", "The peak, and how far left of it your frequency lies.", "Below a third of the peak the reading is right. Close to it the sensor shows too much.", "A magnet or a hand moves the peak down. The numbers here are examples."],
-"mvlink":["Upper left: two sensors. Lower left: one against the other. Right: strength of the link to the right, entropy up.", "The two curves on the right: which one moves?", "The value of each sensor alone stays the same. Only a feature that reads both sees the link.", "Each method for several sensors reads something else. Check on simulated signals what yours can see."],
-"mystery":["Choose spectrum, envelope spectrum or the wave. Frequency or time to the right, vibration up.", "The strongest line, its multiples and its neighbours.", "Compare with the addresses of the parts: the fault is where line, family and history agree.", "The strongest line is not always the fault. The fan and the motor have lines too."],
-"nettrain":["Left: rounds to the right, error up. Right: confusion matrix on recordings that the network has not seen.", "Does the error of the test part rise again while the training error falls?", "Then the network learns by heart. Stop earlier or use more data.", "One start value is one run. Repeat with other seeds and report the spread."],
-"observer":["From top to bottom: measured and predicted speed, the difference, the summed difference, the estimated parameters. The dashed line is the start of the fault.", "Which difference leaves the zero line, and which parameter moves.", "The pattern of both names the fault: friction changes one, resistance the other.", "If the model is wrong, the difference is never zero, also in a healthy machine."],
-"ownsignal":["From top to bottom: recording, a short piece, the spectrum, the time-frequency map and the envelope spectrum of the liveliest band.", "Lines at equal distances, stripes at equal times, and lines that move with the speed.", "Equal distance in frequency: a repeated hit. A line that never moves: electricity or a resonance.", "The program chooses the band by itself. Enter speed and bearing data if you have them."],
-"pf":["Time to the right, condition up. P is the first sign, F the failure. The points are the sensors that notice in turn.", "The distance between P and F, compared with the time between two inspections.", "At least one inspection must fall into this time, early enough to order the part.", "The curve is an example. The real time depends on speed, load and grease."],
-"pinn":["Upper graph: dots are measurements, black the truth, the two colours are the two networks. Lower graph: the assumed damage to the right, total error up.", "What happens after the last dot, and where the lower curve is deepest.", "Without physics the network runs away. The deepest point is the damage that fits best.", "It works only if the equation is right."],
-"pipeline":["1: recording with the current window. 2: filtered, with envelope. 3: features as bars. 4: collected rows. 5: two features as a map.", "The new dot in graph 5: into which cloud does it fall?", "Thousands of samples have become two numbers, and still the answer is there.", "Every step throws something away. If the result is bad, go back step by step."],
-"planetary":["Upper graph: one turn of the carrier. Lower graph: frequency around the mesh line in dB.", "The swelling in time, and the neighbours of the mesh line.", "It swells as often as a planet passes the sensor. This is normal. Faults add lines at their own distance.", "Neighbour lines alone are no fault in a planetary gear."],
-"progmetrics":["Time of the prediction to the right, remaining life up. Green line: truth, green area: allowed error.", "From which moment on a curve stays inside the green area.", "The earlier it stays inside, the more useful it is. Above the green line is too optimistic.", "A small mean error can hide a bad ending. Look at the last part."],
-"qkernel":["One feature to the right, one up. Coloured areas are the answers of the two methods.", "Is one map clearly smoother or more often right?", "Here the usual kernel is as good or better.", "Calculated on a normal computer with two qubits. It proves no advantage of quantum computers."],
-"qubit":["Waiting time to the right, share still excited up. Dots are measurements, the line is the fitted curve.", "How far the dots scatter around the line.", "After one lifetime about 37 percent are left. Fewer repeats give more scatter.", "A changed lifetime is only real if it is larger than the scatter."],
-"ratemap":["Sampling rate to the right on a logarithmic scale, machine types from top to bottom. One dot is one dataset.", "How far the dots of one machine are apart.", "The same 1,024 samples can be a hundredth of a second or a minute.", "Resample or use time per turn before you mix datasets."],
-"realload":["Upper graph: vibration, same scale for all. Middle: envelope spectrum with the calculated lines. Lower graph: load to the right, the chosen feature up.", "In the lower graph: does the curve rise with the load although the damage is the same?", "Then the feature measures load as well as damage. An alarm needs a limit for each load.", "The healthy bearing was recorded at one load only."],
-"recur":["Left: one cell with its gates. Right: time runs in columns, the height is the size of each value.", "How many columns the first hit stays visible in the memory.", "An RNN forgets quickly. A gate that stays open carries the hit to the end.", "A single cell with set weights. Trained networks have many, and each learns something else."],
-"regimes":["Left: flights to the right, a sensor up, colours are flight conditions. Right: the six conditions as speed and height.", "Do the dots jump between levels, and is there a slope inside one colour?", "The jumps are the flight, the slope is the wear. Scaling each condition for itself removes the jumps.", "Scaling needs the condition. If it is not recorded, it must be found first."],
-"regions":["Two features as axes, dots are windows, areas are the answers of the method.", "Dots in the wrong area, and how strange the borders look far from the data.", "Straight borders are simple and steady. Curved borders fit better and break sooner.", "Far from all dots the colour means nothing: the method has never been there."],
-"remote:beam":["Left: the rays of the array. Right: direction to the right, level in dB up.", "The width of the highest hill and the hills beside it.", "Narrow hill: near things are kept apart. A second hill of the same height is a ghost.", "Ghosts come when the sensors stand further apart than half a wavelength."],
-"remote:data":["Bars: amount of data per day on a logarithmic scale. The dashed lines are what a kind of radio can carry.", "Which bars end left of the line of your radio.", "Sending features instead of raw data saves a factor of thousands.", "What is not sent cannot be looked at later. Keep the raw data of an alarm."],
-"remote:fmcw":["Left: sent and received frequency over time. Right: speed to the right, distance up.", "The gap between the two slopes, and separate spots on the right.", "The gap gives the distance, the change from sweep to sweep gives the speed.", "Two things closer than the bandwidth allows melt into one spot."],
-"remote:insar":["Left: a map, one ring of colours is half a wavelength of movement. Right: the same as sinking in millimetres.", "Count the rings from outside to the middle.", "More rings: more sinking.", "Plants and moist air also change the colours. Without quiet places around it, the count is not safe."],
-"remote:link":["Left: the signal level from the sender to the receiver in dB. Right: distance to the right, possible data rate up, both as powers of ten.", "How far the level stays above the noise line.", "10 dB above the noise is a safe link. Close to it, packets get lost.", "Metal and walls cost more than distance."],
-"remote:loss":["Left: the signal as it arrives. Right: its spectrum in dB, grey without loss.", "The floor between the lines.", "Lost packets raise the floor and hide small fault lines. Wrong clocks smear the lines.", "Filling gaps with zeros makes new lines that no machine has produced."],
-"remote:micro":["Right: time to the right, speed towards the radar up and away from it down. Each curve is a blade.", "Do all curves have the same height and distance?", "A lower curve is a shorter or bent blade. Another distance means another angle.", "Only the part of the speed that points to the radar is seen."],
-"remote:motion":["Left: what the eye sees. Right: movement found in the video over frequency.", "The line that stands out of the noise.", "The camera measures less than a hundredth of a pixel, because it uses many pixels at once.", "A shaking camera or lamp gives the same kind of line."],
-"remote:reach":["Distance to the right, echo above the noise in dB up. The red line is the limit.", "Where the curve crosses the red line.", "This is the reach. For double the reach you need sixteen times the power.", "Rain, ground and other machines shorten it."],
-"remote:scada":["Left: wind to the right, power up. Blue: first days, red: after the change. Right: mean difference for each day.", "Red dots below the black curve, and days outside the limits.", "Less power at the same wind: ice, dirt, a wrong angle or a limit from the grid.", "One day proves little. Wait for several days, and ask whether the turbine was throttled."],
-"remote:thermo":["Left: true and shown temperature. Right: the setting of the camera to the right, shown temperature up.", "The distance between the two bars for shiny metal.", "Shiny metal shows the surroundings and looks cold although it is hot.", "Put a strip of matt tape on it and measure there."],
-"remote:vib":["Left: the echo as a pointer. Middle: movement over time. Right: the spectrum in dB.", "The bearing line compared with the floor.", "A full turn of the pointer is half a wavelength of movement. Small movements are small angles.", "The echo of a wall moves the centre of the circle and changes the numbers."],
-"rl":["Top: states of the machine and what to do in each. Lower graph: thousand steps of experience to the right, loss against the best plan up.", "Does the learned row become equal to the best row?", "The program found the plan only from costs.", "It needed many thousand tries. On a real machine that is impossible, so it needs a good simulator."],
-"rotor":["Upper graph: turns to the right, movement up. Lower graph: multiples of the shaft speed. The small loop is the path of the shaft.", "Which multiples stand out, and the form of the loop.", "Only 1×: unbalance. Strong 2×: misalignment. Many multiples or halves: loose or rubbing.", "These are rules of thumb. The phase and the behaviour at other speeds must confirm them."],
-"rul":["Running time to the right, remaining life up. Green line: truth, area: allowed error, orange: the prediction.", "On which side of the truth the orange curve lies, above all near the end.", "Above: too optimistic, the machine may fail before the repair. Below: parts are wasted.", "The NASA score punishes late predictions much more than early ones."],
-"rulwind":["Upper graph: days to the right, indicator up, with the fan of possible futures. Lower graph: the remaining life that was predicted on each day, with its range.", "The green line (truth) should lie inside the blue bars.", "The bars become shorter as the end comes near. Bars that miss the truth are too sure of themselves.", "Early predictions are weak: there is hardly any growth yet to learn from."],
-"runaway":["Left: temperature. Right: opening of the cooling valve. The red line is the limit.", "Which of the two curves leaves its normal place first?", "The valve. The controller keeps the temperature right until the valve is fully open.", "Watch what a controller has to do, not only the value that it holds."],
-"runup":["Left: speed over time. Right: speed to the right, vibration up.", "The peak at the critical speed, on the way up and on the way down.", "Passing quickly keeps the peak low. Waiting there makes it grow.", "Stopping often takes longer than starting, so its peak can be higher. Compare each stop with earlier stops, not with a start."],
-"sampling":["Upper graph: the true wave and the points taken. Lower graph: the spectrum that you would see.", "A line that stands elsewhere than the dashed true frequency.", "The signal was too fast for the sampling rate and is folded back.", "After sampling a folded line cannot be told from a real one. The filter must sit before the converter."],
-"scales":["Scale to the right: how many samples are averaged. Entropy up. One small graph for each kind of entropy.", "At which scale the curves are furthest apart, and whether they cross.", "With sample entropy, white noise falls with the scale, and a signal with structure stays high.", "At large scales few samples are left, and the values scatter or are missing."],
-"select":["Left: features by their mark, best first. Right: number of features kept to the right, macro F1 up.", "Where the curve on the right stops rising.", "The best few are enough. More features cost data and can make it worse.", "The ranking must use training data only. Otherwise the test is no longer a test."],
-"sensors":["The drawing shows how the sensor works, the curve what it gives.", "Compare healthy and damaged: does the curve change at all?", "A sensor sees only its own quantity. A slow temperature sensor will never show a hit.", "Range and place matter more than price."],
-"shap":["Left: from the average answer down to the answer for this window; each bar is the push of one feature. Right: mean size of the pushes over many windows.", "The longest bars, and whether they fit what an engineer expects.", "All bars together give exactly the answer. A long bar for a fault line is a physical reason.", "Features that are alike share the push. A short bar does not prove that a feature is useless."],
-"shift":["Two features as axes. Squares: old machine, triangles: new machine. The areas were learned on the old one.", "Do the triangles lie in the area of their own colour?", "If not, the border is right for the old machine only. Aligning moves the triangles back.", "If the new machine shows mostly one class, aligning the whole cloud moves it to the wrong place."],
-"sigkinds":["Upper graph: time to the right, value up. Lower graph: frequency to the right, strength up.", "Single lines, a hill, or an even floor.", "Lines: something repeats. Floor: chance. A moving hill: the speed changes.", "Real vibration is always a mixture."],
-"sizespeed":["Mass of the machine to the right, turns per minute up, both logarithmic.", "The line from the upper left to the lower right.", "Small machines turn fast, large ones slowly: the edge of the rotor must not become too fast.", "The speed decides sensor and window length. A slow bearing needs minutes of recording."],
-"specread":["Frequency to the right, strength up. The dashed lines and the shaded area are the numbers that the features read.", "How centre, width and roll-off move between healthy and damaged.", "Damage adds high frequencies: the centre moves to the right.", "The centre also moves with the mount of the sensor."],
-"spectrogram":["Time to the right, frequency up, dark means strong. The small graph on top is the shaft speed.", "Lines that rise with the speed, and lines that stay level.", "Rising lines belong to turning parts. Level lines are resonances or electricity.", "A long window makes sharp lines and blurs time. A short one does the opposite. You cannot have both."],
-"spikelab":["Top: the vibration. Middle: the voltage of one neuron. Bottom: its spikes.", "Do the spikes come in groups, at the moments of the hits?", "The information is in the times of the spikes. Between them the neuron rests and saves energy.", "Leak and threshold are set by hand here. Usually they are learned."],
-"ssllab":["Left: each dot is a window, alike windows move together during training. Right: rounds to the right, error up.", "Do groups form although no label was given?", "Then a few labels are enough to name the groups.", "The groups can also follow load or sensor instead of the fault."],
-"ssmlab":["Top: the input. Middle: how much of each sample is let in. Bottom: the memory.", "The gate at the two hits.", "It opens for the hits and stays shut for noise, so the memory lasts.", "A sketch of the idea, not a trained Mamba network."],
-"stiction":["Upper graphs: order of the controller and flow over time. Lower graph: order to the right, flow up.", "The form of the lower picture.", "A slanted box means a sticking valve. A smooth oval means a bad setting or a swing from outside.", "Test by hand: with the controller off, a swing from a sticking valve stops."],
-"t2":["Flights to the right. First graph: how unusual the engine is within the normal pattern. Second: how much breaks the pattern. The red line is the limit. Bars: which sensors speak.", "Values that stay above the limit, not single dots.", "First graph high: the known pattern is stretched. Second high: the sensors no longer fit together.", "The bars point to sensors, not to causes."],
-"tcnfield":["Each row is a layer, each dot a moment. Lines lead from one output back to its inputs.", "How many orange dots at the bottom are reached.", "With growing gaps every layer doubles the view. Without gaps it grows only by a step.", "The view should cover at least one full period of the fault."],
-"tensile":["Stretch to the right, stress up.", "Slope at the beginning, height of the curve, and its end.", "Slope: stiffness. Height: strength. A long curve: it bends before it breaks and gives a warning.", "Drawn from typical values, not from a test."],
-"textclass":["Bars: probability of each cause. On the right the words that speak for it; stronger colour, more weight.", "Do the coloured words make sense?", "The program counts words. It does not understand the sentence.", "A word such as not changes the meaning, but not the bars."],
-"tfmap":["Time to the right, frequency up, dark means strong. On the right the mean over time, below the sum over frequency.", "Upright stripes, level lines, or single spots.", "Upright stripes at equal distances are hits. A level line is a steady tone.", "Energy that is spread evenly is noise, however dark it looks."],
-"threshold":["Left: the indicator to the right, number of machines up; the line is the alarm limit. Right: ROC curve and precision-recall curve with the same limit as a dot.", "What happens to missed faults and false alarms when the line moves.", "No limit has only advantages. The costs of both errors decide.", "With rare faults the ROC curve still looks good while most alarms are false. Look at the precision."],
-"training":["Rounds to the right. Left: loss, right: accuracy, each for training and for new data.", "The round where the curve for new data is best.", "After it the network learns by heart. Stop there.", "A gap between the curves is normal. A growing gap is not."],
-"turbine":["Frequency to the right on a logarithmic scale. Each mark is a part of the drive, the bars show what a sensor system can see.", "Marks that no bar covers.", "The slow parts lie below what usual vibration sensors see. They need longer records and other sensors.", "The places move with the wind speed."],
-"twin3d":["Small graphs: grey is measured, orange a healthy model that never listens, blue the twin. Last graph: hours from now to the right, damage up.", "The gap between orange and grey.", "The gap tells which part has changed. The shaded area is the range of the forecast.", "A simplified machine. A twin is only as good as its model."],
-"twins":["Left: features by their mark. Middle: every cell compares two features; orange means nearly the same. Right: score of the chosen ones.", "Large orange blocks.", "Features in one block say the same. One of them is enough, and the free place goes to new information.", "Twins at one load can differ at another."],
-"usage":["Rows are methods, columns are questions. Tick, dot or cross; the number counts papers.", "Many crosses in a row: hardly tried for this purpose.", "A cross is a possible research gap, or a sign that the idea does not fit.", "The program counts titles only. A method that is used but not named in the title is missing."],
-"vmd":["Top: the mixed signal. Below: one graph for each part that the method has found.", "Does each graph hold one kind of movement?", "Shaft, mesh and hits apart: the number of parts is right. One movement in two graphs: too many.", "The method always finds as many parts as you order, also in pure noise."],
-"wavelet":["Upper graph: the signal and the small wave passing over it. Lower graph: time to the right, frequency up, dark means that they match.", "Dark places at the three hits, and how wide they are.", "High frequencies: exact in time. Low frequencies: exact in frequency.", "The dark places near both ends are less certain."],
-"wheels":["Years to the right, chance that the craft can still point up. The red line is now.", "The distance between the curve for the whole craft and the one for a single wheel.", "A spare wheel lifts the curve, above all in the first years.", "If all wheels have the same weakness, a spare helps much less."],
-"winding":["Left: the signal wound around a circle; the red dot is its centre of mass. Right: winding speed to the right, distance of the red dot up.", "The moment when all loops point to one side.", "Then the winding speed is a frequency of the signal, and the curve on the right has a peak.", "Noise also moves the dot a little: this is the floor of a spectrum."],
-"window":["Bars: how many shaft turns one window covers in each dataset.", "A bar shorter than one turn.", "Then a hit that comes once per turn is missing in many windows.", "The same number of samples is not the same amount of information."],
-"words":["Left: words as dots, alike words close together. Right: how alike they are, 1 is the same.", "Neighbours that make sense, and those that do not.", "The model has learned which words are used in the same places.", "The map squeezes 96 numbers into two. Trust the list more than the map."],
-"workbench":["Signal and spectrum before and after your steps, grey before, colour after. Later: scatter, confusion matrix and scores of your own data.", "Does each step make the difference between your classes larger?", "A high score for windows of the same recording means little. The score for new recordings counts.", "If each class has only one recording, no fair test is possible."],
-"year":["Weeks to the right. Upper graph: RMS with its limit. Lower graph: kurtosis with the line for attention.", "Three readings in a row in one direction.", "Kurtosis often moves first. RMS tells how urgent it is.", "A single high value can be a truck that passes. Measure in detail before you stop the machine."]
+ "acquire": [
+  "1: time runs to the right, voltage goes up; the dots are the samples. 2: the numbers that are stored. 3: two seconds of signal, cut into windows.",
+  "Do the dots follow the ringing of the wave, or do they jump over it?",
+  "Few dots per swing: the ringing is lost, and no later step brings it back. A long window holds more turns and separates closer lines.",
+  "Overlapping windows share samples. Never put one in training and its neighbour in the test."
+ ],
+ "aelab": [
+  "Left: rounds of training to the right, error up. Right: one dot is one window, its rebuilding error grows to the right.",
+  "Do the faulty dots lie to the right of the alarm limit, and the healthy dots to the left?",
+  "The network learned only healthy signals. What it rebuilds badly is new to it.",
+  "New is not the same as broken: another speed or load also raises the error."
+ ],
+ "agentteam": [
+  "To the right: how many agents vote. Up: share of right answers. One curve is voting only, the other adds a check by calculation.",
+  "Where does the curve become flat? How far apart are the two curves?",
+  "The flat part is the shared mistake: more agents of the same kind do not remove it.",
+  "This is a simulation with assumed error rates, not a measurement of real agents."
+ ],
+ "atlas": [
+  "In the small graph every column is one recording, sorted by damage and load. Each dot is one window, its height is the value of the feature.",
+  "Do blue, orange and green columns stand at different heights?",
+  "Different heights: this feature tells the states apart. A slope inside one colour: the feature also reacts to load.",
+  "A feature that is good on this bearing can fail on another machine."
+ ],
+ "attcalc": [
+  "Left: words as arrows. The red arrow is the question. Right: score, scaled score and share for each word.",
+  "Which arrow points in the same direction as the question?",
+  "Same direction: high score, and a large share of the answer comes from that word.",
+  "The arrows are drawn by hand in two dimensions. Real models use hundreds."
+ ],
+ "attention": [
+  "Left: the signal, cut into 32 patches. Right: each row is a patch that asks, each column a patch that answers. Dark means much attention.",
+  "Dark columns and a pattern that repeats.",
+  "Patches with an impact listen to other patches with an impact, however far apart they are.",
+  "Attention shows where the model looked. It does not prove why it decided."
+ ],
+ "backprop": [
+  "Left: circles are neurons, the numbers on the lines are weights. Upper right: steps to the right, error up. Lower right: every dot is a window, the colour is the opinion of the network.",
+  "Does the error fall smoothly, stay flat or jump?",
+  "Smooth and falling: the step size fits. Jumping: the steps are too large. Flat: too small, or nothing left to learn.",
+  "A small error on the training data says nothing yet about new data."
+ ],
+ "bearing": [
+  "Upper graph: time in shaft turns, acceleration up. Lower graph: frequency to the right, strength of the envelope up. Dashed lines are calculated from the geometry.",
+  "A line that stands exactly on BPFO, BPFI or BSF, and its multiples 2×, 3×.",
+  "Line on BPFO: outer ring. Line on BPFI with neighbours one shaft speed away: inner ring.",
+  "Balls slip a little, so a real line can stand up to one or two percent beside the calculated place."
+ ],
+ "bench": [
+  "Rows are groups of features, columns are classifiers. The number is the macro F1, the small number its spread. Darker is better.",
+  "Compare whole rows and whole columns, not single cells.",
+  "Rows differ more than columns: the choice of features matters more than the choice of the classifier.",
+  "Change the split. A table that is good for a random split can fall apart at a new load."
+ ],
+ "bert": [
+  "Bars: the best words for the gap, with their probability. Boxes: the sentence; the darker a word, the more the chosen word takes from it.",
+  "How much ahead is the first word?",
+  "One long bar: the model is sure. Many short bars: it is guessing.",
+  "Sure is not the same as right. The model knows which words stand together, not what is true."
+ ],
+ "chain": [
+  "Left: grey is the real vibration, colour is what is stored. Right: the spectrum of the stored signal.",
+  "Places where colour leaves grey: cut tops, slow drift, missing sharp hits, new lines.",
+  "Each fault of the chain has its own mark. Cut tops give extra multiples, a drift gives a hill near zero.",
+  "A fault of the measurement can look like a fault of the machine. Check the chain first."
+ ],
+ "classify": [
+  "One feature to the right, one up. Dots are bearings, the coloured areas are what the classifier would answer at each place.",
+  "Dots that lie in an area of another colour.",
+  "These are the errors. Clear groups with simple borders: good features. Ragged borders: the classifier learned the noise.",
+  "With 121 features to choose from, the best pair on few bearings is partly luck. Test it on new ones."
+ ],
+ "clean": [
+  "Left: the signal before and after cleaning. Right: spectrum with a logarithmic scale, grey before, colour after. The table compares with the recording without dirt.",
+  "Which part of the grey spectrum disappears with which step?",
+  "RMS and fault line should come close to the column Truth. Then the step has removed dirt and kept the fault.",
+  "A spike filter that is too strict also removes the hits of a damaged bearing."
+ ],
+ "cnnlook": [
+  "From top to bottom: input, answers of the first layer, of the second layer, averages, and the three classes. Dark means a strong answer.",
+  "Do dark places stand where the signal has hits?",
+  "Then the filters react to the hits and not to the noise.",
+  "Filters differ from training to training. Do not explain a single one too much."
+ ],
+ "compare": [
+  "Left: noise to the right, score up, a line for each set of features, a bar for the spread. Right: every single run at one noise level.",
+  "Do the bars of two lines overlap?",
+  "Overlap: with five runs you cannot say which one is better. A gap at every noise level is a real difference.",
+  "The simulated bearings are easier than real ones. Read the order, not the height."
+ ],
+ "conv": [
+  "Top: the signal with the kernel passing over it. Middle: the answer at each place. Bottom: the largest answer of each group.",
+  "Where does the answer jump up?",
+  "There the signal looks like the kernel. This is all that a convolution does.",
+  "Large pooling groups make the picture calm, but the exact moment of the hit is lost."
+ ],
+ "converter": [
+  "Left: grey is the voltage, colour the stored steps. Right: the difference, with a much finer scale.",
+  "The height of the steps compared with the signal.",
+  "A small signal in a large range uses few steps. One more bit halves the step and gives 6 dB.",
+  "A signal that fills the whole range has no room left for a sudden hit."
+ ],
+ "corrmap": [
+  "Left: every cell compares two sensors. Blue means they rise together, orange means one falls when the other rises, pale means no link. Right: the two chosen sensors, one dot for each flight.",
+  "Blocks of one colour, and how the cloud changes from the first to the last flights.",
+  "A narrow cloud: one sensor could be predicted from the other. A cloud that moves away: the engine has changed.",
+  "Sensors that both follow wear are linked, but none is the cause of the other."
+ ],
+ "crackgrowth": [
+  "Left: load cycles to the right, crack length up, one curve for each sample. Right: how often each remaining life occurs.",
+  "The bend: long almost flat, then steep. And the width of the hill on the right.",
+  "Most of the life passes while the crack is small. The width shows how uncertain a forecast is.",
+  "Material scatter here is an assumption. Plan with the left edge of the hill, not with the middle."
+ ],
+ "cycles": [
+  "Left: chip temperature over a day. Right: how much life each size of temperature swing uses.",
+  "Compare the many small swings with the few large ones.",
+  "A few large swings can use most of the life, because damage grows with a high power of the swing.",
+  "The numbers of the life model are assumed. Real modules need the curve of their maker."
+ ],
+ "dga": [
+  "The three sides give the shares of methane, ethylene and acetylene, together 100 percent. The dot is your oil sample, the areas are kinds of faults.",
+  "In which area does the dot lie, and how close to a border?",
+  "T areas mean heat, D areas mean discharge, PD means partial discharge.",
+  "The triangle always gives an answer, also for a healthy transformer. Use it only when the gases are above normal or rise."
+ ],
+ "diagnose": [
+  "Step 1: time to the right, acceleration up. Later steps show the numbers beside the healthy ones, the spectrum in dB and the envelope spectrum.",
+  "In step 1: spikes, and whether they come at equal distances. In step 4: lines on the dashed places.",
+  "Equal distances mean something that turns or rolls. The line that fits names the part.",
+  "Decide only when two steps agree."
+ ],
+ "diffuse": [
+  "Top: pure noise. Middle: the signal at this step. Bottom: what the model believes to be the clean signal.",
+  "When does the lower curve take its form?",
+  "The rough shape comes first, details later. The model removes a little noise each time.",
+  "A signal that looks right can still have wrong fault frequencies. Check made-up signals before you train with them."
+ ],
+ "egt": [
+  "Flights to the right, margin to the temperature limit up. The line is the trend, the red area below zero is not allowed.",
+  "Where the line and its band reach zero, and the steps upwards.",
+  "The crossing point is the forecast. A step upwards is an engine wash or a repair, not healing.",
+  "The band gets wider with distance. A forecast far beyond the data is weak."
+ ],
+ "embed": [
+  "Each dot is one bearing. Dots that are alike lie close together. The axes have no unit and no meaning.",
+  "Are the groups separate? Do single dots lie in the wrong group?",
+  "Separate groups: the features contain the information. This is a picture of the features, not a result.",
+  "In t-SNE the size of a group and the distance between groups mean nothing. Try several values of perplexity."
+ ],
+ "eng:brayton": [
+  "Right: entropy to the right, temperature up. The points 1 to 4 are the four places in the engine.",
+  "The height of point 3 and the distance between the upper and the lower curve.",
+  "The wider the gap between the two curves, the more work is left over. Dirt in the compressor moves point 2 to the right and up.",
+  "A simple cycle with constant values for air, not a real engine."
+ ],
+ "eng:field": [
+  "Left: the coils and the arrow of the magnetic field. Right: the three currents over time.",
+  "The arrow turns when the three currents follow each other by a third of a period.",
+  "If one phase is missing, the field no longer turns evenly and the motor shakes.",
+  "The slip is drawn larger than it is."
+ ],
+ "eng:pid": [
+  "Time to the right. Thick line: the speed, thin line: the wish, small curve: the voltage.",
+  "How high the first overshoot is, how long it swings, and where it stays at the end.",
+  "A gap that stays needs more I. Swinging needs less P or some D.",
+  "A good controller hides a fault: the speed looks right while the voltage grows. Watch both."
+ ],
+ "eng:race": [
+  "Two bars: time for the direct calculation and for the fast one, for the same number of samples.",
+  "How the ratio changes when you double the samples.",
+  "The direct way needs four times the steps, the fast way only a little more than twice.",
+  "The times assume a billion steps per second. The result of both is the same."
+ ],
+ "eng:rc": [
+  "Left: voltage before and after the filter. Right: frequency as a power of ten to the right, what passes in dB up. The red line is the corner.",
+  "The bend at the corner and the slope after it.",
+  "Left of the corner everything passes. Right of it each tenfold frequency loses 20 dB.",
+  "One stage falls slowly. A converter needs a steeper filter in front."
+ ],
+ "eng:scheme": [
+  "Place to the right, height up. Black: the true block. Blue: the block as the computer has moved it.",
+  "Are the corners round, or do they swing?",
+  "Round corners: the scheme invents friction. Swinging: it keeps the height but makes false waves.",
+  "A nice picture of a flow can be wrong in this way. Repeat it with finer cells."
+ ],
+ "eng:triangle": [
+  "The arrows are speeds seen from the blade: its own turning, the wind, and the sum of both.",
+  "The angle between the sum and the blade.",
+  "A small angle gives good lift. A large angle lets the flow break away.",
+  "The real rotor slows the wind and turns it a little."
+ ],
+ "eng:venturi": [
+  "The columns show the pressure at three places, the dots show the speed.",
+  "Where the pipe is narrow the dots run and the column is low.",
+  "Speed is paid for with pressure. Too low a pressure lets water boil: cavitation.",
+  "Friction is left out here, so the last column is as high as the first."
+ ],
+ "eng:vib": [
+  "Right: speed to the right, movement up. The red line is the speed now.",
+  "The peak, and on which side of it the machine runs.",
+  "At the peak each push comes at the right moment. More damping makes the peak lower and wider.",
+  "A real machine has several peaks. Changing the mount moves them."
+ ],
+ "engine": [
+  "Frequency to the right, strength up. N1 and N2 are the two shafts, the dashed lines are the bearing between them.",
+  "Lines at N1, N2, and at sums and differences of both.",
+  "The bearing between the shafts feels only the difference of the two speeds. Its lines lie elsewhere than for a fixed bearing.",
+  "A drawing of where to look, not a recording."
+ ],
+ "enginerul": [
+  "Left: flights to the right, remaining flights up; green is the target, blue the prediction. Right: truth to the right, prediction up, one dot for each engine.",
+  "On the right: dots above the diagonal line.",
+  "Above the line the program is too optimistic, which is dangerous. Below it, parts are changed too early.",
+  "A flat target at the beginning is a choice: a healthy engine does not show its end."
+ ],
+ "entropy": [
+  "Left: the signal with the piece that is being read. Right: how often each pattern occurs, or how many pieces are alike.",
+  "Are the bars equally high, or do a few stand out?",
+  "Equal bars: disorder, entropy near 1. A few high bars: order, a low value.",
+  "Pattern length, classes and tolerance change the number. Compare only values with the same settings."
+ ],
+ "envelope": [
+  "1: the raw signal. 2: its spectrum with the chosen band. 3: the filtered signal and the line over its tops. 4: the spectrum of that line.",
+  "In graph 4: does a line stand on BPFO, BPFI or BSF, with multiples?",
+  "How often it rings names the part. How high it rings does not matter.",
+  "A wrong band shows nothing, although the fault is there. Try another band before you say healthy."
+ ],
+ "envread": [
+  "Frequency to the right, strength of the envelope up. Dashed lines are the places of the two rings.",
+  "The height of a line compared with the floor beside it.",
+  "Ten times the floor is clear. Two times is not yet a reason to act.",
+  "Always read the line together with its multiples."
+ ],
+ "evidence": [
+  "Bars: the probability of each fault now. Thin mark: before any sign was seen.",
+  "How far a bar moved from its mark after each answer.",
+  "A sign that fits only one fault moves the bars much. A sign that fits all faults moves nothing.",
+  "The starting values are assumed. With other starting values the same signs give another result."
+ ],
+ "extract": [
+  "The drawing shows what the chosen feature looks at. On the right every dot is one real window; the ring is the window that you see.",
+  "Do the three clouds on the right stand at different heights?",
+  "Clouds that do not touch: this feature alone could decide. Clouds that overlap: it needs a partner.",
+  "The scale of some features is logarithmic: equal steps mean equal factors."
+ ],
+ "fade": [
+  "Load cycles to the right, capacity up. The dashed line is today, the thin red line is the end of life at 80 percent.",
+  "The knee: the point where the curve suddenly falls faster.",
+  "Until the knee a simple root rule fits well. After it the rule is far too optimistic.",
+  "From the capacity alone the knee cannot be seen early."
+ ],
+ "families": [
+  "Each bar is one family of features used alone. Length is the macro F1.",
+  "Families close to the last bar, which uses all features.",
+  "A small family that reaches the same score is worth more: less to calculate, easier to explain.",
+  "One bearing type and one test rig. The order can change on your data."
+ ],
+ "faulttree": [
+  "Read from the top down. OR: one cause is enough. AND: all causes must come together.",
+  "The branches that hang only on OR gates.",
+  "They carry the risk. A second protection makes an AND gate, and the probability becomes small.",
+  "The multiplication holds only if causes are independent. One lost power supply can stop pump and alarm together."
+ ],
+ "featcalc": [
+  "Each row is a feature with its mean for healthy and faulty, and a bar for the distance between the two.",
+  "The bars longer than 3.",
+  "The bar counts steps of scatter. Above 3 the two groups hardly touch.",
+  "The bar changes with the comparison. Choose another load and look which bars stay long."
+ ],
+ "fedavg": [
+  "Left: the bars show which classes each farm has seen. Right: rounds to the right, accuracy up.",
+  "How close the shared model comes to the line with all data pooled.",
+  "Close together: sharing weights was enough. A gap grows when the farms see different faults.",
+  "Simulated farms. Weights can still leak something about the data."
+ ],
+ "flowlab": [
+  "Colour shows speed, spin or pressure of the air. Little arrows show the direction.",
+  "The place where the flow leaves the surface, and the wake behind the body.",
+  "Fast air means low pressure and pulls. A wide wake means much drag.",
+  "The computer uses thick air, so that it is quick enough. Trust the direction of an effect, not its number."
+ ],
+ "ftable": [
+  "Each row is a feature: mean for healthy, outer race and inner race. The bar is the smaller distance of healthy to the two faults.",
+  "Long bars, and whether outer and inner race also differ from each other.",
+  "A long bar finds a fault. Different numbers for the two races also name it.",
+  "A dash or a formula means: not calculated here, because it needs another sensor or a longer signal."
+ ],
+ "fuzzy": [
+  "Upper graphs: the measured value to the right, how true a word is (0 to 1) up. Lower graph: the areas of the active rules.",
+  "Where the black line cuts two curves at once.",
+  "Both words are partly true, and both rules speak. The centre of the area is the answer.",
+  "The borders come from experts. Another expert draws them elsewhere."
+ ],
+ "gear": [
+  "Upper graph: three turns of the small wheel. Lower graph: frequency around the mesh line, strength in dB.",
+  "The lines left and right of the mesh line, and their distance.",
+  "The distance is the speed of the damaged wheel. Many equal neighbours: one cracked tooth. High multiples: even wear.",
+  "A few low neighbours are normal in every gearbox. Compare with the healthy state."
+ ],
+ "gnnstep": [
+  "Circles are sensors with their value, the thickness of a line is its weight.",
+  "How the value spreads from the faulty place with every round.",
+  "After two rounds a sensor knows its neighbours' neighbours.",
+  "Too many rounds make all values equal, and the place of the fault is lost."
+ ],
+ "gpt": [
+  "Bars: the words that could come next, with their probability. Written words are coloured by doubt.",
+  "Strong colours in the text.",
+  "There the model had several good choices. Low temperature takes the first bar, high temperature takes more risks.",
+  "A fluent sentence can be nonsense."
+ ],
+ "graphbuild": [
+  "Left: sensors and their connections. Right: every cell is the correlation of two sensors; a frame means connected.",
+  "Frames that join groups of another colour.",
+  "Too low a limit connects everything. Too high a limit leaves sensors alone.",
+  "At changing speed all sensors rise together, and correlation joins what does not belong together."
+ ],
+ "graphpass": [
+  "Upper part: sensors and what each one knows. Lower graph: layers to the right, difference between the sensors up.",
+  "How fast the lower curve falls.",
+  "Each layer carries the news one step further. When the curve reaches zero, all sensors say the same.",
+  "More layers are not better."
+ ],
+ "graphtest": [
+  "Bars: balanced accuracy of six networks. The black line is the spread of the repetitions. 50 percent is guessing.",
+  "Is a graph network longer than the simple ones, by more than its black line?",
+  "Here it is not. The simple network that looks at each arm alone wins.",
+  "One drone and 28 flights. On another machine the graph can help."
+ ],
+ "hazard": [
+  "Left: age to the right, failures among those still alive up. Right: age of replacement to the right, cost compared with running to failure up.",
+  "Left: does the curve rise, stay level or fall? Right: the lowest point.",
+  "Rising means wear, and a planned change can pay. Level means chance, and changing early only costs money.",
+  "The lowest point is flat. A few hundred hours more or less hardly matter."
+ ],
+ "hier": [
+  "Top: the whole signal. Each step down splits into a slow half (L) and a fast half (H). The number is damaged minus healthy.",
+  "The box with the strongest colour.",
+  "There the fault shows most. Read its letters: H at the first step means the upper half of all frequencies.",
+  "Every step halves the number of samples. Deep boxes have few, and their numbers scatter."
+ ],
+ "indicator": [
+  "Upper left: days to the right, indicator up. Upper right: three marks for the indicator. Below: one envelope spectrum per day, and the chosen day.",
+  "A line in the map that grows stronger from day to day.",
+  "A good indicator rises steadily (monotonic, trend) and does not jump (robust).",
+  "One turbine. An indicator chosen because it fits this one failure must be proved on others."
+ ],
+ "kanlab": [
+  "Each curve belongs to one feature: its value to the right, its vote for the chosen class up.",
+  "Where the curve is high, and where it bends.",
+  "A high place says: this value speaks for the class. A flat curve: the feature is not used.",
+  "At the ends there are few data. The curve there is a guess."
+ ],
+ "kgraph": [
+  "Four columns: piece, fault, cause, sign. A line says that the two belong together.",
+  "Choose a sign and follow the lines to the left.",
+  "The faults that remain are your candidates. A sign with many lines names no fault alone.",
+  "The links come from the texts of this website. A missing line only means: not written down."
+ ],
+ "knock": [
+  "Two sensors at the ends of a pipe. Time in milliseconds to the right.",
+  "The difference between the two first movements.",
+  "The sensor that hears first is nearer. Time difference times speed of sound gives the place.",
+  "A wrong speed of sound moves the result, except in the middle."
+ ],
+ "leader": [
+  "Each line is a team. Blue: score on the test data that could be tried often. Red: score on the final data. Left is better, each step is ten times.",
+  "The length of the line between blue and red.",
+  "A long line: the method was fitted to the test. A short line: it holds on new data.",
+  "The scale is logarithmic. A short distance on the right is a large number."
+ ],
+ "leakage": [
+  "Left: each colour is a class, each small cluster one bearing. Right: the accuracy of two ways to split.",
+  "The gap between the two bars.",
+  "The gap is not skill. The program has recognised the bearing, not the fault.",
+  "If a paper does not say how it was split, assume the left bar."
+ ],
+ "life": [
+  "Left: running time to the right, share of good bearings up. Right: load to the right, life compared with now up.",
+  "L10: here one bearing in ten has failed.",
+  "Double load leaves an eighth of the life for balls and about a tenth for rollers.",
+  "Only fatigue. Dirt, rust and electric current end many bearings earlier."
+ ],
+ "lifefeat": [
+  "Left: the vibration now. Right: three features over the life, the red line is now.",
+  "Which curve moves first, and which one falls again.",
+  "Kurtosis and crest factor warn early and then fall back. RMS comes late but keeps rising.",
+  "A falling kurtosis can mean that the damage grows. Never read it alone."
+ ],
+ "loadshift": [
+  "Bars: macro F1 of eight classifiers on the test part.",
+  "Switch between random windows and a change of load, and see how far the bars fall.",
+  "A small fall: the features do not depend on the load. A large fall: they learned the load.",
+  "A random split puts neighbours of one recording into both parts and is always too good."
+ ],
+ "mask": [
+  "Upper graph: what the model gets, with gaps. Lower graph: its guess in colour, the truth in grey.",
+  "Does the colour lie on the grey?",
+  "A machine repeats itself, so gaps can be filled. Noise cannot be filled.",
+  "Good filling does not yet mean good diagnosis."
+ ],
+ "match": [
+  "Rows are datasets, columns are methods. Two ticks: very good, one: good, circle: possible, cross: no.",
+  "Read a column from top to bottom if you have a method, a row if you have the data.",
+  "Point at a sign to read the reason.",
+  "The signs follow simple rules that we wrote. They are advice, not a test result."
+ ],
+ "matrank": [
+  "Bars: the chosen property for each material, best on top. Colours are material families.",
+  "Change the property and watch which materials change their place.",
+  "No material is best in everything. Strength for its weight favours fibres, heat favours nickel alloys and ceramics.",
+  "Typical values. A real part needs its data sheet."
+ ],
+ "mech:crank": [
+  "Right: crank angle to the right, force on the piston up. Gas, mass and the sum of both.",
+  "The angle of the highest sum, and where the curve crosses zero.",
+  "The gas pushes once in two turns, the mass pulls in every turn. A change of sign knocks in worn bearings.",
+  "A simplified pressure curve, not a measured one."
+ ],
+ "mech:governor": [
+  "Left: speed over time. Right: opening of the valve over time.",
+  "The dip after the load step, and whether both curves come to rest.",
+  "A sticking valve shows as small swings that never end.",
+  "Speed can look fine while the valve is already worn out by moving all the time."
+ ],
+ "mech:planet": [
+  "Right: speed of sun, planets, carrier and ring. Bars below zero turn the other way.",
+  "Which bar is at zero: this part stands still.",
+  "Hold another part, and the same wheels give another ratio.",
+  "All fault frequencies change with it."
+ ],
+ "mech:pump": [
+  "Left: flow to the right, head up; pump curve, pipe curve and the working point where they meet. Right: efficiency.",
+  "How far the working point lies from the top of the efficiency curve.",
+  "Near the top the pump runs calmly. Far away it shakes, and seals and bearings suffer.",
+  "A moved working point can come from the pipe as well as from the pump."
+ ],
+ "metrics": [
+  "Left: the confusion matrix, rows are the truth and columns the answer. Middle: precision, recall and F1. Right: ROC and precision-recall curves.",
+  "Large numbers beside the diagonal: which two states are mixed up?",
+  "Low recall means missed faults, low precision means false alarms.",
+  "With many healthy samples the accuracy looks good even if faults are missed. Look at each class."
+ ],
+ "mission": [
+  "The same mission in four graphs: speed and load, map of the envelope, and two alarm methods.",
+  "In the last two graphs: do the alarm dots come during the flight or only at takeoff?",
+  "The fixed limit reacts to the power of the engine. The line that follows the shaft reacts to the bearing.",
+  "Simulated flight with an added fault."
+ ],
+ "mount": [
+  "Right: frequency to the right, reading divided by the true vibration up.",
+  "The peak, and how far left of it your frequency lies.",
+  "Below a third of the peak the reading is right. Close to it the sensor shows too much.",
+  "A magnet or a hand moves the peak down. The numbers here are examples."
+ ],
+ "mvlink": [
+  "Upper left: two sensors. Lower left: one against the other. Right: strength of the link to the right, entropy up.",
+  "The two curves on the right: which one moves?",
+  "The value of each sensor alone stays the same. Only a feature that reads both sees the link.",
+  "Each method for several sensors reads something else. Check on simulated signals what yours can see."
+ ],
+ "mystery": [
+  "Choose spectrum, envelope spectrum or the wave. Frequency or time to the right, vibration up.",
+  "The strongest line, its multiples and its neighbours.",
+  "Compare with the addresses of the parts: the fault is where line, family and history agree.",
+  "The strongest line is not always the fault. The fan and the motor have lines too."
+ ],
+ "nettrain": [
+  "Left: rounds to the right, error up. Right: confusion matrix on recordings that the network has not seen.",
+  "Does the error of the test part rise again while the training error falls?",
+  "Then the network learns by heart. Stop earlier or use more data.",
+  "One start value is one run. Repeat with other seeds and report the spread."
+ ],
+ "observer": [
+  "From top to bottom: measured and predicted speed, the difference, the summed difference, the estimated parameters. The dashed line is the start of the fault.",
+  "Which difference leaves the zero line, and which parameter moves.",
+  "The pattern of both names the fault: friction changes one, resistance the other.",
+  "If the model is wrong, the difference is never zero, also in a healthy machine."
+ ],
+ "ownsignal": [
+  "From top to bottom: recording, a short piece, the spectrum, the time-frequency map and the envelope spectrum of the liveliest band.",
+  "Lines at equal distances, stripes at equal times, and lines that move with the speed.",
+  "Equal distance in frequency: a repeated hit. A line that never moves: electricity or a resonance.",
+  "The program chooses the band by itself. Enter speed and bearing data if you have them."
+ ],
+ "pf": [
+  "Time to the right, condition up. P is the first sign, F the failure. The points are the sensors that notice in turn.",
+  "The distance between P and F, compared with the time between two inspections.",
+  "At least one inspection must fall into this time, early enough to order the part.",
+  "The curve is an example. The real time depends on speed, load and grease."
+ ],
+ "pinn": [
+  "Upper graph: dots are measurements, black the truth, the two colours are the two networks. Lower graph: the assumed damage to the right, total error up.",
+  "What happens after the last dot, and where the lower curve is deepest.",
+  "Without physics the network runs away. The deepest point is the damage that fits best.",
+  "It works only if the equation is right."
+ ],
+ "pipeline": [
+  "1: recording with the current window. 2: filtered, with envelope. 3: features as bars. 4: collected rows. 5: two features as a map.",
+  "The new dot in graph 5: into which cloud does it fall?",
+  "Thousands of samples have become two numbers, and still the answer is there.",
+  "Every step throws something away. If the result is bad, go back step by step."
+ ],
+ "planetary": [
+  "Upper graph: one turn of the carrier. Lower graph: frequency around the mesh line in dB.",
+  "The swelling in time, and the neighbours of the mesh line.",
+  "It swells as often as a planet passes the sensor. This is normal. Faults add lines at their own distance.",
+  "Neighbour lines alone are no fault in a planetary gear."
+ ],
+ "progmetrics": [
+  "Time of the prediction to the right, remaining life up. Green line: truth, green area: allowed error.",
+  "From which moment on a curve stays inside the green area.",
+  "The earlier it stays inside, the more useful it is. Above the green line is too optimistic.",
+  "A small mean error can hide a bad ending. Look at the last part."
+ ],
+ "qkernel": [
+  "One feature to the right, one up. Coloured areas are the answers of the two methods.",
+  "Is one map clearly smoother or more often right?",
+  "Here the usual kernel is as good or better.",
+  "Calculated on a normal computer with two qubits. It proves no advantage of quantum computers."
+ ],
+ "qubit": [
+  "Waiting time to the right, share still excited up. Dots are measurements, the line is the fitted curve.",
+  "How far the dots scatter around the line.",
+  "After one lifetime about 37 percent are left. Fewer repeats give more scatter.",
+  "A changed lifetime is only real if it is larger than the scatter."
+ ],
+ "ratemap": [
+  "Sampling rate to the right on a logarithmic scale, machine types from top to bottom. One dot is one dataset.",
+  "How far the dots of one machine are apart.",
+  "The same 1,024 samples can be a hundredth of a second or a minute.",
+  "Resample or use time per turn before you mix datasets."
+ ],
+ "realload": [
+  "Upper graph: vibration, same scale for all. Middle: envelope spectrum with the calculated lines. Lower graph: load to the right, the chosen feature up.",
+  "In the lower graph: does the curve rise with the load although the damage is the same?",
+  "Then the feature measures load as well as damage. An alarm needs a limit for each load.",
+  "The healthy bearing was recorded at one load only."
+ ],
+ "recur": [
+  "Left: one cell with its gates. Right: time runs in columns, the height is the size of each value.",
+  "How many columns the first hit stays visible in the memory.",
+  "An RNN forgets quickly. A gate that stays open carries the hit to the end.",
+  "A single cell with set weights. Trained networks have many, and each learns something else."
+ ],
+ "regimes": [
+  "Left: flights to the right, a sensor up, colours are flight conditions. Right: the six conditions as speed and height.",
+  "Do the dots jump between levels, and is there a slope inside one colour?",
+  "The jumps are the flight, the slope is the wear. Scaling each condition for itself removes the jumps.",
+  "Scaling needs the condition. If it is not recorded, it must be found first."
+ ],
+ "regions": [
+  "Two features as axes, dots are windows, areas are the answers of the method.",
+  "Dots in the wrong area, and how strange the borders look far from the data.",
+  "Straight borders are simple and steady. Curved borders fit better and break sooner.",
+  "Far from all dots the colour means nothing: the method has never been there."
+ ],
+ "remote:beam": [
+  "Left: the rays of the array. Right: direction to the right, level in dB up.",
+  "The width of the highest hill and the hills beside it.",
+  "Narrow hill: near things are kept apart. A second hill of the same height is a ghost.",
+  "Ghosts come when the sensors stand further apart than half a wavelength."
+ ],
+ "remote:data": [
+  "Bars: amount of data per day on a logarithmic scale. The dashed lines are what a kind of radio can carry.",
+  "Which bars end left of the line of your radio.",
+  "Sending features instead of raw data saves a factor of thousands.",
+  "What is not sent cannot be looked at later. Keep the raw data of an alarm."
+ ],
+ "remote:fmcw": [
+  "Left: sent and received frequency over time. Right: speed to the right, distance up.",
+  "The gap between the two slopes, and separate spots on the right.",
+  "The gap gives the distance, the change from sweep to sweep gives the speed.",
+  "Two things closer than the bandwidth allows melt into one spot."
+ ],
+ "remote:insar": [
+  "Left: a map, one ring of colours is half a wavelength of movement. Right: the same as sinking in millimetres.",
+  "Count the rings from outside to the middle.",
+  "More rings: more sinking.",
+  "Plants and moist air also change the colours. Without quiet places around it, the count is not safe."
+ ],
+ "remote:link": [
+  "Left: the signal level from the sender to the receiver in dB. Right: distance to the right, possible data rate up, both as powers of ten.",
+  "How far the level stays above the noise line.",
+  "10 dB above the noise is a safe link. Close to it, packets get lost.",
+  "Metal and walls cost more than distance."
+ ],
+ "remote:loss": [
+  "Left: the signal as it arrives. Right: its spectrum in dB, grey without loss.",
+  "The floor between the lines.",
+  "Lost packets raise the floor and hide small fault lines. Wrong clocks smear the lines.",
+  "Filling gaps with zeros makes new lines that no machine has produced."
+ ],
+ "remote:micro": [
+  "Right: time to the right, speed towards the radar up and away from it down. Each curve is a blade.",
+  "Do all curves have the same height and distance?",
+  "A lower curve is a shorter or bent blade. Another distance means another angle.",
+  "Only the part of the speed that points to the radar is seen."
+ ],
+ "remote:motion": [
+  "Left: what the eye sees. Right: movement found in the video over frequency.",
+  "The line that stands out of the noise.",
+  "The camera measures less than a hundredth of a pixel, because it uses many pixels at once.",
+  "A shaking camera or lamp gives the same kind of line."
+ ],
+ "remote:reach": [
+  "Distance to the right, echo above the noise in dB up. The red line is the limit.",
+  "Where the curve crosses the red line.",
+  "This is the reach. For double the reach you need sixteen times the power.",
+  "Rain, ground and other machines shorten it."
+ ],
+ "remote:scada": [
+  "Left: wind to the right, power up. Blue: first days, red: after the change. Right: mean difference for each day.",
+  "Red dots below the black curve, and days outside the limits.",
+  "Less power at the same wind: ice, dirt, a wrong angle or a limit from the grid.",
+  "One day proves little. Wait for several days, and ask whether the turbine was throttled."
+ ],
+ "remote:thermo": [
+  "Left: true and shown temperature. Right: the setting of the camera to the right, shown temperature up.",
+  "The distance between the two bars for shiny metal.",
+  "Shiny metal shows the surroundings and looks cold although it is hot.",
+  "Put a strip of matt tape on it and measure there."
+ ],
+ "remote:vib": [
+  "Left: the echo as a pointer. Middle: movement over time. Right: the spectrum in dB.",
+  "The bearing line compared with the floor.",
+  "A full turn of the pointer is half a wavelength of movement. Small movements are small angles.",
+  "The echo of a wall moves the centre of the circle and changes the numbers."
+ ],
+ "rl": [
+  "Top: states of the machine and what to do in each. Lower graph: thousand steps of experience to the right, loss against the best plan up.",
+  "Does the learned row become equal to the best row?",
+  "The program found the plan only from costs.",
+  "It needed many thousand tries. On a real machine that is impossible, so it needs a good simulator."
+ ],
+ "rotor": [
+  "Upper graph: turns to the right, movement up. Lower graph: multiples of the shaft speed. The small loop is the path of the shaft.",
+  "Which multiples stand out, and the form of the loop.",
+  "Only 1×: unbalance. Strong 2×: misalignment. Many multiples or halves: loose or rubbing.",
+  "These are rules of thumb. The phase and the behaviour at other speeds must confirm them."
+ ],
+ "rul": [
+  "Running time to the right, remaining life up. Green line: truth, area: allowed error, orange: the prediction.",
+  "On which side of the truth the orange curve lies, above all near the end.",
+  "Above: too optimistic, the machine may fail before the repair. Below: parts are wasted.",
+  "The NASA score punishes late predictions much more than early ones."
+ ],
+ "rulwind": [
+  "Upper graph: days to the right, indicator up, with the fan of possible futures. Lower graph: the remaining life that was predicted on each day, with its range.",
+  "The green line (truth) should lie inside the blue bars.",
+  "The bars become shorter as the end comes near. Bars that miss the truth are too sure of themselves.",
+  "Early predictions are weak: there is hardly any growth yet to learn from."
+ ],
+ "runaway": [
+  "Left: temperature. Right: opening of the cooling valve. The red line is the limit.",
+  "Which of the two curves leaves its normal place first?",
+  "The valve. The controller keeps the temperature right until the valve is fully open.",
+  "Watch what a controller has to do, not only the value that it holds."
+ ],
+ "runup": [
+  "Left: speed over time. Right: speed to the right, vibration up.",
+  "The peak at the critical speed, on the way up and on the way down.",
+  "Passing quickly keeps the peak low. Waiting there makes it grow.",
+  "Stopping often takes longer than starting, so its peak can be higher. Compare each stop with earlier stops, not with a start."
+ ],
+ "sampling": [
+  "Upper graph: the true wave and the points taken. Lower graph: the spectrum that you would see.",
+  "A line that stands elsewhere than the dashed true frequency.",
+  "The signal was too fast for the sampling rate and is folded back.",
+  "After sampling a folded line cannot be told from a real one. The filter must sit before the converter."
+ ],
+ "scales": [
+  "Scale to the right: how many samples are averaged. Entropy up. One small graph for each kind of entropy.",
+  "At which scale the curves are furthest apart, and whether they cross.",
+  "With sample entropy, white noise falls with the scale, and a signal with structure stays high.",
+  "At large scales few samples are left, and the values scatter or are missing."
+ ],
+ "select": [
+  "Left: features by their mark, best first. Right: number of features kept to the right, macro F1 up.",
+  "Where the curve on the right stops rising.",
+  "The best few are enough. More features cost data and can make it worse.",
+  "The ranking must use training data only. Otherwise the test is no longer a test."
+ ],
+ "sensors": [
+  "The drawing shows how the sensor works, the curve what it gives.",
+  "Compare healthy and damaged: does the curve change at all?",
+  "A sensor sees only its own quantity. A slow temperature sensor will never show a hit.",
+  "Range and place matter more than price."
+ ],
+ "shap": [
+  "Left: from the average answer down to the answer for this window; each bar is the push of one feature. Right: mean size of the pushes over many windows.",
+  "The longest bars, and whether they fit what an engineer expects.",
+  "All bars together give exactly the answer. A long bar for a fault line is a physical reason.",
+  "Features that are alike share the push. A short bar does not prove that a feature is useless."
+ ],
+ "shift": [
+  "Two features as axes. Squares: old machine, triangles: new machine. The areas were learned on the old one.",
+  "Do the triangles lie in the area of their own colour?",
+  "If not, the border is right for the old machine only. Aligning moves the triangles back.",
+  "If the new machine shows mostly one class, aligning the whole cloud moves it to the wrong place."
+ ],
+ "sigkinds": [
+  "Upper graph: time to the right, value up. Lower graph: frequency to the right, strength up.",
+  "Single lines, a hill, or an even floor.",
+  "Lines: something repeats. Floor: chance. A moving hill: the speed changes.",
+  "Real vibration is always a mixture."
+ ],
+ "sizespeed": [
+  "Mass of the machine to the right, turns per minute up, both logarithmic.",
+  "The line from the upper left to the lower right.",
+  "Small machines turn fast, large ones slowly: the edge of the rotor must not become too fast.",
+  "The speed decides sensor and window length. A slow bearing needs minutes of recording."
+ ],
+ "specread": [
+  "Frequency to the right, strength up. The dashed lines and the shaded area are the numbers that the features read.",
+  "How centre, width and roll-off move between healthy and damaged.",
+  "Damage adds high frequencies: the centre moves to the right.",
+  "The centre also moves with the mount of the sensor."
+ ],
+ "spectrogram": [
+  "Time to the right, frequency up, dark means strong. The small graph on top is the shaft speed.",
+  "Lines that rise with the speed, and lines that stay level.",
+  "Rising lines belong to turning parts. Level lines are resonances or electricity.",
+  "A long window makes sharp lines and blurs time. A short one does the opposite. You cannot have both."
+ ],
+ "spikelab": [
+  "Top: the vibration. Middle: the voltage of one neuron. Bottom: its spikes.",
+  "Do the spikes come in groups, at the moments of the hits?",
+  "The information is in the times of the spikes. Between them the neuron rests and saves energy.",
+  "Leak and threshold are set by hand here. Usually they are learned."
+ ],
+ "ssllab": [
+  "Left: each dot is a window, alike windows move together during training. Right: rounds to the right, error up.",
+  "Do groups form although no label was given?",
+  "Then a few labels are enough to name the groups.",
+  "The groups can also follow load or sensor instead of the fault."
+ ],
+ "ssmlab": [
+  "Top: the input. Middle: how much of each sample is let in. Bottom: the memory.",
+  "The gate at the two hits.",
+  "It opens for the hits and stays shut for noise, so the memory lasts.",
+  "A sketch of the idea, not a trained Mamba network."
+ ],
+ "stiction": [
+  "Upper graphs: order of the controller and flow over time. Lower graph: order to the right, flow up.",
+  "The form of the lower picture.",
+  "A slanted box means a sticking valve. A smooth oval means a bad setting or a swing from outside.",
+  "Test by hand: with the controller off, a swing from a sticking valve stops."
+ ],
+ "t2": [
+  "Flights to the right. First graph: how unusual the engine is within the normal pattern. Second: how much breaks the pattern. The red line is the limit. Bars: which sensors speak.",
+  "Values that stay above the limit, not single dots.",
+  "First graph high: the known pattern is stretched. Second high: the sensors no longer fit together.",
+  "The bars point to sensors, not to causes."
+ ],
+ "tcnfield": [
+  "Each row is a layer, each dot a moment. Lines lead from one output back to its inputs.",
+  "How many orange dots at the bottom are reached.",
+  "With growing gaps every layer doubles the view. Without gaps it grows only by a step.",
+  "The view should cover at least one full period of the fault."
+ ],
+ "tensile": [
+  "Stretch to the right, stress up.",
+  "Slope at the beginning, height of the curve, and its end.",
+  "Slope: stiffness. Height: strength. A long curve: it bends before it breaks and gives a warning.",
+  "Drawn from typical values, not from a test."
+ ],
+ "textclass": [
+  "Bars: probability of each cause. On the right the words that speak for it; stronger colour, more weight.",
+  "Do the coloured words make sense?",
+  "The program counts words. It does not understand the sentence.",
+  "A word such as not changes the meaning, but not the bars."
+ ],
+ "tfmap": [
+  "Time to the right, frequency up, dark means strong. On the right the mean over time, below the sum over frequency.",
+  "Upright stripes, level lines, or single spots.",
+  "Upright stripes at equal distances are hits. A level line is a steady tone.",
+  "Energy that is spread evenly is noise, however dark it looks."
+ ],
+ "threshold": [
+  "Left: the indicator to the right, number of machines up; the line is the alarm limit. Right: ROC curve and precision-recall curve with the same limit as a dot.",
+  "What happens to missed faults and false alarms when the line moves.",
+  "No limit has only advantages. The costs of both errors decide.",
+  "With rare faults the ROC curve still looks good while most alarms are false. Look at the precision."
+ ],
+ "training": [
+  "Rounds to the right. Left: loss, right: accuracy, each for training and for new data.",
+  "The round where the curve for new data is best.",
+  "After it the network learns by heart. Stop there.",
+  "A gap between the curves is normal. A growing gap is not."
+ ],
+ "turbine": [
+  "Frequency to the right on a logarithmic scale. Each mark is a part of the drive, the bars show what a sensor system can see.",
+  "Marks that no bar covers.",
+  "The slow parts lie below what usual vibration sensors see. They need longer records and other sensors.",
+  "The places move with the wind speed."
+ ],
+ "twin3d": [
+  "Small graphs: grey is measured, orange a healthy model that never listens, blue the twin. Last graph: hours from now to the right, damage up.",
+  "The gap between orange and grey.",
+  "The gap tells which part has changed. The shaded area is the range of the forecast.",
+  "A simplified machine. A twin is only as good as its model."
+ ],
+ "twins": [
+  "Left: features by their mark. Middle: every cell compares two features; orange means nearly the same. Right: score of the chosen ones.",
+  "Large orange blocks.",
+  "Features in one block say the same. One of them is enough, and the free place goes to new information.",
+  "Twins at one load can differ at another."
+ ],
+ "usage": [
+  "Rows are methods, columns are questions. Tick, dot or cross; the number counts papers.",
+  "Many crosses in a row: hardly tried for this purpose.",
+  "A cross is a possible research gap, or a sign that the idea does not fit.",
+  "The program counts titles only. A method that is used but not named in the title is missing."
+ ],
+ "vmd": [
+  "Top: the mixed signal. Below: one graph for each part that the method has found.",
+  "Does each graph hold one kind of movement?",
+  "Shaft, mesh and hits apart: the number of parts is right. One movement in two graphs: too many.",
+  "The method always finds as many parts as you order, also in pure noise."
+ ],
+ "wavelet": [
+  "Upper graph: the signal and the small wave passing over it. Lower graph: time to the right, frequency up, dark means that they match.",
+  "Dark places at the three hits, and how wide they are.",
+  "High frequencies: exact in time. Low frequencies: exact in frequency.",
+  "The dark places near both ends are less certain."
+ ],
+ "wheels": [
+  "Years to the right, chance that the craft can still point up. The red line is now.",
+  "The distance between the curve for the whole craft and the one for a single wheel.",
+  "A spare wheel lifts the curve, above all in the first years.",
+  "If all wheels have the same weakness, a spare helps much less."
+ ],
+ "winding": [
+  "Left: the signal wound around a circle; the red dot is its centre of mass. Right: winding speed to the right, distance of the red dot up.",
+  "The moment when all loops point to one side.",
+  "Then the winding speed is a frequency of the signal, and the curve on the right has a peak.",
+  "Noise also moves the dot a little: this is the floor of a spectrum."
+ ],
+ "window": [
+  "Bars: how many shaft turns one window covers in each dataset.",
+  "A bar shorter than one turn.",
+  "Then a hit that comes once per turn is missing in many windows.",
+  "The same number of samples is not the same amount of information."
+ ],
+ "words": [
+  "Left: words as dots, alike words close together. Right: how alike they are, 1 is the same.",
+  "Neighbours that make sense, and those that do not.",
+  "The model has learned which words are used in the same places.",
+  "The map squeezes 96 numbers into two. Trust the list more than the map."
+ ],
+ "workbench": [
+  "Signal and spectrum before and after your steps, grey before, colour after. Later: scatter, confusion matrix and scores of your own data.",
+  "Does each step make the difference between your classes larger?",
+  "A high score for windows of the same recording means little. The score for new recordings counts.",
+  "If each class has only one recording, no fair test is possible."
+ ],
+ "year": [
+  "Weeks to the right. Upper graph: RMS with its limit. Lower graph: kurtosis with the line for attention.",
+  "Three readings in a row in one direction.",
+  "Kurtosis often moves first. RMS tells how urgent it is.",
+  "A single high value can be a truck that passes. Measure in detail before you stop the machine."
+ ],
+ "sensorbook": [
+  "Drawing: how the sensor reacts right now. Upper graph: what happens at the machine. Lower graph: what the sensor gives, in its own unit.",
+  "Do both graphs have the same shape? Where are they shifted, bent or slower?",
+  "The same shape means a faithful sensor. A slow start after a step is its time constant.",
+  "The pictures show the principle. Movements are drawn much larger than they are."
+ ],
+ "metric": [
+  "To the right: the true value. Upwards: what the sensor says, already turned back into the same unit.",
+  "The distance between the coloured line and the thin ideal line.",
+  "A constant distance is a zero error, a growing distance is a wrong sensitivity, a bend is missing linearity.",
+  "Real sensors have all of these at once. The graph shows one after the other."
+ ],
+ "response": [
+  "Left: a sudden step over time. Right above: shown divided by true for each frequency. Right below: how far the wave is shifted.",
+  "Follow the right curve until it leaves the coloured band. The dashed line marks this frequency.",
+  "Below the dashed line you can trust the height. Near the peak the sensor shows itself, not the machine.",
+  "The frequency axis grows by ten with each step. A small distance on it can be thousands of hertz."
+ ],
+ "bridge": [
+  "Left: four resistors, coloured when strained. Right: strain to the right, output voltage up.",
+  "The distance between the thin ideal line and the line of your settings.",
+  "A parallel shift comes from heat or cable. A steeper line comes from more active gauges.",
+  "A shifted line looks exactly like real strain. The voltage alone cannot tell you."
+ ],
+ "calib": [
+  "Left: known value to the right, reading up, with the fitted line. Right: how far each reading lies from the line.",
+  "Do the points on the right scatter without order, or do they form an arch?",
+  "No order: the line fits and the rest is noise. An arch: the sensor is not straight.",
+  "Many points close together say little. Spread them over the whole range."
+ ],
+ "mline": [
+  "Left: days to the right, height of the fault line up, each step ten times more. Right: the step that you have chosen.",
+  "First red point, then the red fan: where does it meet the end line?",
+  "Red points lie above the alarm limit. A narrow fan means a sure forecast.",
+  "A straight line on this scale is growth by the same percentage each day, so the last days are the fastest."
+ ],
+ "mcost": [
+  "Left: cost per year, measured in planned changes. Right: share of parts that break before anybody acts.",
+  "The lowest bar on the left. Then look how many surprises it still has.",
+  "The cheapest strategy is not always the one with the fewest failures.",
+  "The prices are yours. With other prices another bar wins."
+ ],
+ "pfeat": [
+  "Rows: strong noise at the bottom. Columns: length of the window. Dark means that healthy and faulty lie far apart.",
+  "Where is the square dark in most fields, and not only in one?",
+  "A feature that is dark in the whole table is robust. One dark corner means that it needs the right setting.",
+  "1 means perfect order for this data set. It does not promise the same for another machine."
+ ],
+ "prate": [
+  "To the right: the sampling rate. Upwards: how well the feature separates healthy from faulty.",
+  "Where does the curve break down?",
+  "To the left of the break the ringing of the bearing is no longer in the signal.",
+  "The recording was thinned out by calculation. A cheap recorder adds noise of its own."
+ ],
+ "pheat": [
+  "Each square is one pair of settings. The number is the score, the red frame is the best.",
+  "The size of the dark area, not only its darkest square.",
+  "A wide dark area means that you need not search exactly. A slope from corner to corner means that both settings can replace each other.",
+  "The best square of many is partly luck. Test it once more on new recordings."
+ ],
+ "pline": [
+  "To the right: the setting. Upwards: the score, or the error. The band is the scatter over repetitions.",
+  "Where is the curve flat, and are the bands of two points apart?",
+  "On a flat top the setting does not matter. If the bands overlap, the difference is not proven.",
+  "Blue keeps recordings apart. Orange mixes windows of the same recording, and is too good to be true."
+ ],
+ "pselect": [
+  "Left: number of features to the right, score up. Right: how often the ranking picks the same features again.",
+  "The first point that lies within the band of the best. And the distance to the line of chance.",
+  "If chance is as good, the ranking has not helped.",
+  "High bars on the right mean the same choice each time, not a good choice."
+ ],
+ "pseeds": [
+  "Left: each dot is one training with another starting value. Right: error over the rounds, in training and on new recordings.",
+  "How far apart are the lowest and the highest dot?",
+  "A new method must beat this distance, not only one lucky dot.",
+  "If the red curve rises while the blue one falls, the network is learning by heart."
+ ],
+ "pline:net": [
+  "To the right: the setting. Upwards: the score. The band is the scatter over repetitions.",
+  "Where is the blue curve flat, and how far does orange lie above it?",
+  "Orange is the score on the training data. A large distance to blue means: learned by heart.",
+  "Overlapping bands prove no difference."
+ ],
+ "pline:life": [
+  "To the right: the setting. Upwards: the error of the forecast in flights. The band is the scatter over repetitions with other engines.",
+  "Here the lowest point is the best one. Is it clearly lower than its neighbours?",
+  "A falling curve that becomes flat tells you where more effort no longer pays.",
+  "The errors are against the true life. Papers that limit the target show smaller numbers."
+ ],
+ "pheat:life": [
+  "Each square is one model with one length of history. The number is the error in flights.",
+  "Small numbers are good, and dark here means small.",
+  "Every row improves to the right: history helps each model.",
+  "A long history means that the model is silent for new engines."
+ ]
 }

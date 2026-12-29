@@ -1,6 +1,6 @@
 # All kinds of sensors
 
-Which sensor finds what, how fast it is sampled, and what to do first with its signal. The [workbench](#tools-workbench) uses the same list to suggest the first steps for your data.
+Which sensor finds what, how fast it is sampled, and what to do first with its signal. How each one works, with a moving picture and its data sheet: [sensor study](#sensors-all). The [workbench](#tools-workbench) uses the same list to suggest the first steps for your data.
 
 [lab:sensorlist]
 

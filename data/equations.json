@@ -1,0 +1,580 @@
+[
+ {
+  "id": "risk",
+  "t": "Risk and reliability",
+  "e": [
+   {
+    "n": "Risk number",
+    "x": "RPN=S\\cdot O\\cdot D",
+    "s": "S severity, O occurrence, D difficulty to detect, each 1 to 10",
+    "w": "Which fault first?",
+    "p": "smart-choose"
+   },
+   {
+    "n": "Risk in money",
+    "x": "R=\\lambda\\,c_f",
+    "s": "λ failures per year, c_f cost of one failure",
+    "w": "Which machine first?",
+    "p": "smart-choose"
+   },
+   {
+    "n": "Reliability (Weibull)",
+    "x": "R(t)=e^{-(t/\\eta)^\\beta}",
+    "s": "η characteristic life, β shape: below 1 early, 1 random, above 1 wear",
+    "w": "Share that still runs at time t",
+    "p": "prognosis-reliability"
+   },
+   {
+    "n": "Hazard",
+    "x": "h(t)=\\frac\\beta\\eta\\left(\\frac t\\eta\\right)^{\\beta-1}",
+    "s": "risk of failing in the next moment, for those that still run",
+    "w": "Does age matter?",
+    "p": "prognosis-reliability"
+   },
+   {
+    "n": "Mean life",
+    "x": "MTTF=\\eta\\,\\Gamma\\!\\left(1+\\tfrac1\\beta\\right)",
+    "s": "Γ gamma function",
+    "w": "Average life of a kind of part",
+    "p": "prognosis-reliability"
+   },
+   {
+    "n": "Parts in a row",
+    "x": "R=\\prod_iR_i",
+    "s": "R_i reliability of each part",
+    "w": "All must work",
+    "p": "prognosis-reliability"
+   },
+   {
+    "n": "Parts side by side",
+    "x": "R=1-\\prod_i(1-R_i)",
+    "s": "one of them is enough",
+    "w": "Two pumps instead of one",
+    "p": "prognosis-reliability"
+   },
+   {
+    "n": "Availability",
+    "x": "A=\\frac{MTBF}{MTBF+MTTR}",
+    "s": "mean time between failures, mean time to repair",
+    "w": "Share of time in which it could run",
+    "p": "smart-learn"
+   }
+  ]
+ },
+ {
+  "id": "measure",
+  "t": "Measuring",
+  "e": [
+   {
+    "n": "Output of a sensor",
+    "x": "U=S\\,x+U_0",
+    "s": "S sensitivity, U_0 zero error",
+    "w": "Voltage to quantity",
+    "p": "sensors-principles"
+   },
+   {
+    "n": "Resonance of the mount",
+    "x": "f_r=\\frac1{2\\pi}\\sqrt{\\frac km}",
+    "s": "k stiffness of the mount, m mass of the sensor",
+    "w": "Upper limit of the sensor",
+    "p": "measure-mounting"
+   },
+   {
+    "n": "Answer of the sensor",
+    "x": "|H|=\\frac1{\\sqrt{(1-r^2)^2+(2\\zeta r)^2}}",
+    "s": "r = f/f_r, ζ damping",
+    "w": "How wrong at this frequency?",
+    "p": "sensors-response"
+   },
+   {
+    "n": "Sampling rate",
+    "x": "f_s=2.56\\,f_{max}",
+    "s": "f_max highest frequency of interest",
+    "w": "Setting of the recorder",
+    "p": "measure-acquisition"
+   },
+   {
+    "n": "False frequency",
+    "x": "f'=\\left|f-k\\,f_s\\right|",
+    "s": "k the nearest whole number of f/f_s",
+    "w": "Where does a line fold to?",
+    "p": "measure-acquisition"
+   },
+   {
+    "n": "Resolution of the spectrum",
+    "x": "\\Delta f=\\frac{f_s}N=\\frac1T",
+    "s": "N samples, T length",
+    "w": "Can two lines be told apart?",
+    "p": "signals-fourier"
+   },
+   {
+    "n": "Step of the converter",
+    "x": "\\Delta=\\frac{2U_{max}}{2^b}",
+    "s": "b bits",
+    "w": "Smallest visible voltage",
+    "p": "measure-acquisition"
+   },
+   {
+    "n": "Uncertainty",
+    "x": "u=\\sqrt{u_1^2+u_2^2+\\dots}",
+    "s": "independent parts",
+    "w": "How sure is the value?",
+    "p": "sensors-calibration"
+   }
+  ]
+ },
+ {
+  "id": "clean",
+  "t": "Cleaning",
+  "e": [
+   {
+    "n": "Mean removed",
+    "x": "x'_i=x_i-\\bar x",
+    "s": "x̄ mean",
+    "w": "First step, always",
+    "p": "flow-clean"
+   },
+   {
+    "n": "Fourier transform",
+    "x": "X_k=\\sum_{n=0}^{N-1}x_n\\,e^{-j2\\pi kn/N}",
+    "s": "k number of the line",
+    "w": "From time to frequency",
+    "p": "signals-fourier"
+   },
+   {
+    "n": "Envelope",
+    "x": "e(t)=\\sqrt{x^2(t)+\\hat x^2(t)}",
+    "s": "x̂ Hilbert transform of x",
+    "w": "Hits that hide in a high tone",
+    "p": "signals-envelope"
+   },
+   {
+    "n": "Angle",
+    "x": "\\theta(t)=2\\pi\\int_0^tf_r(\\tau)\\,d\\tau",
+    "s": "f_r speed of the shaft",
+    "w": "Changing speed",
+    "p": "signals-order-tracking"
+   },
+   {
+    "n": "Mean of many turns",
+    "x": "y(\\theta)=\\frac1M\\sum_{m=0}^{M-1}x(\\theta+2\\pi m)",
+    "s": "M turns",
+    "w": "One gear out of many",
+    "p": "features-machine"
+   },
+   {
+    "n": "Spectral kurtosis",
+    "x": "SK(f)=\\frac{\\langle|X(t,f)|^4\\rangle}{\\langle|X(t,f)|^2\\rangle^2}-2",
+    "s": "mean over time",
+    "w": "Finds the band with the hits",
+    "p": "signals-envelope"
+   },
+   {
+    "n": "Wavelet transform",
+    "x": "W(a,b)=\\frac1{\\sqrt a}\\int x(t)\\,\\psi^*\\!\\left(\\tfrac{t-b}a\\right)dt",
+    "s": "a scale, b place",
+    "w": "Short events",
+    "p": "signals-wavelet"
+   },
+   {
+    "n": "Signal to noise",
+    "x": "SNR=10\\log_{10}\\frac{P_x}{P_n}",
+    "s": "P power",
+    "w": "Is there anything to see?",
+    "p": "measure-idea"
+   }
+  ]
+ },
+ {
+  "id": "lines",
+  "t": "Frequencies of faults",
+  "e": [
+   {
+    "n": "Outer ring",
+    "x": "f_o=\\frac n2f_r\\left(1-\\frac dD\\cos\\varphi\\right)",
+    "s": "n balls, d ball, D pitch circle, φ contact angle",
+    "w": "Bearing",
+    "p": "machines-bearing"
+   },
+   {
+    "n": "Inner ring",
+    "x": "f_i=\\frac n2f_r\\left(1+\\frac dD\\cos\\varphi\\right)",
+    "s": "as above",
+    "w": "Bearing",
+    "p": "machines-bearing"
+   },
+   {
+    "n": "Ball",
+    "x": "f_b=\\frac D{2d}f_r\\left(1-\\left(\\frac dD\\cos\\varphi\\right)^2\\right)",
+    "s": "a damaged ball hits twice per turn: 2f_b",
+    "w": "Bearing",
+    "p": "machines-bearing"
+   },
+   {
+    "n": "Cage",
+    "x": "f_c=\\frac{f_r}2\\left(1-\\frac dD\\cos\\varphi\\right)",
+    "s": "slower than half the shaft",
+    "w": "Bearing",
+    "p": "machines-bearing"
+   },
+   {
+    "n": "Gear mesh",
+    "x": "f_m=z\\,f_r",
+    "s": "z teeth",
+    "w": "Gear",
+    "p": "machines-gear"
+   },
+   {
+    "n": "Mesh of a planetary gear",
+    "x": "f_m=z_r\\,f_{carrier}",
+    "s": "z_r teeth of the fixed ring",
+    "w": "Planetary gear",
+    "p": "machines-planetary"
+   },
+   {
+    "n": "Broken rotor bar",
+    "x": "f=(1\\pm2s)f_1",
+    "s": "s slip, f_1 mains",
+    "w": "Motor",
+    "p": "sensors-electric"
+   },
+   {
+    "n": "Blades",
+    "x": "f=z\\,f_r",
+    "s": "z blades or vanes",
+    "w": "Fan, pump, turbine",
+    "p": "machines-rotor"
+   }
+  ]
+ },
+ {
+  "id": "features",
+  "t": "Features",
+  "e": [
+   {
+    "n": "RMS",
+    "x": "x_{rms}=\\sqrt{\\frac1N\\sum x_i^2}",
+    "s": "",
+    "w": "Energy",
+    "p": "features-statistical"
+   },
+   {
+    "n": "Kurtosis",
+    "x": "K=\\frac{\\frac1N\\sum(x_i-\\bar x)^4}{\\left(\\frac1N\\sum(x_i-\\bar x)^2\\right)^2}",
+    "s": "3 for noise, more with hits",
+    "w": "Early hits",
+    "p": "features-statistical"
+   },
+   {
+    "n": "Crest factor",
+    "x": "C=\\frac{\\max|x|}{x_{rms}}",
+    "s": "",
+    "w": "Single peaks",
+    "p": "features-statistical"
+   },
+   {
+    "n": "Centre of the spectrum",
+    "x": "f_c=\\frac{\\sum f_kS_k}{\\sum S_k}",
+    "s": "S power at f_k",
+    "w": "Does energy move upwards?",
+    "p": "features-frequency"
+   },
+   {
+    "n": "Shannon entropy",
+    "x": "H=-\\sum p_i\\ln p_i",
+    "s": "p_i probabilities",
+    "w": "Order or disorder",
+    "p": "features-entropy"
+   },
+   {
+    "n": "Correlation of two sensors",
+    "x": "\\rho=\\frac{\\sum(x-\\bar x)(y-\\bar y)}{\\sqrt{\\sum(x-\\bar x)^2\\sum(y-\\bar y)^2}}",
+    "s": "",
+    "w": "Do both see the same?",
+    "p": "features-multivariate"
+   }
+  ]
+ },
+ {
+  "id": "health",
+  "t": "Health and alarm",
+  "e": [
+   {
+    "n": "Distance from healthy",
+    "x": "z=\\frac{x-\\mu_0}{\\sigma_0}",
+    "s": "μ_0, σ_0 from healthy data",
+    "w": "One feature",
+    "p": "smart-health"
+   },
+   {
+    "n": "Distance with many features",
+    "x": "T^2=(x-\\mu_0)^\\top\\Sigma^{-1}(x-\\mu_0)",
+    "s": "Σ covariance of the healthy data",
+    "w": "Many features",
+    "p": "multi-monitoring"
+   },
+   {
+    "n": "Rest after PCA",
+    "x": "SPE=\\|x-PP^\\top x\\|^2",
+    "s": "P main directions",
+    "w": "New patterns",
+    "p": "multi-monitoring"
+   },
+   {
+    "n": "Error of an autoencoder",
+    "x": "r=\\|x-g(f(x))\\|^2",
+    "s": "f packs, g unpacks",
+    "w": "Learned healthy state",
+    "p": "nets-autoencoder"
+   },
+   {
+    "n": "Limit",
+    "x": "L=\\mu_0+k\\sigma_0",
+    "s": "k 3 to 5",
+    "w": "Simple alarm",
+    "p": "smart-health"
+   },
+   {
+    "n": "Smoothing",
+    "x": "s_t=\\alpha x_t+(1-\\alpha)s_{t-1}",
+    "s": "α 0.1 to 0.3",
+    "w": "Calm trend",
+    "p": "smart-health"
+   },
+   {
+    "n": "CUSUM",
+    "x": "g_t=\\max\\left(0,\\;g_{t-1}+z_t-\\kappa\\right)",
+    "s": "alarm when g_t > h",
+    "w": "Small, lasting changes",
+    "p": "smart-health"
+   },
+   {
+    "n": "Three of five",
+    "x": "P=\\sum_{i=3}^5\\binom5ip^i(1-p)^{5-i}",
+    "s": "p chance for one value",
+    "w": "Fewer false alarms",
+    "p": "smart-health"
+   },
+   {
+    "n": "Load removed",
+    "x": "r=x-\\hat x(n,T,\\vartheta)",
+    "s": "x̂ expected value from speed, load, temperature",
+    "w": "Changing operation",
+    "p": "smart-health"
+   }
+  ]
+ },
+ {
+  "id": "diagnose",
+  "t": "Diagnosis",
+  "e": [
+   {
+    "n": "Bayes",
+    "x": "P(F_i|e)=\\frac{P(e|F_i)P(F_i)}{\\sum_jP(e|F_j)P(F_j)}",
+    "s": "F faults, e evidence",
+    "w": "Join evidence",
+    "p": "smart-diagnose"
+   },
+   {
+    "n": "Softmax",
+    "x": "p_i=\\frac{e^{z_i}}{\\sum_je^{z_j}}",
+    "s": "z outputs of a network",
+    "w": "Scores to probabilities",
+    "p": "learning-stack"
+   },
+   {
+    "n": "Loss",
+    "x": "L=-\\sum_iy_i\\ln p_i",
+    "s": "y true class",
+    "w": "What training makes small",
+    "p": "learning-stack"
+   },
+   {
+    "n": "Unknown fault",
+    "x": "d^2=(x-\\mu_c)^\\top\\Sigma_c^{-1}(x-\\mu_c)>\\chi^2",
+    "s": "distance to the nearest class",
+    "w": "Say \"I do not know\"",
+    "p": "smart-diagnose"
+   },
+   {
+    "n": "Joining two sensors",
+    "x": "P(F|e_1,e_2)\\propto P(F)\\,P(e_1|F)\\,P(e_2|F)",
+    "s": "if the errors are independent",
+    "w": "Fusion",
+    "p": "multi-fusion"
+   },
+   {
+    "n": "Precision and recall",
+    "x": "P=\\frac{TP}{TP+FP},\\quad R=\\frac{TP}{TP+FN}",
+    "s": "T true, F false, P alarm, N no alarm",
+    "w": "Right alarms, found faults",
+    "p": "learning-metrics"
+   },
+   {
+    "n": "F1",
+    "x": "F_1=\\frac{2PR}{P+R}",
+    "s": "mean over all classes: macro F1",
+    "w": "One number for both",
+    "p": "learning-metrics"
+   }
+  ]
+ },
+ {
+  "id": "forecast",
+  "t": "Forecast",
+  "e": [
+   {
+    "n": "Crack growth",
+    "x": "\\frac{da}{dN}=C(\\Delta K)^m,\\quad\\Delta K=Y\\Delta\\sigma\\sqrt{\\pi a}",
+    "s": "a length, N load changes, C and m of the material",
+    "w": "Physics",
+    "p": "prognosis-life"
+   },
+   {
+    "n": "Life of a bearing",
+    "x": "L_{10}=\\left(\\frac CP\\right)^p10^6",
+    "s": "p = 3 for balls, 10/3 for rollers; in turns",
+    "w": "Before any damage",
+    "p": "prognosis-life"
+   },
+   {
+    "n": "Sum of damage",
+    "x": "D=\\sum_i\\frac{n_i}{N_i}",
+    "s": "failure near D = 1",
+    "w": "Changing load (Miner)",
+    "p": "prognosis-life"
+   },
+   {
+    "n": "Exponential growth",
+    "x": "RUL=\\frac1\\lambda\\ln\\frac{x_L}x",
+    "s": "λ growth per day, x_L limit",
+    "w": "Trend of an indicator",
+    "p": "smart-forecast"
+   },
+   {
+    "n": "Random walk with drift",
+    "x": "x(t)=x_0+\\lambda t+\\sigma B(t),\\quad E[RUL]=\\frac{x_L-x}\\lambda",
+    "s": "B Brownian motion",
+    "w": "Interval at once",
+    "p": "prognosis-models"
+   },
+   {
+    "n": "Kalman filter",
+    "x": "\\hat x=\\hat x^-+K(z-H\\hat x^-),\\quad K=\\frac{P^-H}{H^2P^-+R}",
+    "s": "P^- doubt of the model, R noise of the sensor",
+    "w": "Model and measurement together",
+    "p": "smart-forecast"
+   },
+   {
+    "n": "Particle filter",
+    "x": "w_i\\propto w_i\\,p(z|x_i)",
+    "s": "each particle is a possible state",
+    "w": "Any shape of doubt",
+    "p": "prognosis-models"
+   },
+   {
+    "n": "Score of an interval",
+    "x": "PICP=\\frac1n\\sum\\mathbf 1\\{y_i\\in[l_i,u_i]\\}",
+    "s": "share of true values inside",
+    "w": "Is 80 % really 80 %?",
+    "p": "prognosis-uncertainty"
+   },
+   {
+    "n": "Error of RUL",
+    "x": "RMSE=\\sqrt{\\frac1n\\sum(\\widehat{RUL}_i-RUL_i)^2}",
+    "s": "",
+    "w": "Compare methods",
+    "p": "prognosis-scores"
+   }
+  ]
+ },
+ {
+  "id": "decide",
+  "t": "Decision",
+  "e": [
+   {
+    "n": "Expected cost",
+    "x": "K(t)=c_p+(c_f-c_p)F(t)+c_{extra}(t)",
+    "s": "F chance of failure before t",
+    "w": "When to act",
+    "p": "smart-decide"
+   },
+   {
+    "n": "Best age",
+    "x": "C(T)=\\frac{c_pR(T)+c_f(1-R(T))}{\\int_0^TR(t)dt}",
+    "s": "without sensors",
+    "w": "Fixed interval",
+    "p": "prognosis-maintenance"
+   },
+   {
+    "n": "Value of a warning",
+    "x": "V=N\\left[p\\,(c_f-c_p)-q\\,c_a\\right]-c_m",
+    "s": "N machines, p found failures, q false alarms, c_a their cost, c_m monitoring",
+    "w": "Does it pay?",
+    "p": "smart-kinds"
+   },
+   {
+    "n": "Limit by cost",
+    "x": "\\frac{c_{false}}{c_{miss}}=\\frac{P_1f_1(L)}{P_0f_0(L)}",
+    "s": "f_0, f_1 densities of healthy and faulty",
+    "w": "Best alarm limit",
+    "p": "smart-health"
+   },
+   {
+    "n": "Payback",
+    "x": "t=\\frac{I}{V}",
+    "s": "I investment, V value per year",
+    "w": "For the manager",
+    "p": "smart-kinds"
+   }
+  ]
+ },
+ {
+  "id": "work",
+  "t": "Work and learning",
+  "e": [
+   {
+    "n": "Spare part missing",
+    "x": "P=1-\\sum_{k=0}^s\\frac{(\\lambda t)^k}{k!}e^{-\\lambda t}",
+    "s": "s in stock, t supply time",
+    "w": "How many to keep?",
+    "p": "smart-work"
+   },
+   {
+    "n": "Order quantity",
+    "x": "Q=\\sqrt{\\frac{2\\,D\\,c_o}{c_h}}",
+    "s": "D per year, c_o cost of an order, c_h storage per piece and year",
+    "w": "How many to buy?",
+    "p": "smart-work"
+   },
+   {
+    "n": "Grease for a bearing",
+    "x": "m=0.005\\,D\\,B",
+    "s": "grams; D outer diameter and B width in mm",
+    "w": "After the change",
+    "p": "smart-work"
+   },
+   {
+    "n": "OEE",
+    "x": "OEE=A\\cdot L\\cdot Q",
+    "s": "availability, performance, quality",
+    "w": "How well is the machine used?",
+    "p": "smart-learn"
+   },
+   {
+    "n": "Hit rate that learns",
+    "x": "\\hat p=\\frac{a+k}{a+b+n}",
+    "s": "a, b earlier hits and misses, k hits in n new cases",
+    "w": "Trust in the alarm",
+    "p": "smart-learn"
+   },
+   {
+    "n": "Drift of the data",
+    "x": "PSI=\\sum_i(q_i-p_i)\\ln\\frac{q_i}{p_i}",
+    "s": "p then, q now, in bins; above 0.2: look",
+    "w": "Must the model learn again?",
+    "p": "smart-learn"
+   }
+  ]
+ }
+]

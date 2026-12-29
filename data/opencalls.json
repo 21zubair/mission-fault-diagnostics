@@ -1,0 +1,371 @@
+{
+ "checked": "2026-12-29",
+ "items": [
+  {
+   "n": "Write a page, an article or a blog post for this website",
+   "k": "own",
+   "who": [
+    "student",
+    "educator",
+    "researcher",
+    "practitioner"
+   ],
+   "cost": "free",
+   "dates": [],
+   "t": "A method explained in plain words, a fault that you have seen, a chapter for a machine that is missing. With at least one source that everybody can open.",
+   "note": "Send a text or only an idea. Your name stands on the page if you want.",
+   "u": "https://github.com/21zubair/mission-fault-diagnostics/issues/new?title=Offer%3A%20a%20page%20or%20an%20article&body=What%20is%20it%20about%3F%0A%0AWho%20should%20read%20it%3F%0A%0AOne%20source%20that%20everybody%20can%20open%3A%0A%0AHow%20should%20your%20name%20be%20shown%3F%0A",
+   "star": true
+  },
+  {
+   "n": "Share a recording or a link to open data",
+   "k": "own",
+   "who": [
+    "student",
+    "educator",
+    "researcher",
+    "practitioner"
+   ],
+   "cost": "free",
+   "dates": [],
+   "t": "Your own data with a licence, or a set that the catalogue does not have yet.",
+   "note": "Large files belong into an archive such as Zenodo. Here we only need the link.",
+   "u": "https://github.com/21zubair/mission-fault-diagnostics/issues/new?title=Offer%3A%20a%20dataset&body=Link%3A%0A%0AMachine%2C%20sensors%2C%20sampling%20rate%3A%0A%0ALicence%3A%0A",
+   "star": true
+  },
+  {
+   "n": "Design a poster or a drawing for this website",
+   "k": "own",
+   "who": [
+    "student",
+    "educator"
+   ],
+   "cost": "free",
+   "dates": [],
+   "t": "One idea on one page: how an envelope works, what a cracked tooth does, how to split data fairly.",
+   "note": "Your own work only, with a free licence, so that schools can print it.",
+   "u": "https://github.com/21zubair/mission-fault-diagnostics/issues/new?title=Offer%3A%20a%20poster%20or%20a%20drawing&body=The%20idea%20in%20one%20sentence%3A%0A%0AA%20picture%20of%20it%20%28drag%20it%20here%29%3A%0A%0ALicence%2C%20for%20example%20CC%20BY%204.0%3A%0A",
+   "star": true
+  },
+  {
+   "n": "Check a page and tell us what is wrong",
+   "k": "own",
+   "who": [
+    "student",
+    "educator",
+    "researcher",
+    "practitioner"
+   ],
+   "cost": "free",
+   "dates": [],
+   "t": "You know a subject well? Read one page and correct it. This helps more than a new page.",
+   "u": "https://github.com/21zubair/mission-fault-diagnostics/issues/new?title=Correction&body=Which%20page%3F%0A%0AWhat%20is%20wrong%2C%20and%20what%20is%20right%3F%0A%0ASource%3A%0A",
+   "star": true
+  },
+  {
+   "n": "Terminal-Bench-Science: tasks from real science for testing AI agents",
+   "k": "co",
+   "by": "Harbor and a group of universities",
+   "who": [
+    "researcher"
+   ],
+   "cost": "none",
+   "dates": [
+    {
+     "d": "2026-12-01",
+     "w": "Tasks for version 1.0"
+    }
+   ],
+   "wait": "Version 1.0 closed on 1 December 2026. The page says that regular releases go on.",
+   "t": "Whoever has a task accepted becomes a co-author of the paper. Mechanical and aerospace engineering is one of the fields. You must look after your task until the paper is out.",
+   "u": "https://www.terminal-bench-science.ai/contribute"
+  },
+  {
+   "n": "Topological Deep Learning Challenge",
+   "k": "co",
+   "who": [
+    "student",
+    "researcher"
+   ],
+   "cost": "none",
+   "dates": [],
+   "wait": "The round of 2026 is over. There has been one each year; the next is not announced yet.",
+   "t": "Teams with an accepted piece of code are co-authors of the summary paper. Close to graph networks for sensors.",
+   "u": "https://arxiv.org/abs/2611.10046"
+  },
+  {
+   "n": "ReScience C: repeat a published calculation",
+   "k": "co",
+   "by": "ReScience community, on GitHub",
+   "who": [
+    "student",
+    "researcher"
+   ],
+   "cost": "free",
+   "dates": [],
+   "t": "Repeat a result from a paper with your own open code and publish the repetition, also when it fails. Good for a pair or a class.",
+   "u": "https://resciencec.theoj.org/about",
+   "star": true
+  },
+  {
+   "n": "Journal of Open Source Software (JOSS)",
+   "k": "soft",
+   "who": [
+    "student",
+    "researcher"
+   ],
+   "cost": "free",
+   "dates": [],
+   "t": "A short paper about your research software, for example a feature library. It is reviewed in the open. No fee for authors or readers.",
+   "u": "https://joss.theoj.org/",
+   "star": true
+  },
+  {
+   "n": "Journal of Open Source Education (JOSE)",
+   "k": "soft",
+   "who": [
+    "educator"
+   ],
+   "cost": "free",
+   "dates": [],
+   "t": "Open course modules and teaching software. The best size is one module of a course.",
+   "u": "https://jose.theoj.org/about",
+   "star": true
+  },
+  {
+   "n": "IEEE Potentials, the magazine for students",
+   "k": "mag",
+   "by": "IEEE",
+   "who": [
+    "student",
+    "educator"
+   ],
+   "cost": "none",
+   "dates": [],
+   "t": "Up to 4,000 words for students, on technology or on the way into a profession. No original research. Also looks for reviewers.",
+   "u": "https://students.ieee.org/potentials-magazine",
+   "star": true
+  },
+  {
+   "n": "The Conversation: science for everybody",
+   "k": "mag",
+   "who": [
+    "researcher"
+   ],
+   "cost": "free",
+   "dates": [],
+   "t": "Articles for newspapers, written by researchers together with an editor. Doctoral students may write about the subject of their thesis; master students only together with a professor. Send an idea first, not a text.",
+   "u": "https://theconversation.com/uk/pitches"
+  },
+  {
+   "n": "Machinery Lubrication",
+   "k": "mag",
+   "by": "Noria",
+   "who": [
+    "practitioner",
+    "researcher"
+   ],
+   "cost": "none",
+   "dates": [],
+   "t": "Articles, case studies and news on lubrication, reliability and condition monitoring.",
+   "u": "https://www.machinerylubrication.com/page/content-submission-guidelines",
+   "star": true
+  },
+  {
+   "n": "Maintenance World",
+   "k": "mag",
+   "who": [
+    "practitioner",
+    "researcher"
+   ],
+   "cost": "none",
+   "dates": [],
+   "t": "Articles on maintenance, reliability and condition monitoring, in plain words, as a Word file with pictures.",
+   "u": "https://maintenanceworld.com/contact-us/",
+   "star": true
+  },
+  {
+   "n": "CBM CONNECT: articles, videos and case studies on condition monitoring",
+   "k": "mag",
+   "by": "Mobius Institute",
+   "who": [
+    "practitioner",
+    "researcher"
+   ],
+   "cost": "none",
+   "dates": [],
+   "t": "A community of people who monitor machines. They ask for knowledge that does not advertise a product.",
+   "u": "https://www.cbmconnect.com/my-connect/",
+   "star": true
+  },
+  {
+   "n": "PEMAC Now",
+   "k": "mag",
+   "by": "Plant Engineering and Maintenance Association of Canada",
+   "who": [
+    "practitioner"
+   ],
+   "cost": "none",
+   "dates": [],
+   "t": "Short articles on maintenance and asset management, with a picture and a few lines about you.",
+   "u": "https://www.pemac.org/node/3882"
+  },
+  {
+   "n": "Student posters at ASME Turbo Expo 2027",
+   "k": "post",
+   "by": "ASME, student committee of the gas turbine institute",
+   "who": [
+    "student"
+   ],
+   "cost": "check",
+   "dates": [
+    {
+     "d": "2027-01-07",
+     "w": "Abstract"
+    },
+    {
+     "d": "2027-02-15",
+     "w": "Draft of the poster"
+    }
+   ],
+   "t": "One poster for each student, on gas turbines and everything around them. Prizes.",
+   "u": "https://event.asme.org/Events/media/library/resources/turbo/Turbo-2027-Student-Poster-Competition-Guidelines.pdf",
+   "star": true
+  },
+  {
+   "n": "Posters and talks on smart manufacturing at SEMICON West 2027",
+   "k": "post",
+   "by": "SEMI",
+   "who": [
+    "researcher",
+    "practitioner"
+   ],
+   "cost": "check",
+   "dates": [
+    {
+     "d": "2027-01-08",
+     "w": "Abstract (extended)"
+    }
+   ],
+   "t": "Predictive maintenance, fault detection and digital twins in chip factories.",
+   "u": "https://www.semiconwest.org/programs/call-for-abstracts/smart-manufacturing-2027"
+  },
+  {
+   "n": "SusTech 2027 student poster contest, online",
+   "k": "post",
+   "by": "IEEE",
+   "who": [
+    "student"
+   ],
+   "cost": "fee",
+   "fee": "50 US dollars for each accepted poster",
+   "dates": [
+    {
+     "d": "2027-02-15",
+     "w": "Abstract"
+    }
+   ],
+   "t": "Technology for sustainability. The posters are shown online on 18 April 2027, so nobody has to travel.",
+   "u": "https://ieee-sustech.org/2026/sustech-2027-student-poster-contest/"
+  },
+  {
+   "n": "Student posters at LACCEI 2027",
+   "k": "post",
+   "by": "Latin American and Caribbean Consortium of Engineering Institutions",
+   "who": [
+    "student",
+    "educator"
+   ],
+   "cost": "check",
+   "dates": [
+    {
+     "d": "2027-02-27",
+     "w": "Poster"
+    }
+   ],
+   "t": "Engineering research and teaching, on site or online. Schools have a poster contest of their own.",
+   "u": "https://laccei.org/laccei2027/"
+  },
+  {
+   "n": "Posters at ICPHM 2027",
+   "k": "post",
+   "by": "IEEE",
+   "who": [
+    "student",
+    "researcher",
+    "practitioner"
+   ],
+   "cost": "check",
+   "dates": [
+    {
+     "d": "2027-04-15",
+     "w": "Poster abstract"
+    }
+   ],
+   "t": "The conference on prognostics and health management, 7 to 9 June 2027 in Alexandria, Virginia.",
+   "u": "https://phmconf.org/",
+   "star": true
+  },
+  {
+   "n": "Doctoral symposium of the PHM Society 2027",
+   "k": "phd",
+   "by": "PHM Society",
+   "who": [
+    "student"
+   ],
+   "cost": "paid",
+   "fee": "Free registration, and up to 1,500 US dollars for travel, for selected full-time students",
+   "dates": [],
+   "wait": "The deadline is not published yet. The conference is from 27 to 29 September 2027.",
+   "t": "Up to ten doctoral students show their plan to experienced researchers. You need a summary of four pages without names, a CV and a letter from your supervisor.",
+   "u": "https://phm2027.phmsociety.org/call-for-doctoral-symposium/",
+   "star": true
+  },
+  {
+   "n": "Doctoral symposium of the European PHM conference",
+   "k": "phd",
+   "by": "PHM Society",
+   "who": [
+    "student"
+   ],
+   "cost": "paid",
+   "fee": "In 2026: no conference fee, and a part of the travel",
+   "dates": [],
+   "wait": "The one of 2026 in Oslo is over. The next date is not published yet.",
+   "t": "Seven or eight doctoral students, best in the first half of their work.",
+   "u": "https://phm-europe.org/doctoral-symposium",
+   "star": true
+  },
+  {
+   "n": "Student contest and three-minute dissertation at I2MTC 2027",
+   "k": "phd",
+   "by": "IEEE Instrumentation and Measurement Society",
+   "who": [
+    "student"
+   ],
+   "cost": "check",
+   "dates": [
+    {
+     "d": "2027-02-01",
+     "w": "Entry"
+    }
+   ],
+   "t": "Tell your doctoral work in three minutes, or show an instrument that you have built.",
+   "u": "https://i2mtc.ieee-ims.org/2027"
+  },
+  {
+   "n": "Calls for book chapters of IGI Global",
+   "k": "book",
+   "by": "IGI Global",
+   "who": [
+    "researcher",
+    "educator"
+   ],
+   "cost": "free",
+   "dates": [],
+   "t": "A list with new calls every week. The calls say: no fee for sending or for accepting a chapter. Few of them are on machines, so search for maintenance or digital twin.",
+   "note": "Ask your university first: chapters in such books often count little.",
+   "u": "https://www.igi-global.com/publish/call-for-papers/search/?dt=book-chapters"
+  }
+ ]
+}

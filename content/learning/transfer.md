@@ -36,3 +36,9 @@ Set the lab to *Mostly healthy*. In a real plant the new data is nearly all heal
 4. Mix many speeds, loads and noise levels in training.
 
 If these four close most of the gap, say so. It is a useful result.
+
+## What new methods have done so far
+
+[lab:progress kind=transfer]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps).

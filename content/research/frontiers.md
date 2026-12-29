@@ -14,9 +14,9 @@ Where the field stands at the end of 2026, what is still open, and where to begi
 | [Federated learning](#learning-federated) | clients that differ in memory, data and presence | few tests with really different machines |
 | [New sensing](#sensing-map) | sound, laser, [radar](#radar-vibration), video, phones, drive signals | far less public data than for vibration |
 
-## Entropy methods today
+## New features today
 
-New variants still appear every month: fuzzy, transfer, two-dimensional, multivariate and hierarchical forms, often joined with small networks. Reviewers can fairly ask harder questions. Is the gain larger than the scatter between bearings? Does it hold with the same number of features? What does it cost per window? What does the number mean physically? A paper that answers these stands out more than one more variant.
+New variants still appear every month: entropies, fractal measures, cyclostationary indicators, learned and graph-based features, for one channel and for many. Reviewers can fairly ask harder questions. Is the gain larger than the scatter between bearings? Does it hold with the same number of features? What does it cost per window? What does the number mean physically? A paper that answers these stands out more than one more variant.
 
 ## Under-explored topics
 
@@ -26,5 +26,7 @@ New variants still appear every month: fuzzy, transfer, two-dimensional, multiva
 - Planetary gearboxes run to failure. New public data arrived in December 2026.
 - Joining vibration with sound or motor current when one of them is missing.
 - Methods that work on a small battery-powered sensor.
+
+Each of them, and 26 more, explained one by one with what is missing and how to begin: [research gaps](#research-gaps). What the steps before have reached: [progress of the methods](#research-progress).
 
 > **Turning a direction into a paper.** Write one sentence: "It is not known whether … because …". If you cannot finish it, read three more papers.

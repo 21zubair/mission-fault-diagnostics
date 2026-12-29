@@ -24,3 +24,9 @@ With very much data, a [transformer](#nets-transformer) or [Mamba](#nets-mamba) 
 | Batch | a few windows at once | steadier steps |
 
 You can do these steps by hand on [Learning, step by step](#learning-steps). To see all networks on the same data, go to [the race](#nets-race). For the data side, see [which dataset for which method](#datasets-match).
+
+## What new methods have done so far
+
+[lab:progress kind=deep]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps). Learning rate, filter width and more, tried out: [parameter studies](#params-networks).

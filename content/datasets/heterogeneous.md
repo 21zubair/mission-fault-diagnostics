@@ -40,3 +40,9 @@ Vibration and SCADA differ by a factor of about ten million in rate. Join them a
 ## A minimum record of facts
 
 If you publish data, give at least: rate, unit, sensor type and place, speed, load, geometry, a number for **each physical unit**, how the fault was made and its size, the date of each record, and a licence.
+
+## Sets in the catalogue
+
+[lab:dkind kind=heterogeneous+sets]
+
+Papers: [data that do not fit together](#research-heterogeneous). Four words that are often mixed up: [the table](#datasets-fusion).

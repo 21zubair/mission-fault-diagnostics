@@ -48,3 +48,9 @@ $\alpha_s=\text{softmax}(w^\top\tanh(Wh_s))$ and $h=\sum_s\alpha_sh_s$. The weig
 - **Dependent errors.** Three accelerometers on one housing share the same disturbance. The formulas above then promise too much.
 - **A broken sensor** can spoil everything. Test the model with one channel switched off.
 - **Does the second sensor help at all?** Compare with the best single sensor before you celebrate.
+
+## What new methods have done so far
+
+[lab:progress kind=fusion]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps). Papers and data: [joining sensors](#research-fusion).

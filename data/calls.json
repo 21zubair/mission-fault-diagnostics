@@ -457,6 +457,22 @@
     }
    ],
    "t": "Control, monitoring and fault prediction."
+  },
+  {
+   "n": "Trustworthy and Generalizable Intelligent Diagnosis of Rotating Machinery under Complex Industrial Operating Conditions",
+   "kind": "issue",
+   "by": "Frontiers research topic",
+   "when": "",
+   "where": "",
+   "u": "https://www.frontiersin.org/research-topics/83684/trustworthy-and-generalizable-intelligent-diagnosis-of-rotating-machinery-under-complex-industrial-operating-conditions",
+   "dates": [
+    {
+     "d": "2027-01-26",
+     "w": "Manuscript"
+    }
+   ],
+   "t": "Bearings, gearboxes, motors, pumps and turbines: unknown faults, new conditions, several sensors.",
+   "star": true
   }
  ]
 }

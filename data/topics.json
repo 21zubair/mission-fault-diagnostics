@@ -5,7 +5,6 @@
    "icon": "what",
    "sections": [
     "intro",
-    "measure",
     "engineering",
     "physics"
    ]
@@ -48,6 +47,17 @@
    ]
   },
   {
+   "title": "Sensors",
+   "icon": "sensors-all",
+   "sections": [
+    "sensors",
+    "measure",
+    "radar",
+    "sensing",
+    "remote"
+   ]
+  },
+  {
    "title": "Methods",
    "icon": "fourier",
    "sections": [
@@ -55,6 +65,7 @@
     "signals",
     "features",
     "learning",
+    "params",
     "platform",
     "nets",
     "ai",
@@ -64,12 +75,10 @@
    ]
   },
   {
-   "title": "Remote",
-   "icon": "radar-idea",
+   "title": "Maintenance",
+   "icon": "smart-overview",
    "sections": [
-    "radar",
-    "sensing",
-    "remote"
+    "smart"
    ]
   },
   {
@@ -515,6 +524,147 @@
      "words": "state of the art research question statistics significance thesis",
      "group": "Practice",
      "related": {}
+    }
+   ]
+  },
+  {
+   "id": "sensors",
+   "title": "Sensor study",
+   "icon": "sensors-all",
+   "blurb": "42 sensors studied like machines: how each works, its equation, its data sheet, where it is used and how it fails.",
+   "topics": [
+    {
+     "id": "all",
+     "title": "All sensors",
+     "words": "sensor list encyclopedia accelerometer probe thermocouple strain gauge principle mechanism data sheet",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "principles",
+     "title": "How a sensor works",
+     "words": "transduction piezoelectric capacitive resistive Hall Seebeck induction effect principle of sensors",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "metrics",
+     "title": "Words of a data sheet",
+     "words": "sensitivity range linearity hysteresis resolution accuracy precision drift noise metrics measurement static characteristics",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "response",
+     "title": "How fast it follows",
+     "words": "frequency response time constant damping resonance dynamic characteristics first order second order bandwidth",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "choose",
+     "title": "Which sensor for which fault",
+     "words": "sensor selection fault table compare placement number of sensors",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "vibration",
+     "title": "Vibration",
+     "words": "accelerometer velocity MEMS laser vibrometer IEPE",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "movement",
+     "title": "Movement",
+     "words": "proximity probe eddy current LVDT displacement orbit blade tip timing",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "speed",
+     "title": "Speed and angle",
+     "words": "encoder tachometer key phasor gyroscope rpm",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "sound",
+     "title": "Sound",
+     "words": "microphone acoustic emission ultrasound array decibel",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "heat",
+     "title": "Heat",
+     "words": "thermocouple Pt100 infrared camera pyrometer temperature",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "electric",
+     "title": "Electricity",
+     "words": "current clamp Hall Rogowski voltage flux partial discharge power MCSA",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "force",
+     "title": "Force and torque",
+     "words": "strain gauge load cell torque fibre Bragg grating",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "flow",
+     "title": "Pressure, flow, wind",
+     "words": "pressure sensor flow meter anemometer lidar",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "oil",
+     "title": "Oil and gas",
+     "words": "oil debris viscosity chip detector gas analysis humidity ISO 4406",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "picture",
+     "title": "Light and radar",
+     "words": "camera borescope radar event camera image",
+     "related": {},
+     "group": "Families of sensors"
+    },
+    {
+     "id": "circuits",
+     "title": "Circuits",
+     "words": "Wheatstone bridge IEPE charge amplifier 4-20 mA differential instrumentation conditioning shield ground",
+     "related": {},
+     "group": "Use"
+    },
+    {
+     "id": "calibration",
+     "title": "Calibration",
+     "words": "calibration uncertainty regression traceability shaker reference sensor fault",
+     "related": {},
+     "group": "Use"
+    },
+    {
+     "id": "smart",
+     "title": "Smart and wireless",
+     "words": "wireless sensor battery edge computing energy harvesting virtual sensor synchronisation TinyML",
+     "related": {},
+     "group": "Use"
+    },
+    {
+     "id": "exercises",
+     "title": "Exercises",
+     "words": "sensor exercises calculations numerical problems",
+     "related": {},
+     "group": "Use"
     }
    ]
   },
@@ -1221,7 +1371,13 @@
     {
      "id": "compete",
      "title": "Competitions",
-     "words": "competition contest challenge students teachers school rover rocket drone robot car energy battery chemistry electronics quantum data challenge hackathon deadline registration",
+     "words": "competition contest challenge students teachers school rover rocket drone robot car energy battery chemistry electronics quantum data challenge hackathon deadline registration poster essay 3D design printing video paper award",
+     "related": {}
+    },
+    {
+     "id": "prepare",
+     "title": "Prepare for a contest",
+     "words": "poster design essay writing 3D design competition video data challenge how to win tips judges",
      "related": {}
     }
    ]
@@ -1971,6 +2127,77 @@
    "icon": "deep-learning"
   },
   {
+   "id": "params",
+   "title": "Parameter studies",
+   "icon": "params-overview",
+   "blurb": "Every setting of every method: what it does, which values are usual, and what happens on real recordings when you turn it.",
+   "topics": [
+    {
+     "id": "overview",
+     "title": "All parameters",
+     "words": "parameter study table settings hyperparameter usual values range sensitivity all algorithms",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "acquisition",
+     "title": "Recording",
+     "words": "sampling rate window length record length resolution noise parameter study",
+     "related": {},
+     "group": "From signal to features"
+    },
+    {
+     "id": "clean",
+     "title": "Preparation",
+     "words": "filter band centre width envelope preprocessing scaling outlier parameter study",
+     "related": {},
+     "group": "From signal to features"
+    },
+    {
+     "id": "features",
+     "title": "Features",
+     "words": "feature sensitivity window length noise entropy embedding dimension tolerance classes scale parameter study",
+     "related": {},
+     "group": "From signal to features"
+    },
+    {
+     "id": "selection",
+     "title": "Selection",
+     "words": "feature selection number of features mRMR Fisher mutual information stability parameter study",
+     "related": {},
+     "group": "From signal to features"
+    },
+    {
+     "id": "models",
+     "title": "Classical models",
+     "words": "SVM C gamma nearest neighbours random forest trees depth boosting discriminant shrinkage parameter study",
+     "related": {},
+     "group": "Models"
+    },
+    {
+     "id": "networks",
+     "title": "Networks",
+     "words": "CNN learning rate batch size kernel dropout epochs layers hyperparameter tuning ablation",
+     "related": {},
+     "group": "Models"
+    },
+    {
+     "id": "prognosis",
+     "title": "Remaining life",
+     "words": "RUL window cap piecewise linear C-MAPSS engines parameter study",
+     "related": {},
+     "group": "Models"
+    },
+    {
+     "id": "design",
+     "title": "Do it yourself",
+     "words": "design of experiments grid search random search Bayesian optimisation ablation study repeats significance checklist",
+     "related": {},
+     "group": "Your own study"
+    }
+   ]
+  },
+  {
    "id": "platform",
    "title": "Learning platform",
    "icon": "platform-path",
@@ -2647,6 +2874,126 @@
    ]
   },
   {
+   "id": "smart",
+   "title": "Intelligent maintenance",
+   "icon": "smart-overview",
+   "blurb": "The whole way from a machine to a repaired machine: flowchart, live pipeline, 74 equations, a road of learning and one case calculated by hand.",
+   "topics": [
+    {
+     "id": "overview",
+     "title": "The flowchart",
+     "words": "intelligent maintenance flowchart pipeline workflow predictive maintenance steps process",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "live",
+     "title": "The pipeline live",
+     "words": "live simulation bearing degradation alarm diagnosis forecast decision",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "example",
+     "title": "One case by hand",
+     "words": "worked example calculation from volt to money pump bearing",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "equations",
+     "title": "All equations",
+     "words": "equations formulas list mathematics maintenance diagnosis prognosis",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "roadmap",
+     "title": "Road of learning",
+     "words": "learning roadmap curriculum what to learn first technician engineer data scientist",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "kinds",
+     "title": "Four strategies",
+     "words": "reactive preventive condition-based predictive prescriptive maintenance cost comparison RCM",
+     "related": {},
+     "group": "Step by step"
+    },
+    {
+     "id": "choose",
+     "title": "Which machine first?",
+     "words": "criticality FMEA FMECA RPN risk ranking RCM",
+     "related": {},
+     "group": "Step by step"
+    },
+    {
+     "id": "data",
+     "title": "From sensor to screen",
+     "words": "data architecture edge cloud ISO 13374 OSA-CBM MQTT OPC UA storage quality",
+     "related": {},
+     "group": "Step by step"
+    },
+    {
+     "id": "health",
+     "title": "Health and alarm",
+     "words": "health index threshold CUSUM Hotelling baseline normalisation alarm limit",
+     "related": {},
+     "group": "Step by step"
+    },
+    {
+     "id": "diagnose",
+     "title": "Which fault?",
+     "words": "diagnosis Bayes evidence unknown fault open set expert system",
+     "related": {},
+     "group": "Step by step"
+    },
+    {
+     "id": "forecast",
+     "title": "How long?",
+     "words": "remaining useful life trend Kalman filter exponential degradation interval",
+     "related": {},
+     "group": "Step by step"
+    },
+    {
+     "id": "decide",
+     "title": "When to act?",
+     "words": "decision expected cost maintenance optimisation risk load reduction",
+     "related": {},
+     "group": "Step by step"
+    },
+    {
+     "id": "work",
+     "title": "The repair",
+     "words": "work order spare parts Poisson bearing replacement alignment grease acceptance test",
+     "related": {},
+     "group": "Step by step"
+    },
+    {
+     "id": "learn",
+     "title": "Learning from it",
+     "words": "feedback KPI MTBF MTTR availability OEE drift root cause",
+     "related": {},
+     "group": "Step by step"
+    },
+    {
+     "id": "start",
+     "title": "Bring it into a plant",
+     "words": "implementation plan twelve weeks readiness roles pilot",
+     "related": {},
+     "group": "Use"
+    },
+    {
+     "id": "exercises",
+     "title": "Exercises",
+     "words": "maintenance exercises numerical problems",
+     "related": {},
+     "group": "Use"
+    }
+   ]
+  },
+  {
    "id": "prognosis",
    "title": "Prognosis",
    "icon": "rul",
@@ -2807,31 +3154,57 @@
      "id": "catalogue",
      "title": "Dataset catalogue",
      "words": "download public data list",
-     "related": {}
+     "related": {},
+     "group": "Find data"
     },
     {
      "id": "new",
      "title": "New datasets",
      "words": "new newest latest datasets uploaded today Zenodo Mendeley Data IEEE DataPort Figshare open data bearing gearbox motor pump",
-     "related": {}
+     "related": {},
+     "group": "Find data"
     },
     {
      "id": "choose",
      "title": "Which one should I use?",
      "words": "recommend choose benchmark",
-     "related": {}
+     "related": {},
+     "group": "Find data"
     },
     {
      "id": "match",
      "title": "Which dataset for which method?",
      "words": "dataset suitable method CNN LSTM GCN transformer transfer federated remaining useful life match table",
-     "related": {}
+     "related": {},
+     "group": "Find data"
+    },
+    {
+     "id": "multivariate",
+     "title": "Multivariate",
+     "words": "multivariate multichannel datasets several channels sensors",
+     "related": {},
+     "group": "By kind of data"
+    },
+    {
+     "id": "multimodal",
+     "title": "Multimodal",
+     "words": "multimodal datasets vibration sound current temperature infrared image",
+     "related": {},
+     "group": "By kind of data"
     },
     {
      "id": "heterogeneous",
      "title": "Heterogeneous data",
-     "words": "different sampling rates sensors units resample harmonise window",
-     "related": {}
+     "words": "different sampling rates sensors units resample harmonise window SCADA temperature table text sources",
+     "related": {},
+     "group": "By kind of data"
+    },
+    {
+     "id": "fusion",
+     "title": "For sensor fusion",
+     "words": "fusion datasets multisensor data fusion several signals",
+     "related": {},
+     "group": "By kind of data"
     }
    ],
    "icon": "catalogue"
@@ -3221,12 +3594,61 @@
      "title": "State of the art",
      "words": "trends open problems 2026",
      "related": {},
-     "group": "Papers and articles"
+     "group": "What is open"
+    },
+    {
+     "id": "gaps",
+     "title": "Research gaps",
+     "words": "research gap open problems unsolved questions thesis topic novelty future work",
+     "related": {},
+     "group": "What is open"
+    },
+    {
+     "id": "progress",
+     "title": "Progress of the methods",
+     "words": "new algorithms timeline history progress achievements state of the art what has been done",
+     "related": {},
+     "group": "What is open"
+    },
+    {
+     "id": "multivariate",
+     "title": "Several channels",
+     "words": "multivariate multichannel papers articles",
+     "related": {},
+     "group": "By kind of data"
+    },
+    {
+     "id": "multimodal",
+     "title": "Several kinds of signals",
+     "words": "multimodal papers vibration acoustic current infrared",
+     "related": {},
+     "group": "By kind of data"
+    },
+    {
+     "id": "heterogeneous",
+     "title": "Data that differ",
+     "words": "heterogeneous papers multi-source multi-rate",
+     "related": {},
+     "group": "By kind of data"
+    },
+    {
+     "id": "fusion",
+     "title": "Joining sensors",
+     "words": "sensor fusion papers multisensor information fusion",
+     "related": {},
+     "group": "By kind of data"
     },
     {
      "id": "calls",
      "title": "Call for papers",
      "words": "call for papers cfp special issue conference deadline submission abstract upcoming 2027 where to publish ICPHM SDEMPED SAFEPROCESS PHM",
+     "related": {},
+     "group": "Where they appear"
+    },
+    {
+     "id": "open",
+     "title": "Open calls: take part",
+     "words": "call for co-authors blog articles posters essays student educator researcher free doctoral symposium book chapters contribute",
      "related": {},
      "group": "Where they appear"
     },

@@ -55,3 +55,9 @@ Machine and part, sensor and its serial number, place and direction, mounting, s
 ## Limits
 
 The signals in the lab are simulated, and only one thing goes wrong at a time. In a plant several do. The simplest test costs nothing: record once with the machine stopped. Whatever you see then is not vibration.
+
+## What new methods have done so far
+
+[lab:progress kind=measure]
+
+All stages on one page: [progress of the methods](#research-progress). What is still missing: [research gaps](#research-gaps).
