@@ -1,6 +1,342 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "title": "A Study on the Fault Diagnosis of Axial Piston Pump based on Koopman-SE-ResNet Network",
+   "authors": "Q. Gao, J. Xu, X. Zhao",
+   "year": 2026,
+   "venue": "IEIE Transactions on Smart Processing & Computing 15(6), 834-848",
+   "url": "https://doi.org/10.5573/ieiespc.2026.15.6.834",
+   "date": "2026-12-29",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "pump"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Sensor-based Fault Diagnosis of Gear Lubrication Systems Using a Novel Relative Contribution Autoencoder and Fully Connected Neural Network Algorithm Combined with Fuzzy Logic",
+   "authors": "H. Gao, K. C. Wang, Y. Mao",
+   "year": 2026,
+   "venue": "Sensors and Materials 38(12), 7791",
+   "url": "https://doi.org/10.18494/sam6665",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Rolling bearing fault diagnosis method based on WOA-VMD and CNN-SVM",
+   "authors": "B. Liu, C. Zhang, F. Yu, X. Wang",
+   "year": 2025,
+   "venue": "Smart Structures and Systems 36(4), 203-211",
+   "url": "https://doi.org/10.12989/sss.2025.36.4.203",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "deep",
+    "ml"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Numerical modeling of conveyor drive fault detection using vibration and temperature",
+   "authors": "B. Omarbekova, S. Bortebayev, G. Abilezova",
+   "year": 2026,
+   "venue": "Science and Technology of Kazakhstan 26(4), MC-00001",
+   "url": "https://doi.org/10.48081/nitk4.2026/mc-00001",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "ML-based sensor reduction for condition monitoring of wind turbine pitch bearings",
+   "authors": "B. R. Jr, M. Kim",
+   "year": 2025,
+   "venue": "Ocean Systems Engineering 15(3), 345-360",
+   "url": "https://doi.org/10.12989/ose.2025.15.3.345",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [],
+   "machines": [
+    "bearing",
+    "wind-turbine"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "MACHINE LEARNING FOR FAULT DETECTION IN CONVEYOR SYSTEMS USING VIBRATION SIGNAL ANALYSIS",
+   "authors": "Muhammad Usman Khalid",
+   "year": 2026,
+   "venue": "Scientific Insights and Perspectives 4(01), 68-83",
+   "url": "https://doi.org/10.67077/sip..01.35",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "ml",
+    "signal"
+   ],
+   "machines": [],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Lightweight Bearing Fault Diagnosis Using Separation-Constrained Sampling and Multi-Scale Dilated Feature Fusion",
+   "authors": "Y. Wang, M. Zhang, L. Ge, X. Ding, Q. Zhu, D. Zeng, J. Li",
+   "year": 2026,
+   "venue": "IEEE Transactions on Automation Science and Engineering, 1-1",
+   "url": "https://doi.org/10.1109/tase.2026.3768796",
+   "date": "2026-12-28",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "fusion",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Leakage-aware multiscale wavelet and quality-filtered conditional WGAN-GP for cross-condition rotating-machinery fault diagnosis",
+   "authors": "L. Chen, X. Ma",
+   "year": 2026,
+   "venue": "PLOS One 21(12), e0364352",
+   "url": "https://doi.org/10.1371/journal.pone.0364352",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "transfer",
+    "evaluation",
+    "signal"
+   ],
+   "machines": [],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Integrating Fault Diagnosis and Multi-Domain Degradation Learning for Bearing Remaining Useful Life Prediction",
+   "authors": "D. S. Bechrakis, D. A. Bompos, P. G. Nikolakopoulos",
+   "year": 2026,
+   "venue": "Applied Sciences 17(1), 237",
+   "url": "https://doi.org/10.3390/app0004738631",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "prognostics"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Generation of wind turbine blade surface defect dataset based on StyleGAN3 and PBGMs",
+   "authors": "L. W.R, Z. W.H, W. T.T, D. Y.F",
+   "year": 2024,
+   "venue": "Smart Structures and Systems 34(2), 129-143",
+   "url": "https://doi.org/10.12989/sss.2024.34.2.129",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "data"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Enhancing turbine gear fault monitoring through the integration of envelope analysis and recurrent neural networks",
+   "authors": "S. Djaballah, M. Beriache, A. Hechifa, K. Meftah, A. Belahcene",
+   "year": 2025,
+   "venue": "Structural Monitoring and Maintenance 12(2), 195-210",
+   "url": "https://doi.org/10.12989/smm.2025.12.2.195",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "deep",
+    "signal"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Dual-loss CNN: A separability-enhanced network for current-based fault diagnosis of rolling bearings",
+   "authors": "L. Cui, G. Wang, D. Liu, J. Xiang, H. Wang",
+   "year": 2024,
+   "venue": "Smart Structures and Systems 33(4), 253-262",
+   "url": "https://doi.org/10.12989/sss.2024.33.4.253",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Drone Fault Diagnosis Using a Weighted Cross-talk Architecture (RNDR-W)",
+   "authors": "W. Yi, J. Kim, Y. H. Park",
+   "year": 2026,
+   "venue": "Transactions of the Korean Society for Noise and Vibration Engineering 36(6), 767-777",
+   "url": "https://doi.org/10.5050/ksnve.2026.36.6.767",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [],
+   "machines": [
+    "uav"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Comparative analysis of neural network and support vector machine models for vibration-based automotive engine fault diagnosis",
+   "authors": "J. Niu",
+   "year": 2026,
+   "venue": "International Journal of Vehicle Noise and Vibration 1(1), 10083082",
+   "url": "https://doi.org/10.1504/ijvnv.2026.10083082",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "evaluation",
+    "deep",
+    "ml",
+    "signal"
+   ],
+   "machines": [],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Compact convolutional diagnosis of railway bearing faults using acoustic signals: Recognition performance, processing cost, and bandwidth dependence",
+   "authors": "X. Yang, Y. Zhang, P. Li, B. Zhang, Z. Li, H. Liu",
+   "year": 2027,
+   "venue": "Applied Acoustics 259, 111770",
+   "url": "https://doi.org/10.1016/j.apacoust.2026.111770",
+   "date": "2026-12-28",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "deep",
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "BLDC MOTOR FAULT DETECTION USING AI",
+   "authors": "R. R, K. R",
+   "year": 2026,
+   "venue": "International Journal of Scientific Research in Engineering and Management 10(12)",
+   "url": "https://doi.org/10.55041/ijsrem70488",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [],
+   "machines": [
+    "motor"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "Adaptive Linearly Coupled Stochastic Resonance with an Arctangent-Based Unsaturated Multistable Potential for bearing fault diagnosis",
+   "authors": "G. Zhang, B. Liu, L. He",
+   "year": 2026,
+   "venue": "Fluctuation and Noise Letters, S0219477526500756",
+   "url": "https://doi.org/10.1142/s0219477526500756",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "A vibration-anchored cross-attention fusion network for motor fault diagnosis",
+   "authors": "G. Wu, M. Yang, Z. Long, X. Zhang, F. Huang, J. Zhou",
+   "year": 2026,
+   "venue": "Journal of Vibration and Control, 10775463261519941",
+   "url": "https://doi.org/10.1177/10775463261519941",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "fusion",
+    "deep",
+    "signal"
+   ],
+   "machines": [
+    "motor"
+   ],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "A Hierarchical Wavelet Attention and Shrinkage Network for Rotating Machinery Fault Diagnosis",
+   "authors": "B. Liu, G. Wang, H. Zhang",
+   "year": 2026,
+   "venue": "Electronics 16(1), 125",
+   "url": "https://doi.org/10.3390/electronics0004764515",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "deep",
+    "signal"
+   ],
+   "machines": [],
+   "found": "2026-12-29"
+  },
+  {
+   "title": "A Bearing Fault Diagnosis Method Based on Time–Frequency Dual-Stream Interaction and Trajectory Drift Suppression",
+   "authors": "K. Liu, Y. Xing, Y. Zhou, C. Tang, S. Ai, T. Deng",
+   "year": 2026,
+   "venue": "Machines 15(1), 18",
+   "url": "https://doi.org/10.3390/machines0004783135",
+   "date": "2026-12-28",
+   "source": "journal",
+   "kind": "method",
+   "topics": [],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-29"
+  },
   {
    "title": "Multi-Dimensional interpretable transfer learning framework with Dual-Stage attention for Cross-Domain bearing remaining useful life prediction",
    "authors": "T. Liu, Y. Li, Z. Li, X. Bai, Z. Liu, G. Song",
@@ -37,6 +373,23 @@
     "bearing"
    ],
    "found": "2026-12-28"
+  },
+  {
+   "title": "Vibration-Based Condition Monitoring of Rotating Blades in Aero-Engines: A Review",
+   "authors": "G. Dessena",
+   "year": 2026,
+   "venue": "arXiv 2612.42989",
+   "url": "https://arxiv.org/abs/2612.42989",
+   "date": "2026-12-26",
+   "source": "preprint",
+   "kind": "review",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "found": "2026-12-29"
   },
   {
    "title": "Surrogate assisted neural architecture search for remaining useful life prediction with an offshore gearbox case study",
