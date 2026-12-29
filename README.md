@@ -38,7 +38,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Machines by name in 3D | `hangar/byname.js`, `data/dims.json` | 799 names, 762 with sizes (116 from the FAA table, the rest general knowledge), shapes built by a program, tested in `tests/byname.test.js` |
 | Mission game | `mission/` | A machine is down, six specialists and a commander with questions; rules in `engine.js`, tested in `tests/mission.test.js` |
 | Digital twins | `assets/js/twin.js`, `assets/js/labs/twin3d.js` | Eight simulated machines with a Kalman filter that finds the hidden wear |
-| Courses in chapters | `content/maintain/`, `rotating/`, `mecheng/`, `aeroeng/`, `assets/js/labs/courses.js`, `assets/js/courses/` | 38 chapters with moving drawings, worked problems and questions; every calculation is tested |
+| The course | `content/course/`, `assets/js/labs/courses.js`, `assets/js/labs/courselab.js`, `assets/js/courses/` | Fault diagnosis and prognosis in 38 chapters with one example machine: moving drawings, worked problems, questions, mystery faults and a one-year game; every calculation is tested |
 | What is new | `assets/js/bell.js`, `data/changes.json` | the bell: a small card with a sound when papers, data, calls or pages were added since the last visit |
 | News of all machines | `data/feeds.json`, `tools/find_news.py`, `assets/js/labs/aero.js` | headlines gathered by the nightly robot, plus live services |
 | Operating manuals | `tools/manual/*.txt` → `data/manual.json` (`tools/build_manual.py`), `assets/js/manual.js`, `content/manual/` | How each of the 69 machines is started, run and stopped; function, mechanism and changeable calculations for 293 parts; tested in `tests/manual.test.js` |

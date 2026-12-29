@@ -1,4 +1,4 @@
-/* Course "Rotating machines": drawings, worked problems and questions of its chapters. The text stands in content/rotating/. */
+/* Building blocks of the course: faults of rotating parts. course.js puts them into chapters. */
 (function (root) {
   'use strict';
   const C = typeof module !== 'undefined' && module.exports ? require('../labs/courses.js').C : root.Course, { PI, TAU, G, f, clamp, mix, ease, N, sq, ax, curve, at, bar, rect, foot, ground } = C.kit;

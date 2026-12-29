@@ -1,4 +1,4 @@
-/* Course "Intelligent maintenance": drawings, worked problems and questions of its chapters. The text stands in content/maintain/. */
+/* Building blocks of the course: maintenance, alarms, decisions, remaining life. course.js puts them into chapters. */
 (function (root) {
   'use strict';
   const C = typeof module !== 'undefined' && module.exports ? require('../labs/courses.js').C : root.Course, { PI, TAU, f, clamp, mix, ease, N, tail, sq, ax, curve, at, bar, rect } = C.kit;
