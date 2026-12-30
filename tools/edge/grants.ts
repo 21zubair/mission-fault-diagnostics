@@ -11,7 +11,7 @@ const iso = (s: unknown) => { const d = new Date(String(s || "")); return isNaN(
 // deno-lint-ignore no-explicit-any
 export function eu(j: any, today: string): Grant[] {
   // deno-lint-ignore no-explicit-any
-  return (j.results || []).map((r: any) => { const m = r.metadata || {}, t = clean(String(m.title?.[0] || "")).replace(/\s*\[\[.*$/, ""), id = String(m.identifier?.[0] || ""), L = (m.deadlineDate || []).map(iso).filter((x?: string) => x && x >= today).sort(), s = fits(t); return s < 0 || !L.length || !/^[A-Z0-9][\w.-]{5,80}$/i.test(id) ? null : { t: t.slice(0, 220), u: `https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/${id}`, by: "European Union, " + id, w: who(t), s, o: iso(m.startDate?.[0]), e: L[0] }; }).filter(Boolean);
+  return (j.results || []).map((r: any) => { const m = r.metadata || {}, t = clean(String(m.title?.[0] || "")).replace(/\s*\[\[.*$/, ""), id = String(m.identifier?.[0] || ""), L = (m.deadlineDate || []).map(iso).filter((x?: string) => x && x >= today).sort(), s = fits(t); return String(m.type?.[0]) === "8" || s < 0 || !L.length || !/^[A-Z0-9][\w.-]{5,80}$/i.test(id) ? null : { t: t.slice(0, 220), u: `https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/${id}`, by: "European Union, " + id, w: who(t), s, o: iso(m.startDate?.[0]), e: L[0] }; }).filter(Boolean);
 }
 const us = (s: string) => { const m = /^(\d\d)\/(\d\d)\/(\d{4})$/.exec(s || ""); return m ? `${m[3]}-${m[1]}-${m[2]}` : undefined; };
 // deno-lint-ignore no-explicit-any

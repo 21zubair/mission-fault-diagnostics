@@ -7,7 +7,7 @@ const part = (o: unknown) => new Blob([JSON.stringify(o)], { type: "application/
 const json = async (u: string, o: RequestInit) => { const r = await fetch(u, { ...o, headers: { "User-Agent": UA, ...(o.headers || {}) }, signal: AbortSignal.timeout(25000) }); if (!r.ok) throw new Error(u.slice(8, 40) + " " + r.status); return r.json(); };
 async function europe(today: string) {
   const out: Grant[] = []; let seen = 0;
-  for (let page = 1; page <= 12; page++) { const f = new FormData(); f.append("query", part({ bool: { must: [{ terms: { type: ["1", "2", "8"] } }, { terms: { status: ["31094501", "31094502"] } }, { range: { deadlineDate: { gte: today } } }] } })); f.append("languages", part(["en"])); f.append("sort", part({ field: "deadlineDate", order: "ASC" }));
+  for (let page = 1; page <= 12; page++) { const f = new FormData(); f.append("query", part({ bool: { must: [{ terms: { type: ["1", "2"] } }, { terms: { status: ["31094501", "31094502"] } }, { range: { deadlineDate: { gte: today } } }] } })); f.append("languages", part(["en"])); f.append("sort", part({ field: "deadlineDate", order: "ASC" }));
     const j = await json(`https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=100&pageNumber=${page}`, { method: "POST", body: f }); out.push(...eu(j, today)); seen += j.results?.length || 0; if (!j.results?.length || seen >= j.totalResults) break; }
   console.log("EU topics read:", seen);
   return out;
