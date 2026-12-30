@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "title": "Perceptually guided diagnosis of rolling bearing faults via MOMEDA-enhanced acoustic signals and psychoacoustic analysis",
+   "authors": "S. Dif, B. Bouzouane, M. Tahi, H. Bournine, A. Miloudi",
+   "year": 2027,
+   "venue": "Applied Acoustics 259, 111732",
+   "url": "https://doi.org/10.1016/j.apacoust.2026.111732",
+   "date": "2026-12-30",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-30"
+  },
   {
    "title": "Vibration–Current Signature Fusion with a Self-Learning Edge Monitor for AI-Enabled Fault Detection in Industrial Induction Motors",
    "authors": "A. G. Kamble, S. Gadgune",
@@ -91,6 +108,41 @@
    "found": "2026-12-29"
   },
   {
+   "title": "Physics-Guided Speed-Normalized Harmonic Order Pooling for Bearing Fault Diagnosis Across Speeds and Unseen Bearing Specimens",
+   "authors": "J. Ge, L. Wang, G. T. Fong",
+   "year": 2026,
+   "venue": "IEEE Access, 1-1",
+   "url": "https://doi.org/10.1109/access.2026.3769050",
+   "date": "2026-12-29",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "transfer",
+    "physics"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-30"
+  },
+  {
+   "title": "Multi-Assistant Knowledge Distillation with reliability-supervised training for robust bearing fault diagnosis",
+   "authors": "B. Zhang, X. Yang, S. Shao, W. Zheng, Y. Lu, T. Niu, Y. Zhao",
+   "year": 2026,
+   "venue": "Measurement, 124446",
+   "url": "https://doi.org/10.1016/j.measurement.2026.124446",
+   "date": "2026-12-29",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "physics"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2026-12-30"
+  },
+  {
    "title": "Machine Learning-Based Power Converter Fault Prediction in Electric Vehicle Motor Drive Systems",
    "authors": "Mogarapu Anil Kumar, Veerabhadram Banda",
    "year": 2024,
@@ -106,6 +158,24 @@
     "motor"
    ],
    "found": "2026-12-29"
+  },
+  {
+   "title": "Late-Life Prediction of Turbofan Remaining Useful Life from Multisensor Records across Operating Regimes",
+   "authors": "S. Kim, S. Park, Y. Lee, J. Park, H. Lee",
+   "year": 2026,
+   "venue": "arXiv 2612.45985",
+   "url": "https://arxiv.org/abs/2612.45985",
+   "date": "2026-12-29",
+   "source": "preprint",
+   "kind": "method",
+   "topics": [
+    "fusion",
+    "prognostics"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "found": "2026-12-30"
   },
   {
    "title": "Heuristic Feature Selection and Neural Model for Helicopter Rotor Fault Classification",
@@ -156,6 +226,24 @@
     "bearing"
    ],
    "found": "2026-12-29"
+  },
+  {
+   "title": "Defer-Aware Concept Embedding Model for Interpretable Aero-Engine Prognostics",
+   "authors": "L. Shao, B. Jiang, N. Lu, F. Nian",
+   "year": 2026,
+   "venue": "IEEE Transactions on Aerospace and Electronic Systems, 1-15",
+   "url": "https://doi.org/10.1109/taes.2026.3768168",
+   "date": "2026-12-29",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "xai",
+    "prognostics"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "found": "2026-12-30"
   },
   {
    "title": "Deep Multi-Sensor Heterogeneous Feature Fusion Framework With DomainAdversarial Adaptation for Early Bearing Fault Detection Under NonStationary Operating Speeds",
@@ -18697,326 +18785,6 @@
     "bearing"
    ],
    "found": "2026-12-29"
-  },
-  {
-   "title": "Wind turbine drivetrain fault diagnosis and intelligent O&M: a review",
-   "authors": "X. Li, Z. Wang, W. Hu, Y. Kong, T. Wang, Z. Qin, F. Chu",
-   "year": 2026,
-   "venue": "Intelligence & Robotics 6(3), 750-95",
-   "url": "https://doi.org/10.20517/ir.2026.33",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "review",
-   "topics": [],
-   "machines": [
-    "gearbox",
-    "wind-turbine"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Sample-adaptive dual-representation fusion with statistical alignment for cross-radial-load rolling bearing fault diagnosis",
-   "authors": "L. Tian, J. Yang, H. Qin, M. Li, N. Yu",
-   "year": 2026,
-   "venue": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science 241(2), 918-938",
-   "url": "https://doi.org/10.1177/09544062261490724",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "fusion"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Recent advances in structural health monitoring for offshore wind turbine blades: A review of physics-based models, data-driven methods, and surface defect detection",
-   "authors": "Y. Cheng, Y. Zhang, Z. Tian, Y. Qiu",
-   "year": 2026,
-   "venue": "Structural Health Monitoring, 14759217261487750",
-   "url": "https://doi.org/10.1177/14759217261487750",
-   "date": "2026-09-30",
-   "source": "core",
-   "kind": "review",
-   "topics": [
-    "physics"
-   ],
-   "machines": [
-    "wind-turbine"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Optimizing Fault Diagnosis of Air Conditioning Compressor Magnetic Clutch in Nissan X-Trail T30 Based on a Universal Scanner",
-   "authors": "I. W. Pancane",
-   "year": 2026,
-   "venue": "Jurnal Multidisiplin Madani 6(9), 1233-1241",
-   "url": "https://doi.org/10.55927/mudima.v6i9.127",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [],
-   "machines": [
-    "pump"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Multi-Scale Temporal Convolutional Networks for Robust Variable-Speed Fault Diagnosis in DC Motor Transmission Systems",
-   "authors": "A. Amouri, W. Ayadi, S. Althabahi",
-   "year": 2026,
-   "venue": "Sakarya University Journal of Computer and Information Sciences 9(4), 1141-1149",
-   "url": "https://doi.org/10.35377/saucis...1892264",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "deep"
-   ],
-   "machines": [
-    "gearbox",
-    "motor"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "KAP-Former: a knowledge-aware physics-informed transformer for cross-domain few-shot bearing fault diagnosis",
-   "authors": "Q. Yu, C. Lang, J. Tian",
-   "year": 2026,
-   "venue": "Engineering Research Express 8(19), 195521",
-   "url": "https://doi.org/10.1088/2631-8695/aeaea5",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "transfer",
-    "physics",
-    "deep"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Identification of Discriminative Signal Components for Robust Fault Detection under Dynamic Operating Conditions of a Centrifugal Pump",
-   "authors": "J. H. Lee, H. Yoon, S. H. Park",
-   "year": 2026,
-   "venue": "International Journal of Precision Engineering and Manufacturing",
-   "url": "https://doi.org/10.1007/s12541-026-01620-7",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "signal"
-   ],
-   "machines": [
-    "pump"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Hybrid SVM–Random Forest Approach for Fault Diagnosis, Prognostics and Web-Based Predictive Maintenance Decision Support in Induction Motors",
-   "authors": "P. J. Patil, P. Zope, M. K. Bhole",
-   "year": 2026,
-   "venue": "International Journal of Artificial Intelligence and Machine Learning 6(11s), 234-243",
-   "url": "https://doi.org/10.51483/ijaiml.6.11s.2026.234-243",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "prognostics",
-    "ml"
-   ],
-   "machines": [
-    "motor"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Fault recognition approach applied to a rotating machine supported by hydrodynamic bearings using explainable artificial intelligence",
-   "authors": "D. F. Goncalves, A. A. Cavallini, V. Steffen",
-   "year": 2026,
-   "venue": "Applied Intelligence 56(15), 461",
-   "url": "https://doi.org/10.1007/s10489-026-07491-9",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "xai"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Fault diagnosis of permanent magnet synchronous motor based on multi-domain encoded image fusion and RCMRDE 2D -OBTLSTSVM method",
-   "authors": "H. Ge, Y. Yu, G. Carbone, D. Zeng, Y. Hu, J. Yang",
-   "year": 2026,
-   "venue": "Measurement Science and Technology 37(44), 445101",
-   "url": "https://doi.org/10.1088/1361-6501/aeae58",
-   "date": "2026-09-30",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "fusion"
-   ],
-   "machines": [
-    "motor"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Explainable Spectral Graph Wavelet Packet Network for Gearbox Intelligent Fault Diagnosis",
-   "authors": "Y. Yang, T. Li, J. Ren, C. Sun, L. Zhang, R. Yan",
-   "year": 2026,
-   "venue": "IEEE Transactions on Reliability 75, 3772-3786",
-   "url": "https://doi.org/10.1109/tr.2026.3738495",
-   "date": "2026-09-30",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "xai",
-    "deep",
-    "signal"
-   ],
-   "machines": [
-    "gearbox"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Deep transfer diagnosis based on MTF image and temporal signal fusion with enhanced interpretability for rotating machinery",
-   "authors": "L. Hui, Y. Song, Z. Cao, B. Chen",
-   "year": 2026,
-   "venue": "Measurement Science and Technology 37(42), 426104",
-   "url": "https://doi.org/10.1088/1361-6501/aeae5c",
-   "date": "2026-09-30",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "transfer",
-    "xai",
-    "fusion",
-    "deep"
-   ],
-   "machines": [],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Deep convolutional neural network for bearing fault diagnosis using noise-reduced vibration signals",
-   "authors": "S. Kumar, B. B. Sinha",
-   "year": 2026,
-   "venue": "Journal of the Brazilian Society of Mechanical Sciences and Engineering 48(10), 737",
-   "url": "https://doi.org/10.1007/s40430-026-06913-6",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "deep",
-    "signal"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "CONDITION MONITORING AND DIAGNOSTICS OF ROLLING BEARINGS",
-   "authors": "A. P. PRUDNIKOV, B. M. MORGALIK",
-   "year": 2023,
-   "venue": "Вестник Белорусско-Российского университета, 41-52",
-   "url": "https://doi.org/10.53078/2077-8481-2023-4-41-52",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Bearing fault diagnosis based on continuous wavelet transform, dynamic time warping, and multi-layer perceptron",
-   "authors": "H. Bendjama, A. Bouguettaya, A. Boudiaf",
-   "year": 2026,
-   "venue": "The International Journal of Advanced Manufacturing Technology 146(11-12), 7979-7997",
-   "url": "https://doi.org/10.1007/s00170-026-19202-2",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "signal"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "Adaptive sub-Nyquist sampling and its application in rotating machinery fault detection",
-   "authors": "Y. Zhao, W. Jiang, K. H. Adjallah, A. Sava",
-   "year": 2026,
-   "venue": "ISA Transactions 178, 909-925",
-   "url": "https://doi.org/10.1016/j.isatra.2026.09.032",
-   "date": "2026-09-30",
-   "source": "core",
-   "kind": "method",
-   "topics": [],
-   "machines": [],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "A two-stage method for remaining useful life prediction of rolling bearings using an envelope-spectrum Wasserstein health indicator and ExtraTrees-guided residual correction",
-   "authors": "X. Song, C. Guan, W. Tang",
-   "year": 2026,
-   "venue": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science, 09544062261491312",
-   "url": "https://doi.org/10.1177/09544062261491312",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "prognostics",
-    "signal"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "A novel Order-domain rotating machinery anomaly detection towards non-stationary operating conditions",
-   "authors": "N. Zhou, J. Wang",
-   "year": 2026,
-   "venue": "Mechanical Systems and Signal Processing 260, 114988",
-   "url": "https://doi.org/10.1016/j.ymssp.2026.114988",
-   "date": "2026-09-30",
-   "source": "core",
-   "kind": "method",
-   "topics": [],
-   "machines": [],
-   "found": "2026-12-29"
-  },
-  {
-   "title": "A hybrid multi-domain feature ranking framework for gear fault severity classification using vibration signal analysis and machine learning approach",
-   "authors": "R. A. M. I., S. Kuzhalvaimozhi",
-   "year": 2026,
-   "venue": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering, 09544070261488469",
-   "url": "https://doi.org/10.1177/09544070261488469",
-   "date": "2026-09-30",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "ml",
-    "signal"
-   ],
-   "machines": [
-    "gearbox"
-   ],
-   "found": "2026-12-29"
   }
  ],
  "datasets": [
@@ -22531,6 +22299,13 @@
   ],
   "atom": [
    {
+    "title": "Conceptual design of a collective Thomson scattering diagnostic for D/T ratio measurements in the Burning Plasma Experimental Superconducting Tokamak",
+    "authors": "Y. Tian, P. Shi, X. Chen, A. Ti, J. Yao, X. Li, D. Xia, H. Liu",
+    "venue": "Physica Scripta",
+    "url": "https://doi.org/10.1088/1402-4896/aed3a9",
+    "date": "2026-12-29"
+   },
+   {
     "title": "Application of Doppler backscattering diagnostics for studying edge localized modes on the Globus-M2 tokamak",
     "authors": "Tokarev A. Yu., Yashin A. Yu., Zhiltsov N. S., Kurskiev G. S., Minaev V. B., Petrov Yu. V., Ponomarenko A. M., Sakharov N. V.",
     "venue": "Письма в журнал технической физики 50(12), 141",
@@ -24086,6 +23861,11 @@
   ],
   "pw": [
    [
+    "DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
+    "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/",
+    1798583499
+   ],
+   [
     "Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe",
     "https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/",
     1798566480
@@ -24533,6 +24313,11 @@
   ],
   "ss": [
    [
+    "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+    "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+    1798585776
+   ],
+   [
     "The Top 5 Semiconductor Stories of 2026",
     "https://spectrum.ieee.org/top-semiconductor-news-2026",
     1798466402
@@ -24714,6 +24499,16 @@
   ],
   "qr": [
    [
+    "Rigetti 108-Qubit Cepheus-Class System Passes Customer Acceptance at India’s C-DAC",
+    "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac/",
+    1798586412
+   ],
+   [
+    "Israel Innovation Authority and Bank of Israel Launch Quantum Financial Regulatory Sandbox",
+    "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox/",
+    1798580014
+   ],
+   [
     "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem",
     "https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/",
     1798489118
@@ -24842,6 +24637,11 @@
    ]
   ],
   "rr": [
+   [
+    "10 robotics funding deals worth more than $1B in 2026",
+    "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+    1798582762
+   ],
    [
     "10 most popular robotics stories of 2026",
     "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
@@ -25084,6 +24884,31 @@
   ],
   "ek": [
    [
+    "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
+    "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
+    1798595261
+   ],
+   [
+    "First-ever STIHL electric snow blower clears a 10 car driveway on a single charge",
+    "https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge/",
+    1798592900
+   ],
+   [
+    "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
+    "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
+    1798585884
+   ],
+   [
+    "China is using 7,300 tons of molten salt to make room for wind and solar",
+    "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/",
+    1798585437
+   ],
+   [
+    "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
+    "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid/",
+    1798578997
+   ],
+   [
     "Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027",
     "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027/",
     1798570921
@@ -25147,34 +24972,49 @@
     "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less",
     "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
     1798483325
-   ],
-   [
-    "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
-    "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
-    1798479376
-   ],
-   [
-    "Tesla still doesn’t know how much compute self-driving needs",
-    "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
-    1798476696
-   ],
-   [
-    "Toyota reveals a closer look at the next Corolla [Video]",
-    "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/",
-    1798472369
-   ],
-   [
-    "These were the absolute biggest e-bike news stories of the year",
-    "https://electrek.co/2026/12/28/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year/",
-    1798471619
-   ],
-   [
-    "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
-    "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/",
-    1798470005
    ]
   ],
   "sf": [
+   [
+    "5 Reasons The United States Air Force Continues To Operate The F-15 Strike Eagle",
+    "https://simpleflying.com/5-reasons-usaf-operate-f-15-strike-eagle/",
+    1798598000
+   ],
+   [
+    "The A-10 Warthog's 30mm Cannon Fires 3,900 Rounds Per Minute",
+    "https://simpleflying.com/a-10-warthot-30mm-cannon-fires-3900-rounds-minute/",
+    1798588820
+   ],
+   [
+    "40 Boeing 757-200s Face Mandatory FAA Inspections Over Cracks That Could Cause Wing Separation",
+    "https://simpleflying.com/40-boeing-757-200-mandatory-faa-inspections-cracks-wing-separation/",
+    1798586265
+   ],
+   [
+    "Why The GE9X’s Fan Diameter Is Such A Breakthrough For Aviation",
+    "https://simpleflying.com/ge9x-fan-diameter-breakthrough/",
+    1798585220
+   ],
+   [
+    "FAA Lifts Most Of Its Cuba Flight Ban, But Eastern Cuba Stays Off-Limits Until Wednesday",
+    "https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/",
+    1798583198
+   ],
+   [
+    "The Boeing 777 Was The 1st Jetliner Designed Entirely On Computer",
+    "https://simpleflying.com/boeing-777-1st-jetliner-designed-entirely-computer/",
+    1798581621
+   ],
+   [
+    "Miami-Bound Air France Boeing 777 Intercepted By US F-16 Fighters After Reported “Security Incident”",
+    "https://simpleflying.com/miami-air-france-boeing-777-intercepted-us-f-16-fighters-security-incident/",
+    1798580675
+   ],
+   [
+    "8+ Hours On A Boeing 737 MAX? Inside Alaska Airlines' Bold New Nonstop Asia Route",
+    "https://simpleflying.com/8-hours-on-a-boeing-737-max-alaska-airlines-bold-new-nonstop-asia-route/",
+    1798578321
+   ],
    [
     "How The Airline That Invented Lie-Flat Seats Continues To Innovate In Luxury Travel",
     "https://simpleflying.com/how-airline-invented-lie-flat-seats-continues-luxury-travel/",
@@ -25224,46 +25064,6 @@
     "1 Week To Qatar Airways A321LR Debut: Doored Suites On 3 Routes (With A Catch)",
     "https://simpleflying.com/1-week-to-qatar-airways-a321lr-debut-doored-suites-on-3-routes-with-a-catch/",
     1798558318
-   ],
-   [
-    "The VC-25A Air Force One Has A Medical Suite, 2 Galleys & Room For Over 70 Passengers",
-    "https://simpleflying.com/vc-25a-air-force-one-medical-suite-2-galleys-room-over-70-passengers/",
-    1798534820
-   ],
-   [
-    "Here's Why Australia Canceled Its Order For F-35 Fighter Jets",
-    "https://simpleflying.com/why-australia-canceled-order-f-35-jets/",
-    1798531220
-   ],
-   [
-    "52 Million Passengers At An Airport Built For 35 Million: My Experience Flying Through Manila",
-    "https://simpleflying.com/manila-airport-trip-report/",
-    1798524020
-   ],
-   [
-    "American Airlines Boeing 737 Stranded In Cuba By FAA Ban Hours Before Its Flight Home",
-    "https://simpleflying.com/american-airlines-boeing-737-stranded-cuba-faa-airspace-ban/",
-    1798516584
-   ],
-   [
-    "The 5 Most Advanced Military Drones In Service Today",
-    "https://simpleflying.com/the-5-most-advanced-military-drones-in-service-today/",
-    1798507821
-   ],
-   [
-    "The Most-Produced American Supersonic Military Aircraft Could Be Retired By The New Decade After 70 Years Of Flying",
-    "https://simpleflying.com/most-produced-american-supersonic-military-aircraft-retired-new-decade-70-years-flying/",
-    1798506020
-   ],
-   [
-    "Delta A330 Aborts Landing 2 Times In Boston Before Diverting To Detroit With Instrument Failure",
-    "https://simpleflying.com/delta-a330-aborts-landing-2-boston-diverts-detroit-instrument-failure/",
-    1798505690
-   ],
-   [
-    "Delta A330 Spends Nearly 9 Hours In The Air After 2 Nor'easter Go-Arounds & Radio Altimeter Fault",
-    "https://simpleflying.com/delta-a330-dublin-boston-go-arounds-noreaster-detroit-diversion/",
-    1798504396
    ]
   ],
   "at": [
@@ -25595,6 +25395,16 @@
   ],
   "rz": [
    [
+    "Why Oil-Water Separators Fail Between Inspections and How Plants Can Catch it Sooner",
+    "https://roboticsandautomationnews.com/2026/12/30/why-oil-water-separators-fail-between-inspections-and-how-plants-can-catch-it-sooner/109552/",
+    1798590149
+   ],
+   [
+    "Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering",
+    "https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/",
+    1798589139
+   ],
+   [
     "Interview: Where factory automation offers the strongest returns in 2027",
     "https://roboticsandautomationnews.com/2026/12/29/interview-where-factory-automation-offers-the-strongest-returns-in-2027/109498/",
     1798575031
@@ -25673,16 +25483,6 @@
     "From the Kettering Bug to FPV: A Short History of Kamikaze Drones",
     "https://roboticsandautomationnews.com/2026/12/29/from-the-kettering-bug-to-fpv-a-short-history-of-kamikaze-drones/109469/",
     1798539479
-   ],
-   [
-    "Ukraine’s Drone Makers Are Now Building Europe’s Defense",
-    "https://roboticsandautomationnews.com/2026/12/29/ukraines-drone-makers-are-now-building-europes-defense/109468/",
-    1798539250
-   ],
-   [
-    "Buying Used Agitated Reactors: What Plant Teams Check Before Signing",
-    "https://roboticsandautomationnews.com/2026/12/29/buying-used-agitated-reactors-what-plant-teams-check-before-signing/109464/",
-    1798538294
    ]
   ],
   "se": [
