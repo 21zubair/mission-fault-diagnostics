@@ -23837,25 +23837,11 @@
  "craft": {
   "make": [
    {
-    "title": "Transfer Teknologi Mesin Grinding Otomatis Camshaft SOHC untuk Meningkatkan Kapasitas Produksi UMKM MJMP Project Kediri",
-    "authors": "D. Z. Lubis, A. Qolik, M. Ihwanudin, G. Trio Pamungkas, C. Tanmenu, N. I. Herawati, M. S. Bachri, A. D. Husnul Khuluq",
-    "venue": "To Maega : Jurnal Pengabdian Masyarakat 9(3), 616-629",
-    "url": "https://doi.org/10.35914/2dcxhn48",
-    "date": "2026-12-30"
-   },
-   {
     "title": "Precision reliability assessment of CNC gear grinding machines under mixed aleatory–epistemic uncertainty based on tooth profile error",
     "authors": "X. Zhang, S. Zhang, S. Du, J. Zhang",
     "venue": "Reliability Engineering & System Safety, 114149",
     "url": "https://doi.org/10.1016/j.ress.2026.114149",
     "date": "2026-12-30"
-   },
-   {
-    "title": "Thermo-mechanical load-bearing capacity and energy absorption of 3D-printed PLA-gyroid triply periodic minimal surface (TPMS) thin-walled lattice structures across the glass transition region",
-    "authors": "M. Guo, Y. Wang, H. Vahabi",
-    "venue": "Thin-Walled Structures 235, 116218",
-    "url": "https://doi.org/10.1016/j.tws.2026.116218",
-    "date": "2026-12-28"
    },
    {
     "title": "Flank-Wear Estimation from Spindle Motor Current: Leave-One-Case-Out Evaluation of the NASA Milling Data Secondary analysis of measured milling data",
@@ -23911,13 +23897,6 @@
     "authors": "S. Sangal",
     "venue": "Journal of Energy, Materials & Sustainability 2(2), 323-338",
     "url": "https://doi.org/10.66173/jenmas.2026.323",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "Bearing Fault Diagnosis in Electrical Rotating Machinery with Handcrafted Features and Tree Ensembles: Bearing-Wise Evaluation and the Stability of SHapley Additive exPlanations",
-    "authors": "T. T. Trang, T. N. Tam",
-    "venue": "ELECTRICA 26",
-    "url": "https://doi.org/10.5152/electrica.2026.26128",
     "date": "2026-12-22"
    },
    {
