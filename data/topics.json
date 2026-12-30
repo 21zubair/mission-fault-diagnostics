@@ -1452,7 +1452,7 @@
    "id": "live",
    "title": "News, jobs, events and contests",
    "icon": "live-news",
-   "blurb": "Headlines about all kinds of machines, open places for students and researchers, money for projects, webinars and meetings that are still to come, and contests in which you can take part.",
+   "blurb": "Headlines about all kinds of machines, open places for students and researchers, research funding programmes, webinars and meetings that are still to come, and contests in which you can take part.",
    "topics": [
     {
      "id": "news",
@@ -1468,7 +1468,7 @@
     },
     {
      "id": "funding",
-     "title": "Money for projects",
+     "title": "Research funding programmes",
      "words": "funding grant grants fellowship call project money postdoc professor ERC MSCA Marie Curie NSF Humboldt JSPS NSFC Horizon Europe proposal upcoming",
      "related": {}
     },

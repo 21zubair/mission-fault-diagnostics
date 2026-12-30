@@ -25,3 +25,8 @@ test('the services sort titles as meant', async () => {
 });
 test('feeds of open positions: https, each once, no portal that forbids robots', () => { const L = J('jobfeeds.json').feeds; assert.ok(L.length > 20); assert.equal(new Set(L.map(f => f.id)).size, L.length); for (const f of L) assert.match(f.u, /^https:\/\//); assert.ok(!L.some(f => /nature\.com|timeshighereducation|\/services\/rss/.test(f.u))); });
 test('one wording for one country, everywhere in our own lists', () => { for (const f of ['register.json', 'missions.json', 'jobs.json', 'funding.json', 'online.json']) assert.doesNotMatch(fs.readFileSync(path.join(R, 'data', f), 'utf8'), /\bIsrael\b(?!, Occupied Palestine)/, f); assert.equal(W.land('Haifa, Israel'), 'Haifa, Israel, Occupied Palestine'); assert.equal(W.land(W.land('Israel')), 'Israel, Occupied Palestine'); });
+
+test('each call gets a type and the number of an EU call is split from the funder', () => {
+  const T = (n, w = 'group') => W.type({ n, w }); assert.equal(T('ERC Consolidator Grant 2027'), 'career'); assert.equal(T('MSCA COFUND 2027'), 'net'); assert.equal(T('ERA Fellowships', 'postdoc'), 'fellow'); assert.equal(T('Large-Scale piloting of platforms (IA)'), 'innov'); assert.equal(T('Noise reduction breakthroughs for new ultraefficient aircraft'), 'grant'); assert.equal(T('A prize for quiet fans'), 'prize');
+  assert.deepEqual([...W.funder({ by: 'European Union, HORIZON-CL4-2027-01-MAT-PROD-03' })], ['European Union', 'HORIZON-CL4-2027-01-MAT-PROD-03']); assert.deepEqual([...W.funder({ by: 'United States, U.S. National Science Foundation' })], ['United States, U.S. National Science Foundation', '']);
+});

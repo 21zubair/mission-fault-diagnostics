@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-31",
- "note": "Hand-picked, read on the pages of the funders. w: postdoc = one person asks, group = professors and teams, both. o = opens, e = last day, x = part of the address of the same call in the live list.",
+ "note": "Hand-picked, read on the pages of the funders. w: postdoc = one person asks, group = professors and teams, both. o = opens, e = last day, x = part of the address of the same call in the live list. k: fellow, career, grant, net, innov, prize.",
  "items": [
   {
    "n": "ERC Consolidator Grant 2027",
@@ -11,7 +11,8 @@
    "e": "2027-01-12",
    "t": "For researchers five to fifteen years after the doctorate, with one own idea and up to 2 million euros for five years.",
    "u": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
-   "x": "ERC-2027-COG"
+   "x": "ERC-2027-COG",
+   "k": "career"
   },
   {
    "n": "ERC Synergy Grant 2027",
@@ -21,7 +22,8 @@
    "e": "2027-05-11",
    "t": "Two to four leading researchers for a question that nobody can answer alone.",
    "u": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
-   "x": "ERC-2027-SYG"
+   "x": "ERC-2027-SYG",
+   "k": "grant"
   },
   {
    "n": "ERC Advanced Grant 2027",
@@ -31,7 +33,8 @@
    "e": "2027-08-26",
    "t": "For established professors with strong work in the last ten years.",
    "u": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
-   "x": "ERC-2027-ADG"
+   "x": "ERC-2027-ADG",
+   "k": "career"
   },
   {
    "n": "Newton International Fellowships 2027",
@@ -42,7 +45,8 @@
    "e": "2027-03-10",
    "t": "For researchers from outside the United Kingdom, soon after the doctorate, who have found a host there.",
    "u": "https://royalsociety.org/grants/application-dates/",
-   "star": true
+   "star": true,
+   "k": "fellow"
   },
   {
    "n": "Humboldt Research Fellowship",
@@ -52,7 +56,8 @@
    "o": "2027-03-15",
    "t": "6 to 24 months with a host in Germany, 3,000 euros a month for postdocs and 3,600 for experienced researchers. Each call closes when enough applications are there, so be early.",
    "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
-   "star": true
+   "star": true,
+   "k": "fellow"
   },
   {
    "n": "MSCA Postdoctoral Fellowships 2027",
@@ -64,7 +69,8 @@
    "t": "You write the project together with a host. You must not have lived in the country of the host for more than 12 months in the last three years.",
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-pf-01-01",
    "x": "MSCA-2027-PF",
-   "star": true
+   "star": true,
+   "k": "fellow"
   },
   {
    "n": "JSPS Postdoctoral Fellowship for research in Japan",
@@ -74,7 +80,8 @@
    "e": "2027-04-23",
    "t": "Up to two years at a Japanese university. The host sends the application, and its own office wants it earlier.",
    "u": "https://www.jsps.go.jp/english/e-fellow/",
-   "via": "two guides for applicants; the page of JSPS counts"
+   "via": "two guides for applicants; the page of JSPS counts",
+   "k": "fellow"
   },
   {
    "n": "MSCA Doctoral Networks 2027",
@@ -86,7 +93,8 @@
    "t": "Universities, institutes and companies train about ten to fifteen doctoral students together on one subject.",
    "u": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
    "x": "MSCA-2027-DN",
-   "star": true
+   "star": true,
+   "k": "net"
   },
   {
    "n": "MSCA Staff Exchanges 2027",
@@ -94,9 +102,10 @@
    "by": "European Union, Marie Skłodowska-Curie Actions",
    "where": "Europe with partners worldwide",
    "e": "2027-04-13",
-   "t": "Money for visits between institutes and companies in different countries.",
+   "t": "Funds visits of staff between institutes and companies in different countries.",
    "u": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
-   "x": "MSCA-2027-SE"
+   "x": "MSCA-2027-SE",
+   "k": "net"
   },
   {
    "n": "Young Research Scheme of NSFC and RGC",
@@ -105,7 +114,8 @@
    "where": "China",
    "e": "2027-03-31",
    "t": "A team from Hong Kong and one from the mainland apply together. The date is that of the Hong Kong side; the universities want it earlier.",
-   "u": "https://www.ugc.edu.hk/eng/rgc/funding_opport/nsfc_yrs/call_letter.html"
+   "u": "https://www.ugc.edu.hk/eng/rgc/funding_opport/nsfc_yrs/call_letter.html",
+   "k": "career"
   },
   {
    "n": "Research Fund for International Scientists",
@@ -115,16 +125,28 @@
    "wait": "In 2026 the window was from 1 to 20 March. The dates for 2027 were not published when we looked.",
    "t": "Three levels, from young to senior, for one or two years at a Chinese university. The host institute hands in the application.",
    "u": "http://newsletter.cas.cn/wap/NL232/202603/t20260309_1151979.html",
-   "star": true
+   "star": true,
+   "k": "career"
   },
   {
-   "n": "A new COST Action: money for a research network",
+   "n": "COST Action, open call for new networks",
    "w": "group",
    "by": "COST, European Cooperation in Science and Technology",
    "where": "Europe and partner countries",
    "wait": "The call of 2026 closed on 28 October. The next one is not announced yet; it has come once a year.",
-   "t": "Four years of money for meetings, visits and training schools. Good for a subject that is spread over many small groups.",
-   "u": "https://www.cost.eu/how-to-apply/"
+   "t": "Four years of funding for meetings, visits and training schools. Suited to a subject that is spread over many small groups.",
+   "u": "https://www.cost.eu/how-to-apply/",
+   "k": "net"
+  },
+  {
+   "n": "ASME design engineering awards 2027, with the Den Hartog Award for vibration",
+   "k": "prize",
+   "w": "both",
+   "by": "American Society of Mechanical Engineers, Design Engineering Division",
+   "where": "worldwide, by nomination",
+   "e": "2027-02-01",
+   "t": "Awards of the division for design, dynamics and vibration, one of them for early-career researchers. A colleague nominates you.",
+   "u": "https://www.asme.org/get-involved/groups-sections-and-technical-divisions/technical-divisions/technical-divisions-community-pages/design-engineering-division"
   }
  ]
 }

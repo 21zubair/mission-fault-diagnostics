@@ -1,20 +1,21 @@
-# Money for projects
+# Research funding programmes
 
-Calls for postdocs, professors and teams: what is open now and what opens next. The page renews itself.
+Fellowships, career and research grants, networks, innovation programmes and research prizes for postdoctoral researchers, faculty and research teams. Open and forthcoming calls, updated automatically.
 
 [lab:funding]
 
-## Which kind of money do you need?
+## Which programme fits you?
 
-| You are | Good first step | What it pays |
+| Career stage | Suitable programme | What it funds |
 |---|---|---|
-| a new doctor | a **fellowship** with a host abroad | your salary for one to three years |
-| a young group leader | a **starting or career grant** | you, one or two doctoral students, machines |
-| a professor with an idea | a **project grant** of your national fund | a team for three to five years |
-| several groups | a **network**: doctoral network, staff exchange, COST | training, visits, meetings |
-| an institute with a company | an **innovation call** on industry, wind or aviation | a test in a real plant |
+| Up to a few years after the doctorate | **Fellowship** with a host institution | your own salary for one to three years |
+| Early-career group leader | **Career grant** | your position, one or two doctoral students, equipment |
+| Professor with a research question | **Research grant** of the national fund | a team for three to five years |
+| Several research groups | **Network and mobility grant**: doctoral network, staff exchange, COST | training, visits, meetings |
+| Institute and company together | **Innovation programme** in industry, wind or aviation | demonstration in a real plant |
+| Proven results | **Research prize**, usually by nomination | recognition, sometimes prize money |
 
-## From the idea to the application
+## Application timeline
 
 1. **Twelve months before:** choose the call and read what the last winners did.
 2. **Nine months:** find the host or the partners. Send them one page: question, data, method, who does what.
@@ -25,7 +26,7 @@ Calls for postdocs, professors and teams: what is open now and what opens next. 
 
 > **Example of a clear aim.** "We want to find a crack in a planet gear of a wind turbine four weeks earlier than today, tested on machines that the method has never seen." It names the part, the gain, and how it is checked.
 
-## What a reviewer looks for in our subject
+## Evaluation criteria in our field
 
 - [ ] Whose machine is it, and who will use the result?
 - [ ] Are the test data from other machines than the training data?
@@ -35,8 +36,8 @@ Calls for postdocs, professors and teams: what is open now and what opens next. 
 
 The pages on [research gaps](#research-gaps) and [honest tests](#learning-evaluation) help with these answers.
 
-## Where the list comes from
+## Sources
 
-Three official sources are read by our own service: the funding portal of the **European Union**, **Grants.gov** of the United States and **UK Research and Innovation**. A program keeps what fits machines, industry, energy and careers in research; it can be wrong. Calls for weapons are left out. The hand-picked ones, also from Germany, Japan and China, are checked every week.
+This page is an independent overview and not a service of the funders. Three official portals are read by our own service: the funding portal of the **European Union**, **Grants.gov** of the United States and **UK Research and Innovation**. A program keeps what fits machines, industry, energy and careers in research; it can be wrong. Calls for weapons are left out. Selected programmes, also from Germany, Japan and China, are checked every week.
 
-A call for yourself is missing? Ask the research office of your university: it knows the national ones. Or [tell us](https://github.com/21zubair/mission-fault-diagnostics/issues).
+A programme is missing? Ask the research office of your university: it knows the national ones. Or [tell us](https://github.com/21zubair/mission-fault-diagnostics/issues).

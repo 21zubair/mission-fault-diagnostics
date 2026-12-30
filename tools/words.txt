@@ -536,6 +536,7 @@ filelist
 filename
 filterpy
 finaldrive
+finanziamento
 firtree
 flac
 flowlab
@@ -859,6 +860,7 @@ inffus
 infogram
 inglese
 ingranaggi
+innov
 inpinion
 insar
 inshaft
@@ -1924,6 +1926,7 @@ ujneed
 ujoint
 ukhra
 ukuta
+ultraefficient
 underdamped
 underdetermined
 unida
