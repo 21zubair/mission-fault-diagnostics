@@ -408,6 +408,7 @@ domanda
 doms
 doorlock
 dorsolateral
+dottorato
 dowhy
 dpbc
 dpbi
@@ -1088,6 +1089,7 @@ marsheli
 marsquakes
 marstruc
 marwan
+maskinelement
 mastb
 matcom
 matecconf
@@ -1448,6 +1450,7 @@ probs
 procir
 procs
 proeng
+progetti
 progmetrics
 prognos
 prognosability
