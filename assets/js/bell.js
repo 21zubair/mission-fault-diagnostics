@@ -34,5 +34,7 @@
   }
   const find = document.getElementById('find'); if (!find) return;
   find.after(el('button', { id: 'bell', type: 'button', 'aria-label': 'What is new', title: 'What is new', onclick: () => card ? close() : look(true) })); document.getElementById('bell').innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14l-2-3v-4a5 5 0 0 0-10 0v4zM10 20h4M12 5V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><i></i>';
+  /* the list of languages needs the place; on a translated copy the card waits for a click */
+  document.addEventListener('mfd-menu', () => { if (card) close(); }); if (/\.translate\.goog$/.test(location.hostname)) return;
   setTimeout(() => look(false), 2500); setInterval(() => { if (!document.hidden && !card) look(false); }, 9e5);
 })();
