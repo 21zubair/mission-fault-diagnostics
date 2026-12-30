@@ -5,7 +5,7 @@
   python tools/find_papers.py --days 45    # look further back
 
 A robot runs this every morning (.github/workflows/find-papers.yml).
-Sources: Crossref (journals) and arXiv (preprints); find_more.py adds datasets and calls for papers, find_plants.py papers on machines that do not turn, find_news.py headlines. Uses only the Python standard library.
+Sources: Crossref (journals) and arXiv (preprints); find_more.py adds datasets and calls for papers, find_plants.py papers on machines that do not turn, find_making.py papers on how parts are made, find_news.py headlines. Uses only the Python standard library.
 To change what is found, edit SEARCHES, MACHINE, TASK and NOT below.
 """
 import argparse, datetime, json, re, sys, time, urllib.parse, urllib.request
@@ -146,14 +146,20 @@ def main(days):
     except Exception as e:
         print("The new machine families were left as they are |", e)
         plants = doc.get("plants", {})
+    import find_making   # how parts of rotating machines are made and tested
+    try:
+        craft = find_making.more(doc.get("craft", {}), crossref, since, today, rows=min(1000, max(60, 6 * days)))
+    except Exception as e:
+        print("The papers on making were left as they are |", e)
+        craft = doc.get("craft", {})
     import find_news   # headlines about machines of every kind
     try:
         news = find_news.more(doc.get("news", {}), get, find_more.allowed)
     except Exception as e:
         print("The news were left as they are |", e)
         news = doc.get("news", {})
-    new = dict(updated=today.isoformat() if papers != old else doc.get("updated", today.isoformat()), papers=papers, datasets=data, calls=calls, plants=plants, news=news)
-    if any(new[k] != doc.get(k, []) for k in ("papers", "datasets", "calls", "plants", "news")):
+    new = dict(updated=today.isoformat() if papers != old else doc.get("updated", today.isoformat()), papers=papers, datasets=data, calls=calls, plants=plants, craft=craft, news=news)
+    if any(new[k] != doc.get(k, []) for k in ("papers", "datasets", "calls", "plants", "craft", "news")):
         FILE.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Looked at {len(found)} results since {since}. {len(fresh)} new, {len(papers)} listed.")
     for p in fresh:

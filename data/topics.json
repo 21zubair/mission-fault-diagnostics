@@ -30,6 +30,7 @@
    "sections": [
     "world",
     "make",
+    "craft",
     "manual",
     "plants",
     "anatomy",
@@ -1002,6 +1003,91 @@
      "words": "submarine manufacturing pressure hull welding frames buckling ballast trim sea trials diving",
      "related": {},
      "group": "At sea"
+    }
+   ]
+  },
+  {
+   "id": "craft",
+   "title": "How parts are made",
+   "icon": "craft-all",
+   "blurb": "The making of 28 parts from the first wooden axle until today: history, steps with moving pictures, what is new, and the faults that are born in the workshop.",
+   "topics": [
+    {
+     "id": "all",
+     "title": "From the beginning until today",
+     "words": "history of manufacturing parts timeline then and now beginning machine tools lathe steam engine accuracy ages progress advancement",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "steps",
+     "title": "The steps of making",
+     "words": "manufacturing process casting forging ring rolling punching powder metallurgy turning milling hobbing hardening quenching grinding coating welding composite layup moulding winding additive 3D printing balancing inspection",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "bearings",
+     "title": "Bearings",
+     "words": "manufacture ball bearing roller journal babbitt white metal magnetic bearing history Fischer Conrad Timken Kingsbury",
+     "related": {},
+     "group": "Parts, then and now"
+    },
+    {
+     "id": "gears",
+     "title": "Gears",
+     "words": "manufacture gear hobbing shaping Pfauter Fellows Gleason planetary bevel worm skiving grinding history",
+     "related": {},
+     "group": "Parts, then and now"
+    },
+    {
+     "id": "shafts",
+     "title": "Shafts and joints",
+     "words": "manufacture shaft coupling flywheel mechanical seal lathe Maudslay forging balancing Schenck Oldham Rzeppa dry gas seal history",
+     "related": {},
+     "group": "Parts, then and now"
+    },
+    {
+     "id": "drives",
+     "title": "Drives",
+     "words": "manufacture V-belt chain Renold Gates ball screw disc brake crankshaft connecting rod piston camshaft valve history",
+     "related": {},
+     "group": "Parts, then and now"
+    },
+    {
+     "id": "blades",
+     "title": "Blades and wheels",
+     "words": "manufacture propeller wind turbine blade fan impeller blisk compressor turbine blade single crystal infusion ceramic matrix composite history",
+     "related": {},
+     "group": "Parts, then and now"
+    },
+    {
+     "id": "motors",
+     "title": "Motors, spindles, wheels",
+     "words": "manufacture electric motor winding hairpin lamination spindle reaction wheel railway wheelset Krupp history",
+     "related": {},
+     "group": "Parts, then and now"
+    },
+    {
+     "id": "new",
+     "title": "What is new",
+     "words": "advances advanced manufacturing additive printing smart factory in-process monitoring recyclable repair laser cladding research papers",
+     "related": {},
+     "group": "Today and tomorrow"
+    },
+    {
+     "id": "signs",
+     "title": "Errors in the spectrum",
+     "words": "manufacturing error ghost frequency pitch error sidebands waviness unbalance grinding burn bent shaft",
+     "related": {},
+     "group": "For diagnosis"
+    },
+    {
+     "id": "exercises",
+     "title": "Exercises",
+     "words": "manufacturing problems calculate hobbing time balance grade ghost line infusion",
+     "related": {},
+     "group": "For diagnosis"
     }
    ]
   },

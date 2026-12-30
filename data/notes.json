@@ -830,5 +830,47 @@
   "You can do honest research at home with open data and open code.",
   "Whoever has done a real part of the work is an author, nobody else.",
   "Serious research programmes do not cost the student money."
+ ],
+ "craft-all": [
+  "Exact parts made quiet machines, and only quiet machines let you hear a small fault.",
+  "Each new way of making brings its own faults."
+ ],
+ "craft-steps": [
+  "Rough form first, then cut, then harden, then grind.",
+  "After hardening a part is slightly bent. Grinding repairs it."
+ ],
+ "craft-bearings": [
+  "Clean steel did more for the life of bearings than any new shape.",
+  "Record a new bearing: waves from grinding are there from the first day."
+ ],
+ "craft-gears": [
+  "The tool rolls with the wheel, so the tooth curve appears by itself.",
+  "A line that fits no tooth number may come from the cutting machine."
+ ],
+ "craft-shafts": [
+  "Large forgings are poured in a vacuum, or hydrogen cracks them.",
+  "Balance: grade divided by the turning speed gives the allowed distance."
+ ],
+ "craft-drives": [
+  "Small errors add up over a hundred links.",
+  "A brake that shakes once per turn has a disc of uneven thickness."
+ ],
+ "craft-blades": [
+  "No crystal borders against heat, fibres along the load against weight.",
+  "Blades have fixed places. Exchange one only with its weight and tone."
+ ],
+ "craft-motors": [
+  "A magnetic hum stops at once when the power is off. A mechanical one fades with the speed."
+ ],
+ "craft-new": [
+  "In use, on trial, in the laboratory: always ask which one.",
+  "A new way of making needs new data for diagnosis."
+ ],
+ "craft-signs": [
+  "There since the first day and not growing: made that way.",
+  "Record every new machine at full load."
+ ],
+ "craft-exercises": [
+  "Write the units beside each number."
  ]
 }

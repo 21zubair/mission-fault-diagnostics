@@ -1,6 +1,11 @@
 [
  {
   "d": "2026-12-31",
+  "t": "New: How parts are made. The history of 28 parts from the beginning until today, 18 moving pictures, what is new, and errors of the workshop in the spectrum.",
+  "r": "craft-all"
+ },
+ {
+  "d": "2026-12-31",
   "t": "Main page: a wheel of 28 parts. Each part opens eight ways: 3D design, function, categories, manufacturing, applications, fault diagnosis, health and life, data.",
   "r": "intro-what"
  },
@@ -53,10 +58,5 @@
   "d": "2026-12-30",
   "t": "New books on diagnosis, prognosis and the machines themselves",
   "r": "research-books"
- },
- {
-  "d": "2026-12-30",
-  "t": "Concept drawings on 52 more pages",
-  "r": "intro-approaches"
  }
 ]

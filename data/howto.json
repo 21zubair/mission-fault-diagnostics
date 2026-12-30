@@ -988,5 +988,23 @@
   "Move one slider at a time. Which part of the curve moves, and which part stays?",
   "The shape is the message. The numbers are examples.",
   "Drawn from textbook equations, not from measurements of your machine."
+ ],
+ "craftriver": [
+  "Time runs to the right. Old centuries are squeezed, the last two get most of the room. Each row is one family of parts.",
+  "The blue line joins all steps of one part. The red dot is the step that you read below.",
+  "Dots close together: a time in which much changed, such as 1880 to 1900. A long gap: the part stayed as it was.",
+  "The distance of two dots on the left is not to scale. A finger there is a thousand years."
+ ],
+ "craftexact": [
+  "Year to the right. Upwards: the smallest error of a good workshop. Each line is ten times smaller than the one above.",
+  "The steps down: a new machine each time, not a more skilled hand.",
+  "About ten times better every forty to fifty years.",
+  "These are the best workshops. Most parts are not made so exactly, because they do not need it."
+ ],
+ "craftsign": [
+  "Frequency to the right, strength of the vibration upwards. Red marks belong to the error, grey ones to the healthy machine.",
+  "The distance between lines, in turns of the shaft. Point at a line: the number with × is the order.",
+  "Lines beside a strong one, always one turn apart: something is off-centre. A line at an odd number: look at the machine that made the part.",
+  "A real machine has more lines and noise. And a line alone does not say when it began."
  ]
 }

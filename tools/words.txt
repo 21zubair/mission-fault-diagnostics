@@ -324,6 +324,9 @@ coupf
 coupm
 courseplan
 crackgrowth
+craftexact
+craftriver
+craftsign
 crazypad
 crit
 crti
@@ -507,6 +510,7 @@ fanbolts
 fancase
 fandisc
 fanh
+fanno
 faultis
 faultlab
 faulttree
@@ -1166,6 +1170,7 @@ moshkel
 mostra
 motorfault
 mould
+moulding
 mrcm
 mrmr
 mroad
@@ -1281,6 +1286,7 @@ nyas
 oceaneng
 ochieng
 octocopter
+oggi
 oilfilter
 oilpump
 oiltank
@@ -1310,6 +1316,7 @@ orbitalis
 orbitofrontal
 ordine
 ordpy
+origini
 oring
 oringfault
 osdg
