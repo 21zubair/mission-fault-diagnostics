@@ -1,0 +1,335 @@
+{
+ "note": "Feeds of open positions, read by the service in tools/edge/jobs.ts. f says where the employer stands: split = before the colon in the title, place = description, keys = 'Institution:' in the text, creator = dc:creator, jobtech = JSON of the Swedish employment service. by = fixed employer. Only sites that offer a feed and allow robots.",
+ "feeds": [
+  {
+   "id": "na0",
+   "n": "Nature Careers: predictive maintenance",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22predictive+maintenance%22",
+   "f": "split"
+  },
+  {
+   "id": "th0",
+   "n": "Times Higher Education: predictive maintenance",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22predictive+maintenance%22",
+   "f": "split"
+  },
+  {
+   "id": "na1",
+   "n": "Nature Careers: condition monitoring",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22condition+monitoring%22",
+   "f": "split"
+  },
+  {
+   "id": "th1",
+   "n": "Times Higher Education: condition monitoring",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22condition+monitoring%22",
+   "f": "split"
+  },
+  {
+   "id": "na2",
+   "n": "Nature Careers: fault diagnosis",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22fault+diagnosis%22",
+   "f": "split"
+  },
+  {
+   "id": "th2",
+   "n": "Times Higher Education: fault diagnosis",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22fault+diagnosis%22",
+   "f": "split"
+  },
+  {
+   "id": "na3",
+   "n": "Nature Careers: fault detection",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22fault+detection%22",
+   "f": "split"
+  },
+  {
+   "id": "th3",
+   "n": "Times Higher Education: fault detection",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22fault+detection%22",
+   "f": "split"
+  },
+  {
+   "id": "na4",
+   "n": "Nature Careers: structural health monitoring",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22structural+health+monitoring%22",
+   "f": "split"
+  },
+  {
+   "id": "th4",
+   "n": "Times Higher Education: structural health monitoring",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22structural+health+monitoring%22",
+   "f": "split"
+  },
+  {
+   "id": "na5",
+   "n": "Nature Careers: vibration",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22vibration%22",
+   "f": "split"
+  },
+  {
+   "id": "th5",
+   "n": "Times Higher Education: vibration",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22vibration%22",
+   "f": "split"
+  },
+  {
+   "id": "na6",
+   "n": "Nature Careers: tribology",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22tribology%22",
+   "f": "split"
+  },
+  {
+   "id": "th6",
+   "n": "Times Higher Education: tribology",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22tribology%22",
+   "f": "split"
+  },
+  {
+   "id": "na7",
+   "n": "Nature Careers: reliability engineering",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22reliability+engineering%22",
+   "f": "split"
+  },
+  {
+   "id": "th7",
+   "n": "Times Higher Education: reliability engineering",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22reliability+engineering%22",
+   "f": "split"
+  },
+  {
+   "id": "na8",
+   "n": "Nature Careers: mechanical engineering",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22mechanical+engineering%22",
+   "f": "split"
+  },
+  {
+   "id": "th8",
+   "n": "Times Higher Education: mechanical engineering",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22mechanical+engineering%22",
+   "f": "split"
+  },
+  {
+   "id": "na9",
+   "n": "Nature Careers: aerospace engineering",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22aerospace+engineering%22",
+   "f": "split"
+  },
+  {
+   "id": "th9",
+   "n": "Times Higher Education: aerospace engineering",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22aerospace+engineering%22",
+   "f": "split"
+  },
+  {
+   "id": "na10",
+   "n": "Nature Careers: digital twin",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22digital+twin%22",
+   "f": "split"
+  },
+  {
+   "id": "th10",
+   "n": "Times Higher Education: digital twin",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22digital+twin%22",
+   "f": "split"
+  },
+  {
+   "id": "na11",
+   "n": "Nature Careers: wind energy",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22wind+energy%22",
+   "f": "split"
+  },
+  {
+   "id": "th11",
+   "n": "Times Higher Education: wind energy",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22wind+energy%22",
+   "f": "split"
+  },
+  {
+   "id": "na12",
+   "n": "Nature Careers: signal processing",
+   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22signal+processing%22",
+   "f": "split"
+  },
+  {
+   "id": "th12",
+   "n": "Times Higher Education: signal processing",
+   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22signal+processing%22",
+   "f": "split"
+  },
+  {
+   "id": "he118",
+   "n": "HigherEdJobs: mechanical engineering",
+   "u": "https://www.higheredjobs.com/rss/categoryFeed.cfm?catID=118",
+   "f": "place"
+  },
+  {
+   "id": "he110",
+   "n": "HigherEdJobs: aerospace engineering",
+   "u": "https://www.higheredjobs.com/rss/categoryFeed.cfm?catID=110",
+   "f": "place"
+  },
+  {
+   "id": "he146",
+   "n": "HigherEdJobs: industrial engineering",
+   "u": "https://www.higheredjobs.com/rss/categoryFeed.cfm?catID=146",
+   "f": "place"
+  },
+  {
+   "id": "he117",
+   "n": "HigherEdJobs: electrical engineering",
+   "u": "https://www.higheredjobs.com/rss/categoryFeed.cfm?catID=117",
+   "f": "place"
+  },
+  {
+   "id": "he120",
+   "n": "HigherEdJobs: other engineering",
+   "u": "https://www.higheredjobs.com/rss/categoryFeed.cfm?catID=120",
+   "f": "place"
+  },
+  {
+   "id": "ak",
+   "n": "Academic Keys: engineering",
+   "u": "https://engineering.academickeys.com/rss",
+   "f": "keys"
+  },
+  {
+   "id": "ac",
+   "n": "RWTH Aachen: board of the mechanical engineering students",
+   "u": "https://fsmb.rwth-aachen.de/feed/?post_type=job_listing",
+   "f": "creator"
+  },
+  {
+   "id": "im",
+   "n": "iMechanica",
+   "u": "https://imechanica.org/rss.xml",
+   "by": "see the page"
+  },
+  {
+   "id": "nt",
+   "n": "University of Nottingham",
+   "u": "https://jobs.nottingham.ac.uk/rss/rss.aspx?cat=622",
+   "by": "University of Nottingham"
+  },
+  {
+   "id": "le",
+   "n": "University of Leeds",
+   "u": "https://jobs.leeds.ac.uk/rss/rss.aspx?cat=767",
+   "by": "University of Leeds"
+  },
+  {
+   "id": "ba",
+   "n": "University of Bath",
+   "u": "https://www.bath.ac.uk/jobs/rss/rss.aspx?cat=374",
+   "by": "University of Bath"
+  },
+  {
+   "id": "so",
+   "n": "University of Southampton",
+   "u": "https://jobs.soton.ac.uk/rss/rss.aspx",
+   "by": "University of Southampton"
+  },
+  {
+   "id": "su",
+   "n": "University of Surrey",
+   "u": "https://jobs.surrey.ac.uk/rss/rss.aspx",
+   "by": "University of Surrey"
+  },
+  {
+   "id": "as",
+   "n": "Aston University",
+   "u": "https://jobs.aston.ac.uk/rss/rss.aspx",
+   "by": "Aston University"
+  },
+  {
+   "id": "li",
+   "n": "University of Lincoln",
+   "u": "https://jobs.lincoln.ac.uk/rss/rss.aspx",
+   "by": "University of Lincoln"
+  },
+  {
+   "id": "ca",
+   "n": "University of Cambridge",
+   "u": "https://www.jobs.cam.ac.uk/job/?format=rss",
+   "by": "University of Cambridge"
+  },
+  {
+   "id": "mo",
+   "n": "Monash University",
+   "u": "https://careers.pageuppeople.com/513/cw/en/rss",
+   "by": "Monash University"
+  },
+  {
+   "id": "kt",
+   "n": "KTH Royal Institute of Technology",
+   "u": "https://kth.varbi.com/what:rssfeed/",
+   "by": "KTH Royal Institute of Technology"
+  },
+  {
+   "id": "lu",
+   "n": "Lund University",
+   "u": "https://lu.varbi.com/what:rssfeed/",
+   "by": "Lund University"
+  },
+  {
+   "id": "uu",
+   "n": "Uppsala University",
+   "u": "https://uu.varbi.com/what:rssfeed/",
+   "by": "Uppsala University"
+  },
+  {
+   "id": "um",
+   "n": "Umeå University",
+   "u": "https://umu.varbi.com/what:rssfeed/",
+   "by": "Umeå University"
+  },
+  {
+   "id": "ka",
+   "n": "Karlstad University",
+   "u": "https://kau.varbi.com/what:rssfeed/",
+   "by": "Karlstad University"
+  },
+  {
+   "id": "jt0",
+   "n": "Swedish public employment service: predictive maintenance",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=%22predictive%20maintenance%22",
+   "f": "jobtech"
+  },
+  {
+   "id": "jt1",
+   "n": "Swedish public employment service: condition monitoring",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=%22condition%20monitoring%22",
+   "f": "jobtech"
+  },
+  {
+   "id": "jt2",
+   "n": "Swedish public employment service: tillståndsövervakning",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=tillst%C3%A5nds%C3%B6vervakning",
+   "f": "jobtech"
+  },
+  {
+   "id": "jt3",
+   "n": "Swedish public employment service: vibrationsanalys",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=vibrationsanalys",
+   "f": "jobtech"
+  },
+  {
+   "id": "jt4",
+   "n": "Swedish public employment service: prediktivt underhåll",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=%22prediktivt%20underh%C3%A5ll%22",
+   "f": "jobtech"
+  },
+  {
+   "id": "jt5",
+   "n": "Swedish public employment service: fault diagnosis",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=%22fault%20diagnosis%22",
+   "f": "jobtech"
+  },
+  {
+   "id": "jt6",
+   "n": "Swedish public employment service: tribologi",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=tribologi",
+   "f": "jobtech"
+  }
+ ]
+}

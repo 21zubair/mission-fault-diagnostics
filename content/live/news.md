@@ -1,6 +1,6 @@
 # News of all machines
 
-Fresh headlines about machines of every kind: turbines, factories, reactors, chips, robots, ships, aircraft and rockets. A robot gathers them every night, and the page asks for fresh ones each hour while it stays open. Choose a kind of machine first, then a subject.
+Fresh headlines about machines of every kind: turbines, factories, reactors, chips, robots, ships, aircraft and rockets. The page renews itself: it looks for new ones every ten minutes while it stays open. Choose a kind of machine first, then a subject.
 
 [lab:aeronews]
 
@@ -21,8 +21,9 @@ Fresh headlines about machines of every kind: turbines, factories, reactors, chi
 | Space | [Spaceflight News API](https://www.spaceflightnewsapi.net/) and [Launch Library 2](https://thespacedevs.com/llapi) |
 | New papers | [Crossref](https://www.crossref.org/), searched every night for each kind of machine |
 
-- **Every night** a robot on GitHub reads the feeds of the magazines and keeps titles, links and times of the last 45 days.
-- **Live** your browser asks the space services and the American agency itself, and the magazines of one kind of machine when you choose it, through the free service rss2json.com. These services see your internet address, as any website does that you open.
+- **All the time:** a small news service of this website reads the feeds of all magazines again whenever somebody opens this page and the last round is older than 30 minutes. It keeps titles, links and times of the last 45 days, and nothing about you.
+- **Live** your browser asks the space services and the American agency itself. If our news service does not answer, it asks the magazines of one kind of machine when you choose it, through the free service rss2json.com. These services see your internet address, as any website does that you open.
+- **Every night** a robot on GitHub saves the headlines and the new papers with the website, so that something stands here even when no service answers.
 - We show headline, source and time. For safety orders we add the reason and the work from the official summary. Every article belongs to its publisher and opens there.
 - Programs choose what you see, so now and then a headline does not fit. We do not check the news, and some magazines earn money with the products they write about.
 - If a source does not answer, the others still work, and the last headlines stay. Below the list you see which ones are silent. Some magazines may not let robots in.
