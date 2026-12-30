@@ -36,7 +36,7 @@ GitHub shows a ready citation under **Cite this repository** (from `CITATION.cff
 | Agentic AI | `content/agents/`, `labs/agent.js` | an agent on real recordings, team, code, newest methods |
 | References | `data/refs.json`, `tools/build_refs.py`, `labs/library.js` | 2,900 papers by method and by researcher, dataset matching |
 | Machines by name in 3D | `hangar/byname.js`, `data/dims.json` | 799 names, 762 with sizes (116 from the FAA table, the rest general knowledge), shapes built by a program, tested in `tests/byname.test.js` |
-| Mission game | `mission/` | A machine is down, six specialists and a commander with questions; rules in `engine.js`, tested in `tests/mission.test.js` |
+| Mission game | `mission/` | A machine is down, six specialists and a commander with questions; rules in `engine.js`, new questions every time in `quiz.js`, nine languages with Chinese idioms in `tongues.js`, tested in `tests/mission.test.js` and `tests/quiz.test.js` |
 | Digital twins | `assets/js/twin.js`, `assets/js/labs/twin3d.js` | Eight simulated machines with a Kalman filter that finds the hidden wear |
 | The course | `content/course/`, `assets/js/labs/courses.js`, `assets/js/labs/courselab.js`, `assets/js/courses/` | Fault diagnosis and prognosis in 38 chapters with one example machine: moving drawings, worked problems, questions, mystery faults and a one-year game; every calculation is tested |
 | What is new | `assets/js/bell.js`, `data/changes.json` | the bell: a small card with a sound when papers, data, calls or pages were added since the last visit |

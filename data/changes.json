@@ -1,5 +1,10 @@
 [
  {
+  "d": "2026-12-31",
+  "t": "The mission game speaks nine languages with English beside it, brings 54 Chinese idioms, and never runs out of new questions. New: a quick quiz",
+  "r": "tools-game"
+ },
+ {
   "d": "2026-12-30",
   "t": "Thirty new machines, now 99: excavator, tower crane, cable car, Mars helicopter, icebreaker, mechanical watch and more, each with 3D model and manual",
   "r": "world-all"
@@ -53,10 +58,5 @@
   "d": "2026-12-29",
   "t": "Live Earth: a stealth globe with every active satellite at its true height, ships and measuring robots at sea, wind turbines and power plants on land, and the work that can take place now",
   "r": "sensing-satellite"
- },
- {
-  "d": "2026-12-29",
-  "t": "Open calls: co-authors, articles, posters, for students, teachers and researchers",
-  "r": "research-open"
  }
 ]

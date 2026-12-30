@@ -1,18 +1,18 @@
 # Mission game: machine down
 
-A machine stands still. You have one hour on the game clock, six specialists, and a commander who keeps asking questions. Find the part, the fault, and decide what to do.
+A machine stands still. You have one hour on the game clock, six friendly specialists, and a commander who asks small questions on the way. Find the part, the fault, and decide what to do. No time for a mission? [Take the quick quiz](mission/#quiz): ten questions, new ones every round.
 
 [lab:fig kind=tools-game]
 
-**[Start the game](mission/)**, or open one machine at once: [wind turbine](mission/#wind), [airliner](mission/#airliner), [tank](mission/#tank), [submarine](mission/#submarine), [pump](mission/#pump), [Mars rover](mission/#rover). All 66 machines of the hangar can break down.
+**[Start the game](mission/)**, or open one machine at once: [wind turbine](mission/#wind), [airliner](mission/#airliner), [tank](mission/#tank), [submarine](mission/#submarine), [pump](mission/#pump), [Mars rover](mission/#rover). All 99 machines of the hangar can break down.
 
 ## How to play
 
 1. Read what the crew says. It is a first clue.
 2. Choose a part, then a specialist. Several can work at the same time.
 3. Read the pictures they bring back. The needle under each one shows how bad it is.
-4. Answer the commander. A right answer wins two minutes, a wrong one loses two.
-5. Send your report: part, fault and decision. A wrong report costs ten minutes, and the third one ends the mission.
+4. Answer the commander. A right answer wins two minutes, a wrong one costs one.
+5. Send your report: part, fault and decision. A wrong report costs five minutes, and the third one ends the mission.
 
 | Level | Time | Hints |
 |---|---|---|
@@ -49,6 +49,32 @@ This table is the heart of the game, and useful outside it. No single measuremen
 - **Start wide.** Vibration and heat are quick. In the first two levels, vibration also tells you from which side a disturbance comes.
 - **Then separate.** Two faults fit? Choose the measurement whose result you cannot predict. Unbalance and misalignment: heat shows only the second.
 - **Look inside last.** The endoscope needs seven minutes, but it ends the discussion.
+
+## Nine languages
+
+The crew is a small polyglot family. Everything is written three times: in the language itself, how it sounds in Latin letters, and in English.
+
+| Who | Job | Speaks |
+|---|---|---|
+| Commander Allahbachayo | leads the mission | Sindhi |
+| Sorath | vibration | Urdu |
+| Sohni | heat | Persian |
+| Komal | sound | Mandarin |
+| Sachal | oil | Arabic |
+| Abdul Jabbar | electric | Bengali |
+| Mehran | looking inside | Italian and Russian |
+
+Between the measurements you meet 54 Chinese idioms and proverbs with characters, pinyin, a word-for-word translation, the meaning, and what they have to do with machines. One example: **亡羊补牢** (wáng yáng bǔ láo), word for word "sheep lost, mend the pen". Meaning: it is not too late to repair. Proverbs from other countries join them, from Swahili to Japanese.
+
+- **One language only?** Choose it at the top of the game under "Crew speaks". "English only" switches all others off.
+- **Your word book** on the start page of the game collects what you have met. It stays in your browser.
+- **Hear it:** a small loudspeaker appears beside a line when your browser has a voice for that language.
+
+The foreign lines were written by Claude, an AI, and not yet checked by native speakers. If you find a mistake, please [tell us](https://github.com/21zubair/mission-fault-diagnostics/issues).
+
+## Questions that do not run out
+
+The questions are put together at the moment they are asked: from the parts, faults, manuals and histories of all machines, from fresh random numbers, from the lessons, and from the languages. Your browser remembers which ones you have had, and they do not come back until the others are used up. About two of three are engineering, the rest is language. They have nothing to do with the exams of the course.
 
 ## Music
 
