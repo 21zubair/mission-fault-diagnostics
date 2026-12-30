@@ -1,5 +1,5 @@
 {
- "note": "Feeds of open positions, read by the service in tools/edge/jobs.ts. f says where the employer stands: split = before the colon in the title, place = description, keys = 'Institution:' in the text, creator = dc:creator, jobtech = JSON of the Swedish employment service. by = fixed employer. Only sites that offer a feed and allow robots.",
+ "note": "Feeds of open positions, read by the service in tools/edge/jobs.ts. f says where the employer stands: split = before the colon in the title, place = description, keys = 'Institution:' in the text, jobtech = JSON of the Swedish employment service. by = fixed employer. Only sites that offer a feed and allow robots.",
  "feeds": [
   {
    "id": "na0",
@@ -197,7 +197,7 @@
    "id": "ac",
    "n": "RWTH Aachen: board of the mechanical engineering students",
    "u": "https://fsmb.rwth-aachen.de/feed/?post_type=job_listing",
-   "f": "creator"
+   "by": "RWTH Aachen University, board of the students"
   },
   {
    "id": "im",
