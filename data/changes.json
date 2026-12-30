@@ -1,6 +1,16 @@
 [
  {
   "d": "2026-12-31",
+  "t": "New in Research: what is new in the papers of each day, one column for each journal, side by side.",
+  "r": "research-novelty"
+ },
+ {
+  "d": "2026-12-31",
+  "t": "New: Walk the pipeline. A living simulation from the raw signal to the repair, where each step, kind and feature lights up and explains itself.",
+  "r": "flow-overview"
+ },
+ {
+  "d": "2026-12-31",
   "t": "New: How parts are made. The history of 28 parts from the beginning until today, 18 moving pictures, what is new, and errors of the workshop in the spectrum.",
   "r": "craft-all"
  },
@@ -48,15 +58,5 @@
   "d": "2026-12-30",
   "t": "The famous curves: bathtub, P-F, Weibull, Wöhler, Paris, Stribeck, Campbell and 19 more, all with sliders",
   "r": "intro-curves"
- },
- {
-  "d": "2026-12-30",
-  "t": "Life of a machine: eleven chapters from raw material to service, for bearing, gearbox, jet engine, wind turbine, aircraft, airship, rocket, satellite and submarine, with a satellite launch as a calculated film",
-  "r": "make-all"
- },
- {
-  "d": "2026-12-30",
-  "t": "New books on diagnosis, prognosis and the machines themselves",
-  "r": "research-books"
  }
 ]

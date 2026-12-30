@@ -1773,8 +1773,8 @@
    "topics": [
     {
      "id": "overview",
-     "title": "The whole way",
-     "words": "pipeline data processing workflow visualization animation overview steps",
+     "title": "Walk the pipeline",
+     "words": "pipeline data processing workflow visualization animation overview steps simulation interactive isometric raw signal feature extraction selection categories time frequency complexity sparsity novelty whole way",
      "related": {}
     },
     {
@@ -3781,6 +3781,13 @@
      "id": "people",
      "title": "Top scientists",
      "words": "top leading scientists authors papers Robert Randall Jerome Antoni Agnes Muszynska Ming Zuo Yaguo Lei Ruqiang Yan Robert Gao Andrew Jardine Jianjing Zhang Antonino-Daviu Adam Glowacz Wade Smith Isermann McFadden",
+     "related": {},
+     "group": "Papers and articles"
+    },
+    {
+     "id": "novelty",
+     "title": "New today, by journal",
+     "words": "novelty novel contribution what is new daily follow journals columns side by side MSSP Measurement RESS IEEE innovation claims abstract",
      "related": {},
      "group": "Papers and articles"
     },

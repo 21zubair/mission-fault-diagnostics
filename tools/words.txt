@@ -169,6 +169,7 @@ bjut
 bladecrack
 bladeloss
 blisk
+blisks
 blockchain
 boashash
 bogo
@@ -302,6 +303,7 @@ conf
 connectionist
 connexionist
 conoscenza
+conrod
 const
 contactless
 contactors
@@ -324,9 +326,13 @@ coupf
 coupm
 courseplan
 crackgrowth
+craftbook
 craftexact
+craftnew
+craftpapers
 craftriver
 craftsign
+craftstep
 crazypad
 crit
 crti
@@ -407,6 +413,7 @@ dmbee
 dmlc
 docx
 dolfinx
+dolivo
 domanda
 doms
 doorlock
@@ -685,6 +692,7 @@ hist
 hjorth
 hmfe
 hmvu
+hobbed
 hobbing
 holo
 hologr
@@ -1000,6 +1008,7 @@ korun
 koshish
 kpeters
 kriging
+krsko
 kuch
 kujh
 kurtogram
@@ -1105,6 +1114,7 @@ matmap
 matplotlib
 matrank
 matwhere
+maudslay
 mbar
 mblade
 mbolts
@@ -1162,6 +1172,7 @@ mmol
 mmshm
 mohyunho
 mokai
+monobloc
 monoblock
 monostable
 morabito
@@ -1169,8 +1180,11 @@ morpholog
 moshkel
 mostra
 motorfault
+motorsport
 mould
+moulded
 moulding
+moulds
 mrcm
 mrmr
 mroad
@@ -1381,6 +1395,7 @@ pesc
 peti
 petrobras
 pezzo
+pfauter
 pfeat
 pgmpy
 phasei
@@ -1408,6 +1423,7 @@ piezo
 piml
 pinlock
 pinn
+pipewalk
 pitchb
 pitchbat
 pitchfault
@@ -1485,6 +1501,7 @@ pseng
 pshaft
 ptree
 pulsetube
+pultruded
 pulverizer
 pumpjack
 punta
@@ -1544,6 +1561,7 @@ relo
 relr
 renaudin
 renene
+renold
 renyi
 repo
 repr
@@ -1575,6 +1593,7 @@ ringscrews
 ringwear
 rinp
 riprova
+rivista
 rlabbe
 rmse
 rmsf
@@ -1622,13 +1641,18 @@ sawalhi
 saxena
 sayano
 sbagliata
+sblade
 scada
 scalogram
 scalograms
 scarc
+schaeffler
 schedul
 schem
+schenck
+schiele
 schoen
+sciam
 scikit
 scipy
 sciss
@@ -1666,6 +1690,7 @@ sharma
 shavad
 shellcrack
 shen
+shephard
 shob
 shomossha
 shomoy
@@ -1752,6 +1777,7 @@ stepless
 stft
 stickdrift
 stiction
+stle
 stockwear
 strashnogo
 strateg
@@ -1806,6 +1832,7 @@ tailb
 tailcone
 takuseno
 talao
+tamu
 targetless
 tarpor
 tase
@@ -1923,6 +1950,7 @@ turboshafts
 turbwheel
 tutte
 tutto
+tvind
 txjz
 typeof
 tyres
@@ -1983,11 +2011,14 @@ vrcarva
 vremya
 vsego
 vsyo
+waam
 wahhab
 wamp
 waqt
 wari
 wasserstein
+wball
+wbear
 wbrc
 wbri
 wbro
@@ -2006,11 +2037,14 @@ wheelh
 wheelset
 wheelsets
 whenfuse
+widefan
 widodo
 windblade
 windgear
+windhist
 wiqaya
 wireframe
+wmag
 workflow
 workroll
 wpent

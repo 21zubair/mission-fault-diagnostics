@@ -1006,5 +1006,11 @@
   "The distance between lines, in turns of the shaft. Point at a line: the number with × is the order.",
   "Lines beside a strong one, always one turn apart: something is off-centre. A line at an odd number: look at the machine that made the part.",
   "A real machine has more lines and noise. And a line alone does not say when it began."
+ ],
+ "pipewalk": [
+  "The left graph shows the data before the chosen step, the right one after it. The numbers 1 to 12 are the features; point at a bar for its name.",
+  "What disappears from left to right, and what steps out? The red parts are far from healthy.",
+  "A good step makes the fault easier to see and nothing else harder.",
+  "The bearing is simulated. Real machines have more lines, more noise and damage of irregular form."
  ]
 }

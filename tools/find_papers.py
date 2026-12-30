@@ -134,6 +134,11 @@ def main(days):
     if len(failed) == len(jobs):
         sys.exit("No source answered. Nothing was changed; the next run looks again.")
     papers, fresh = merge(old, found, ap.load()["papers"], today)
+    import novelty   # what is new in each paper: codes from the title and, where one is offered, the abstract
+    try:
+        papers = novelty.fill(papers, get)
+    except Exception as e:
+        print("The novelty codes were left as they are |", e)
     import find_more   # new datasets and calls for papers go into the same file
     try:
         data, calls = find_more.more(doc, *find_more.known(), today)

@@ -1,0 +1,578 @@
+{
+ "ideas": [
+  [
+   "sensor",
+   "signal",
+   "a different sensor",
+   "microphone|acoustic (signal|sensor|camera)|\\bsound\\b|infrared|thermal imag|thermograph|\\bradar\\b|event camera|\\blidar|laser (vibro|doppler)|fib(er|re)[- ](optic|bragg)|triboelectric|piezoelectric|MEMS|smart bearing|wireless sens|embedded sens|instantaneous angular|encoder signal|stray flux|voiceprint|interferomet|strain (gauge|sensor|measure|signal)|(measurement|sensing|monitoring) (system|device|platform)|\\bIoT\\b|arduino|ESP32|gyroscope|search coil|unmanned aerial|blade (surface|image)|machine vision|computer vision|imagery"
+  ],
+  [
+   "current",
+   "signal",
+   "the motor current as a signal",
+   "(motor|stator|servo) current|current (signature|signal)|MCSA|\\bflux\\b"
+  ],
+  [
+   "oilp",
+   "signal",
+   "oil and wear particles",
+   "\\boil (debris|analysis|monitor)|wear (debris|particle)|ferrograph|debris (sensor|monitor)"
+  ],
+  [
+   "dynmodel",
+   "signal",
+   "a dynamic model of the machine",
+   "dynamic(s)? (model|simulation|response|behavio|characteristic)|vibration (response|characteristic|mechanism)s?|finite element|multi-?body|excitation (model|mechanism)|nonlinear (dynamic|vibration)|contact (dynamic|model|stiffness)|mesh(ing)? stiffness|fault mechanism|lumped|degrees? of freedom"
+  ],
+  [
+   "dataset",
+   "signal",
+   "new measured data",
+   "\\bdata ?set (of|for|from)|: an? .*\\bdata ?set\\b|open[- ]access data|benchmark data ?set"
+  ],
+  [
+   "placement",
+   "signal",
+   "a better place for the sensors",
+   "sensor (placement|layout|arrangement)|measuring point"
+  ],
+  [
+   "denoise",
+   "clean",
+   "a new way to remove noise",
+   "denois|noise (reduction|suppression|removal|cancel|elimination)|noise-reduc"
+  ],
+  [
+   "speedfree",
+   "clean",
+   "following the speed without a speed sensor",
+   "tacho-?less|order tracking|angular resampl|speed estimation|instantaneous (speed|frequency) estimat"
+  ],
+  [
+   "separate",
+   "clean",
+   "separation of the sources",
+   "source separation|signal separation|cepstr|discrete.random|synchronous averag"
+  ],
+  [
+   "imputation",
+   "clean",
+   "repair of missing data",
+   "missing (data|value)|imputation|data (quality|cleaning)|incomplete data|packet loss"
+  ],
+  [
+   "decomp",
+   "transform",
+   "a decomposition into parts",
+   "decomposition|\\bEMD\\b|\\bVMD\\b|\\bEEMD\\b|CEEMDAN|\\bSSA\\b|singular spectrum|mode (decomp|extraction)|intrinsic mode"
+  ],
+  [
+   "wavelet",
+   "transform",
+   "wavelets",
+   "wavelet|shearlet|scattering (transform|network)"
+  ],
+  [
+   "deconv",
+   "transform",
+   "a filter that makes hits sharp",
+   "deconvolution|\\bMED\\b|MOMEDA|\\bMCKD\\b|blind (filter|equali)|adaptive filter|filter design|optimal filter"
+  ],
+  [
+   "demod",
+   "transform",
+   "a better envelope",
+   "envelope|demodulat|hilbert|teager|squared envelope|carrier frequency"
+  ],
+  [
+   "bandsel",
+   "transform",
+   "a rule that finds the best band",
+   "kurtogram|spectral kurtosis|infogram|(resonan\\w*|frequency|optimal|informative)( frequency)? band|band selection|gram\\b"
+  ],
+  [
+   "cyclo",
+   "transform",
+   "the repetition map",
+   "cyclostation|cyclic (spectr|corr|coher)|spectral (corr|coher)"
+  ],
+  [
+   "tfmap",
+   "transform",
+   "a sharper map of time and frequency",
+   "time[-– ]frequency|synchrosqueez|synchro-?extract|chirplet|wigner|short-time fourier|\\bSTFT\\b|spectrogram|S-transform|ridge"
+  ],
+  [
+   "imageenc",
+   "transform",
+   "the signal turned into a picture",
+   "gramian|markov transition|recurrence plot|(signal|vibration|data)[- ]to[- ]image|image (encod|conver|represent)|symmetrized dot|snowflake|\\bRGB\\b|two-dimensional image"
+  ],
+  [
+   "modeid",
+   "transform",
+   "natural frequencies as a sign",
+   "modal (analysis|param|identif)|natural frequenc|frequency response function"
+  ],
+  [
+   "sparse",
+   "extract",
+   "sparsity",
+   "spars(e|ity)|dictionary learning|compress(ed|ive) sens|low[- ]rank|matching pursuit|gini|hoyer"
+  ],
+  [
+   "entropy",
+   "extract",
+   "complexity of the signal",
+   "entrop|complexity measure|lempel|symbolic dynamic"
+  ],
+  [
+   "fractal",
+   "extract",
+   "fractals and chaos",
+   "fractal|chaos|chaotic|lyapunov|recurrence quantif|poincar|phase space|topolog\\w* (data|feature)|persistent homology"
+  ],
+  [
+   "indicator",
+   "extract",
+   "a new condition number",
+   "(condition|fault|health|diagnostic|damage) (indicator|index|indices|metric)|novel (indicator|index|feature)"
+  ],
+  [
+   "features",
+   "extract",
+   "a new set of features",
+   "feature (extraction|engineering|set|construct|learning|represent|enhance)|statistical feature|hand-?crafted|MFCC|multi-?scale feature|multi-?domain feature"
+  ],
+  [
+   "fsel",
+   "select",
+   "a way to choose features",
+   "feature (selection|reduction|ranking|weighting)|dimension(ality)? reduc|mRMR|relief|\\bPCA\\b|principal component|manifold learning|\\bt-SNE\\b|\\bUMAP\\b"
+  ],
+  [
+   "optim",
+   "select",
+   "settings found by a search algorithm",
+   "(swarm|genetic|evolution\\w*|wolf|whale|sparrow|bayesian|bee|firefly|cuckoo|beetle|butterfly|differential|metaheuristic|hyperparameter|improved|salp|hawk\\w*|dung) (algorithm|optimi[sz]\\w*|search)|optimi[sz]ation algorithm|parameter optimi[sz]"
+  ],
+  [
+   "fusion",
+   "select",
+   "several sensors joined",
+   "(sensor|modal\\w*|multi-?source|information|data|feature|decision|channel|cross-?modal)[- ]?(\\w+ )?fusion|fusion (network|framework|method|of)|multi-?(modal|sensor|source|channel|view)|heterogeneous (data|signal|sensor)|vibro-?acoustic|cross-?modal|evidence theory|dempster"
+  ],
+  [
+   "attention",
+   "decide",
+   "attention",
+   "attention|\\bCBAM\\b|squeeze-and-excitation"
+  ],
+  [
+   "transformer",
+   "decide",
+   "a transformer",
+   "(?<!power )(?<!oil )transformer(?!s? (oil|winding|fault))|informer|\\bViT\\b|\\bBERT\\b"
+  ],
+  [
+   "graph",
+   "decide",
+   "a graph network",
+   "graph|\\bGNN\\b|\\bGCN\\b|hypergraph"
+  ],
+  [
+   "mamba",
+   "decide",
+   "a state space network (Mamba)",
+   "mamba|state[- ]space (model|network)|\\bSSM\\b"
+  ],
+  [
+   "cnn",
+   "decide",
+   "a convolution network",
+   "(?<!de)convolution|\\bCNNs?\\b|ResNet|residual (network|learning|shrinkage)|DenseNet|ConvNeXt|\\bYOLO|capsule"
+  ],
+  [
+   "rnn",
+   "decide",
+   "a network with memory",
+   "\\bB?i?-?LSTM\\b|\\bBi-?LSTM\\b|\\bB?i?-?GRU\\b|recurrent neural|long short-term|temporal convolution|\\bTCN\\b"
+  ],
+  [
+   "kan",
+   "decide",
+   "a Kolmogorov-Arnold network",
+   "kolmogorov|\\bKANs?\\b"
+  ],
+  [
+   "spiking",
+   "decide",
+   "a spiking network",
+   "spiking|neuromorphic|reservoir comput"
+  ],
+  [
+   "autoenc",
+   "decide",
+   "an autoencoder",
+   "auto-?encoder|\\bVAE\\b"
+  ],
+  [
+   "generative",
+   "decide",
+   "made examples of faults",
+   "generative|\\bW?C?GANs?\\b|diffusion|data augment|synthe(tic|si[sz])|oversampl|\\bSMOTE\\b|sample generation|virtual sample"
+  ],
+  [
+   "ssl",
+   "decide",
+   "learning without names of faults",
+   "self-?supervis|contrastive|semi-?supervis|unsupervis|masked|pre-?train|pseudo-?label|label-?free|unlabel"
+  ],
+  [
+   "transfer",
+   "decide",
+   "transfer to another machine",
+   "transfer(?!red)|domain (adapt|general|shift|invari|adversar|alignment)|cross[-– ](domain|machine|condition|device|speed|load|equipment|location)|adversarial (adapt|learning|train)|test-time adapt"
+  ],
+  [
+   "meta",
+   "decide",
+   "learning how to learn",
+   "meta-?learn|few-?shot|one-?shot|prototyp|metric learning|siamese|matching network"
+  ],
+  [
+   "zero",
+   "decide",
+   "names for unseen faults",
+   "zero-?shot|open-?set|open-?world|unknown (fault|class)|novel (fault|class)|universal domain|out-of-distribution"
+  ],
+  [
+   "continual",
+   "decide",
+   "learning on without forgetting",
+   "continual|incremental|lifelong|online learning|forgetting"
+  ],
+  [
+   "federated",
+   "decide",
+   "learning together without sharing data",
+   "federat|privacy|decentrali[sz]ed|split learning|swarm learning"
+  ],
+  [
+   "llm",
+   "decide",
+   "a language model",
+   "language model|\\bLLMs?\\b|\\bGPT|prompt|retrieval-augmented|\\bRAG\\b|vision-language|\\bagent(s|ic)?\\b|chatbot"
+  ],
+  [
+   "foundation",
+   "decide",
+   "one large model for many tasks",
+   "foundation model|large[- ]scale model|general-purpose model|universal model"
+  ],
+  [
+   "physics",
+   "decide",
+   "physics inside the network",
+   "physic\\w*[-– ](informed|guided|based|constrained|driven|aware|inspired|embedded|encoded)|mechanism[-– ](driven|guided|informed|embedded|data)|knowledge[-– ](guided|driven|embedded|informed|enhanced|infused|based)|prior knowledge|model[-– ]data|\\bPINN"
+  ],
+  [
+   "kgraph",
+   "decide",
+   "a graph of knowledge",
+   "knowledge graph|ontology|fault tree|causal|bayesian network|expert system"
+  ],
+  [
+   "twin",
+   "decide",
+   "a digital twin",
+   "digital twin|virtual (model|entity|machine)|digital[-– ]physical"
+  ],
+  [
+   "ml",
+   "decide",
+   "a classical classifier",
+   "support vector|\\bSVMs?\\b|random forest|boost|decision tree|nearest neighbou?r|\\bKNN\\b|extreme learning|broad learning|fuzzy|gaussian (process|mixture)|clustering|isolation forest|tree ensemble|echo state|logistic regression"
+  ],
+  [
+   "ensemble",
+   "decide",
+   "several models that vote",
+   "ensemble|stacking|mixture[- ]of[- ]experts|voting"
+  ],
+  [
+   "light",
+   "decide",
+   "a small and quick network",
+   "light-?weight|pruning|quanti[sz]|knowledge distillation|distill|tiny-?ML|edge (comput|deploy|device|AI)|on-?device|FPGA|microcontroller|embedded (system|device|deploy)|real[- ]time (diagnos|monitor|detect)"
+  ],
+  [
+   "nas",
+   "decide",
+   "a network design found by a program",
+   "architecture search|auto-?ML|automated machine learning|reinforcement learning"
+  ],
+  [
+   "anomaly",
+   "decide",
+   "training with healthy data only",
+   "anomal|one-?class|novelty detect|normal behavio(u)?r|outlier|healthy data"
+  ],
+  [
+   "xai",
+   "check",
+   "reasons for the answer",
+   "explain|explanation|interpretab|\\bXAI\\b|\\bSHAP|shapley|grad-?cam|transparent|white-?box|trustworthy"
+  ],
+  [
+   "uncert",
+   "check",
+   "a statement of how sure it is",
+   "uncertain|bayesian (neural|deep|learning|approach)|conformal|calibrat|confidence|evidential|probabilistic|reliability-aware"
+  ],
+  [
+   "bench",
+   "check",
+   "a fair comparison",
+   "benchmark|leakage|reproducib|bearing-wise|comparative (study|analysis|evaluation|assessment)|comparison (of|between)|leave-one|generali[sz]ation (assess|evaluat)|re-?evaluat|critical (evaluation|assessment)"
+  ],
+  [
+   "hi",
+   "life",
+   "a new health curve",
+   "health (indicator|index|state assess|assess)|degradation (indicator|index|assess|trend|feature)|performance degradation"
+  ],
+  [
+   "rulm",
+   "life",
+   "a forecast of the remaining life",
+   "remaining useful|\\bRUL\\b|prognos|life predict|lifetime predict|residual life|degradation (model|predict|process)|wiener|particle filter|failure time"
+  ],
+  [
+   "maint",
+   "life",
+   "planning of the repair",
+   "maintenance (decision|strateg|optimi|plan|schedul|polic)|spare part|predictive maintenance|reliability (assess|analysis|evaluat)"
+  ],
+  [
+   "deepnet",
+   "decide",
+   "a deep network",
+   "deep (learning|neural|model|network|ensemble|feature)|neural network|\\w*Net\\b|(diagnos\\w+|learning|prediction|classification) network"
+  ],
+  [
+   "review",
+   "check",
+   "an overview of many papers",
+   "\\breview\\b|survey|state.of.the.art|overview|advances in|bibliometric|roadmap|challenges and"
+  ]
+ ],
+ "goals": [
+  [
+   "noise",
+   "strong noise",
+   "nois(e|y)|low (SNR|signal-to-noise)|interference|anti-?noise|impulsive"
+  ],
+  [
+   "speed",
+   "changing speed",
+   "(variable|varying|time-varying|non-?stationary|fluctuating|changing)[- ](speed|rotational|operating|working|condition|load)|speed (fluctuation|variation)|start-?up|transient|nonstationary"
+  ],
+  [
+   "load",
+   "a new load or condition",
+   "cross[-– ](condition|load|speed)|(different|multiple|various|unseen|complex|diverse|unknown) (working|operating|load|speed)\\w* ?(condition)?|domain (shift|general|adapt)"
+  ],
+  [
+   "machine",
+   "another machine",
+   "cross[-– ](machine|device|equipment|domain|dataset)|unseen (machine|domain|bearing)|different machines|bearing-wise"
+  ],
+  [
+   "few",
+   "few examples",
+   "few-?shot|small[- ](sample|data)|limited (data|sample|label|fault)|scarc|insufficient|data-efficient|sparse data|one-?shot"
+  ],
+  [
+   "imbalance",
+   "rare faults",
+   "imbalanc|long-?tail|class-?weight"
+  ],
+  [
+   "nolabel",
+   "no names of the faults",
+   "unlabel|unsupervis|self-?supervis|semi-?supervis|label-?(free|scarce|efficient)|without label"
+  ],
+  [
+   "unknown",
+   "faults that nobody has taught",
+   "unknown (fault|class)|open-?set|zero-?shot|novel (fault|class)|unseen (fault|class|compound)|out-of-distribution"
+  ],
+  [
+   "compound",
+   "several faults at once",
+   "compound|multiple (fault|defect)|coupl(ed|ing) fault|mixed fault|concurrent|simultaneous|multi-?fault|combined fault"
+  ],
+  [
+   "early",
+   "early and weak faults",
+   "early|incipient|weak (fault|feature|signal|impact)|initial (fault|damage)|micro-?(crack|pitting)|slight"
+  ],
+  [
+   "size",
+   "how large the damage is",
+   "sever(e|ity)|fault (size|degree|level)|crack (length|depth|size|propagat)|quantitative|spall size|locali[sz]|damage (extent|degree)"
+  ],
+  [
+   "missing",
+   "a missing or broken sensor",
+   "missing|incomplete|sensor (failure|fault|dropout|availab|loss)|modality-(missing|incomplete)"
+  ],
+  [
+   "single",
+   "only one sensor",
+   "single[- ](sensor|channel|modal|source)"
+  ],
+  [
+   "small",
+   "a small computer",
+   "light-?weight|edge|real[- ]time|embedded|resource-(constrained|limited)|low[- ](cost|power|latency)|efficient (network|model|deep)|fast"
+  ],
+  [
+   "private",
+   "data that must stay private",
+   "federat|privacy|data (silo|island)|confidential"
+  ],
+  [
+   "box",
+   "a black box",
+   "interpretab|explain|black-?box|transparen|\\bSHAP"
+  ],
+  [
+   "doubt",
+   "wrong but sure answers",
+   "uncertain|confidence|trustworthy|calibrat|reliable (diagnos|predict)"
+  ],
+  [
+   "slow",
+   "very slow machines",
+   "low[- ]speed|slow[- ]speed|ultra-?low speed"
+  ],
+  [
+   "drift",
+   "a machine that changes with time",
+   "concept drift|continual|incremental|lifelong|long-?term|drift"
+  ],
+  [
+   "wronglabel",
+   "wrong names in the data",
+   "label noise|noisy label|mislabel"
+  ],
+  [
+   "field",
+   "a real plant",
+   "\\bSCADA\\b|field (data|test|appl|measure)|in-?service|industrial (applic|site|case|environment)|wind farm|on-?site|real-?world|operational data|in situ"
+  ]
+ ],
+ "sets": [
+  [
+   "CWRU bearings",
+   "\\bCWRU\\b|case western"
+  ],
+  [
+   "Paderborn bearings",
+   "paderborn|\\bPU (bearing |data)"
+  ],
+  [
+   "XJTU-SY bearings",
+   "XJTU"
+  ],
+  [
+   "IMS bearings",
+   "\\bIMS\\b|university of cincinnati"
+  ],
+  [
+   "MFPT bearings",
+   "\\bMFPT\\b"
+  ],
+  [
+   "FEMTO bearings",
+   "PRONOSTIA|FEMTO|PHM ?2012"
+  ],
+  [
+   "SEU gearbox",
+   "\\bSEU\\b|southeast university"
+  ],
+  [
+   "HUST bearings",
+   "\\bHUST\\b"
+  ],
+  [
+   "JNU bearings",
+   "\\bJNU\\b|jiangnan university"
+  ],
+  [
+   "Ottawa bearings",
+   "ottawa"
+  ],
+  [
+   "C-MAPSS engines",
+   "C-?MAPSS"
+  ],
+  [
+   "PHM 2009 gearbox",
+   "PHM ?2009"
+  ],
+  [
+   "NASA milling",
+   "NASA mill"
+  ],
+  [
+   "UConn gears",
+   "UConn|connecticut"
+  ],
+  [
+   "MAFAULDA",
+   "MAFAULDA"
+  ],
+  [
+   "DIRG bearings",
+   "\\bDIRG\\b|politecnico di torino"
+  ]
+ ],
+ "places": [
+  [
+   "public data",
+   "public(ly)?( available)? (data|bench)|open(-source)? data ?set|benchmark data"
+  ],
+  [
+   "own test rig",
+   "test[- ](rig|bench|stand|bed)|testbed|experimental (platform|rig|setup|bench)|self-(built|made|constructed)|laborator"
+  ],
+  [
+   "real plant",
+   "wind farm|\\bSCADA\\b|in-?service|field (data|test|measure)|industrial (site|field|data|case)|on-?site|real wind|operating (wind|plant)"
+  ],
+  [
+   "simulation",
+   "simulat|numerical (example|model|result)|synthetic (data|signal)|finite element"
+  ]
+ ],
+ "checks": [
+  [
+   "ablation",
+   "each new piece was removed once",
+   "ablation"
+  ],
+  [
+   "unseen",
+   "tested on machines or conditions outside the training",
+   "unseen (machine|bearing|domain|condition|operating|working|speed|load)|(bearing|machine|unit)-wise|leave-one-(bearing|machine|domain|condition|unit|case)|held-out (bearing|machine|unit)|cross-(machine|dataset)"
+  ],
+  [
+   "code",
+   "code is offered",
+   "(source )?code (is|are|will be|and data)? ?(publicly |openly |freely )?(available|released)|github\\.com|open-?source (code|implementation)"
+  ]
+ ]
+}

@@ -1,10 +1,24 @@
-# From signal to features
+# Walk the pipeline
 
-A diagnosis program never looks at the raw signal alone. It cuts it, cleans it, turns each piece into a few numbers and keeps the numbers that help. Press Play and follow one real recording through all steps.
+From the raw signal to the repair in eight steps, with one simulated bearing. Choose a step: it lights up, the others step back, and its kinds appear. Choose a kind to see what it is good for and what is new in it. Every picture and every number moves with the bearing that you set.
+
+[lab:pipewalk]
+
+## Three things to try
+
+1. **Find the twin.** Step 5: the program leaves out a good feature. Why? It says the same as another one.
+2. **Make it fail.** Set a small damage and much noise. At which noise does step 6 give the wrong answer, and how sure is it then?
+3. **Look for the rhythm.** Choose *Outer ring*, then *Inner ring*, and stay at step 3. The line jumps to another place, because the inner ring is hit more often.
+
+> **What is real here?** The bearing, its noise and the false spikes are simulated. The cleaning, the spectra, the features, the selection and the answers are calculated from that signal while you watch. A simulated bearing is much more regular than a real one, so the answers here are better than in a plant.
+
+## The same with a real recording
+
+The next picture uses real vibration from a test rig, window by window.
 
 [lab:pipeline]
 
-## The five steps
+## The first five steps in words
 
 | Step | Question | Typical result here | Page |
 |---|---|---|---|
@@ -40,4 +54,4 @@ print(len(x), "samples became", X.shape[1], "numbers per window")
 
 ## Limits
 
-All recordings here come from one test rig at one speed, with damage made on purpose. The pipeline is general, the best settings are not.
+The real recordings come from one test rig at one speed, with damage made on purpose. The pipeline is general, the best settings are not.

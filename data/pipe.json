@@ -1,0 +1,1868 @@
+[
+ {
+  "id": "signal",
+  "n": "Raw signals",
+  "s": "machine",
+  "q": "What does the machine tell us?",
+  "w": "A sensor turns movement, sound, heat or current into a long row of numbers. Everything that follows can only use what is recorded here.",
+  "a": "A running machine",
+  "b": "Thousands of numbers each second",
+  "d": "A sensor at the wrong place cannot be repaired later.",
+  "p": "measure",
+  "u": "flow-acquire",
+  "c": [
+   {
+    "id": "vibration",
+    "n": "Vibration",
+    "s": "vibration",
+    "w": "The housing shakes, and the sensor measures how hard.",
+    "y": "First choice for bearings, gears and shafts.",
+    "old": "One overall value, read by hand once a month.",
+    "new": "Full waveforms from many small sensors, all the time.",
+    "u": "measure-idea",
+    "i": [
+     [
+      "Acceleration",
+      "feels short knocks, up to 10 kHz and more"
+     ],
+     [
+      "Velocity",
+      "good for the total state between 10 and 1,000 Hz"
+     ],
+     [
+      "Displacement",
+      "the way of a slow or large shaft, in micrometres"
+     ],
+     [
+      "Three axes",
+      "one sensor listens in three directions"
+     ]
+    ]
+   },
+   {
+    "id": "sound",
+    "n": "Sound and ultrasound",
+    "s": "sound",
+    "w": "The machine is heard, in the air or inside the metal.",
+    "y": "No contact possible, or very early cracks.",
+    "old": "A person with a trained ear.",
+    "new": "Microphone groups that also show the place of a sound.",
+    "u": "measure-catalogue",
+    "i": [
+     [
+      "Microphone",
+      "easy to place, but it hears the whole hall"
+     ],
+     [
+      "Microphone array",
+      "shows from where the sound comes"
+     ],
+     [
+      "Acoustic emission",
+      "waves of 100 kHz to 1 MHz from tiny cracks"
+     ],
+     [
+      "Ultrasound",
+      "leaks, dry bearings, electric discharge"
+     ]
+    ]
+   },
+   {
+    "id": "current",
+    "n": "Current and magnetic field",
+    "s": "current",
+    "w": "The motor itself is the sensor: a fault changes its current a little.",
+    "y": "The machine is hard to reach, the switch cabinet is not.",
+    "old": "Broken bars seen beside the 50 Hz line.",
+    "new": "Faults of the gearbox behind the motor, found in the current.",
+    "u": "measure-catalogue",
+    "i": [
+     [
+      "Stator current",
+      "broken bars, eccentric rotor"
+     ],
+     [
+      "Stray flux",
+      "a coil outside the motor"
+     ],
+     [
+      "Voltage and power",
+      "load, quality of the supply"
+     ]
+    ]
+   },
+   {
+    "id": "heat",
+    "n": "Temperature",
+    "s": "heat",
+    "w": "Friction and electric losses make heat.",
+    "y": "Slow damage, missing oil, loose contacts.",
+    "old": "One thermometer with an alarm.",
+    "new": "A camera gives a heat picture of the whole machine.",
+    "u": "sensing-map",
+    "i": [
+     [
+      "Contact sensor",
+      "exact, at one point"
+     ],
+     [
+      "Infrared camera",
+      "a picture, but only of the surface"
+     ],
+     [
+      "Bearing temperature",
+      "often late, when damage is large"
+     ]
+    ]
+   },
+   {
+    "id": "oil",
+    "n": "Oil and wear particles",
+    "s": "oil",
+    "w": "The oil carries what the surfaces have lost.",
+    "y": "Gearboxes, engines and slow machines.",
+    "old": "A bottle sent to the laboratory.",
+    "new": "A sensor counts and measures each particle in the pipe.",
+    "u": "measure-catalogue",
+    "i": [
+     [
+      "Number and size of particles",
+      "grow with pitting"
+     ],
+     [
+      "Metal in the oil",
+      "tells which part wears"
+     ],
+     [
+      "Water and viscosity",
+      "tell the state of the oil"
+     ]
+    ]
+   },
+   {
+    "id": "speed",
+    "n": "Speed, angle and load",
+    "s": "encoder",
+    "w": "How fast and how hard does the machine work at this moment?",
+    "y": "Always. Without it, a change of load looks like a fault.",
+    "old": "One pulse for each turn.",
+    "new": "Speed read from the vibration itself.",
+    "u": "signals-order-tracking",
+    "i": [
+     [
+      "Encoder",
+      "many pulses for each turn"
+     ],
+     [
+      "One mark on the shaft",
+      "one pulse for each turn"
+     ],
+     [
+      "Torque and load",
+      "explain why the level changes"
+     ]
+    ]
+   },
+   {
+    "id": "process",
+    "n": "Pressure, flow and power",
+    "s": "flow",
+    "w": "Slow values that the control system has already.",
+    "y": "Pumps, turbines, compressors, whole plants.",
+    "old": "A limit for each value alone.",
+    "new": "A model of all values together says what is normal.",
+    "u": "features-machine",
+    "i": [
+     [
+      "Pressure and flow",
+      "performance of pumps"
+     ],
+     [
+      "Electric power",
+      "performance of wind turbines"
+     ],
+     [
+      "Control data",
+      "one value each second to every ten minutes"
+     ]
+    ]
+   },
+   {
+    "id": "vision",
+    "n": "Pictures, laser and radar",
+    "s": "camera",
+    "w": "The machine is looked at without touching it.",
+    "y": "Blades, belts, bridges, hot or moving parts.",
+    "old": "A person with a lamp.",
+    "new": "Cameras and radar that see vibration.",
+    "u": "sensing-map",
+    "i": [
+     [
+      "Camera",
+      "cracks, missing bolts, movement"
+     ],
+     [
+      "Laser",
+      "vibration of one point, without contact"
+     ],
+     [
+      "Radar",
+      "movement through dust and steam"
+     ],
+     [
+      "Event camera",
+      "sees only changes, thousands of times each second"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clean",
+  "n": "Preprocessing",
+  "s": "clean",
+  "q": "What in this signal is not the machine?",
+  "w": "Errors of the recording are removed, and nothing else. Then the signal is cut into windows and brought to one scale.",
+  "a": "Raw numbers with errors",
+  "b": "Clean windows of equal length",
+  "d": "Impacts look like errors. A filter that is too strong removes the fault.",
+  "p": "signal",
+  "u": "flow-clean",
+  "c": [
+   {
+    "id": "repair",
+    "n": "Repair",
+    "s": "repair",
+    "w": "Gaps, false spikes and cut-off peaks are found.",
+    "y": "Always first, because one gap spoils every filter.",
+    "old": "Looked at by eye.",
+    "new": "A rule replaces single wrong values and counts them.",
+    "u": "flow-clean",
+    "i": [
+     [
+      "Gap",
+      "a straight line if it is short, else throw the window away"
+     ],
+     [
+      "Spike",
+      "compare with the median of the neighbours (Hampel)"
+     ],
+     [
+      "Clipping",
+      "the sensor was at its limit. Record again"
+     ]
+    ]
+   },
+   {
+    "id": "drift",
+    "n": "Zero line and hum",
+    "s": "drift",
+    "w": "Slow drift and the mains frequency are taken away.",
+    "y": "Long recordings, long cables.",
+    "old": "A fixed high-pass filter.",
+    "new": "The disturbance is estimated and subtracted.",
+    "u": "flow-clean",
+    "i": [
+     [
+      "Offset",
+      "subtract the mean"
+     ],
+     [
+      "Drift",
+      "subtract a moving mean"
+     ],
+     [
+      "Hum",
+      "fit a sine of 50 or 60 Hz and subtract it"
+     ]
+    ]
+   },
+   {
+    "id": "denoise",
+    "n": "Noise",
+    "s": "denoise",
+    "w": "What is random becomes smaller, what repeats stays.",
+    "y": "Weak faults in loud plants.",
+    "old": "Averaging and fixed filters.",
+    "new": "Networks learn how much to cut away.",
+    "u": "signals-decomposition",
+    "i": [
+     [
+      "Band filter",
+      "keep only where the fault rings"
+     ],
+     [
+      "Wavelet threshold",
+      "small coefficients become zero"
+     ],
+     [
+      "Sharpening filter",
+      "makes hits short again (deconvolution)"
+     ],
+     [
+      "Learned filter",
+      "trained with clean and noisy examples"
+     ]
+    ]
+   },
+   {
+    "id": "align",
+    "n": "Follow the speed",
+    "s": "align",
+    "w": "The signal is cut by angle and no longer by time.",
+    "y": "The speed changes during the recording.",
+    "old": "Only recordings at constant speed were used.",
+    "new": "Speed is read from the signal, then every turn gets the same number of points.",
+    "u": "signals-order-tracking",
+    "i": [
+     [
+      "Angular resampling",
+      "equal steps of angle"
+     ],
+     [
+      "Order tracking",
+      "lines stay in place when speed changes"
+     ],
+     [
+      "Speed from the signal",
+      "follow a strong line"
+     ]
+    ]
+   },
+   {
+    "id": "separate",
+    "n": "Separate the sources",
+    "s": "split",
+    "w": "Steady tones of gears and random hits of bearings go two ways.",
+    "y": "Gearboxes with bearings inside.",
+    "old": "Notch out each gear line by hand.",
+    "new": "Methods without any setting that remove all tones at once.",
+    "u": "signals-map",
+    "i": [
+     [
+      "Average over the turns",
+      "keeps one gear, removes the rest"
+     ],
+     [
+      "Prediction",
+      "what can be predicted is a tone, the rest is a hit"
+     ],
+     [
+      "Cepstrum editing",
+      "removes families of lines"
+     ]
+    ]
+   },
+   {
+    "id": "windows",
+    "n": "Cut into windows",
+    "s": "windows",
+    "w": "A long signal becomes many short pieces.",
+    "y": "Always. Each window becomes one row of the table.",
+    "old": "One window for one recording.",
+    "new": "Windows with a fixed number of turns.",
+    "u": "flow-acquire",
+    "i": [
+     [
+      "Length",
+      "at least three to five turns"
+     ],
+     [
+      "Overlap",
+      "more windows, but not more knowledge"
+     ],
+     [
+      "Same recording",
+      "all its windows stay on one side of the test"
+     ]
+    ]
+   },
+   {
+    "id": "scale",
+    "n": "One scale",
+    "s": "scale",
+    "w": "Different sensors and gains are made comparable.",
+    "y": "Before learning.",
+    "old": "Each value divided by its maximum.",
+    "new": "Mean and scatter of the healthy machine, or of the training data only.",
+    "u": "flow-clean",
+    "i": [
+     [
+      "Standard scale",
+      "mean 0, scatter 1"
+     ],
+     [
+      "Healthy scale",
+      "how many steps away from normal?"
+     ],
+     [
+      "Each window alone",
+      "the size of the vibration is lost"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "transform",
+  "n": "Another view",
+  "s": "transform",
+  "q": "From which side is the fault easiest to see?",
+  "w": "The same window is drawn in another way. Nothing new comes in, but the fault steps out of the crowd.",
+  "a": "One clean window",
+  "b": "A spectrum, a map or several parts",
+  "d": "Each view has settings, and each setting can hide the fault.",
+  "p": "signal",
+  "u": "signals-map",
+  "c": [
+   {
+    "id": "time",
+    "n": "Waveform",
+    "s": "compare",
+    "w": "The signal over time, as it was recorded.",
+    "y": "Look here first, always.",
+    "old": "Paper behind a moving pen.",
+    "new": "Averages over a whole life, each window one point.",
+    "u": "features-statistical",
+    "i": [
+     [
+      "Shape of one hit",
+      "how fast does it rise and ring out?"
+     ],
+     [
+      "Distance of hits",
+      "gives the fault frequency by hand"
+     ]
+    ]
+   },
+   {
+    "id": "spectrum",
+    "n": "Spectrum",
+    "s": "spectrum",
+    "w": "The signal is sorted by frequency.",
+    "y": "Unbalance, misalignment, gear mesh.",
+    "old": "Filter by filter, by hand.",
+    "new": "The fast Fourier transform (1965) gives all lines at once.",
+    "u": "signals-fourier",
+    "i": [
+     [
+      "Lines",
+      "turning parts"
+     ],
+     [
+      "Lines beside a line",
+      "one part changes the force of another"
+     ],
+     [
+      "Raised floor",
+      "friction, flow, late damage"
+     ]
+    ]
+   },
+   {
+    "id": "envelope",
+    "n": "Envelope",
+    "s": "envelope",
+    "w": "Only the outline of the ringing is kept, then its rhythm is measured.",
+    "y": "Bearings with pits and spalls.",
+    "old": "The band was chosen by experience.",
+    "new": "The band is found by a rule (kurtogram, 2007).",
+    "u": "signals-envelope",
+    "i": [
+     [
+      "Choose a band",
+      "where the housing rings"
+     ],
+     [
+      "Take the outline",
+      "Hilbert transform"
+     ],
+     [
+      "Spectrum of the outline",
+      "lines at the fault frequency"
+     ]
+    ]
+   },
+   {
+    "id": "tf",
+    "n": "Map of time and frequency",
+    "s": "map",
+    "w": "When does which frequency appear?",
+    "y": "Starting, stopping, changing load.",
+    "old": "One window length for everything.",
+    "new": "Sharper maps that move energy to its place.",
+    "u": "signals-time-frequency",
+    "i": [
+     [
+      "Short-time Fourier",
+      "one window length"
+     ],
+     [
+      "Wigner-Ville",
+      "sharp, but with ghost lines"
+     ],
+     [
+      "Squeezed maps",
+      "energy is moved to the true line"
+     ]
+    ]
+   },
+   {
+    "id": "wavelet",
+    "n": "Wavelets",
+    "s": "wavelet",
+    "w": "Short windows for high frequencies, long ones for low.",
+    "y": "Single hits and steady tones in one signal.",
+    "old": "A wavelet chosen from a list.",
+    "new": "A wavelet fitted to the signal, or learned by a network.",
+    "u": "signals-wavelet",
+    "i": [
+     [
+      "Continuous",
+      "a fine map"
+     ],
+     [
+      "Discrete",
+      "halves the band again and again"
+     ],
+     [
+      "Packets",
+      "divides also the upper half"
+     ]
+    ]
+   },
+   {
+    "id": "modes",
+    "n": "Mode decomposition",
+    "s": "modes",
+    "w": "The signal itself decides into which parts it falls.",
+    "y": "Several parts sound together.",
+    "old": "Parts found one after the other (EMD, 1998).",
+    "new": "All parts found together (VMD, 2014).",
+    "u": "signals-decomposition",
+    "i": [
+     [
+      "Empirical (EMD)",
+      "from peaks and valleys"
+     ],
+     [
+      "Variational (VMD)",
+      "each part gets its own band"
+     ],
+     [
+      "Singular spectrum",
+      "strong patterns first"
+     ]
+    ]
+   },
+   {
+    "id": "cyclic",
+    "n": "Repetition map",
+    "s": "cyclic",
+    "w": "Which frequency band comes back in which rhythm?",
+    "y": "Bearing noise that is random but regular.",
+    "old": "Seen as pure noise.",
+    "new": "An old theory, now quick enough for daily use.",
+    "u": "signals-map",
+    "i": [
+     [
+      "Spectral correlation",
+      "band on one side, rhythm on the other"
+     ],
+     [
+      "Spectral coherence",
+      "the same, without the size"
+     ],
+     [
+      "Squared envelope spectrum",
+      "the short way"
+     ]
+    ]
+   },
+   {
+    "id": "average",
+    "n": "Average over the turns",
+    "s": "average",
+    "w": "Many turns are laid over each other.",
+    "y": "One gear among many.",
+    "old": "Needs a pulse from the shaft.",
+    "new": "The pulse is replaced by the signal itself.",
+    "u": "signals-order-tracking",
+    "i": [
+     [
+      "One gear",
+      "only its teeth remain"
+     ],
+     [
+      "Rest signal",
+      "take the normal teeth away, see the crack"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "extract",
+  "n": "Feature extraction",
+  "s": "extract",
+  "q": "Which numbers describe the condition?",
+  "w": "Each window becomes a few numbers. A good number moves with the damage and not with speed or load.",
+  "a": "One window with thousands of samples",
+  "b": "One row with a few dozen numbers",
+  "d": "A number that follows the load looks like a fault.",
+  "p": "features",
+  "u": "flow-extract",
+  "c": [
+   {
+    "id": "time",
+    "n": "Time",
+    "s": "level:peak",
+    "w": "The waveform itself: how large, which shape, how quick?",
+    "y": "First look on any machine. Needs no settings.",
+    "old": "The level alone.",
+    "new": "Shape numbers for early knocks, compared with the healthy life of the same machine.",
+    "u": "features-statistical",
+    "g": [
+     {
+      "n": "Size",
+      "w": "How large is the vibration? Grows with damage, but also with load and speed.",
+      "s": "level",
+      "f": [
+       "rms",
+       "mav",
+       "sra",
+       "peak",
+       "p2p",
+       "tke"
+      ]
+     },
+     {
+      "n": "Shape",
+      "w": "Are there rare large hits? Most have no unit, so they react less to load.",
+      "s": "histogram",
+      "f": [
+       "kurt",
+       "skew",
+       "crest",
+       "shape",
+       "impulse",
+       "clear",
+       "m6",
+       "lkurt",
+       "hent",
+       "tkk",
+       "jerk"
+      ]
+     },
+     {
+      "n": "Speed of change",
+      "w": "How fast does the signal move up and down?",
+      "s": "steps",
+      "f": [
+       "zcr",
+       "mob",
+       "comp",
+       "wl",
+       "ssc",
+       "wamp"
+      ]
+     },
+     {
+      "n": "Prediction models",
+      "w": "How well can the next sample be guessed from the last ones?",
+      "s": "guess",
+      "f": [
+       "ar1",
+       "ar2",
+       "ar4",
+       "arv",
+       "arr",
+       "medk"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "freq",
+    "n": "Frequency",
+    "s": "spectrum",
+    "w": "Where does the energy sit, and how far does it spread?",
+    "y": "Unbalance, gears, and late damage that fills the floor.",
+    "old": "The height of a few lines, read by hand.",
+    "new": "Numbers for the form of the whole spectrum.",
+    "u": "features-frequency",
+    "g": [
+     {
+      "n": "Position and width",
+      "w": "Where is the centre of the spectrum, and how far does it spread?",
+      "s": "centre",
+      "f": [
+       "fc",
+       "rmsf",
+       "stdf",
+       "fmed",
+       "roll",
+       "fpk"
+      ]
+     },
+     {
+      "n": "Energy in bands",
+      "w": "How much of the energy is low, how much is high?",
+      "s": "bands",
+      "f": [
+       "low",
+       "high",
+       "bent"
+      ]
+     },
+     {
+      "n": "Shape of the spectrum",
+      "w": "A few sharp lines, or a flat floor?",
+      "s": "sharp",
+      "f": [
+       "sk4",
+       "flat",
+       "scr",
+       "ssk",
+       "sslope",
+       "se"
+      ]
+     },
+     {
+      "n": "Cepstrum",
+      "w": "Is there a pattern inside the spectrum, such as sidebands?",
+      "s": "comb",
+      "f": [
+       "cepo",
+       "cepi",
+       "mf1",
+       "mf2",
+       "mf3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "tf",
+    "n": "Mixed: time and frequency",
+    "s": "map",
+    "w": "When does which frequency appear?",
+    "y": "Changing speed, single hits, starts and stops.",
+    "old": "A map for the eye.",
+    "new": "The map becomes numbers, or a picture for a network.",
+    "u": "features-timefreq",
+    "g": [
+     {
+      "n": "Energy on the map",
+      "w": "Is the energy spread out, or in few cells?",
+      "s": "map",
+      "f": [
+       "tfren",
+       "tfent",
+       "tfflat",
+       "tfconc",
+       "tfsv",
+       "wvd"
+      ]
+     },
+     {
+      "n": "Movement on the map",
+      "w": "How does the spectrum change from moment to moment?",
+      "s": "ridge",
+      "f": [
+       "tfflux",
+       "tmk",
+       "cstd",
+       "ifm",
+       "ifs",
+       "ridge"
+      ]
+     },
+     {
+      "n": "Bands that come in hits",
+      "w": "Which band carries the impacts?",
+      "s": "map:hits",
+      "f": [
+       "skmax",
+       "skf",
+       "kgmax",
+       "kgf"
+      ]
+     },
+     {
+      "n": "Wavelets",
+      "w": "Energy in bands with short windows at high frequency.",
+      "s": "wavelet",
+      "f": [
+       "wp1",
+       "wp2",
+       "wp3",
+       "wp4",
+       "wp5",
+       "wp6",
+       "wp7",
+       "wp8",
+       "wpent",
+       "wpk",
+       "cwte"
+      ]
+     },
+     {
+      "n": "Adaptive decompositions",
+      "w": "Bands that the signal chooses itself: EMD, VMD, Hilbert.",
+      "s": "modes",
+      "f": [
+       "imfe",
+       "imfent",
+       "hms",
+       "vmdc"
+      ]
+     },
+     {
+      "n": "The map as a picture",
+      "w": "Texture measures from photography.",
+      "s": "texture",
+      "f": [
+       "glc",
+       "glh",
+       "lbp",
+       "gaf",
+       "recp"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "repeat",
+    "n": "Repetition and fault lines",
+    "s": "lines",
+    "w": "Does something come back at the rate of a damaged part?",
+    "y": "To name the damaged part of a bearing.",
+    "old": "One line in the spectrum of the outline.",
+    "new": "Rhythm and band searched together, also with a little slip.",
+    "u": "features-envelope",
+    "g": [
+     {
+      "n": "Lines at fault frequencies",
+      "w": "Height of the lines that the geometry predicts. They name the damaged part.",
+      "s": "lines",
+      "f": [
+       "bpfo",
+       "bpfi",
+       "hio",
+       "sbi",
+       "shaft",
+       "otbw",
+       "ses",
+       "ies"
+      ]
+     },
+     {
+      "n": "Repetition",
+      "w": "Does the signal look the same one fault period later?",
+      "s": "repeat",
+      "f": [
+       "cyo",
+       "cyi",
+       "aco",
+       "aci",
+       "cko",
+       "cki",
+       "hnr"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sparse",
+    "n": "Sparsity",
+    "s": "sparse",
+    "w": "Is the energy in few short moments, or everywhere?",
+    "y": "Early hits, when the geometry of the bearing is not known.",
+    "old": "Kurtosis, which one false spike can fool.",
+    "new": "Shares of energy (Gini, Hoyer) that ask for many hits. They also choose the best band.",
+    "u": "features-envelope",
+    "g": [
+     {
+      "n": "Unequal shares",
+      "w": "How much of the energy belongs to the few largest values?",
+      "s": "sparse",
+      "f": [
+       "gini",
+       "hoyer"
+      ]
+     },
+     {
+      "n": "Peaks against the mean",
+      "w": "Compares strong moments of the outline with quiet ones.",
+      "s": "level:peak",
+      "f": [
+       "ek",
+       "l2l1",
+       "smooth"
+      ]
+     },
+     {
+      "n": "Distance from pure noise",
+      "w": "Energy of the outline that is not spread evenly.",
+      "s": "histogram",
+      "f": [
+       "neg",
+       "nes"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "complex",
+    "n": "Complexity",
+    "s": "patterns",
+    "w": "How hard is it to say what comes next?",
+    "y": "Compare states without geometry, also at changing load.",
+    "old": "One number at one time scale (1991 and later).",
+    "new": "Several scales, bands and sensors together. Tests show that the settings matter as much as the kind.",
+    "u": "features-entropy",
+    "g": [
+     {
+      "n": "Entropy that counts order patterns",
+      "w": "Only up and down matters, or almost only.",
+      "s": "patterns",
+      "f": [
+       "pe",
+       "wpe",
+       "aape",
+       "incr",
+       "slopeen",
+       "bubble"
+      ]
+     },
+     {
+      "n": "Entropy that counts repetitions",
+      "w": "How often does a piece of the signal come back?",
+      "s": "match",
+      "f": [
+       "ae",
+       "sampen",
+       "fuzz",
+       "distr"
+      ]
+     },
+     {
+      "n": "Entropy that counts classes",
+      "w": "Amplitudes become symbols, symbols become patterns.",
+      "s": "symbols",
+      "f": [
+       "de",
+       "fde",
+       "rde",
+       "sde",
+       "lzc"
+      ]
+     },
+     {
+      "n": "Other views of disorder",
+      "w": "Angles, phases, distances between peaks, basic waves.",
+      "s": "angles",
+      "f": [
+       "dive",
+       "phen",
+       "aten",
+       "ssa"
+      ]
+     },
+     {
+      "n": "Multiscale",
+      "w": "Any of these entropies, at growing time scales.",
+      "s": "scales",
+      "f": [
+       "mse",
+       "mfe",
+       "mpe",
+       "mde",
+       "cmse",
+       "rcmde"
+      ]
+     },
+     {
+      "n": "Hierarchical",
+      "w": "Any of these entropies, in a tree of low and high bands.",
+      "s": "tree",
+      "f": [
+       "hse",
+       "hifz",
+       "hpe",
+       "hdl",
+       "hdh"
+      ]
+     },
+     {
+      "n": "Multivariate",
+      "w": "Any of these entropies, over several sensors together.",
+      "s": "channels",
+      "f": [
+       "mvse",
+       "mvfe",
+       "mvpe",
+       "mvde"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chaos",
+    "n": "Fractals, chaos and networks",
+    "s": "fractal",
+    "w": "How rough is the curve, and does the machine come back to earlier states?",
+    "y": "Nonlinear behaviour: rub, looseness, clearance.",
+    "old": "One dimension for the whole curve.",
+    "new": "The signal becomes a network, and its form is measured.",
+    "u": "features-fractal",
+    "g": [
+     {
+      "n": "Fractals",
+      "w": "How rough is the curve, and is it equally rough at every zoom?",
+      "s": "fractal",
+      "f": [
+       "hfd",
+       "kfd",
+       "pfd",
+       "hurst",
+       "dfa",
+       "mfd"
+      ]
+     },
+     {
+      "n": "Chaos and recurrence",
+      "w": "Does the system return to earlier states?",
+      "s": "phase",
+      "f": [
+       "corrd",
+       "lle",
+       "rr",
+       "rdet",
+       "lam"
+      ]
+     },
+     {
+      "n": "Networks and topology",
+      "w": "The signal becomes a network or a shape, and its form is measured.",
+      "s": "network",
+      "f": [
+       "vg",
+       "hvg",
+       "optn",
+       "topo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "machine",
+    "n": "For one kind of machine",
+    "s": "gears",
+    "w": "What does just this machine need?",
+    "y": "The kind of machine is known.",
+    "old": "Made by hand for gears since the 1970s.",
+    "new": "The same idea for current, oil and sound.",
+    "u": "features-machine",
+    "g": [
+     {
+      "n": "Gears",
+      "w": "Calculated from a signal averaged over the turns of one gear.",
+      "s": "gears",
+      "f": [
+       "fm0",
+       "fm4",
+       "m6a",
+       "m8a",
+       "na4",
+       "na4s",
+       "nb4",
+       "er",
+       "eop",
+       "slf",
+       "ser",
+       "sidx",
+       "g2",
+       "dam",
+       "resk"
+      ]
+     },
+     {
+      "n": "Electric motors",
+      "w": "From the current or the stray field.",
+      "s": "motor",
+      "f": [
+       "mcsa",
+       "ecc",
+       "park",
+       "nsq",
+       "thd",
+       "cbear",
+       "flux"
+      ]
+     },
+     {
+      "n": "Shafts and rotors",
+      "w": "From two displacement probes at the shaft.",
+      "s": "orbit",
+      "f": [
+       "x1",
+       "x2",
+       "x05",
+       "ell",
+       "fsp",
+       "scl"
+      ]
+     },
+     {
+      "n": "Speed and angle",
+      "w": "From an encoder.",
+      "s": "encoder",
+      "f": [
+       "te",
+       "ias",
+       "tors"
+      ]
+     },
+     {
+      "n": "Acoustic emission",
+      "w": "From very high frequencies, for the first tiny cracks.",
+      "s": "tick",
+      "f": [
+       "aeh",
+       "aer",
+       "aee",
+       "aed",
+       "hfe"
+      ]
+     },
+     {
+      "n": "Temperature, oil and power",
+      "w": "Slow values from the control system or the oil laboratory.",
+      "s": "thermometer",
+      "f": [
+       "tempd",
+       "pcr",
+       "debris",
+       "visc",
+       "efft",
+       "spm",
+       "thermo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "learned",
+    "n": "Learned from data",
+    "s": "net",
+    "w": "Can a program find the numbers itself?",
+    "y": "Much data, no good idea for a feature.",
+    "old": "Main axes of the data (PCA).",
+    "new": "Networks trained on signals without names, then used for many tasks.",
+    "u": "features-engineering",
+    "g": [
+     {
+      "n": "Statistics",
+      "w": "They learn what is normal and measure the distance from it.",
+      "s": "normal",
+      "f": [
+       "pcas",
+       "t2",
+       "spe"
+      ]
+     },
+     {
+      "n": "Neural networks",
+      "w": "Numbers from inside a trained network.",
+      "s": "net",
+      "f": [
+       "aer2",
+       "emb",
+       "ssl"
+      ]
+     },
+     {
+      "n": "Automatic libraries",
+      "w": "Hundreds of ready-made numbers at once.",
+      "s": "library",
+      "f": [
+       "c22",
+       "tsf",
+       "rock"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "select",
+  "n": "Feature selection",
+  "s": "select",
+  "q": "Which of these numbers are needed?",
+  "w": "Weak features and twins go. The few that stay are easier to learn, to explain and to check.",
+  "a": "Dozens of features",
+  "b": "Three to ten features",
+  "d": "Selecting with the test data makes every result too good.",
+  "p": "features",
+  "u": "flow-select",
+  "c": [
+   {
+    "id": "filter",
+    "n": "Rank one by one",
+    "s": "rank",
+    "w": "Each feature gets a mark for how well it separates the classes.",
+    "y": "First look, many features.",
+    "old": "Only the difference of the means.",
+    "new": "Marks that also see curved relations.",
+    "u": "features-selection",
+    "i": [
+     [
+      "Fisher score",
+      "distance of the groups by their width"
+     ],
+     [
+      "Mutual information",
+      "also finds curved relations"
+     ],
+     [
+      "ReliefF",
+      "compares near neighbours"
+     ],
+     [
+      "Monotony",
+      "for life prediction, does it only go up?"
+     ]
+    ]
+   },
+   {
+    "id": "wrapper",
+    "n": "Try sets with the model",
+    "s": "wrapper",
+    "w": "Sets of features are tested with the real classifier.",
+    "y": "Few features, enough time.",
+    "old": "Add the best, one after the other.",
+    "new": "Search by evolution or swarms. Many of them find the same set.",
+    "u": "features-selection",
+    "i": [
+     [
+      "Forward",
+      "start with none, add the best"
+     ],
+     [
+      "Backward",
+      "start with all, drop the worst"
+     ],
+     [
+      "Search by evolution",
+      "mix good sets"
+     ]
+    ]
+   },
+   {
+    "id": "embedded",
+    "n": "The model chooses",
+    "s": "dtree",
+    "w": "While it learns, the model finds out what it needs.",
+    "y": "Many features, little time.",
+    "old": "A single tree.",
+    "new": "Forests, and weights that are pulled to zero.",
+    "u": "features-selection",
+    "i": [
+     [
+      "Forest",
+      "which features are asked most?"
+     ],
+     [
+      "Lasso",
+      "weights of useless features become zero"
+     ],
+     [
+      "Attention",
+      "a network weighs its inputs"
+     ]
+    ]
+   },
+   {
+    "id": "twins",
+    "n": "Remove twins",
+    "s": "twins",
+    "w": "Two features that say the same count as one.",
+    "y": "Always, after the ranking.",
+    "old": "Look at the table of correlations.",
+    "new": "Relevance and redundancy in one mark (mRMR, 2005).",
+    "u": "flow-select",
+    "i": [
+     [
+      "Correlation above 0.9",
+      "keep the better one"
+     ],
+     [
+      "mRMR",
+      "much about the fault, little in common"
+     ]
+    ]
+   },
+   {
+    "id": "reduce",
+    "n": "Press together",
+    "s": "squash",
+    "w": "Many features become a few new ones.",
+    "y": "Pictures of the data, very many features.",
+    "old": "Straight axes only (PCA).",
+    "new": "Curved maps and networks.",
+    "u": "features-selection",
+    "i": [
+     [
+      "PCA",
+      "directions with the largest scatter"
+     ],
+     [
+      "LDA",
+      "directions that separate the classes"
+     ],
+     [
+      "Autoencoder",
+      "a network with a narrow middle"
+     ],
+     [
+      "t-SNE and UMAP",
+      "for the eye, not for the classifier"
+     ]
+    ]
+   },
+   {
+    "id": "fusion",
+    "n": "Join several sensors",
+    "s": "join",
+    "w": "Features of several sensors stand side by side or are mixed.",
+    "y": "One sensor is not enough.",
+    "old": "All in one long row.",
+    "new": "Weights that change with the state of each sensor.",
+    "u": "multi-fusion",
+    "i": [
+     [
+      "Side by side",
+      "simple, long rows"
+     ],
+     [
+      "Weighted",
+      "the better sensor counts more"
+     ],
+     [
+      "Missing sensor",
+      "rebuild it, or go on without it"
+     ]
+    ]
+   },
+   {
+    "id": "share",
+    "n": "Who did the work?",
+    "s": "shares",
+    "w": "The share of each feature in the decision is measured.",
+    "y": "Before you trust the choice.",
+    "old": "Remove one feature and see.",
+    "new": "Fair shares from game theory (Shapley values).",
+    "u": "ai-explainable",
+    "i": [
+     [
+      "Leave one out",
+      "how much is lost?"
+     ],
+     [
+      "Shapley",
+      "average over all orders"
+     ],
+     [
+      "Stable choice",
+      "the same features on another machine?"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "decide",
+  "n": "Diagnosis",
+  "s": "decide",
+  "q": "Healthy or not, and what is damaged?",
+  "w": "A rule or a learned model turns the row into an answer, with a probability.",
+  "a": "A few chosen numbers",
+  "b": "A state with a probability",
+  "d": "A model always answers, also when it has never seen such a fault.",
+  "p": "deep",
+  "u": "learning-pattern",
+  "c": [
+   {
+    "id": "rule",
+    "n": "Limits and rules",
+    "s": "limit",
+    "w": "Above a line there is an alarm.",
+    "y": "Always as the first line of defence.",
+    "old": "One limit for all machines of a kind.",
+    "new": "Limits that follow load and speed.",
+    "u": "smart-overview",
+    "i": [
+     [
+      "Fixed limit",
+      "from a standard"
+     ],
+     [
+      "Own limit",
+      "from this machine when it was healthy"
+     ],
+     [
+      "Trend",
+      "how fast does it grow?"
+     ]
+    ]
+   },
+   {
+    "id": "normal",
+    "n": "Only healthy data",
+    "s": "normal",
+    "w": "The model learns what is normal and reports what is far away.",
+    "y": "New machines without any fault yet.",
+    "old": "Distance from the mean.",
+    "new": "Networks that rebuild healthy signals and fail with sick ones.",
+    "u": "learning-machine-learning",
+    "i": [
+     [
+      "Distance",
+      "how far from the healthy cloud?"
+     ],
+     [
+      "One-class model",
+      "a border around the normal"
+     ],
+     [
+      "Autoencoder",
+      "large error means unknown"
+     ]
+    ]
+   },
+   {
+    "id": "classic",
+    "n": "Classical classifiers",
+    "s": "clouds",
+    "w": "A border between groups of points.",
+    "y": "Small data, good features.",
+    "old": "One straight line.",
+    "new": "Many trees, or curved borders.",
+    "u": "learning-machine-learning",
+    "i": [
+     [
+      "Nearest neighbours",
+      "who is similar?"
+     ],
+     [
+      "Support vector machine",
+      "widest gap between groups"
+     ],
+     [
+      "Random forest",
+      "many trees vote"
+     ]
+    ]
+   },
+   {
+    "id": "deep",
+    "n": "Deep networks",
+    "s": "net",
+    "w": "The network finds its own features in the raw signal.",
+    "y": "Much data from many machines.",
+    "old": "A person builds the features.",
+    "new": "Networks trained first on signals without names.",
+    "u": "learning-deep-learning",
+    "i": [
+     [
+      "Convolution",
+      "short patterns"
+     ],
+     [
+      "Recurrent",
+      "order in time"
+     ],
+     [
+      "Transformer",
+      "every piece looks at every other"
+     ],
+     [
+      "Graph network",
+      "relations between sensors or samples"
+     ]
+    ]
+   },
+   {
+    "id": "transfer",
+    "n": "To a new machine",
+    "s": "bridge",
+    "w": "Knowledge from one machine is carried to another.",
+    "y": "Labels exist only in the laboratory.",
+    "old": "Train again from the beginning.",
+    "new": "Several sources, and a target that nobody has seen.",
+    "u": "learning-transfer",
+    "i": [
+     [
+      "Same machine, new load",
+      "the easy case"
+     ],
+     [
+      "Another machine, without labels",
+      "match the clouds"
+     ],
+     [
+      "Unknown faults",
+      "say \"I do not know this\""
+     ]
+    ]
+   },
+   {
+    "id": "physics",
+    "n": "Physics and knowledge",
+    "s": "physics",
+    "w": "Formulas and experience help the network.",
+    "y": "Little data, need for reasons.",
+    "old": "A model or a network.",
+    "new": "Both in one: the network must follow the formula.",
+    "u": "agents-newest",
+    "i": [
+     [
+      "Fault frequencies",
+      "built into the network"
+     ],
+     [
+      "Twin",
+      "compare the machine with its model"
+     ],
+     [
+      "Language model",
+      "reads manuals and explains"
+     ]
+    ]
+   },
+   {
+    "id": "where",
+    "n": "Where, and how large?",
+    "s": "target",
+    "w": "After \"sick\" comes the place and the size.",
+    "y": "Before the repair is planned.",
+    "old": "Only the name of the fault.",
+    "new": "Size in millimetres, place on the ring.",
+    "u": "learning-pattern",
+    "i": [
+     [
+      "Place",
+      "outer ring, inner ring, ball, tooth"
+     ],
+     [
+      "Size",
+      "small, middle, large, or a number"
+     ],
+     [
+      "Two faults together",
+      "the hard case"
+     ]
+    ]
+   },
+   {
+    "id": "votes",
+    "n": "Several votes",
+    "s": "votes",
+    "w": "Several models or sensors decide together.",
+    "y": "High cost of a wrong alarm.",
+    "old": "The majority wins.",
+    "new": "Each vote counts by how sure it is.",
+    "u": "learning-machine-learning",
+    "i": [
+     [
+      "Majority",
+      "one model, one vote"
+     ],
+     [
+      "Weighted",
+      "good models count more"
+     ],
+     [
+      "Evidence theory",
+      "also counts doubt"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "check",
+  "n": "Fair test",
+  "s": "check",
+  "q": "Would it also work on a machine that it has never seen?",
+  "w": "The model is tested with machines that were not used for training. Only this number counts.",
+  "a": "A trained model",
+  "b": "An honest number with its scatter",
+  "d": "Windows of one recording on both sides give 99 percent for nothing.",
+  "p": "honest",
+  "u": "learning-evaluation",
+  "c": [
+   {
+    "id": "split",
+    "n": "Split the data",
+    "s": "boxes",
+    "w": "Training and test must not know each other.",
+    "y": "Before anything else.",
+    "old": "Windows mixed at random.",
+    "new": "Whole bearings or machines are kept apart.",
+    "u": "learning-evaluation",
+    "i": [
+     [
+      "By bearing or machine",
+      "the honest way"
+     ],
+     [
+      "By load",
+      "tests a new condition"
+     ],
+     [
+      "By time",
+      "train on the past, test on the future"
+     ]
+    ]
+   },
+   {
+    "id": "measure",
+    "n": "Count the errors",
+    "s": "matrix",
+    "w": "How many alarms were wrong, how many faults were missed?",
+    "y": "Always more than one number.",
+    "old": "Only accuracy.",
+    "new": "F1 for every class, false alarms for each month.",
+    "u": "learning-metrics",
+    "i": [
+     [
+      "Accuracy",
+      "misleading if faults are rare"
+     ],
+     [
+      "Recall",
+      "how many faults were found?"
+     ],
+     [
+      "Precision",
+      "how many alarms were right?"
+     ],
+     [
+      "F1",
+      "both in one number"
+     ]
+    ]
+   },
+   {
+    "id": "stress",
+    "n": "Make it harder",
+    "s": "stress",
+    "w": "Noise, new speed and missing sensors are added on purpose.",
+    "y": "Before it goes to a plant.",
+    "old": "One test at one condition.",
+    "new": "A curve: how does it fall with more noise?",
+    "u": "params-design",
+    "i": [
+     [
+      "Noise",
+      "from quiet to as loud as the signal"
+     ],
+     [
+      "New speed and load",
+      "outside of the training"
+     ],
+     [
+      "Lost sensor",
+      "does it still answer?"
+     ]
+    ]
+   },
+   {
+    "id": "rival",
+    "n": "Compare and take away",
+    "s": "podium",
+    "w": "Against a simple method, and without each new piece.",
+    "y": "In every paper.",
+    "old": "Compared with old methods without tuning.",
+    "new": "Equal effort for all, open code.",
+    "u": "learning-comparison",
+    "i": [
+     [
+      "Baseline",
+      "three features and a small model"
+     ],
+     [
+      "Ablation",
+      "remove one new piece at a time"
+     ],
+     [
+      "Several runs",
+      "mean and scatter"
+     ]
+    ]
+   },
+   {
+    "id": "explain",
+    "n": "Look for the reason",
+    "s": "lens",
+    "w": "Which part of the signal made the decision?",
+    "y": "When people must trust it.",
+    "old": "The network is a black box.",
+    "new": "Pictures of where the network looked, checked with physics.",
+    "u": "ai-explainable",
+    "i": [
+     [
+      "Heat map",
+      "important moments"
+     ],
+     [
+      "Check with physics",
+      "does it look at the fault frequency?"
+     ],
+     [
+      "Wrong reasons",
+      "it may have learned the sensor"
+     ]
+    ]
+   },
+   {
+    "id": "sure",
+    "n": "How sure is it?",
+    "s": "range",
+    "w": "Each answer gets a range or a probability that can be trusted.",
+    "y": "Costly decisions.",
+    "old": "One answer, no doubt.",
+    "new": "Ranges with a promised share of hits.",
+    "u": "prognosis-uncertainty",
+    "i": [
+     [
+      "Calibration",
+      "80 percent sure means right in 8 of 10 cases"
+     ],
+     [
+      "Several networks",
+      "do they agree?"
+     ],
+     [
+      "Unknown data",
+      "notice them"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "life",
+  "n": "Life and action",
+  "s": "life",
+  "q": "How long can it still run, and what do we do?",
+  "w": "The state is followed over time. Then somebody plans the repair, and the result teaches the program.",
+  "a": "States of many days",
+  "b": "A date for the repair",
+  "d": "One single value is no trend.",
+  "p": "life",
+  "u": "prognosis-overview",
+  "c": [
+   {
+    "id": "health",
+    "n": "Health curve",
+    "s": "growth",
+    "w": "One number that only goes down or up while the machine wears.",
+    "y": "From the first day on.",
+    "old": "The level of the vibration.",
+    "new": "A number built from many features, sometimes by a network.",
+    "u": "prognosis-indicator",
+    "i": [
+     [
+      "From one feature",
+      "easy to explain"
+     ],
+     [
+      "From many",
+      "distance from the healthy state"
+     ],
+     [
+      "Good curve",
+      "goes one way, little scatter"
+     ]
+    ]
+   },
+   {
+    "id": "rul",
+    "n": "Remaining life",
+    "s": "range",
+    "w": "How many hours until the limit?",
+    "y": "Damage is found and grows.",
+    "old": "The mean life from a catalogue.",
+    "new": "A forecast for this machine, with a range.",
+    "u": "prognosis-rul",
+    "i": [
+     [
+      "Growth law",
+      "from crack mechanics"
+     ],
+     [
+      "Similar machines",
+      "how did they end?"
+     ],
+     [
+      "Networks",
+      "learn from complete lives"
+     ]
+    ]
+   },
+   {
+    "id": "plan",
+    "n": "Plan the repair",
+    "s": "calendar",
+    "w": "The best day is not the first and not the last.",
+    "y": "Whenever repair costs less than failure.",
+    "old": "Repair after failure, or by calendar.",
+    "new": "The forecast chooses the day, with parts and people.",
+    "u": "smart-overview",
+    "i": [
+     [
+      "Cost of a stop",
+      "against the cost of a new part"
+     ],
+     [
+      "Next planned stop",
+      "can it wait so long?"
+     ],
+     [
+      "Spare parts",
+      "order in time"
+     ]
+    ]
+   },
+   {
+    "id": "learn",
+    "n": "Learn from it",
+    "s": "cycle",
+    "w": "The opened machine shows whether the diagnosis was right.",
+    "y": "After every repair.",
+    "old": "The result stayed in a drawer.",
+    "new": "Each result improves the model.",
+    "u": "smart-overview",
+    "i": [
+     [
+      "Photo and note",
+      "what was really damaged?"
+     ],
+     [
+      "Wrong alarm",
+      "also a lesson"
+     ],
+     [
+      "Changed machine",
+      "learn normal again"
+     ]
+    ]
+   }
+  ]
+ }
+]
