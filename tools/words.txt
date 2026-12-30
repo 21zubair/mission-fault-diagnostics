@@ -125,6 +125,7 @@ azami
 baat
 backprop
 backpropagation
+badbot
 ballonets
 ballspall
 bandpass
@@ -292,6 +293,7 @@ comp
 compchemeng
 compeleceng
 compind
+componenti
 comput
 compwheel
 concat
@@ -446,6 +448,7 @@ electrochemiluminescence
 electrohydraulic
 electrolyser
 elif
+elliptische
 embrittlement
 emotor
 enciclopedia
@@ -553,6 +556,7 @@ fract
 frai
 fraope
 frbu
+freehire
 freq
 frontbrg
 frrz
@@ -563,6 +567,7 @@ fstf
 ftable
 fuelpump
 funder
+funders
 fura
 futureload
 fuzzify
@@ -606,6 +611,7 @@ ghatre
 gini
 gira
 github
+globalsouthopportunities
 glowacz
 gnnstep
 gotovo
@@ -927,6 +933,7 @@ jmsi
 jmsy
 jmtm
 joblib
+jobsearch
 jobtech
 joease
 jors
@@ -1367,6 +1374,7 @@ pfeat
 pgmpy
 phasei
 phasor
+phdfinder
 pheat
 phen
 phir
@@ -1415,6 +1423,7 @@ poprobuy
 poryadke
 poryang
 posmotrim
+postdocs
 posto
 ppin
 prediktivt

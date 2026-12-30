@@ -1,0 +1,61 @@
+/* Draws the wheel of parts: 28 parts in a circle, eight ways around the chosen part, and the branch of one way around that. The same links stand beside it as text.
+   Data: wheelbook.js and data/components.json. Pictures: hangar/thumbs. */
+(function () {
+  'use strict';
+  const B = window.WheelBook, NS = 'http://www.w3.org/2000/svg', calm = matchMedia('(prefers-reduced-motion:reduce)'), WIDE = 700;
+  const ICON = { design: 'M12 3l8 4.5v9L12 21l-8-4.500v-9zM12 12l8-4.500M12 12v9M12 12L4 7.500', function: 'M12 8.500a3.500 3.500 0 1 0 0 7a3.500 3.500 0 1 0 0-7M12 3v3M12 18v3M3 12h3M18 12h3M5.600 5.600l2.200 2.200M16.200 16.200l2.200 2.200M5.600 18.400l2.200-2.200M16.200 7.800l2.200-2.200', kinds: 'M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4', making: 'M3 21V11l5 3.500V11l5 3.500V11l5 3.500V4h3v17zM7 17.500h1M12 17.500h1M17 17.500h1', use: 'M12 21c-5-5.500-7-8.500-7-11.500a7 7 0 0 1 14 0c0 3-2 6-7 11.500zM12 7a2.500 2.500 0 1 0 0 5a2.500 2.500 0 1 0 0-5', fault: 'M10.500 4a6.500 6.500 0 1 0 0 13a6.500 6.500 0 1 0 0-13M15.300 15.300L21 21M7 10.500h2l1.200-3l1.600 5.500l1-2.500h1.400', health: 'M12 20C5 15 3 12 3 8.700A4.700 4.700 0 0 1 12 7a4.700 4.700 0 0 1 9 1.700C21 12 19 15 12 20zM6.500 11.500h3l1.500-2.800l2 5l1.500-2.200h3', data: 'M5 4h9l5 5v11H5zM14 4v5h5M8.500 16.500v-3M12 16.500v-6M15.500 16.500v-4.500' };
+  const icon = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[id]}"/></svg>`;
+  function mount(host, App, C) {
+    const el = Lab.el, esc = App.esc, parts = Object.fromEntries(C.components.map(c => [c.id, c])), fleet = Object.fromEntries((App.every || App.fleet.machines).map(m => [m.id, m.name])), name = id => fleet[id], count = App.fleet.machines.length;
+    const pic = id => `<span class="whi"><span class="wf" style="--t:url(${new URL(`hangar/thumbs/part-${id}.webp`, location.href)})" aria-hidden="true"></span></span>`;
+    let now = 'ball', way = 'fault', pinned = false, touched = false, wait = 0, L = [], view = null, fam = null, three = 0, built = 0;
+    const ring = el('div', { class: 'whr' }), side = el('div', { class: 'whs' }), lines = document.createElementNS(NS, 'svg'), mid = el('div', { class: 'whm' }), outer = el('div', { class: 'who', role: 'group', 'aria-label': 'Parts of machines. Choose one.' }), opts = el('div', { class: 'whp', role: 'group' }), leaves = el('div', { class: 'whl' });
+    lines.setAttribute('aria-hidden', 'true'); ring.append(lines, outer, mid, opts, leaves); host.append(ring, side);
+    const head = el('h3'), text = el('p'), box = el('div', { class: 'wh3 wv-stage wv-box' }), list = el('div', { class: 'whd' }), with_ = el('p', { class: 'whn' }); side.append(head, text, box, with_, list);
+
+    /* the picture beside the wheel is the real 3D model; it is loaded when the reader stays at a part */
+    const model = () => { clearTimeout(three); three = setTimeout(async () => { if (!host.isConnected || !seen) return; try { const { Viewer } = await import(new URL('hangar/viewer.js', location.href)); if (!host.isConnected) return; view ||= new Viewer(box, { name: i => (parts[now].pieces.find(p => p.id === i.id) || {}).name || i.id, labels: '', flat: true, bottom: 10 }); if (view.id !== 'part-' + now) view.load('part-' + now); } catch (e) { console.warn(e); box.hidden = true; } }, view ? 500 : 900); };
+    let seen = false; new IntersectionObserver(e => { seen = e.at(-1).isIntersecting; if (seen) model(); }).observe(host);
+
+    const link = (l, cls = '') => l.p ? `<button type="button" class="${cls}" data-part="${l.p}">${esc(l.t)}</button>` : `<a class="${cls}" href="${esc(l.u)}"${l.m ? ` data-m="${l.m}"` : ''}>${esc(l.t)}</a>`;
+    function panel() {
+      const c = parts[now]; head.textContent = c.name; text.textContent = c.text; with_.innerHTML = `Works together with ${B.P[now].near.map((x, i, A) => `<span><button type="button" data-part="${x}">${esc(B.P[x].short.toLowerCase())}</button>${i < A.length - 1 ? ',' : ''}</span>`).join(' ')}`;
+      list.innerHTML = L.map(w => `<details${w.id === way ? ' open' : ''} data-way="${w.id}"><summary>${icon(w.id)}<b>${esc(w.n)}</b></summary><p>${esc(w.q)}</p><${w.shape === 'chain' ? 'ol' : 'ul'}>${w.L.map(l => `<li>${link(l)}</li>`).join('')}</${w.shape === 'chain' ? 'ol' : 'ul'}></details>`).join('');
+      list.querySelectorAll('summary').forEach(s => s.addEventListener('click', e => { e.preventDefault(); touched = true; const id = s.parentNode.dataset.way; if (id === way && s.parentNode.open) { s.parentNode.open = false; return; } way = id; draw(); }));
+    }
+    /* positions are worked out in pixels, so the words keep their size when the wheel gets smaller */
+    const at = (n, a, r, W) => { n.style.left = (W / 2 + Math.cos(a) * r).toFixed(1) + 'px'; n.style.top = (W / 2 + Math.sin(a) * r).toFixed(1) + 'px'; }, line = (d, c) => { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); p.setAttribute('class', c); lines.append(p); return p; };
+    const TOP = -Math.PI / 2, ang = k => TOP + (k + .5) / 28 * 2 * Math.PI;
+    function draw() {
+      L = B.ways(parts[now], C.use, name, count); const W = ring.clientWidth, wide = W >= WIDE, h = W / 2; if (!W) return; ring.classList.toggle('slim', !wide); ring.style.height = W + 'px'; lines.setAttribute('viewBox', `0 0 ${W} ${W}`); lines.innerHTML = '<marker id="whto" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L6.500 4L1 7"/></marker>'; const P = (a, r) => [h + Math.cos(a) * r, h + Math.sin(a) * r].map(v => v.toFixed(1)).join(' ');
+      leaves.textContent = ''; panel(); if (built !== W) { outer.textContent = opts.textContent = ''; built = wide ? W : 0; }
+      if (!wide) { outer.textContent = opts.textContent = ''; return small(W, h, P); }
+      const R = h - 44, r1 = Math.max(104, h * .365), r2 = Math.max(196, h * .665); let k = 0;
+      B.FAMILY.forEach((f, i) => { const a = ang(k - .5) + .02, b = ang(k + f.p.length - .5) - .02, r = R - 43, big = b - a > Math.PI ? 1 : 0; line(`M${P(a, r)}A${r} ${r} 0 ${big} 1 ${P(b, r)}`, 'arc' + (f.p.includes(now) ? ' on' : '')); f.p.forEach(id => { let n = outer.children[k]; if (!n) { n = el('button', { type: 'button', class: 'whb', 'data-id': id, 'aria-label': parts[id].name + ', ' + f.n }); n.innerHTML = `${pic(id)}<i>${esc(B.P[id].short)}</i>`; at(n, ang(k), R, W); outer.append(n); } n.setAttribute('aria-pressed', id === now); n.tabIndex = id === now ? 0 : -1; n.classList.toggle('near', B.P[now].near.includes(id)); k++; }); });
+      const a0 = ang(B.ORDER.indexOf(now)); line(`M${P(a0, R - 38)}L${P(a0, 60)}`, 'stem'); B.P[now].near.forEach(x => { const b = ang(B.ORDER.indexOf(x)); line(`M${P(a0, R - 48)}Q${P((a0 + b) / 2, Math.abs(a0 - b) > Math.PI ? -r2 : r2 * .9)} ${P(b, R - 48)}`, 'near'); });
+      mid.innerHTML = `${pic(now)}<b>${esc(B.P[now].short)}</b>`; opts.setAttribute('aria-label', `Ways to go on from here: ${parts[now].name}`);
+      L.forEach((w, i) => { const a = TOP + i / 8 * 2 * Math.PI, n = opts.children[i] || opts.appendChild(el('button', { type: 'button', class: 'whw', 'data-way': w.id })); if (!n.firstChild) { n.innerHTML = `${icon(w.id)}<i>${esc(w.n)}</i>`; at(n, a, r1, W); } n.title = w.q; n.setAttribute('aria-pressed', w.id === way); line(`M${P(a, 56)}L${P(a, r1 - 38)}`, 'ray' + (w.id === way ? ' on' : '')); });
+      const i = L.findIndex(w => w.id === way), w = L[i], a = TOP + i / 8 * 2 * Math.PI, F = B.fan(a, w.L.length, r2, 130, 54), dy = Math.sin(F.at(-1)) - Math.sin(F[0]), back = Math.abs(dy) > .12 ? dy < 0 : Math.cos(F.at(-1)) < Math.cos(F[0]); if (back) F.reverse(); /* read from top to bottom, or from left to right */
+      F.forEach((b, j) => { const n = el('div', { class: 'whf' + (w.shape === 'chain' ? ' step' : '') }); n.innerHTML = (w.shape === 'chain' ? `<em>${j + 1}</em>` : '') + link(w.L[j]); at(n, b, r2, W); leaves.append(n); if (w.shape === 'tree') line(`M${P(a, r1 + 38)}Q${P(a, (r1 + r2) / 2 + 10)} ${P(b, r2 - 8)}`, 'twig'); else line(j ? `M${P(F[j - 1], r2)}A${r2} ${r2} 0 0 ${back ? 0 : 1} ${P(b, r2)}` : `M${P(a, r1 + 38)}Q${P(a, (r1 + r2) / 2)} ${P(b, r2 - 8)}`, 'twig' + (j ? ' flow' : '')); });
+    }
+    /* on a telephone one ring at a time: family, part, way. The branch stands below as a list */
+    function small(W, h, P) {
+      const r = h - 46, put = (A, f) => A.forEach((x, i) => { const a = TOP + i / A.length * 2 * Math.PI, n = f(x); at(n, a, r, W); line(`M${P(a, 52)}L${P(a, r - 34)}`, 'ray' + (n.getAttribute('aria-pressed') === 'true' ? ' on' : '')); outer.append(n); }), back = (t, f) => { const b = el('button', { type: 'button', class: 'whk', text: t, onclick: f }); mid.append(b); };
+      mid.innerHTML = '';
+      if (fam === null) { mid.innerHTML = '<b>Choose a family</b>'; put(B.FAMILY, f => { const n = el('button', { type: 'button', class: 'whb', onclick: () => { fam = f; touched = true; draw(); } }); n.innerHTML = `${pic(f.p[0])}<i>${esc(f.n)}</i>`; return n; }); }
+      else if (fam !== true) { mid.innerHTML = `<b>${esc(fam.n)}</b>`; back('Back', () => { fam = null; draw(); }); put(fam.p, id => { const n = el('button', { type: 'button', class: 'whb', onclick: () => { now = id; fam = true; touched = true; draw(); model(); } }); n.innerHTML = `${pic(id)}<i>${esc(B.P[id].short)}</i>`; return n; }); }
+      else { mid.innerHTML = `${pic(now)}<b>${esc(B.P[now].short)}</b>`; back('Back', () => { fam = B.FAMILY.find(f => f.p.includes(now)); draw(); }); put(L, w => { const n = el('button', { type: 'button', class: 'whw', 'aria-pressed': w.id === way, onclick: () => { way = w.id; touched = true; draw(); list.querySelector('details[open]')?.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' }); } }); n.innerHTML = `${icon(w.id)}<i>${esc(w.n)}</i>`; return n; }); }
+      side.classList.toggle('wait', fam !== true);
+    }
+    const choose = (id, keep) => { if (id === now) return; now = id; draw(); model(); if (keep) outer.querySelector(`[data-id="${id}"]`)?.focus({ preventScroll: true }); }, later = f => { clearTimeout(wait); wait = setTimeout(f, 130); };
+    ring.addEventListener('pointerover', e => { if (e.pointerType !== 'mouse') return; touched = true; const b = e.target.closest('.whb[data-id],.whw[data-way]'); if (!b) return clearTimeout(wait); if (b.dataset.id && !pinned) later(() => choose(b.dataset.id)); if (b.dataset.way) later(() => { if (way !== b.dataset.way) { way = b.dataset.way; draw(); } }); });
+    ring.addEventListener('pointerleave', () => clearTimeout(wait)); side.addEventListener('pointerenter', () => { touched = true; }); host.addEventListener('focusin', () => { touched = true; });
+    host.addEventListener('click', e => { const p = e.target.closest('[data-part]'), b = e.target.closest('.whb[data-id]'), w = e.target.closest('.whw[data-way]'), m = e.target.closest('[data-m]'); touched = true; if (m) App.preset = [m.dataset.m, '', '']; clearTimeout(wait); if (p) { pinned = true; if (ring.classList.contains('slim')) fam = true; choose(p.dataset.part); } else if (b) { pinned = b.dataset.id !== now || !pinned; choose(b.dataset.id, true); } else if (w) { way = w.dataset.way; draw(); opts.querySelector(`[data-way="${way}"]`)?.focus({ preventScroll: true }); } host.classList.toggle('pinned', pinned); });
+    outer.addEventListener('keydown', e => { const k = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!k || !e.target.dataset.id) return; e.preventDefault(); touched = true; choose(B.ORDER[(B.ORDER.indexOf(now) + k + 28) % 28], true); });
+    host.addEventListener('keydown', e => { if (e.key === 'Escape') { pinned = false; host.classList.remove('pinned'); } });
+    /* until somebody touches it, the wheel shows by itself what it can do */
+    let turns = 0; if (!calm.matches) { const t = setInterval(() => { if (!host.isConnected || touched || turns > 7) return clearInterval(t); if (!seen || document.hidden || ring.classList.contains('slim')) return; turns++; way = B.ways(parts[now], C.use, name, count)[(L.findIndex(w => w.id === way) + 3) % 8].id; now = B.ORDER[(B.ORDER.indexOf(now) + 5) % 28]; draw(); model(); }, 5200); }
+    let last = 0; new ResizeObserver(() => { if (Math.abs(ring.clientWidth - last) > 1) { last = ring.clientWidth; draw(); } }).observe(ring); draw();
+  }
+  window.Wheel = { mount };
+})();
