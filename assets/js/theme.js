@@ -1,6 +1,8 @@
 /* Themes, hover sounds and the credit line. Loaded first on every page, so the right colours are there from the start. */
 (function () {
   'use strict';
+  /* a translated copy of the account page at Google is no place for a password: go to the real one */
+  if (/\.translate\.goog$/.test(location.hostname) && /\/account\//.test(location.pathname)) location.replace('https://21zubair.github.io/mission-fault-diagnostics/account/');
   const T = [['auto', 'Bright', 'light or dark, like your device', '#fff', '#1b6ac9'], ['gh-light', 'GitHub light', 'plain and calm', '#f6f8fa', '#0969da'], ['gh-dark', 'GitHub dark', 'easy at night', '#0d1117', '#4493f8'], ['stealth', 'Stealth grey', 'matte grey and sand', '#1b2024', '#e3b860'], ['stealth-teal', 'Stealth turquoise', 'deep sea, bright lines', '#071a1e', '#35d8cf'], ['stealth-night', 'Stealth midnight', 'dark blue', '#0a1020', '#8db8ff'], ['stealth-radar', 'Stealth radar', 'green like an old screen', '#0a130c', '#7ee08a'], ['stealth-red', 'Stealth night red', 'like a dimmed cockpit', '#170c0c', '#ff8a78'], ['stealth-day', 'Stealth daylight', 'pale grey paint', '#e4e7e6', '#6f4700'], ['stealth-ice', 'Stealth ice', 'pale turquoise', '#e0efee', '#005f63'], ['stealth-sky', 'Stealth sky', 'pale blue', '#e3e9f5', '#1d4a96'], ['stealth-moss', 'Stealth moss', 'pale green', '#e5eee2', '#1c5c2c'], ['stealth-dawn', 'Stealth dawn', 'pale red', '#f3e7e3', '#8f2b1c']];
   const HEAD = { auto: 'Plain', stealth: 'Stealth, dark', 'stealth-day': 'Stealth, light' };
   const root = document.documentElement, base = document.currentScript.src.replace(/theme\.js.*/, ''), get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, put = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };

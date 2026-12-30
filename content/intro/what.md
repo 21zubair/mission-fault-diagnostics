@@ -41,7 +41,7 @@ All four with their price, and the whole way as a flowchart: [intelligent mainte
 
 ## Where it is used
 
-Wind turbines, aircraft engines and helicopters, railway axles, power stations, ships, pumps in the chemical industry, machine tools, robots, reaction wheels in satellites, blood pumps and lifts. [The atlas](#world-all) shows 66 of these machines.
+Wind turbines, aircraft engines and helicopters, railway axles, power stations, ships, pumps in the chemical industry, machine tools, robots, reaction wheels in satellites, blood pumps and lifts. [The atlas](#world-all) shows 99 of these machines.
 
 ## The path through this website
 

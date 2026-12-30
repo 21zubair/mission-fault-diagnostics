@@ -23,6 +23,13 @@ calls, robot = read("data/calls.json"), read("data/latest.json")
 for c in calls["items"] + robot.get("calls", []):
     need(c["n"] and c["kind"] in ("conf", "issue") and re.match(r"https?://", c["u"]) and all(re.fullmatch(r"\d{4}-\d\d-\d\d", x["d"]) and x["w"] for x in c["dates"]) and (c["dates"] or c.get("wait")), f"call {c['n']}")
 need(len({c["u"] + c["n"] for c in calls["items"]}) == len(calls["items"]), "calls.json: a call is listed twice")
+events = read("data/events.json")
+for e in events["items"]:
+    ok = e["n"] and e["k"] in ("web", "course", "school", "meet") and e["cost"] in ("free", "paid", "ask") and e["u"].startswith("https://") and e["t"] and e["by"]
+    ok = ok and (e.get("wait") if not e.get("start") else re.fullmatch(r"\d{4}-\d\d-\d\d", e["start"]) and e.get("end", e["start"]) >= e["start"])
+    ok = ok and (e["k"] != "web" or re.fullmatch(e["start"] + r"T\d\d:\d\d:00[+-]\d\d:\d\d", e.get("at", "")))
+    need(ok, f"events.json: {e['n']}")
+need(len({e["n"] for e in events["items"]}) == len(events["items"]), "events.json: an event is listed twice")
 for d in robot.get("datasets", []):
     need(d["title"] and d["url"].startswith("https://") and re.fullmatch(r"\d{4}-\d\d-\d\d", d["date"]), f"new dataset {d['title']}")
 latest = robot["papers"]

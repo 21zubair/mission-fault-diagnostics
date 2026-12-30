@@ -21,7 +21,7 @@
 
   function markdown(src) { // formulas are taken out first so that Markdown leaves them alone
     const math = [], code = []; src = src.replace(/^```[\s\S]*?^```$/gm, b => { const [, l, t] = b.match(/^```(\w*)\n([\s\S]*?)\n?```$/) || [, '', b]; code.push(`<pre><code${l ? ` class="language-${l}"` : ''}>${Code.paint(t, l)}</code></pre>`); return `@@C${code.length - 1}@@`; }).replace(/`[^`\n]+`/g, b => { code.push(`<code>${esc(b.slice(1, -1))}</code>`); return `@@C${code.length - 1}@@`; });
-    const keep = (tex, display) => { math.push(katex.renderToString(tex.trim(), { displayMode: display, throwOnError: false })); return `@@M${math.length - 1}@@`; };
+    const keep = (tex, display) => { math.push(katex.renderToString(tex.trim(), { displayMode: display, throwOnError: false }).replace(/^<span class="/, '<span translate="no" class="notranslate ')); return `@@M${math.length - 1}@@`; };
     src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => '\n\n' + keep(t, true) + '\n\n').replace(/\$([^$\n]+?)\$/g, (_, t) => keep(t, false)).replace(/^\[lab:([\w-]+)(?: kind=([\w+-]+))?\]$/gm, (_, l, k) => `<div data-lab="${l}"${k ? ` data-kind="${k}"` : ''}></div>`).replace(/^\[view:([\w-]+)\]$/gm, '<div data-view="$1"></div>');
     src = src.replace(/^\[code:([\w./]+?)(?:#(\w+))?\]$/gm, (_, f, n) => `<div data-code="${f}"${n ? ` data-name="${n}"` : ''}></div>`).replace(/^\[out:([\w-]+)\]$/gm, '<div data-out="$1"></div>');
     return marked.parse(src).replace(/@@M(\d+)@@/g, (_, i) => math[i]).replace(/(<p>)?@@C(\d+)@@(<\/p>)?/g, (m, a, i, b) => a && b && code[i].startsWith('<pre') ? code[i] : (a || '') + code[i] + (b || '')).replace(/<table>/g, '<div class="scroll"><table>').replace(/<\/table>/g, '</table></div>');

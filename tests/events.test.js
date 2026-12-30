@@ -1,0 +1,8 @@
+const test = require('node:test'), assert = require('node:assert'), fs = require('fs'), path = require('path'), R = path.join(__dirname, '..'), J = f => JSON.parse(fs.readFileSync(path.join(R, 'data', f), 'utf8'));
+const src = fs.readFileSync(path.join(R, 'assets/js/labs/scientists.js'), 'utf8'), win = {}; new Function('window', 'document', 'Lab', 'App', 'Guides', 'location', src)(win, {}, { define() { }, ui: {}, el() { } }, {}, {}, {}); const V = win.Events, E = J('events.json'), C = J('calls.json');
+test('dates in words become days', () => { assert.deepEqual(V.span('7 to 9 June 2027'), ['2027-06-07', '2027-06-09']); assert.deepEqual(V.span('31 August to 2 September 2027'), ['2027-08-31', '2027-09-02']); assert.equal(V.span('December 2027'), null); });
+test('what is over disappears, the next event stands first, events without a date stand last', () => {
+  const L = V.events(E, C, Date.parse('2026-12-31T00:00:00Z')); assert.ok(L.length > E.items.length); const d = L.filter(e => e.start).map(e => e.start); assert.deepEqual(d, d.slice().sort()); assert.ok(L.findIndex(e => !e.start) >= d.length); assert.ok(V.events(E, C, Date.parse('2027-06-05T00:00:00Z')).every(e => !e.start || (e.end || e.start) >= '2027-06-05'));
+  assert.equal(new Set(L.map(e => e.n)).size, L.length);
+});
+test('a webinar goes into the calendar at its real hour', () => { const w = E.items.find(e => e.at === '2027-01-18T17:00:00+01:00'), t = V.ics(w); assert.match(t, /DTSTART:20270118T160000Z/); assert.match(t, /DTEND:20270118T170000Z/); assert.match(V.ics(E.items.find(e => e.start === '2027-03-02')), /DTEND;VALUE=DATE:20270305/); });

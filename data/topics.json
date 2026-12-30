@@ -1450,14 +1450,20 @@
   },
   {
    "id": "live",
-   "title": "News and contests",
+   "title": "News, events and contests",
    "icon": "live-news",
-   "blurb": "Headlines about all kinds of machines that renew themselves every hour, and contests in which you can take part.",
+   "blurb": "Headlines about all kinds of machines, webinars, tutorials and research meetings that are still to come, and contests in which you can take part.",
    "topics": [
     {
      "id": "news",
      "title": "News of all machines",
      "words": "news today machines factory power energy wind solar battery nuclear chemical electronics chip quantum robot car train ship aviation airline space rocket launch airworthiness directive headlines live",
+     "related": {}
+    },
+    {
+     "id": "events",
+     "title": "Webinars, tutorials and meetings",
+     "words": "webinar webinars tutorial tutorials course workshop seminar summer school research meeting conference symposium upcoming events calendar online free training talk",
      "related": {}
     },
     {
