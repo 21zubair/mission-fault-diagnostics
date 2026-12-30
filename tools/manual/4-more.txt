@@ -1,0 +1,365 @@
+# Machines 70 to 99
+@coaxial
+E turboshaft engines > gearbox > two shafts, one inside the other > two rotors
+B Look at both rotor heads and all control rods between them, oil level, no play in the lower swashplate
+S Start the engines, release the rotor brake, both rotors speed up together
+R Vibration once per turn for each rotor, oil temperature, metal particles; keep the rotors apart in hard manoeuvres
+T Idle to cool, engines off, rotor brake below the allowed speed
+N Never let the two rotors come close to each other by rough steering at high speed
+- upper | Long blades with hinges. The control rods to it run through the lower rotor. | tip 15.8 ; force 50 4.2 ; hover 10000 7.9 1
+- lower | It turns the other way in the stream of the upper rotor. | tip 15.8 ; disc 45000 15.8 1.2
+- gearbox | It splits the power into two shafts that turn against each other. | mesh 85 ; torque 2400
+- bearing | It keeps the inner shaft in the middle of the outer one. The speed that counts is the sum of both. | bpfo 0.1 ; dn 200 ; life 400 25 3.33
+- engine | A small gas turbine on each side of the mast. | tip 0.25 ; press 10 288 0.82 8
+@agridrone
+E battery > motor controllers > six motors > propellers ; pump > spinning discs
+B Look for salt and dirt at every motor, propellers tight, tank closed, wind below the limit, nobody in the field
+S Take off empty of people around, hover for some seconds, compare the six motor currents
+R One motor that needs more current than its partner shows a worn bearing or a damaged propeller
+T Land, battery out, rinse tank, pumps and motors with clean water
+N Never stand under or behind it: turning blades and chemicals
+- rotor | Two folding blades of carbon, longer than a metre. | tip 1.38 ; force 0.12 0.35 ; hover 50 0.69 6
+- motor | A flat outer ring with magnets turns around the coils. | inv 28 ; torque 2
+- bearing | Two sealed ball bearings, washed after every working day. | bpfo 0.22 ; dn 25
+- pump | It lifts some litres a minute. Dirty liquid is its worst enemy. | head 0.0002 25 0.4 1000 ; tip 0.05
+- disc | A disc at 12,000 rpm throws the liquid off its edge. Faster means smaller drops. | tip 0.08 ; rcf 0.04
+@openfan
+E core engine > power turbine > planetary gearbox > open fan > air
+B Look at each blade root and edge, oil level, no objects on the ground in front
+S Starter air turns the core, fuel and ignition, the fan follows slowly through the gearbox
+R Vibration of fan and core, blade angle, oil temperature and particles of the gearbox
+T Idle some minutes to cool, fuel off, the fan turns freely in the wind until the brake holds it
+N Never walk in the plane of the fan: there is no housing
+- fan | Twelve swept blades of carbon fibre with metal edges, about four metres across. | tip 4 ; force 20 1.3 ; jet 1100 300 200
+- pitch | It turns every blade in its root, with oil pressure or an electric motor. | lever 60000 0.12 ; mesh 60
+- gearbox | It lets the turbine run fast and the fan slowly. More than 99 percent of the power passes it. | mesh 47 ; tooth 15000 0.3 ; cool 120 60 2000
+- bearing | It feels every turn of the aircraft, because a large fan resists like a gyroscope. | bpfo 0.09 ; gyro 90 5
+- core | Several rows of small blades squeeze the air. | tip 0.45 ; press 20 330 0.86 25
+- lpt | It takes the energy out of the hot gas for the fan. | tip 1.1 ; expand 12 1200 0.91 25
+@marsheli
+E sunlight > battery > two motors > two rotors
+B Battery charged and warm, rotors turned slowly once as a test, wind below the limit
+S Speed up to full speed on the ground, then change the blade angle and lift off
+R The computer watches speed, current and movement hundreds of times a second
+T Touch down, blade angle to zero, rotors run out, data go to the rover
+N Never fly over ground without marks: its camera needs something to follow
+- upper | Foam and carbon fibre. They are very light for their size. | tip 1.2 ; force 0.02 0.3
+- lower | It turns against the upper rotor, so no tail rotor is needed. | tip 1.2 ; disc 4 1.2 0.02
+- motor | One flat motor for each rotor, wound by hand to save weight. | inv 46 ; torque 0.17
+- bearing | Ball bearings with a thin film that still works in the cold. | bpfo 0.15 ; dn 30
+- servo | Six small motors tilt the plates that set the blade angle. | mesh 60 ; lever 5 0.01
+@spacearm
+E station power > joint motors > gearboxes > seven joints > latching hand
+B Check the path in the computer model, cameras on, brakes tested joint by joint
+S Release the brakes, move one joint slowly, compare the command with the sensor
+R Watch motor current against the model, position error, temperature of each joint
+T Stop smoothly, because the long arm swings after each movement; brakes on
+N Never trust one camera: a touch with the station can make a hole
+- motor | Brushless motors without any air to cool them. | inv 12 ; torque 0.05
+- gear | Several planet stages: thousands of motor turns for one turn of the joint. | mesh 70 ; torque 0.05
+- bearing | Thin and wide ball bearings, run almost dry. | slew 90 15 ; bpfo 0.04
+- brake | Springs press it closed; power opens it. So it is safe without power. | torque 0.02
+- hand | Three wire loops close around a pin and pull it tight. Astronauts replaced and greased such hands in 2017 and 2018. | screw 5 4 0.35
+@crawler
+E diesel engines > generators > 16 motors > gearboxes > 8 tracks
+B Engineers walk around it, grease the roller bearings, check every shoe for cracks, water the road
+S Start the diesels, lift the load on the cylinders, move with a few metres a minute
+R Teams walk beside the tracks and listen; temperature of roller bearings, level of the platform
+T Lower the load on its pedestals, move out, cool the engines
+N Never turn sharply under load: the tracks push sideways
+- track | Eight belts, each with 57 steel shoes. | tip 3 ; torque 500
+- bearing | The slow speed is the trouble: metal touches metal. | life 5000 900 3.33 ; bpfo 0.14 ; dn 500
+- gearbox | Several stages from 1,200 rpm down to 2 rpm. | mesh 90 ; tooth 280 0.16
+- motor | Direct-current motors, two for each track. | torque 280 ; cool 20 40 1005
+- engine | Large diesels, much like those in a locomotive. | piston 0.27 ; gas 0.23 130 ; torque 2050
+@icebreaker
+E diesel or reactor > generators > electric motors > shafts > ice propellers
+B Sea-water inlets free of ice, heating on, stern seals and shaft temperature checked
+S Generators on line, turn the shafts slowly so that no blade is frozen in, then give power
+R Shaft torque and its peaks, bearing temperature, motor current; count the ice shocks
+T Reduce power slowly, keep the shafts turning in ice
+N Never stop the propeller while ice lies around it
+- prop | Short, thick blades of steel, bolted to the hub so that one can be changed at sea. | tip 6 ; torque 15000 ; sigma 40 9
+- shaft | Forged steel, much thicker than on other ships of its size. | shear 15000 0.75 0 ; crit 12 0.75 0
+- bearing | Tilting pads pass the push of the propeller to the hull. | film 1200 300 2000 60 600
+- motor | Slow motors with high torque, up to 20 megawatts each. | inv 20 ; torque 15000
+- engine | Several engines share the work; some rest in open water. | piston 0.46 ; gas 0.32 190
+@dredger
+E diesel engines > cutter and pumps > sand and water > pipe to the land
+B Teeth of the cutter, wear plates of the pumps, seals of the ladder bearings, the position of the ship
+S Pump water first, then turn the cutter, then lower it to the ground
+R Vacuum and pressure of the pump, torque of the cutter, density of the mixture
+T Lift the cutter, pump clean water through the pipe, then stop the pump
+N Never stop the pump with sand in the pipe: it settles and blocks it
+- cutter | A crown with six spiral arms and dozens of teeth that are changed like the bits of a drill. | tip 3.2 ; torque 5000
+- gearbox | Planet stages bring the motor speed down to that of the cutter. | mesh 75 ; tooth 5000 0.35
+- pump | Few, wide channels, so that stones of half a metre can pass. | head 3.3 65 0.8 1250 ; tip 2.4
+- engine | It often drives a pump directly through a gearbox. | piston 0.58 ; gas 0.4 190
+- winch | Two winches pull the ship from side to side on anchors. | rope 0.15 720 5000 ; tip 1.2
+@rotorship
+E wind and electric motors > spinning cylinders > push ; diesel engine > propeller
+B Nothing loose near the cylinders, weather, bearings and belt looked at
+S Turn the cylinder slowly, look at vibration, then raise the speed with the wind
+R Power of the motor against push of the wind; vibration at each speed; keep away from the speed that shakes
+T Slow down in time before a harbour or a storm
+N Never let it run at its critical speed
+- rotor | A light tube of glass and carbon fibre, up to 35 metres high. | tip 4 ; bal 9000 16 ; force 1 2
+- bearing | The cylinder hangs over a fixed inner tower like a hat on a stand. | bpfo 0.09 ; dn 700
+- belt | It brings the motor speed down to that of the cylinder. | belt 0.2 1.67 90
+- motor | Its speed and direction follow the wind. | inv 4 ; torque 90
+- engine | With good wind it can run at lower load. | piston 2.3 ; gas 0.6 180
+- prop | It gives the rest of the push. | tip 6.5 ; sigma 34 8
+@excavator
+E diesel engine > hydraulic pumps > valves > cylinders and motors
+B Oil level, hoses without leaks, track tension, grease in every joint, nobody around
+S Warm the oil with slow movements before full pressure
+R Time of one full test cycle, oil temperature, noise of the pump, particles in the oil
+T Bucket on the ground, idle to cool, pressure out of the system
+N Never stand under the raised arm
+- pump | Nine pistons in a turning drum. A tilted plate decides how far they move. | tip 0.12 ; torque 110 ; cool 25 30 2000
+- swing | A ring wider than a man is tall, with teeth on the inside. | slew 1800 400 ; bpfo 0.02
+- swinggear | An oil motor drives a small wheel that rolls inside the ring. | mesh 68 ; torque 45
+- track | Oil motor and planet gears fit inside the sprocket. | mesh 62 ; torque 40
+- engine | It runs at a constant speed, the pumps take what they need. | piston 0.125 ; gas 0.107 160 ; torque 120
+@bucketwheel
+E grid > electric motors > gearbox > bucket wheel > belts
+B Walk along the arm and look at buckets, teeth, welds and rope ends
+S Belts first, from the last to the first, then the wheel, then swing into the wall
+R Torque of the wheel, oil temperature, vibration of the wheel gearbox at the same load
+T Swing out, let the wheel and belts run empty, stop the belts last
+N Never dig into a wall that is higher than the wheel: it can slide down on the machine
+- wheel | Eighteen buckets on a wheel more than twenty metres high. | tip 21.6 ; torque 3400
+- gearbox | As large as a truck. It turns 1,000 rpm into less than three. | mesh 88 ; tooth 1700 0.3
+- bearing | A ring of steel balls or rollers more than ten metres wide. | slew 90000 30000
+- belt | A rubber belt more than three metres wide, moving at 7 metres a second. | tip 1.7 ; belt 1.7 1.7 1500
+- motor | Several motors share the wheel. | slip 6 50.5 ; torque 850
+@haultruck
+E diesel engine > generator > converter > wheel motors > planet gears > wheels
+B Walk around: tyres, leaks, lights, brakes; horn before the start
+S Idle until oil pressure and temperature are right, test the brakes
+R Oil temperature of the wheel gears, tyre pressure and heat, engine exhaust temperatures
+T Park on level ground, bed down, idle to cool the turbochargers
+N Never drive near one without radio contact: the driver cannot see a car beside him
+- engine | Up to twenty cylinders and four turbochargers. | piston 0.19 ; gas 0.17 180 ; torque 2600
+- alternator | It sits on the engine like a flywheel. | inv 8 ; torque 2500
+- motor | It fits inside the wheel hub. | inv 6 ; torque 1100
+- gear | Two planet stages reduce the speed about forty times. | mesh 77 ; tooth 1100 0.2
+- bearing | A pair of tapered roller bearings, a metre wide. | life 6000 700 3.33 ; road 4
+@motorbike
+E petrol > engine > clutch and gearbox > chain > rear wheel
+B Tyres, brakes, chain tension, oil level, helmet
+S Neutral or clutch pulled, start, let the oil get warm before high speed
+R Listen for new noises, look at the chain every few hundred kilometres
+T Brake with both wheels, engine off, look for oil drops below
+N Never touch the chain or sprocket while the wheel turns
+- engine | Small pistons at high speed. | piston 0.06 ; gas 0.08 70 ; torque 60
+- gearbox | Six pairs of gears always mesh; claws choose one of them. | mesh 36 ; tooth 60 0.07
+- chain | Each link meets a tooth, so it sings at sixteen times the speed of the small sprocket. | mesh 41 ; torque 58
+- wheel | Wheels act like gyroscopes and help to keep the line. | road 0.63 ; gyro 0.6 30
+- bearing | Two small sealed ball bearings in each wheel. | bpfo 0.24 ; dn 32
+@loco
+E diesel engine > generator > converter > axle motors > gears > wheels
+B Oil, water, sand, brakes; walk along both sides
+S Pump oil first, start the engine, build up air pressure for the brakes
+R Exhaust temperatures, oil pressure, current of all motors, warnings from detectors beside the track
+T Brake the train, idle to cool the turbocharger, secure against rolling away
+N Never climb between wagons that can move
+- engine | A heavy engine that lives for a million kilometres. | piston 0.28 ; gas 0.25 180 ; torque 3000
+- turbo | Exhaust gas drives it. | tip 0.35 ; press 3.2 300 0.8 5
+- alternator | It turns the full power of the engine into current. | inv 10 ; torque 2900
+- motor | It hangs on the axle and feels every bump. | inv 4 ; torque 450
+- gear | One small wheel on the motor, one large wheel on the axle. | mesh 68 ; tooth 450 0.2
+- wheelset | Two wheels pressed on one axle. | road 1.05
+@crane
+E grid > motors > gearboxes > rope drum, trolley and ring
+B Wind speed, ropes, brakes, limit switches, clear radio contact with the ground
+S Lift a load by a hand's width first and wait: does the brake hold?
+R Listen to the hoist gearbox, watch the rope on the drum, wind alarm
+T Hook up, trolley in, ring brake open, power off
+N Never swing a load over people
+- slew | Balls or rollers in a ring of about two metres. | slew 6000 1500
+- slewgear | Small motors turn the arm slowly through planet gears. | mesh 70 ; torque 7
+- hoist | Three stages between motor and drum. | mesh 84 ; tooth 45 0.09
+- drum | Two or three layers of rope. The last turns must always stay on. | tip 0.5 ; rope 0.12 1080 300
+- motor | A converter changes its speed, so that heavy loads start softly. | slip 4 50 ; torque 45
+@cablecar
+E grid > motor > gearbox > drive wheel > rope > cabins
+B Test run without people, brakes, rope position on every tower, wind
+S Slowly to full speed in half a minute
+R Vibration of the gearbox at constant speed, temperature of the wheel bearing, wind on the towers
+T Bring everybody down first, then stop; brakes on the wheel itself
+N Never run without a second drive that is ready to bring people home
+- bullwheel | A wheel of five metres. The rope lies halfway around it. | tip 5 ; rope 0.25 180 200000
+- bearing | A slow bearing under a load of dozens of tonnes. | life 3500 450 3.33 ; bpfo 0.1 ; dn 400
+- gearbox | Bevel and planet stages between fast motor and slow wheel. | mesh 78 ; tooth 500 0.2
+- motor | A second motor or a diesel stands ready beside it. | inv 4 ; torque 500
+- sheave | Rows of small wheels with rubber rings guide the rope. | bpfo 0.22 ; dn 60 ; tip 0.4
+- brake | One brake works on the fast shaft, another one directly on the wheel. | torque 500 ; brake 60000 6 8
+@pelton
+E water in a high lake > pipe > nozzles > wheel > generator
+B Look at every bucket for cracks, nozzles clean, oil on, brake nozzle ready
+S Open one needle a little, speed up, add the other jets, connect to the grid
+R Vibration once per turn and at the bucket rate, needle positions, bearing temperature
+T Plates swing in front of the jets at once, needles close slowly, a small jet brakes from behind
+N Never close the needles fast: the pressure in the pipe would jump
+- wheel | Cast or forged from one piece, with about twenty double buckets. | tip 3.2 ; hydro 15 1000 0.9 ; force 80 1.5
+- guide | It keeps the upright shaft in the middle. | film 700 350 60 32 300 ; whirl
+- thrust | Pads on oil carry wheel, shaft and generator rotor. | film 1200 300 1800 46 500
+- gen | Fourteen poles make 50 hertz at this speed. | inv 14 ; torque 130000
+@genset
+E fuel > diesel engine > coupling > generator > switch > load
+B Battery voltage, fuel level and age of the fuel, water heater warm, switch on automatic
+S Starter turns the engine, speed in ten seconds, voltage right, switch closes
+R Load, frequency, oil pressure, water and exhaust temperature
+T Take the load off, idle five minutes to cool, stop, back to automatic
+N Never test it only without load: soot collects in the engine
+- engine | Sixteen cylinders in a V. | piston 0.19 ; gas 0.17 190 ; torque 2000
+- turbo | It needs oil from the first second. | tip 0.12 ; dn 20
+- coupling | Rubber elements take the uneven pull of the cylinders. | torque 2000 ; shear 2000 0.14 0
+- gen | Four poles give 50 hertz. | inv 4 ; torque 2000
+- bearing | One ball bearing at the far end; the engine holds the other end. | bpfo 0.18 ; dn 160 ; life 170 12 3
+- starter | A small motor pushes its pinion into the ring of teeth on the flywheel. | mesh 160 ; torque 9
+@flystore
+E grid > converter > motor > spinning ring > the same way back
+B Vacuum good, magnets on, ring floats, ground around it closed
+S Speed up slowly, pass the critical speeds, then charge and discharge
+R Movement of the ring in the magnets, vacuum, temperature of the motor
+T Give the energy back to the grid until it stands still, then let it down on its touch-down bearings
+N Never open the housing while it turns; it may take hours to stop
+- wheel | Carbon fibre around a hub, because light and strong stores more than heavy and weak. | tip 0.75 ; spin 60 ; hoop 0.7 1600
+- magnet | Magnets are corrected ten thousand times a second. | bal 1100 2.5
+- backup | A ball bearing with a gap. In normal work nothing touches it. | bpfo 0.2 ; dn 100
+- motor | It works in both directions. | inv 4 ; torque 100
+- vacuum | A small pump holds the vacuum day and night. | tip 0.1 ; torque 0.4
+@pumpjack
+E motor > belt > gearbox > crank > beam > rod > pump in the well
+B Belt guard closed, bolts of the crank tight, stuffing box not leaking
+S Start with the counterweights moving down, so that they help
+R Force and position at the rod every day; motor current for both halves of the turn
+T Stop, brake, lock the crank before any work
+N Never step inside the circle of the counterweights
+- crank | Tonnes of iron go around eight times a minute. | force 3000 1.2 ; torque 20
+- gearbox | Two pairs of double helical gears. | mesh 160 ; tooth 20 0.2
+- belt | The first step down in speed. | belt 0.25 0.85 22
+- motor | A motor with much slip, so that it gives way to the peaks. | slip 6 50 ; torque 22
+- bearing | It carries the beam on top of the post. | slew 900 200 ; dn 160
+@rolling
+E motor > gears > spindles > work rolls > steel
+B Water on the rolls, oil film of the backup bearings, gap set to zero and measured
+S Turn slowly without steel, then speed up as the slab enters
+R Force, torque and vibration for each slab; compare equal steel grades
+T Last slab out, rolls apart, water off when the rolls are cool
+N Never reach near the rolls: they pull in anything
+- workroll | Hard steel rolls, changed several times a day. | tip 0.7 ; torque 8000
+- bearing | Four rows of tapered rollers. | bpfo 0.07 ; life 4500 700 3.33 ; dn 480
+- backup | The heaviest loaded oil film in industry. | film 1200 900 12000 460 700
+- spindle | A long shaft with joints, because the rolls move up and down. | torque 4000 ; shear 4000 0.36 0
+- gear | Two equal gears split the torque for the upper and lower roll. | mesh 23 ; tooth 4000 0.9
+- motor | Its heavy rotor helps through the first moment. | inv 10 ; torque 8000
+@crusher
+E motor > belt > flywheel > eccentric shaft > moving jaw
+B Chamber empty, guards closed, grease, tension of the spring rod
+S Start empty, wait for full speed, then feed stones
+R Bearing temperature, current; vibration while empty once a day
+T Stop the feed, let it run empty, then stop
+N Never clear a blocked chamber by hand, not even when it stands still
+- eccentric | A thick shaft whose middle is some centimetres off its axis. | force 9000 0.018 ; shear 160 0.3 0
+- bearing | Four large barrel-shaped roller bearings. | bpfo 0.13 ; life 3500 500 3.33 ; dn 420
+- flywheel | One of them carries the belts, the other one keeps the balance. | spin 1200 ; tip 1.8
+- belt | Many belts side by side. They also soften shocks. | belt 0.46 1.8 160
+- motor | It is chosen for the peak at the start. | slip 6 50 ; torque 160
+@turbomol
+E current > converter > motor > blade rotor > gas molecules
+B Fore-vacuum below the limit, cooling on, no loose parts near the inlet
+S Start the backing pump, then the turbo pump; it needs some minutes to full speed
+R Current at full speed, rotor temperature, bearing hours; magnetic types report the shaft position
+T Motor off, let air or nitrogen in slowly at a set speed, wait
+N Never let in air suddenly, and never move it while it turns
+- rotor | About ten rows cut from one block of aluminium. | tip 0.13 ; hoop 0.12 2800 ; spin 0.004
+- bearing | Steel rings with ceramic balls, at the side away from the vacuum. | dn 14 ; bpfo 0.25
+- magnet | Permanent magnets on the clean side need no oil. | bal 3 2.5
+- motor | Two poles, fed by a converter at 1,000 hertz. | inv 2 ; torque 0.4
+@recip
+E motor > crankshaft > crosshead > piston > gas
+B Cylinder drains open, oil pressure, cooling water, valves of the pipes in the right position
+S Start without load (suction valves held open), then load step by step
+R Temperature of each valve cover, pressure against crank angle, knock at the crosshead
+T Take the load off, cool, close the pipes, let the pressure out
+N Never let liquid get into the cylinder: it cannot be squeezed
+- crank | Opposite pistons move against each other, so most forces cancel. | piston 0.18 ; shear 900 0.19 0
+- valve | Thin plates and springs that open more than ten million times a month. | ram 200 0.05
+- crosshead | It guides the rod, so that the piston moves straight. | ram 200 0.12
+- ring | They seal without oil when the gas must stay clean. | piston 0.18
+- bearing | White metal shells with oil under pressure. | film 200 120 90 68 200
+- motor | A slow motor with a flywheel. | inv 12 ; torque 900
+@cooltower
+E motor > long shaft > right-angle gearbox > fan > air
+B Oil level from outside, vibration switch tested, blades clean and tight
+S Slow speed first, wait, then full speed
+R Vibration switch and sensor on the gearbox, oil temperature, amperes
+T Stop, wait until the fan stands, lock it before going in: wind can turn it
+N Never enter the fan ring without a locked shaft
+- fan | Six blades of glass fibre, up to ten metres across. | tip 8 ; force 60 2.5
+- gearbox | A bevel stage turns the corner, a second stage brings the speed down. | mesh 45 ; tooth 110 0.1
+- shaft | A light tube of carbon fibre, two to five metres long. | torque 110 ; crit 3 0.22 0.2
+- motor | Outside the wet air, where people can reach it. | slip 4 50 ; torque 110
+- bearing | Two tapered roller bearings carry the fan. | bpfo 0.14 ; life 900 80 3.33 ; dn 180
+@extruder
+E motor > gearbox > screw > melted plastic > mould
+B Heat the tube for an hour or more: cold plastic breaks the screw
+S Turn slowly with little material, watch the current and the pressure
+R Pressure, temperature zones, current; gearbox vibration at the same speed
+T Run it empty or fill it with cleaning plastic, then stop
+N Never stand in front of the mould during the start
+- screw | Up to five metres long, of hardened steel. | tip 0.12 ; torque 220
+- thrust | It holds the full back push of the melt. | ram 300 0.12 ; life 1600 340 3.33 ; bpfo 0.1
+- gearbox | Two or three stages between motor and screw. | mesh 86 ; tooth 250 0.12
+- motor | Its current shows how thick the melt is. | torque 250 ; inv 4
+- cutter | Knives cut the strands into grains. | tip 0.2
+@heatpump
+E current > compressor > hot gas > water of the heating ; outside air > cold coil
+B Leaves off the coil, free air, drain open, filter clean
+S The controller waits some minutes between two starts
+R Temperatures in and out, current, number of starts per hour, time between two thaws
+T Let the controller stop it; keep the power on, because it protects itself from frost
+N Never open the gas circuit yourself: pressure, and gases that may burn
+- scroll | Two spirals, one inside the other. One of them does not spin but moves in small circles. | force 0.6 0.005 ; press 3.5 278 0.7 0.04
+- bearing | Sliding bearings, oiled by the gas circuit. | film 25 20 2 10 25
+- motor | It is welded into the steel pot with the compressor. | inv 6 ; torque 3
+- fan | Large and slow, to be quiet for the neighbours. | tip 0.6
+- pump | It moves the warm water through the house. | head 0.0004 6 0.4 990 ; tip 0.05
+@drill
+E battery > electronics > motor > planet gears > clutch > chuck
+B Battery in, drill bit straight and tight, work piece clamped, eye protection
+S Slowly at first, faster when the drill has a hold
+R Smell, heat in the hand, change of tone
+T Let go of the switch, wait until it stands
+N Never wear gloves that the turning drill can catch
+- motor | Four magnets on the rotor; electronics replace the carbon brushes. | inv 4 ; torque 0.5
+- gearbox | Steel and plastic planets, about as wide as a coin. | mesh 48 ; tooth 0.5 0.008
+- clutch | Balls jump over bumps when the set torque is reached. That is the rattle. | torque 0.4
+- bearing | It guides the chuck and takes the side load. | bpfo 0.25 ; dn 20
+- fan | It sits on the motor shaft and blows only when the motor turns. | tip 0.035
+@watch
+E spring > gears > escape wheel > lever > balance wheel
+B Keep it away from magnets and hard knocks
+S Turn the crown about thirty times, or wear it if it winds itself
+R Compare it with a clock once a week; a few seconds a day are normal
+T It stops by itself after two or three days
+N Never open it without a clean place: one grain of dust stops it
+- barrel | A spring of half a metre is rolled up in a drum. One turn takes about eight hours. | torque 0.0000000018
+- train | Four wheels multiply the slow turning of the barrel. This one carries the seconds hand. | mesh 7
+- escape | One tooth passes for every full swing: four a second. | mesh 1
+- balance | It does not turn round but swings to and fro four times a second. | tip 0.01 ; spin 0.0000000012
+- jewel | Rubies with holes of a tenth of a millimetre, for less friction. | torque 0.0000000005
+- winder | A half disc swings with the arm and winds the spring. | bpfo 0.25 ; dn 3
+@heartpump
+E batteries > controller > magnetic field > floating wheel > blood
+B Two charged batteries, spare controller, cable without damage
+S Only doctors start it and set the speed
+R The controller shows speed, power and flow; medical staff compare them with earlier days
+T Only doctors may stop it
+N Never take off both batteries at the same time
+- impeller | Wide gaps let the blood cells pass without damage. | tip 0.04 ; head 0.000083 1.2 0.35 1060
+- magnet | The wheel floats in the middle and needs no oil. | bal 0.05 1
+- motor | The same magnets that turn the wheel also hold it. | inv 4 ; torque 0.005

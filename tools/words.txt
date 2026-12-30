@@ -40,6 +40,7 @@ agbhouse
 agentic
 agentrun
 agentteam
+agridrone
 aici
 airpilot
 aisstream
@@ -156,10 +157,13 @@ bruggie
 brushless
 bspc
 btype
+bucketwheel
 builtins
+bullwheel
 busbars
 butterworth
 byname
+cablecar
 cagecrack
 cagewear
 calc
@@ -260,6 +264,7 @@ contrib
 conv
 convf
 convolutional
+cooltower
 copm
 cordbreak
 corr
@@ -465,6 +470,7 @@ flowmeasinst
 flowsheets
 fluidic
 flwrlabs
+flystore
 fmats
 fmax
 fmcw
@@ -510,6 +516,7 @@ generali
 generalizability
 genflute
 genh
+genset
 geom
 geophone
 getattr
@@ -551,8 +558,11 @@ hangb
 hann
 haralick
 hashchange
+haultruck
 haust
+heartpump
 heatcrack
+heatpump
 heli
 helidrive
 heliostats
@@ -936,6 +946,7 @@ maplibre
 mapss
 marcotcr
 markovian
+marsheli
 marsquakes
 marstruc
 marwan
@@ -1128,6 +1139,7 @@ onerror
 oninput
 onload
 opencalls
+openfan
 openfast
 openset
 operat
@@ -1180,6 +1192,7 @@ pciceurope
 peening
 peft
 peishuo
+pelton
 pemwa
 penmanshiel
 pennylane
@@ -1260,6 +1273,7 @@ prognos
 prognosability
 progpy
 programme
+programmes
 progressbar
 promfg
 pronostic
@@ -1277,6 +1291,7 @@ pshaft
 ptree
 pulsetube
 pulverizer
+pumpjack
 pykan
 pykoopman
 pymoo
@@ -1312,6 +1327,7 @@ realload
 reboiler
 receptance
 receptances
+recip
 recp
 refbrowse
 refpeople
@@ -1369,6 +1385,7 @@ rostaghi
 rotasi
 rotorcraft
 rotordynamics
+rotorship
 rser
 rspa
 rtqichen
@@ -1444,6 +1461,7 @@ sklearn
 skmax
 sktime
 slerp
+slewgear
 slidefault
 slipr
 slipw
@@ -1458,6 +1476,7 @@ soilhelp
 somatosensory
 sonons
 sosfiltfilt
+spacearm
 spacejobs
 spaceplane
 spalled
@@ -1524,11 +1543,13 @@ supergen
 susu
 svgd
 swashfix
+swashplate
 swashrot
 swashwear
 swbf
 swin
 swind
+swinggear
 sylvain
 symplectic
 synchroextracting
@@ -1647,6 +1668,7 @@ turb
 turbineblade
 turbomachinery
 turbomachines
+turbomol
 turbopump
 turbopumps
 turboshaft
@@ -1664,6 +1686,7 @@ underdamped
 underdetermined
 unida
 unifault
+uninterruptible
 univariate
 unshift
 unsup
@@ -1720,6 +1743,7 @@ windblade
 windgear
 wireframe
 workflow
+workroll
 wpent
 xckgcfn
 xgboost

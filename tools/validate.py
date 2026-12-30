@@ -96,7 +96,7 @@ for l in read("data/programme.json")["levels"]:
 
 fleet = read("data/machines.json")
 art = (root / "assets/js/art.js").read_text(encoding="utf-8")
-wires = "".join((root / "hangar" / f).read_text(encoding="utf-8") for f in ("air.js", "sea-land-energy.js", "industry-home.js", "plants.js"))
+wires = "".join((root / "hangar" / f).read_text(encoding="utf-8") for f in ("air.js", "sea-land-energy.js", "industry-home.js", "more.js", "plants.js"))
 anatomy = read("hangar/anatomy.json")
 faults = {f["id"] for f in fleet["faults"]}
 for m in fleet["machines"]:

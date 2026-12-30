@@ -87,7 +87,7 @@
     rc: { t: 'How fast does it answer?', in: [['Resistance', 'kΩ'], ['Capacitance', 'µF']], run(p, R, C) { const t = R * C; return { L: [['\\tau = R\\,C', `${f(R * 1e3)}\\cdot${f(C * 1e-6)}`, t, 'ms'], ['f_g = \\dfrac{1}{2\\pi\\tau}', `\\dfrac{1}{2\\pi\\cdot${f(t / 1e3)}}`, 1e3 / (2 * PI * t), 'Hz']], v: t, say: `After ${T(t)} ms 63 percent of a step are reached, after five times this almost all. Events much faster than this are smoothed away.` }; } },
   };
   /* numbers for sentences */
-  const T = v => { const a = abs(v); return a >= 1e6 ? +(v / 1e6).toPrecision(3) + ' million' : a >= 1000 ? Math.round(+v.toPrecision(3)).toLocaleString('en') : a >= 1e-3 || a === 0 ? String(+v.toPrecision(3)) : v.toExponential(1).replace(/e-0?/, ' × 10^-'); };
+  const T = v => { const a = abs(v); return a >= 1e6 ? +(v / 1e6).toPrecision(3) + ' million' : a >= 1000 ? Math.round(+v.toPrecision(3)).toLocaleString('en') : a >= 1e-3 || a === 0 ? String(+v.toPrecision(3)) : v.toExponential(1).replace(/e-0?(\d+)/, (_, q) => ' × 10⁻' + [...q].map(c => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]).join('')); };
   const parse = s => { const [id, ...a] = s.trim().split(/\s+/); return [id, a.map(Number)]; };
   /* one line of the manual, e.g. "tip 0.24" with a part {rpm, n} */
   const solve = (s, p, nums) => { const [id, a] = typeof s === 'string' ? parse(s) : s, c = C[id], q = c.run(p, ...(nums || a)); return { id, title: c.t, inputs: c.in.map((x, i) => ({ name: x[0], unit: x[1], value: (nums || a)[i] })), ...q }; };

@@ -3,13 +3,14 @@ import { THREE, Machine } from './kit.js';
 import { smooth, studio, metal, holo, floor } from './concept.js';
 import * as A from './air.js';
 import * as B from './sea-land-energy.js';
+import * as H from './more.js';
 import * as C from './industry-home.js';
 import * as E from './plants.js';
 import * as P from './components.js';
 import { units } from './units.js';
 import { Glow } from './glow.js';
 import { posts } from './operator.js';
-export const MODELS = { ...A.models, ...B.models, ...C.models, ...E.models };
+export const MODELS = { ...A.models, ...B.models, ...C.models, ...H.models, ...E.models };
 for (const k in P.components) MODELS['part-' + k] = P.components[k];     // close-ups of single components
 for (const k in posts) MODELS['part-' + k] = posts[k];                  // people at their controls
 for (const k in units) MODELS['part-' + k] = units[k];                   // complete assemblies from single pieces

@@ -4,6 +4,7 @@
 import { THREE, TAU, Machine, surf, lathe, cyl, pipe, ball, torus, disc, body, fus, wing, both, at, rot, arr, box, tube, rod, plate, rotor, gear, inner, pod, wheel } from './kit.js';
 import { models as A } from './air.js';
 import { models as B } from './sea-land-energy.js';
+import { models as H } from './more.js';
 const { sin, cos, tan, PI, min, max, abs, sign } = Math, rad = PI / 180, clamp = (v, a, b) => max(a, min(b, v));
 const FIXED = { airliner: ['l25', 'c', 'p', 9.5, .053], cargo: ['h25', 't', 'p', 8.5, .055], turboprop: ['h2', 'c', 'o', 11, .055], fighter: ['m40', 'c', 'b', 3, .042], wing: ['m35', 'c', 'p', 7, .04], sst: ['l60', 'c', 'b', 2.4, .03], bizjet: ['l25', 't', 'r', 8.5, .045], awacs: ['l25', 'c', 'p', 9, .045], trainer: ['l0', 'c', 'n', 7.2, .068], amphibian: ['h2', 't', 'o', 9.5, .055], uav: ['m0', 'v', 'q', 18, .036] };
 export const slug = n => n.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -91,7 +92,7 @@ function yard(m, ground, dims) {
 /* how the shape was made, in words */
 export const origin = (item, spec) => !spec?.[1]?.length ? 'This is the model of its kind. We have no size for this machine here.' : FIXED[item[5]] || ['heli', 'rocket', 'wind', 'directdrive'].includes(item[5]) ? 'The shape is put together from the sizes and the layout: position of wing, tail, engines, rotor or boosters. Details are typical for the kind, not copied from the product.' : 'This is the model of its kind, stretched to the real length and width. Details differ from the product.';
 export function build(item, spec, parts) {
-  const [, , , drive, dk, id] = item, [, D = [], code = ''] = spec || [], has = k => parts.includes(k), K = A[id] || B[id];
+  const [, , , drive, dk, id] = item, [, D = [], code = ''] = spec || [], has = k => parts.includes(k), K = A[id] || B[id] || H[id];
   return m => {
     if (!D.length) { K(m); return; } let G, dims = [['Length', D[0], 'x'], ['Width', D[1], 'z'], ['Height', D[2], 'y']];
     if (FIXED[id] && !code.startsWith('heli')) { G = plane(m, id, D, code, drive, has); dims = [['Length', D[1], 'x'], ['Wingspan', D[0], 'z'], ['Height', D[2], 'y']]; }
@@ -103,7 +104,7 @@ export function build(item, spec, parts) {
     else if (id === 'missile') G = stretch(m, K, D, ['sr', 'lq'].includes(dk) ? ['engine', 'bearing', 'fuelpump', 'Air intake', 'Air inlet'] : []);
     else if (id === 'tandem' || id === 'tiltrotor') G = stretch(m, K, id === 'tandem' ? [0, D[0], 0] : D);
     else G = stretch(m, K, D, code !== '0' ? [] : id === 'tank' ? ['Turret', 'Barrel', 'ring'] : ['Containers']);
-    if (id === 'tandem') dims = [['Fuselage', D[1], 'x'], ['Rotor', D[0], 'z'], ['Height', D[2], 'y']]; if (['ship', 'submarine', 'carrier', 'destroyer', 'cruise', 'lng', 'tug', 'hovercraft'].includes(id)) G = undefined;
+    if (id === 'tandem') dims = [['Fuselage', D[1], 'x'], ['Rotor', D[0], 'z'], ['Height', D[2], 'y']]; if (['ship', 'submarine', 'carrier', 'destroyer', 'cruise', 'lng', 'tug', 'hovercraft', 'icebreaker', 'rotorship', 'dredger'].includes(id)) G = undefined;
     yard(m, G, dims);
   };
 }

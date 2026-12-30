@@ -87,7 +87,7 @@ F gyrodrift | gyros | Gyro drifts | electric | One gyro reports a turn that does
 F jam | actuator | Slow actuator | wear | The surface follows late, and the aircraft begins to swing. | Dirt in the valve, air in the oil, weak motor. | Order and position are compared in every flight; growing delay is the early sign.
 F stickdrift | sensor | Sensor of the stick fails | electric | One channel falls out. | Plug, wire or electronics. | Vote of the channels, message on the screen.
 
-@helipilot Helicopter pilot: both hands and both feet | heli tandem tiltrotor gyro
+@helipilot Helicopter pilot: both hands and both feet | heli tandem tiltrotor gyro coaxial
 T Three controls work at the same time. The left hand lifts, the right hand tilts, the feet turn. All of it must get into a rotor that spins about four times a second. The swash plate does that: a lower plate that only tilts, and an upper plate that turns with the rotor and pushes the blades.
 P pilot | Pilot | Moves all four limbs at once; hovering is balancing. | |
 P seat | Seat | Takes up a hard landing. | |
@@ -143,7 +143,7 @@ F demag | motor | Weak magnets | heat | The motor needs more current for the sam
 F cell | battery | Weak battery cell | electric | One cell drops in voltage early. | Age, heat, a fault from production. | Cell voltages and temperatures are watched one by one.
 F blind | eyes | Dirty or blind sensor | electric | The camera sees too little. | Dirt, rain, low sun. | Its picture is compared with the other sensors; if they disagree, the taxi lands.
 
-@dronepilot Drone pilot on the ground | quad uav auv
+@dronepilot Drone pilot on the ground | quad uav auv agridrone marsheli
 T Two thumbs, one radio link, four motors. The small computer on board keeps the drone level by itself; the pilot only asks it to lean. Larger drones have a whole room of screens on the ground, and underwater drones hang on a cable or follow a plan, because radio does not travel in water.
 P pilot | Drone pilot | Keeps the drone in sight and knows the wind, the rules and the way home. | |
 P remote | Remote control | Shows the camera picture, the battery and the height. | |
@@ -168,7 +168,7 @@ F chip | rotor | Chipped propeller | overload | A notch in the blade. | It touch
 F demag | motor | One hot motor | heat | This motor gets hotter than the others and must work harder. | Worn bearing, bent shaft, weak magnets. | Feel the four motors after landing; compare their commands in the log.
 F lost | radio | Link breaks | electric | The drone does not answer. | Too far, a hill between, other transmitters. | Signal strength falls first; the drone turns back by itself.
 
-@desk Operator in the control room | rocket turbopump satellite station rover rig tbm wind hydro steam gas nuclear gearbox shuttle directdrive floating vawt tidal pump compressor blower motor conveyor paper mill kiln elevator washer hdd ct centrifuge dental
+@desk Operator in the control room | rocket turbopump satellite station rover rig tbm wind hydro steam gas nuclear gearbox shuttle directdrive floating vawt tidal pump compressor blower motor conveyor paper mill kiln elevator washer hdd ct centrifuge dental openfan spacearm cablecar pelton genset flystore pumpjack rolling crusher turbomol recip cooltower extruder heatpump watch heartpump
 T Most machines have no driver. A person presses start, sets a wish such as speed, pressure or temperature, and a small computer called a controller does the rest: it switches the drive, reads the sensors and corrects. Large plants are watched day and night from a room like this. Small ones, like a washing machine, have the same chain in a small box.
 P pilot | Operator | Starts, watches, decides when something is not as usual, and calls maintenance. | |
 P seat | Chair | Shifts are long. | |
@@ -200,7 +200,7 @@ F contact | drive | Burnt switch in the drive | heat | The drive stops or the cu
 F sticky | valve | Valve sticks | wear | The valve moves in jumps, and the flow swings. | Tight packing, dirt, weak air pressure. | Order and position differ; the flow draws a saw-tooth line.
 F estop | stop | Emergency stop does not answer | electric | A contact is stuck. | Never tested. | Test it on a plan: it must stop the machine every time.
 
-@driver Driver: wheel, pedals, rack and brakes | train ev car harvester tank piston turbo
+@driver Driver: wheel, pedals, rack and brakes | train ev car harvester tank piston turbo crawler excavator bucketwheel haultruck motorbike loco crane
 T The hands turn a wheel, a small gear pushes a toothed rack, and the front wheels turn. The foot presses oil to the brakes. A train has no steering wheel, because the rails steer; there a lever sets traction and brake. Electric cars add a motor to the rack and brake with the drive motor first.
 P pilot | Driver | Looks far ahead; the hands follow the eyes. | |
 P seat | Seat | | |
@@ -226,7 +226,7 @@ F play | rack | Play in the rack | wear | The wheel can move a little before the
 F air | brakeline | Air in the brake pipe | assembly | The pedal feels soft and goes down far. | Leak, or a mistake at the last service. | Long pedal way; low fluid.
 F worn | brake | Worn pads | wear | Metal rubs on metal. | Every stop takes a little. | Squeal, thickness, a wear contact lights a lamp.
 
-@helm Helmsman on the bridge | ship submarine carrier destroyer cruise lng hovercraft tug
+@helm Helmsman on the bridge | ship submarine carrier destroyer cruise lng hovercraft tug icebreaker dredger rotorship
 T A small wheel moves a rudder as large as a house wall. In between are a computer, pumps and two hydraulic rams. A long ship answers slowly: the helmsman turns, waits, and turns back early. Submarines have rudders for depth as well.
 P pilot | Helmsman | Repeats every order aloud, steers and reports. | |
 P wheel | Ship's wheel | Today often as small as a car's wheel. | |
@@ -253,7 +253,7 @@ F leak | rams | Ram leaks | wear | Oil drips; the rudder creeps although no orde
 F stockwear | stock | Worn rudder bearing | wear | The rudder shakes in the propeller stream. | Sand, water, age. | Clearance measured in dock; vibration at the stern.
 F feedback | back | Wrong angle comes back | electric | The bridge shows five degrees, the rudder stands at eight. | Slipped lever, broken sensor. | Compare the bridge with the scale at the rudder before every departure.
 
-@machinist Machinist at a machine tool | cnc robot
+@machinist Machinist at a machine tool | cnc robot drill
 T The machinist writes or loads a program. The control splits every path into thousands of small steps and sends them to the drives. Glass scales measure the true place and send it back. The door stays locked while the tool turns. A robot works the same way, with six joints instead of three slides.
 P pilot | Machinist | Clamps the part, sets the zero point, listens to the cut. | |
 P panel | Control panel | Program, position, spindle load. | |

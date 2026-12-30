@@ -274,5 +274,125 @@
  "shuttle": [
   "1981",
   "Columbia flew first on 12 April 1981. Atlantis ended the programme in July 2011 after 135 flights."
+ ],
+ "coaxial": [
+  "1936",
+  "A French coaxial helicopter by Louis Breguet and René Dorand flew in the 1930s. The Soviet designer Nikolai Kamov made the idea common from 1947 on."
+ ],
+ "agridrone": [
+  "1987",
+  "Yamaha's unmanned helicopter R-50 of 1987 was made to spray rice fields in Japan. Multicopters took over this work in the 2010s."
+ ],
+ "openfan": [
+  "1986",
+  "General Electric's GE36 flew on a Boeing 727 in 1986. Fuel became cheap, and the idea rested for decades. New test programmes began in the 2020s."
+ ],
+ "marsheli": [
+  "2021",
+  "Ingenuity made the first powered flight on another planet on 19 April 2021. After 72 flights, damaged blades ended its mission in January 2024."
+ ],
+ "spacearm": [
+  "1981",
+  "Canadarm flew first on the second Space Shuttle mission in November 1981. Canadarm2 followed on the space station in 2001."
+ ],
+ "crawler": [
+  "1965",
+  "Two crawlers were built for the Moon rockets in 1965 and are still at work, with new bearings, engines and brakes."
+ ],
+ "icebreaker": [
+  "1898",
+  "The Russian ship Yermak of 1898 was the first icebreaker for thick polar ice. In 1959 the Lenin became the first surface ship with a nuclear reactor."
+ ],
+ "rotorship": [
+  "1924",
+  "Anton Flettner's ship Buckau sailed with two rotors from 1924 and crossed the Atlantic in 1926. Rotor sails came back after 2010 to save fuel."
+ ],
+ "excavator": [
+  "1839",
+  "William Otis patented a steam shovel in the USA in 1839. Oil under pressure replaced ropes from the 1950s on."
+ ],
+ "bucketwheel": [
+  "1995",
+  "Bagger 293 was built in Germany in 1995. It weighs 14,200 tonnes and moves up to 240,000 cubic metres in a day."
+ ],
+ "haultruck": [
+  "1934",
+  "In 1934 Euclid in the USA built one of the first trucks made only for work off the road. Electric wheels came in the 1960s."
+ ],
+ "motorbike": [
+  "1885",
+  "In 1885 Gottlieb Daimler and Wilhelm Maybach built a wooden riding car with a petrol engine to test their motor."
+ ],
+ "loco": [
+  "1925",
+  "A diesel-electric engine for moving goods wagons began regular work in New York in 1925. After 1945 diesels replaced most steam engines."
+ ],
+ "crane": [
+  "1949",
+  "In 1949 Hans Liebherr built a crane that was easy to move and to set up, for the rebuilding of German towns."
+ ],
+ "cablecar": [
+  "1908",
+  "From 1908 the Wetterhorn lift near Grindelwald carried visitors in cabins on steel ropes. Many such lines followed in the Alps."
+ ],
+ "pelton": [
+  "1880",
+  "In 1880 Lester Pelton patented his wheel with split buckets in California, where miners used it to drive machines."
+ ],
+ "genset": [
+  "1897",
+  "Rudolf Diesel's engine ran well for the first time in Augsburg in 1897. Generators driven by it soon lit factories and ships."
+ ],
+ "flystore": [
+  "1953",
+  "From 1953 the Gyrobus in the Swiss town of Yverdon drove on the energy of a flywheel, charged at the bus stops."
+ ],
+ "pumpjack": [
+  "1925",
+  "In 1925 Walter Trout in Texas designed the pump with counterweights that is still in use."
+ ],
+ "rolling": [
+  "1783",
+  "Henry Cort patented rolls with grooves in England in 1783. Bars of iron could be made many times faster than under a hammer."
+ ],
+ "crusher": [
+  "1858",
+  "Eli Whitney Blake patented the jaw crusher in the USA in 1858. He had to break stone for a road."
+ ],
+ "turbomol": [
+  "1958",
+  "Willi Becker invented it at Pfeiffer in Germany in 1958. He was looking for a pump that brings no oil vapour into the vacuum."
+ ],
+ "recip": [
+  "1650",
+  "About 1650 Otto von Guericke built a piston pump for air in Magdeburg. With two half spheres and teams of horses he showed how hard the air presses."
+ ],
+ "cooltower": [
+  "1918",
+  "In 1918 two Dutch engineers patented the curved concrete tower that works without a fan. Towers with fans serve where space is short."
+ ],
+ "extruder": [
+  "1935",
+  "Paul Troester in Hamburg built an early extruder for modern plastics in 1935. The screw press itself is as old as Archimedes' idea."
+ ],
+ "heatpump": [
+  "1856",
+  "In 1856 Peter von Rittinger built the first large heat pump in Austria, to dry salt."
+ ],
+ "drill": [
+  "1961",
+  "Black and Decker showed a drill with a battery in 1961. A cordless drill of the Apollo flights took samples of the Moon in 1971."
+ ],
+ "watch": [
+  "1675",
+  "In 1675 Christiaan Huygens gave the balance wheel its spiral spring. Watches became exact to minutes a day instead of an hour."
+ ],
+ "heartpump": [
+  "1966",
+  "In 1966 Michael DeBakey in Houston used a support pump outside the body for ten days, until the patient's own heart was strong again."
+ ],
+ "dredger": [
+  "1884",
+  "A. W. von Schmidt's dredging machine worked in the harbour of Oakland, California, in 1884. Dredgers with a turning cutter became common towards the end of the 19th century."
  ]
 }

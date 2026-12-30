@@ -1,6 +1,6 @@
 # Machines by name
 
-Machine health is easier to understand with real names. Here are 799 aircraft, drones, missiles, rockets, spacecraft, ships, submarines, tanks, wind turbines and water turbines from all over the world, with their names and drives, and what a health monitoring system watches on each kind.
+Machine health is easier to understand with real names. Here are 816 aircraft, drones, missiles, rockets, spacecraft, ships, submarines, tanks, wind turbines, water turbines and heavy machines from all over the world, with their names and drives, and what a health monitoring system watches on each kind.
 
 [view:register]
 

@@ -1,9 +1,9 @@
 // The sound of a running machine, built live from its turning parts: blades passing, teeth meeting, cylinders firing, magnets pulling, air rushing.
 // Everything is computed, nothing is a recording. voices() is plain numbers, so that it can be tested; Engine plays them.
-const JET = new Set(['airliner', 'fighter', 'wing', 'cargo', 'bizjet', 'sst', 'missile', 'rocket']), SPACE = new Set(['satellite', 'station', 'rover']), G = .22;
+const JET = new Set(['airliner', 'fighter', 'wing', 'cargo', 'bizjet', 'sst', 'missile', 'rocket', 'openfan']), SPACE = new Set(['satellite', 'station', 'rover', 'spacearm']), G = .22;
 export const inSpace = id => SPACE.has(id);
 /* the most audible frequency of a part at full speed, and what makes it */
-export function tone(p) { if (p.pace) return [p.hz, p.does || 'no sound']; const r = p.rpm / 60; return { blade: [r * p.n, 'blades pass'], impeller: [r * p.n, 'vanes pass'], gear: [r * p.n, 'teeth meet'], piston: [r * p.n / 2, 'cylinders fire'], motor: [r * p.n, 'magnet poles pass'], bearing: [r * p.n / 2 * (1 - G), 'balls roll over one spot'], journal: [r, 'the shaft turns'], couple: [r, 'the shaft turns'], rotor: [r, 'it turns'] }[p.type]; }
+export function tone(p) { if (p.pace) return [p.hz, p.does || 'no sound']; const r = p.rpm / 60; return { blade: [r * p.n, 'blades pass'], impeller: [r * p.n, p.icon === 'piston' ? 'pistons push' : 'vanes pass'], gear: [r * p.n, 'teeth meet'], piston: [r * p.n / 2, 'cylinders fire'], motor: [r * p.n, 'magnet poles pass'], bearing: [r * p.n / 2 * (1 - G), 'balls roll over one spot'], journal: [r, 'the shaft turns'], couple: [r, 'the shaft turns'], rotor: [r, 'it turns'] }[p.type]; }
 /* a list of { part, k, f, g, … }: k 'hum' (pure tones), 'beat' (rushing air that swells f times a second), 'rush' (steady air), 'fire' (explosions) */
 export function voices(parts, id) {
   const V = [], quiet = f => f < 5000 ? 1 : f < 15000 ? (5000 / f) ** 2 : 0, add = (p, k, f, g, o = {}) => { if (g > 0 && f > .4) V.push({ part: p.id, k, f, g, ...o }); }, jet = JET.has(id);

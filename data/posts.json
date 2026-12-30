@@ -469,7 +469,8 @@
     "heli",
     "tandem",
     "tiltrotor",
-    "gyro"
+    "gyro",
+    "coaxial"
    ],
    "name": "Helicopter pilot: both hands and both feet",
    "text": "Three controls work at the same time. The left hand lifts, the right hand tilts, the feet turn. All of it must get into a rotor that spins about four times a second. The swash plate does that: a lower plate that only tilts, and an upper plate that turns with the rotor and pushes the blades.",
@@ -798,7 +799,9 @@
    "machines": [
     "quad",
     "uav",
-    "auv"
+    "auv",
+    "agridrone",
+    "marsheli"
    ],
    "name": "Drone pilot on the ground",
    "text": "Two thumbs, one radio link, four motors. The small computer on board keeps the drone level by itself; the pilot only asks it to lean. Larger drones have a whole room of screens on the ground, and underwater drones hang on a cable or follow a plan, because radio does not travel in water.",
@@ -971,7 +974,23 @@
     "hdd",
     "ct",
     "centrifuge",
-    "dental"
+    "dental",
+    "openfan",
+    "spacearm",
+    "cablecar",
+    "pelton",
+    "genset",
+    "flystore",
+    "pumpjack",
+    "rolling",
+    "crusher",
+    "turbomol",
+    "recip",
+    "cooltower",
+    "extruder",
+    "heatpump",
+    "watch",
+    "heartpump"
    ],
    "name": "Operator in the control room",
    "text": "Most machines have no driver. A person presses start, sets a wish such as speed, pressure or temperature, and a small computer called a controller does the rest: it switches the drive, reads the sensors and corrects. Large plants are watched day and night from a room like this. Small ones, like a washing machine, have the same chain in a small box.",
@@ -1162,7 +1181,14 @@
     "harvester",
     "tank",
     "piston",
-    "turbo"
+    "turbo",
+    "crawler",
+    "excavator",
+    "bucketwheel",
+    "haultruck",
+    "motorbike",
+    "loco",
+    "crane"
    ],
    "name": "Driver: wheel, pedals, rack and brakes",
    "text": "The hands turn a wheel, a small gear pushes a toothed rack, and the front wheels turn. The foot presses oil to the brakes. A train has no steering wheel, because the rails steer; there a lever sets traction and brake. Electric cars add a motor to the rack and brake with the drive motor first.",
@@ -1318,7 +1344,10 @@
     "cruise",
     "lng",
     "hovercraft",
-    "tug"
+    "tug",
+    "icebreaker",
+    "dredger",
+    "rotorship"
    ],
    "name": "Helmsman on the bridge",
    "text": "A small wheel moves a rudder as large as a house wall. In between are a computer, pumps and two hydraulic rams. A long ship answers slowly: the helmsman turns, waits, and turns back early. Submarines have rudders for depth as well.",
@@ -1472,7 +1501,8 @@
    "post": true,
    "machines": [
     "cnc",
-    "robot"
+    "robot",
+    "drill"
    ],
    "name": "Machinist at a machine tool",
    "text": "The machinist writes or loads a program. The control splits every path into thousands of small steps and sends them to the drives. Glass scales measure the true place and send it back. The door stays locked while the tool turns. A robot works the same way, with six joints instead of three slides.",

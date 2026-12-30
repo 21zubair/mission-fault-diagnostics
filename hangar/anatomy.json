@@ -343,5 +343,155 @@
   "how": "The orbiter carries crew and load between two doors of 18 m length. Its three main engines burn hydrogen and oxygen from the outer tank. Two solid boosters give most of the thrust for the first two minutes and are fished out of the sea. About 24,000 tiles protect the belly from the heat of the return.",
   "examples": "Discovery, Atlantis and Endeavour in museums in the USA",
   "wiki": "Space_Shuttle"
+ },
+ "coaxial": {
+  "how": "One shaft runs inside the other. A gearbox drives both, one to the left and one to the right. To turn around, the pilot gives one rotor a little more lift and the other a little less. It is short and lifts much for its size, so it works on small ship decks and in forestry.",
+  "examples": "helicopters for ship decks, firefighting and lifting loads in forests",
+  "wiki": "Coaxial-rotor aircraft"
+ },
+ "agridrone": {
+  "how": "A satellite receiver keeps it on parallel lines, radar keeps the height above the plants. The propellers blow the drops down into the leaves. Two pumps feed spinning discs that throw drops of equal size.",
+  "examples": "field drones with 10 to 70 litres of liquid",
+  "wiki": "Agricultural drone"
+ },
+ "openfan": {
+  "how": "A small hot core drives a power turbine. A planetary gearbox turns its high speed into the slow turning of the fan. Behind the fan stand fixed blades that straighten the air. The fan blades turn in their roots to suit each speed.",
+  "examples": "test engines, flown in the 1980s and developed again today",
+  "wiki": "Propfan"
+ },
+ "marsheli": {
+  "how": "Thin air gives little lift, so the blades are long, stiff and very light, and turn fast. A solar panel on top charges the battery during the day; most of the energy goes into keeping it warm at night. It flies by itself, because the radio delay is too long for a pilot.",
+  "examples": "Ingenuity, 2021 to 2024",
+  "wiki": "Ingenuity (helicopter)"
+ },
+ "spacearm": {
+  "how": "Seven joints let it walk: each end can grip a socket on the station and become the new shoulder. In every joint a small motor turns a gearbox with a very high ratio. Brakes close by themselves when the power is lost.",
+  "examples": "Canadarm on the Space Shuttle, Canadarm2 and the European Robotic Arm on the space station, the arms of the Chinese station",
+  "wiki": "Canadarm2"
+ },
+ "crawler": {
+  "how": "Two diesel engines make electric current. Sixteen motors drive eight tracks through gearboxes. On the ramp to the pad, hydraulic cylinders at the corners lift one side, so that the rocket stays upright.",
+  "examples": "the two NASA crawlers in Florida, which carried Saturn V, the Space Shuttle and now SLS",
+  "wiki": "Crawler-transporter"
+ },
+ "icebreaker": {
+  "how": "The bow is round and leans forward, so the ship slides up on the ice. Electric motors turn the propellers, because they keep their torque when ice stops a blade. Water or air is blown along the hull to reduce friction.",
+  "examples": "polar icebreakers, river icebreakers, research ships for the Arctic and Antarctic",
+  "wiki": "Icebreaker"
+ },
+ "dredger": {
+  "how": "Two steel posts hold the ship like a pair of legs. Winches swing it from side to side, and the cutter at the end of a long ladder eats a curved strip of the sea floor. A pump on the ladder and more pumps on board move the mud.",
+  "examples": "dredgers for ports, canals and artificial islands",
+  "wiki": "Dredging"
+ },
+ "rotorship": {
+  "how": "This is the Magnus effect, known from a football with spin. An electric motor needs little power to turn the cylinder, and the wind gives back many times more. The normal propeller then has less work to do.",
+  "examples": "freighters and tankers with two to five rotor sails",
+  "wiki": "Rotor ship"
+ },
+ "excavator": {
+  "how": "The pump pushes oil at 350 bar. Valves send it to cylinders and motors. A large ring bearing carries the upper part, which can turn all the way round. Each track has its own motor.",
+  "examples": "building sites, quarries, and mining shovels as heavy as a small ship",
+  "wiki": "Excavator"
+ },
+ "bucketwheel": {
+  "how": "The wheel cuts with buckets, which empty themselves on a belt at the top. Belts carry the earth along the arm to the other end. The arm swings slowly from side to side while the machine creeps forward on many tracks.",
+  "examples": "open-cast mines for brown coal, for example Bagger 288 and Bagger 293 in Germany",
+  "wiki": "Bucket-wheel excavator"
+ },
+ "haultruck": {
+  "how": "The diesel does not turn the wheels. It turns a generator, and electric motors inside the rear wheels do the work through planet gears. Downhill the motors become generators and brake the truck without wear.",
+  "examples": "trucks for copper, iron ore and coal; the largest carries 450 tonnes",
+  "wiki": "Haul truck"
+ },
+ "motorbike": {
+  "how": "Pistons turn the crankshaft, a clutch and a gearbox pass the power to a small sprocket, and a chain pulls the rear wheel. Two turning wheels and the way the front fork leans keep it stable while it rolls.",
+  "examples": "from light town bikes to racing machines",
+  "wiki": "Motorcycle"
+ },
+ "loco": {
+  "how": "The engine drives a generator. Electronics feed the motors, which hang between the wheels and turn the axles through one pair of gears. Sand is blown on the rail when the wheels slip.",
+  "examples": "freight and passenger locomotives where no wire hangs over the track",
+  "wiki": "Diesel locomotive"
+ },
+ "crane": {
+  "how": "A ring bearing at the top lets the arm turn. A block of concrete at the short end keeps the balance. A trolley runs along the arm, and a winch lifts the hook. When it is out of use, the brake of the ring is opened, so that the arm turns with the wind like a weather vane.",
+  "examples": "building sites everywhere",
+  "wiki": "Tower crane"
+ },
+ "cablecar": {
+  "how": "A motor turns a wheel of four to six metres through a gearbox. Friction in a rubber groove moves the rope. On each tower the rope rolls over a row of small pulleys. In the station the cabins let go of the rope and move slowly, so that people can step in.",
+  "examples": "mountain gondolas, ski lifts, and city lines such as those in La Paz and Medellín",
+  "wiki": "Aerial lift"
+ },
+ "pelton": {
+  "how": "A pipe brings the water down to nozzles. A needle in each nozzle sets the size of the jet. The bucket splits the jet in the middle and turns it back, so that the water falls out with almost no speed left. The wheel turns in air, not in water.",
+  "examples": "power stations in the Alps, the Andes, Norway and the Himalaya",
+  "wiki": "Pelton wheel"
+ },
+ "genset": {
+  "how": "A large diesel turns a generator at exactly 1,500 rpm for 50 hertz. Heaters keep the engine warm while it waits. A controller sees the grid fail, starts the engine and switches the load over.",
+  "examples": "hospitals, computer centres, airports, islands, building sites",
+  "wiki": "Diesel generator"
+ },
+ "flystore": {
+  "how": "To store, a motor speeds the ring up. To give back, the same motor works as a generator and slows it down. Magnets hold the ring without contact, and vacuum removes the friction of air. Double speed means four times the energy.",
+  "examples": "grid stations that steady the frequency, underground trains, uninterruptible power for computers",
+  "wiki": "Flywheel energy storage"
+ },
+ "pumpjack": {
+  "how": "A motor turns a belt, a gearbox and a crank. The crank rocks a beam, and the curved horse head pulls a long steel rod straight up and down. The rod works a simple piston pump with two valves at the bottom. Heavy counterweights store half of the work.",
+  "examples": "oil fields on land all over the world, single wells with little pressure",
+  "wiki": "Pumpjack"
+ },
+ "rolling": {
+  "how": "Two thin work rolls touch the steel. Two thick backup rolls behind them keep them straight. Hydraulic cylinders press with thousands of tonnes. Long spindles bring the torque from the gears to the rolls.",
+  "examples": "hot strip mills, plate mills, rail and beam mills, foil mills",
+  "wiki": "Rolling (metalworking)"
+ },
+ "crusher": {
+  "how": "The motor turns two heavy flywheels through belts. They store energy during the empty half of the turn and give it back when the jaw bites. If a piece of iron falls in, a weak plate breaks on purpose and saves the shaft.",
+  "examples": "quarries, mines, recycling of concrete",
+  "wiki": "Crusher"
+ },
+ "turbomol": {
+  "how": "In high vacuum gas does not flow; molecules fly alone from wall to wall. Tilted blades hit them and send them through many rows towards the outlet. A second pump takes the gas from there.",
+  "examples": "chip machines, electron microscopes, particle accelerators, coating of glasses",
+  "wiki": "Turbomolecular pump"
+ },
+ "recip": {
+  "how": "A crank moves pistons back and forth. Thin plates or rings work as valves: the gas itself opens and closes them five to ten times a second. Between the steps the gas is cooled, because squeezing makes it hot.",
+  "examples": "refineries, gas storage, hydrogen filling stations, the small compressor in a workshop",
+  "wiki": "Reciprocating compressor"
+ },
+ "cooltower": {
+  "how": "The motor stands outside in dry air. A long shaft leads to a right-angle gearbox in the middle, which carries the fan. For each kilogram of water that turns to vapour, two and a half million joules of heat leave.",
+  "examples": "factories, power stations, roofs of large buildings",
+  "wiki": "Cooling tower"
+ },
+ "extruder": {
+  "how": "Most of the heat does not come from the heaters but from rubbing the plastic between screw and tube. The depth of the screw channel gets smaller towards the end, so the pressure rises. The shape of the hole at the end decides what comes out.",
+  "examples": "pipes, films, cable covers, food such as noodles, filament for 3D printers",
+  "wiki": "Plastics extrusion"
+ },
+ "heatpump": {
+  "how": "A liquid boils at very low temperature in the outdoor coil and takes heat from the air. A compressor squeezes the gas, which makes it hot. Indoors it gives the heat to water and becomes liquid again. A refrigerator does the same with the heat of your milk.",
+  "examples": "houses, swimming pools, tumble dryers; air conditioners work the same way",
+  "wiki": "Heat pump"
+ },
+ "drill": {
+  "how": "The motor is fast and weak. Two or three planet stages make it slow and strong, and a switch bridges one of them for high speed. A clutch with balls and springs slips when the screw is tight.",
+  "examples": "workshops, building sites, homes, and a space version for the Moon",
+  "wiki": "Cordless"
+ },
+ "watch": {
+  "how": "The spring wants to unwind and pushes the gears. A lever stops them and lets one tooth pass at each swing of the balance wheel. The swing takes the same time whether it is large or small, and that is what makes it a clock.",
+  "examples": "wrist watches, pocket watches, ship clocks",
+  "wiki": "Mechanical watch"
+ },
+ "heartpump": {
+  "how": "A magnetic field holds and turns the wheel, so nothing touches and blood is not crushed. The pump takes blood from the heart chamber and brings it to the main artery. A cable leads through the skin to a controller and batteries outside.",
+  "examples": "patients who wait for a new heart, or who live with the pump for good",
+  "wiki": "Ventricular assist device"
  }
 }
