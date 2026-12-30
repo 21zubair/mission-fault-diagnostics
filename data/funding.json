@@ -1,0 +1,130 @@
+{
+ "checked": "2026-12-31",
+ "note": "Hand-picked, read on the pages of the funders. w: postdoc = one person asks, group = professors and teams, both. o = opens, e = last day, x = part of the address of the same call in the live list.",
+ "items": [
+  {
+   "n": "ERC Consolidator Grant 2027",
+   "w": "group",
+   "by": "European Research Council",
+   "where": "Europe, people from all countries",
+   "o": "2026-09-24",
+   "e": "2027-01-12",
+   "t": "For researchers five to fifteen years after the doctorate, with one own idea and up to 2 million euros for five years.",
+   "u": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "x": "ERC-2027-COG"
+  },
+  {
+   "n": "ERC Synergy Grant 2027",
+   "w": "group",
+   "by": "European Research Council",
+   "where": "Europe, one partner may work elsewhere",
+   "e": "2027-05-11",
+   "t": "Two to four leading researchers for a question that nobody can answer alone.",
+   "u": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "x": "ERC-2027-SYG"
+  },
+  {
+   "n": "ERC Advanced Grant 2027",
+   "w": "group",
+   "by": "European Research Council",
+   "where": "Europe, people from all countries",
+   "e": "2027-08-26",
+   "t": "For established professors with strong work in the last ten years.",
+   "u": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "x": "ERC-2027-ADG"
+  },
+  {
+   "n": "Newton International Fellowships 2027",
+   "w": "postdoc",
+   "by": "Royal Society",
+   "where": "United Kingdom",
+   "o": "2027-01-13",
+   "e": "2027-03-10",
+   "t": "For researchers from outside the United Kingdom, soon after the doctorate, who have found a host there.",
+   "u": "https://royalsociety.org/grants/application-dates/",
+   "star": true
+  },
+  {
+   "n": "Humboldt Research Fellowship",
+   "w": "postdoc",
+   "by": "Alexander von Humboldt Foundation",
+   "where": "Germany",
+   "o": "2027-03-15",
+   "t": "6 to 24 months with a host in Germany, 3,000 euros a month for postdocs and 3,600 for experienced researchers. Each call closes when enough applications are there, so be early.",
+   "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+   "star": true
+  },
+  {
+   "n": "MSCA Postdoctoral Fellowships 2027",
+   "w": "postdoc",
+   "by": "European Union, Marie Skłodowska-Curie Actions",
+   "where": "Europe, and worldwide with a return year",
+   "o": "2027-04-07",
+   "e": "2027-09-08",
+   "t": "You write the project together with a host. You must not have lived in the country of the host for more than 12 months in the last three years.",
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-pf-01-01",
+   "x": "MSCA-2027-PF",
+   "star": true
+  },
+  {
+   "n": "JSPS Postdoctoral Fellowship for research in Japan",
+   "w": "postdoc",
+   "by": "Japan Society for the Promotion of Science",
+   "where": "Japan",
+   "e": "2027-04-23",
+   "t": "Up to two years at a Japanese university. The host sends the application, and its own office wants it earlier.",
+   "u": "https://www.jsps.go.jp/english/e-fellow/",
+   "via": "two guides for applicants; the page of JSPS counts"
+  },
+  {
+   "n": "MSCA Doctoral Networks 2027",
+   "w": "group",
+   "by": "European Union, Marie Skłodowska-Curie Actions",
+   "where": "Europe with partners worldwide",
+   "o": "2027-05-26",
+   "e": "2027-11-23",
+   "t": "Universities, institutes and companies train about ten to fifteen doctoral students together on one subject.",
+   "u": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "x": "MSCA-2027-DN",
+   "star": true
+  },
+  {
+   "n": "MSCA Staff Exchanges 2027",
+   "w": "group",
+   "by": "European Union, Marie Skłodowska-Curie Actions",
+   "where": "Europe with partners worldwide",
+   "e": "2027-04-13",
+   "t": "Money for visits between institutes and companies in different countries.",
+   "u": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "x": "MSCA-2027-SE"
+  },
+  {
+   "n": "Young Research Scheme of NSFC and RGC",
+   "w": "both",
+   "by": "National Natural Science Foundation of China and Research Grants Council, Hong Kong",
+   "where": "China",
+   "e": "2027-03-31",
+   "t": "A team from Hong Kong and one from the mainland apply together. The date is that of the Hong Kong side; the universities want it earlier.",
+   "u": "https://www.ugc.edu.hk/eng/rgc/funding_opport/nsfc_yrs/call_letter.html"
+  },
+  {
+   "n": "Research Fund for International Scientists",
+   "w": "both",
+   "by": "National Natural Science Foundation of China",
+   "where": "China, for researchers with a foreign passport",
+   "wait": "In 2026 the window was from 1 to 20 March. The dates for 2027 were not published when we looked.",
+   "t": "Three levels, from young to senior, for one or two years at a Chinese university. The host institute hands in the application.",
+   "u": "http://newsletter.cas.cn/wap/NL232/202603/t20260309_1151979.html",
+   "star": true
+  },
+  {
+   "n": "A new COST Action: money for a research network",
+   "w": "group",
+   "by": "COST, European Cooperation in Science and Technology",
+   "where": "Europe and partner countries",
+   "wait": "The call of 2026 closed on 28 October. The next one is not announced yet; it has come once a year.",
+   "t": "Four years of money for meetings, visits and training schools. Good for a subject that is spread over many small groups.",
+   "u": "https://www.cost.eu/how-to-apply/"
+  }
+ ]
+}

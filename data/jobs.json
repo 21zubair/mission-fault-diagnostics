@@ -1,0 +1,131 @@
+{
+ "checked": "2026-12-31",
+ "note": "Hand-picked, read on the official page unless via is given. k: phd, msc, post, staff, job, team = research together. e = last day, o = opens. via = where we saw it when the official page could not be read.",
+ "items": [
+  {
+   "n": "Doctoral position: how the wear of a tool can be predicted with AI",
+   "k": "phd",
+   "by": "Leuphana University Lüneburg",
+   "where": "Germany",
+   "e": "2027-01-03",
+   "t": "Sensor and production data from cutting, funded until the middle of 2028. The place comes with a paid job as research associate.",
+   "u": "https://jobs.leuphana.de/datenabfrage/KI_Werkzeug_Werkzeugstandzeit",
+   "via": "phdfinder.com",
+   "star": true
+  },
+  {
+   "n": "Doctoral places with the China Scholarship Council",
+   "k": "phd",
+   "by": "University of Manchester",
+   "where": "United Kingdom",
+   "e": "2027-01-11",
+   "t": "Fees and living costs for three years, start in autumn 2027. For Chinese citizens. Agree on the subject with a supervisor first.",
+   "u": "https://www.bmh.manchester.ac.uk/study/research/funding-fees/funded-programmes/csc-scholarship/"
+  },
+  {
+   "n": "Doctoral student in machine elements: friction and wear of rock drills",
+   "k": "phd",
+   "by": "Luleå University of Technology",
+   "where": "Sweden",
+   "e": "2027-01-31",
+   "t": "Tribology of recycled hard metals. Four years with a salary.",
+   "u": "https://euraxess.ec.europa.eu/jobs/489991",
+   "star": true
+  },
+  {
+   "n": "Doctoral place: less shock and vibration in drilling tools",
+   "k": "phd",
+   "by": "Swansea University",
+   "where": "United Kingdom",
+   "e": "2027-02-01",
+   "t": "Models and experiments on nonlinear vibration. Three years with fees and a grant, start in October 2027, open for people from all countries.",
+   "u": "https://www.swansea.ac.uk/postgraduate/scholarships/research/non-linear-dynamics-vibration-attenuation-phd-epsrc-dtech-rs1007.php",
+   "star": true
+  },
+  {
+   "n": "Doctoral position: oil additives and the damage of rolling bearings",
+   "k": "phd",
+   "by": "RWTH Aachen University",
+   "where": "Germany",
+   "e": "2027-02-08",
+   "t": "Wear and corrosion in bearings, seen with the electron microscope. Paid, two and a half years and probably longer. You need very good German and English.",
+   "u": "https://www.rwth-aachen.de/go/id/kbag/file/V000011711/",
+   "star": true
+  },
+  {
+   "n": "Doctoral position in vibration control",
+   "k": "phd",
+   "by": "University of Vermont",
+   "where": "United States",
+   "t": "A mechanical engineering group looks for doctoral students who like mathematics and solid-state physics. Start in spring or autumn 2027.",
+   "u": "https://imechanica.egr.uh.edu/phd-opportunity-quantum-inspired-vibration-control-university-vermont"
+  },
+  {
+   "n": "Master thesis: monitoring plain bearings of a planetary gearbox with machine learning",
+   "k": "msc",
+   "by": "RWTH Aachen University, Chair for Wind Power Drives",
+   "where": "Germany",
+   "t": "Measured data from a component test, a small algorithm for a real monitoring system. You can begin at once, in German or English. Asked for: interest in gears and some Python.",
+   "u": "https://fsmb.rwth-aachen.de/job/chair-for-wind-power-drives-aachen-chair-for-wind-power-drives-151-bachelor-thesis-master-thesis-development-of-a-resource-saving-machine-learning-based-condition-monitoring-system-for-planetary/",
+   "star": true
+  },
+  {
+   "n": "Master thesis: can one trained model watch spindles that it has never seen?",
+   "k": "msc",
+   "by": "SKF",
+   "where": "Gothenburg, Sweden",
+   "t": "Vibration data of bearings, unbalance, misalignment and looseness. No last day was named.",
+   "u": "https://freehire.me/jobs/master-thesis-student-career-skf-com-bm3n7nj4",
+   "via": "freehire.me",
+   "star": true
+  },
+  {
+   "n": "Join a running COST Action",
+   "k": "team",
+   "by": "COST, European Cooperation in Science and Technology",
+   "where": "Europe and partner countries",
+   "t": "Research networks of four years. You can join a working group at any time, also as a doctoral student. The network pays for meetings, short research visits and training schools, not for salaries.",
+   "u": "https://www.cost.eu/?p=190722",
+   "star": true
+  },
+  {
+   "n": "Free time on test facilities for wind and other energy machines",
+   "k": "team",
+   "by": "RISEnergy",
+   "where": "Europe and beyond",
+   "o": "2027-03-31",
+   "t": "Researchers may use test stands of partner institutes free of charge. New calls come at the end of March and the end of September. The last one is planned for September 2027.",
+   "u": "https://risenergy-project.eu/open-calls/",
+   "wait": "The fifth call closed on 18 November 2026. The exact day of the next one is not known yet.",
+   "star": true
+  },
+  {
+   "n": "One year as a visiting doctoral student in Melbourne",
+   "k": "team",
+   "by": "University of Melbourne and China Scholarship Council",
+   "where": "Australia",
+   "e": "2027-01-31",
+   "t": "For doctoral students with a scholarship of the China Scholarship Council. Find a host first and send a plan for your visit.",
+   "u": "https://scholarships.unimelb.edu.au/awards/china-scholarship-council-visiting-phd-scholars-program"
+  },
+  {
+   "n": "One year as a visiting doctoral student in London",
+   "k": "team",
+   "by": "University College London and China Scholarship Council",
+   "where": "United Kingdom",
+   "e": "2027-01-29",
+   "t": "No tuition fees for one year. For Chinese citizens who have money for living from the China Scholarship Council.",
+   "u": "https://www.ucl.ac.uk/scholarships/china-scholarship-council-ucl-visiting-research-student-award"
+  },
+  {
+   "n": "Exchange of staff between universities and companies",
+   "k": "team",
+   "by": "European Union, Marie Skłodowska-Curie Actions",
+   "where": "Europe with partners worldwide",
+   "e": "2027-04-13",
+   "t": "A consortium sends its researchers and doctoral students to each other for one month up to one year. Your institute applies, together with others.",
+   "u": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "star": true
+  }
+ ]
+}

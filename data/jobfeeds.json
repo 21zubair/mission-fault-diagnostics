@@ -1,162 +1,6 @@
 {
- "note": "Feeds of open positions, read by the service in tools/edge/jobs.ts. f says where the employer stands: split = before the colon in the title, place = description, keys = 'Institution:' in the text, jobtech = JSON of the Swedish employment service. by = fixed employer. Only sites that offer a feed and allow robots.",
+ "note": "Feeds of open positions, read by the service in tools/edge/jobs.ts. f says where the employer stands: place = description, keys = 'Institution:' in the text, jobtech = JSON of the Swedish employment service. by = fixed employer. Only sites that offer a feed and allow robots.",
  "feeds": [
-  {
-   "id": "na0",
-   "n": "Nature Careers: predictive maintenance",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22predictive+maintenance%22",
-   "f": "split"
-  },
-  {
-   "id": "th0",
-   "n": "Times Higher Education: predictive maintenance",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22predictive+maintenance%22",
-   "f": "split"
-  },
-  {
-   "id": "na1",
-   "n": "Nature Careers: condition monitoring",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22condition+monitoring%22",
-   "f": "split"
-  },
-  {
-   "id": "th1",
-   "n": "Times Higher Education: condition monitoring",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22condition+monitoring%22",
-   "f": "split"
-  },
-  {
-   "id": "na2",
-   "n": "Nature Careers: fault diagnosis",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22fault+diagnosis%22",
-   "f": "split"
-  },
-  {
-   "id": "th2",
-   "n": "Times Higher Education: fault diagnosis",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22fault+diagnosis%22",
-   "f": "split"
-  },
-  {
-   "id": "na3",
-   "n": "Nature Careers: fault detection",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22fault+detection%22",
-   "f": "split"
-  },
-  {
-   "id": "th3",
-   "n": "Times Higher Education: fault detection",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22fault+detection%22",
-   "f": "split"
-  },
-  {
-   "id": "na4",
-   "n": "Nature Careers: structural health monitoring",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22structural+health+monitoring%22",
-   "f": "split"
-  },
-  {
-   "id": "th4",
-   "n": "Times Higher Education: structural health monitoring",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22structural+health+monitoring%22",
-   "f": "split"
-  },
-  {
-   "id": "na5",
-   "n": "Nature Careers: vibration",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22vibration%22",
-   "f": "split"
-  },
-  {
-   "id": "th5",
-   "n": "Times Higher Education: vibration",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22vibration%22",
-   "f": "split"
-  },
-  {
-   "id": "na6",
-   "n": "Nature Careers: tribology",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22tribology%22",
-   "f": "split"
-  },
-  {
-   "id": "th6",
-   "n": "Times Higher Education: tribology",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22tribology%22",
-   "f": "split"
-  },
-  {
-   "id": "na7",
-   "n": "Nature Careers: reliability engineering",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22reliability+engineering%22",
-   "f": "split"
-  },
-  {
-   "id": "th7",
-   "n": "Times Higher Education: reliability engineering",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22reliability+engineering%22",
-   "f": "split"
-  },
-  {
-   "id": "na8",
-   "n": "Nature Careers: mechanical engineering",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22mechanical+engineering%22",
-   "f": "split"
-  },
-  {
-   "id": "th8",
-   "n": "Times Higher Education: mechanical engineering",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22mechanical+engineering%22",
-   "f": "split"
-  },
-  {
-   "id": "na9",
-   "n": "Nature Careers: aerospace engineering",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22aerospace+engineering%22",
-   "f": "split"
-  },
-  {
-   "id": "th9",
-   "n": "Times Higher Education: aerospace engineering",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22aerospace+engineering%22",
-   "f": "split"
-  },
-  {
-   "id": "na10",
-   "n": "Nature Careers: digital twin",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22digital+twin%22",
-   "f": "split"
-  },
-  {
-   "id": "th10",
-   "n": "Times Higher Education: digital twin",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22digital+twin%22",
-   "f": "split"
-  },
-  {
-   "id": "na11",
-   "n": "Nature Careers: wind energy",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22wind+energy%22",
-   "f": "split"
-  },
-  {
-   "id": "th11",
-   "n": "Times Higher Education: wind energy",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22wind+energy%22",
-   "f": "split"
-  },
-  {
-   "id": "na12",
-   "n": "Nature Careers: signal processing",
-   "u": "https://www.nature.com/naturecareers/jobsrss/?keywords=%22signal+processing%22",
-   "f": "split"
-  },
-  {
-   "id": "th12",
-   "n": "Times Higher Education: signal processing",
-   "u": "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=%22signal+processing%22",
-   "f": "split"
-  },
   {
    "id": "he118",
    "n": "HigherEdJobs: mechanical engineering",
@@ -329,6 +173,36 @@
    "id": "jt6",
    "n": "Swedish public employment service: tribologi",
    "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=tribologi",
+   "f": "jobtech"
+  },
+  {
+   "id": "lt",
+   "n": "Luleå University of Technology",
+   "u": "https://ltu.varbi.com/what:rssfeed/",
+   "by": "Luleå University of Technology"
+  },
+  {
+   "id": "jt30",
+   "n": "Swedish public employment service: machine elements",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=%22machine%20elements%22",
+   "f": "jobtech"
+  },
+  {
+   "id": "jt31",
+   "n": "Swedish public employment service: mechanical engineering PhD",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=%22mechanical%20engineering%22%20PhD",
+   "f": "jobtech"
+  },
+  {
+   "id": "jt32",
+   "n": "Swedish public employment service: turbomachinery",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=turbomachinery",
+   "f": "jobtech"
+  },
+  {
+   "id": "jt33",
+   "n": "Swedish public employment service: structural health monitoring",
+   "u": "https://jobsearch.api.jobtechdev.se/search?limit=20&q=%22structural%20health%20monitoring%22",
    "f": "jobtech"
   }
  ]

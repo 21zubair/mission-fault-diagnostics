@@ -41,6 +41,7 @@ export async function visit<F extends { u: string; n: string }>(L: F[], work: (f
   await Promise.all(Array.from({ length: 10 }, run)); return bad;
 }
 /* one row in the table news_cache; only one round at a time, and the visitor gets the last result at once */
+const FORM = "v3"; /* raise it when the stored form or a filter changes: then the next visitor starts a new round */
 export const HEAD = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "content-type", "Access-Control-Allow-Methods": "GET, OPTIONS", "Content-Type": "application/json; charset=utf-8", "X-Content-Type-Options": "nosniff" };
 export function serve<D>(row: number, old: number, empty: D, renew: (before: D) => Promise<D>, answer: (d: D) => Record<string, unknown>) {
   // deno-lint-ignore no-explicit-any
@@ -50,10 +51,10 @@ export function serve<D>(row: number, old: number, empty: D, renew: (before: D) 
   D.serve(async (req: Request) => {
     if (req.method === "OPTIONS") return new Response(null, { headers: HEAD }); if (req.method !== "GET") return say({}, 405, 0);
     try {
-      const [r] = await db("&select=at,data"), before: D = r.data?.v || empty, has = !!r.data?.v; let soon = false;
+      const [r] = await db("&select=at,data"), before: D = r.data?.[FORM] || empty, has = !!r.data?.[FORM]; let soon = false;
       if (!has || Date.now() - Date.parse(r.at) > old) {
         const now = Date.now(), got = await db(`&busy=lt.${new Date(now - 12e4).toISOString()}&select=id`, "PATCH", { busy: new Date(now).toISOString() }); soon = true;
-        if (got.length) { const p = renew(before).then(async (v) => { const at = new Date().toISOString(); await db("", "PATCH", { at, data: { v } }); return { at, v }; }).catch((e) => { console.error(e); return null; }); if (!has) { const x = await p; return x ? say({ at: x.at, soon: false, ...answer(x.v) }) : say({ error: "not now" }, 503, 0); } (globalThis as any).EdgeRuntime.waitUntil(p); }
+        if (got.length) { const p = renew(before).then(async (v) => { const at = new Date().toISOString(); await db("", "PATCH", { at, data: { [FORM]: v } }); return { at, v }; }).catch((e) => { console.error(e); return null; }); if (!has) { const x = await p; return x ? say({ at: x.at, soon: false, ...answer(x.v) }) : say({ error: "not now" }, 503, 0); } (globalThis as any).EdgeRuntime.waitUntil(p); }
       }
       return say({ at: r.at, soon, ...answer(before) }, 200, soon ? 0 : 60);
     } catch (e) { console.error(e); return say({ error: "not now" }, 503, 0); }

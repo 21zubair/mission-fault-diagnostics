@@ -1,6 +1,11 @@
 [
  {
   "d": "2026-12-31",
+  "t": "New in News: jobs, PhD, master and postdoc places, money for projects, and research that you can do online. All three pages and the news renew themselves.",
+  "r": "live-jobs"
+ },
+ {
+  "d": "2026-12-31",
   "t": "New in News: webinars, tutorials, summer schools and research meetings that are still to come, in your own time and with a calendar button",
   "r": "live-events"
  },
@@ -53,10 +58,5 @@
   "d": "2026-12-30",
   "t": "Free account, exams for each part of the course, and a certificate as PDF for 72 %",
   "r": "university-courses"
- },
- {
-  "d": "2026-12-30",
-  "t": "The mission team has new names and portraits: Commander Allahbachayo, Sorath, Sohni, Komal, Sachal, Abdul Jabbar, Mehran",
-  "r": "tools-mission"
  }
 ]

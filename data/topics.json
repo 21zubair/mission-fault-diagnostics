@@ -1450,14 +1450,32 @@
   },
   {
    "id": "live",
-   "title": "News, events and contests",
+   "title": "News, jobs, events and contests",
    "icon": "live-news",
-   "blurb": "Headlines about all kinds of machines, webinars, tutorials and research meetings that are still to come, and contests in which you can take part.",
+   "blurb": "Headlines about all kinds of machines, open places for students and researchers, money for projects, webinars and meetings that are still to come, and contests in which you can take part.",
    "topics": [
     {
      "id": "news",
      "title": "News of all machines",
      "words": "news today machines factory power energy wind solar battery nuclear chemical electronics chip quantum robot car train ship aviation airline space rocket launch airworthiness directive headlines live",
+     "related": {}
+    },
+    {
+     "id": "jobs",
+     "title": "Jobs, PhD, master and postdoc",
+     "words": "jobs job vacancy vacancies position phd doctoral master thesis internship postdoc professor lecturer engineer career application scholarship collaboration visiting researcher network COST exchange",
+     "related": {}
+    },
+    {
+     "id": "funding",
+     "title": "Money for projects",
+     "words": "funding grant grants fellowship call project money postdoc professor ERC MSCA Marie Curie NSF Humboldt JSPS NSFC Horizon Europe proposal upcoming",
+     "related": {}
+    },
+    {
+     "id": "online",
+     "title": "Research online",
+     "words": "remote online research volunteer project master phd student researcher from home open source summer of code mentor apply",
      "related": {}
     },
     {

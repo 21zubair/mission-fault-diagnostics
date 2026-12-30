@@ -1,10 +1,10 @@
 /* Service "jobs": open positions for the page live-jobs, from the feeds in data/jobfeeds.json, and calls for research money for the page live-funding. When they are older than two hours, the next visitor starts a new round. Nothing about visitors is stored. */
 import { clean, type Entry, entries, serve, SITE, text, visit } from "./feeds.ts";
 import { list, money, type Purse } from "./funding.ts";
-import { calm, type Job, kind, sort, subject, tidy } from "./positions.ts";
+import { calm, far, type Job, kind, sort, subject, tidy } from "./positions.ts";
 type Feed = { id: string; n: string; u: string; by?: string; f?: string }; type Box = Record<string, Job[]>; type All = { jobs: Box; money: Purse; paid: number; quiet?: string[] };
 const day = (s: string) => { const d = new Date(s.replace(/ (\d\d:\d\d:\d\d) Z$/, " $1 GMT")); return isNaN(+d) ? undefined : d.toISOString().slice(0, 10); };
-const job = (t: string, u: string, d: number, by: string, body: string, e?: string): Job | null => { const s = subject(t, body); return s < 0 ? null : { t: calm(tidy(t)).slice(0, 200), u, d, by: calm(by).slice(0, 90), k: kind(t), s, ...(e ? { e } : {}) }; };
+const job = (t: string, u: string, d: number, by: string, body: string, e?: string): Job | null => { const s = subject(t, body); return s < 0 ? null : { t: calm(tidy(t)).slice(0, 200), u, d, by: calm(by).slice(0, 90), k: kind(t), s, ...(e ? { e } : {}), ...(far(t, body) ? { r: 1 as const } : {}) }; };
 export function read(f: Feed, x: string): Job[] {
   // deno-lint-ignore no-explicit-any
   if (f.f === "jobtech") return (JSON.parse(x).hits || []).map((h: any) => job(String(h.headline || ""), String(h.webpage_url || ""), Math.floor(Date.parse(h.publication_date) / 1000), String(h.employer?.name || ""), String(h.description?.text || ""), day(String(h.application_deadline || "")))).filter((j: Job | null) => j && /^https:\/\/arbetsformedlingen\.se\//.test(j.u) && j.s > 0);

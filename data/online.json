@@ -1,0 +1,202 @@
+{
+ "checked": "2026-12-31",
+ "note": "items: work that is done from anywhere. tasks: projects of this website, w = msc, phd or both, h = hours, our own estimate.",
+ "items": [
+  {
+   "n": "SPAR, spring 2027",
+   "k": "lead",
+   "by": "Supervised Program for Alignment Research",
+   "e": "2027-01-13",
+   "t": "Small projects on the safety of AI with an experienced mentor, 8 February to 10 May 2027, 5 to 40 hours a week. Usually without pay.",
+   "u": "https://sparai.org",
+   "via": "globalsouthopportunities.com",
+   "pay": "usually no pay"
+  },
+  {
+   "n": "Google Summer of Code 2027",
+   "k": "code",
+   "by": "Google and many open-source projects",
+   "o": "2027-03-15",
+   "e": "2027-03-30",
+   "t": "Write code for a scientific open-source project, with a mentor, from home. Talk to the project in February, before the form opens. The projects are named on 18 February.",
+   "u": "https://developers.google.com/open-source/gsoc/timeline",
+   "via": "several reports on Google's timeline",
+   "pay": "with a stipend",
+   "star": true
+  },
+  {
+   "n": "Cohere Labs Open Science Community",
+   "k": "team",
+   "by": "Cohere Labs",
+   "t": "A free community on machine learning with reading groups and joint projects, members in many countries. You apply with a short form.",
+   "u": "https://labscommunity.cohere.com/get-started",
+   "pay": "free, no pay"
+  },
+  {
+   "n": "ML Collective",
+   "k": "team",
+   "by": "ML Collective",
+   "t": "Open meetings where you show your half-finished research and find partners. For people without a large group around them.",
+   "u": "https://mlcollective.org/",
+   "pay": "free, no pay"
+  },
+  {
+   "n": "EleutherAI",
+   "k": "team",
+   "by": "EleutherAI",
+   "t": "Open research on language models, in public channels. Read along first, then take a small task.",
+   "u": "https://www.eleuther.ai/",
+   "pay": "free, no pay"
+  },
+  {
+   "n": "Repeat a published result for ReScience C",
+   "k": "write",
+   "by": "ReScience community",
+   "t": "You repeat a calculation with your own open code and publish the repetition, also when it fails. Good as the first paper of a pair.",
+   "u": "https://resciencec.theoj.org/about",
+   "pay": "free, no pay",
+   "star": true
+  },
+  {
+   "n": "Review research software for JOSS",
+   "k": "write",
+   "by": "Journal of Open Source Software",
+   "t": "Volunteers check software of others in public. You learn how good research code looks, and your name stands on the review.",
+   "u": "https://joss.theoj.org/",
+   "pay": "free, no pay",
+   "star": true
+  }
+ ],
+ "tasks": [
+  {
+   "id": "repeat",
+   "n": "Repeat a famous bearing result with an honest split",
+   "w": "msc",
+   "h": 40,
+   "need": "Python or MATLAB, first course on features",
+   "do": "Take one paper that reports nearly 100 percent on the CWRU data. Repeat it, then split the data by bearing and not by window. Report both numbers.",
+   "end": "A short report with code. Good for ReScience C.",
+   "see": [
+    "course-fair",
+    "datasets-catalogue"
+   ]
+  },
+  {
+   "id": "speed",
+   "n": "What happens when the speed changes?",
+   "w": "both",
+   "h": 60,
+   "need": "Signals, order tracking",
+   "do": "Train on constant speed, test on changing speed with an open data set. Compare: nothing done, angle instead of time, and training on both.",
+   "end": "A table with the loss for each way, and the code.",
+   "see": [
+    "signals-order-tracking",
+    "course-speed"
+   ]
+  },
+  {
+   "id": "baseline",
+   "n": "A plain table of simple methods",
+   "w": "both",
+   "h": 80,
+   "need": "Python, care",
+   "do": "Twelve simple features and three classic classifiers on five open data sets, all with the same rules. No new method, only fair numbers.",
+   "end": "An open table that others can use as the line to beat.",
+   "see": [
+    "features-list",
+    "learning-evaluation"
+   ]
+  },
+  {
+   "id": "sound",
+   "n": "Hear a fault with the telephone",
+   "w": "msc",
+   "h": 50,
+   "need": "A telephone, a fan or a washing machine",
+   "do": "Record a healthy machine and one with a small known fault, for example a coin on the blade of a fan. Does the sound tell the same as vibration?",
+   "end": "Open recordings with a description, and a page for this website.",
+   "see": [
+    "course-senses",
+    "tools-sounds"
+   ]
+  },
+  {
+   "id": "current",
+   "n": "Motor current or vibration?",
+   "w": "both",
+   "h": 70,
+   "need": "Motors, spectra",
+   "do": "Use the Paderborn data, which hold both. For which faults is the current enough? Test on motors that the model has never seen.",
+   "end": "A figure that shows where each signal wins.",
+   "see": [
+    "course-motor",
+    "datasets-multimodal"
+   ]
+  },
+  {
+   "id": "life",
+   "n": "Remaining life: how good is the simplest guess?",
+   "w": "phd",
+   "h": 80,
+   "need": "Prognosis, statistics",
+   "do": "Compare a straight line, a simple curve and one network on open run-to-failure data. Score them with the same measure, with the uncertainty.",
+   "end": "A fair comparison that says when the simple way is enough.",
+   "see": [
+    "prognosis-scores",
+    "course-rul"
+   ]
+  },
+  {
+   "id": "explain",
+   "n": "Does the network look at the right place?",
+   "w": "phd",
+   "h": 90,
+   "need": "Deep learning, bearing frequencies",
+   "do": "Train a small network on spectra. Mark what it used for its decision and compare that with the fault frequencies of the bearing.",
+   "end": "A number for how often it is right for the right reason.",
+   "see": [
+    "ai-explainable",
+    "course-deep"
+   ]
+  },
+  {
+   "id": "catalogue",
+   "n": "Check twenty data sets",
+   "w": "msc",
+   "h": 30,
+   "need": "English, patience",
+   "do": "Open each link, note the licence, sampling rate, unit and what is missing. Correct the catalogue where it is wrong.",
+   "end": "A better catalogue for everybody.",
+   "see": [
+    "datasets-catalogue",
+    "research-add"
+   ]
+  },
+  {
+   "id": "translate",
+   "n": "Bring the first course into your language",
+   "w": "both",
+   "h": 40,
+   "need": "Two languages, technical words",
+   "do": "Translate three pages of the course on fault diagnosis and check the technical words with a second person.",
+   "end": "Pages with your name, if you want.",
+   "see": [
+    "course-start",
+    "intro-what"
+   ]
+  },
+  {
+   "id": "plant",
+   "n": "A case from practice",
+   "w": "both",
+   "h": 25,
+   "need": "Contact with a workshop or plant",
+   "do": "Ask a maintenance team for one fault: what was heard, what was measured, what was found when the machine was opened. Write it down without names.",
+   "end": "A case page like the ones here.",
+   "see": [
+    "world-cases",
+    "course-case"
+   ]
+  }
+ ]
+}
