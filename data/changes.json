@@ -1,6 +1,26 @@
 [
  {
   "d": "2026-12-31",
+  "t": "New: ablation studies, what has been studied, and how deep a parameter study should go",
+  "r": "params-ablation"
+ },
+ {
+  "d": "2026-12-31",
+  "t": "New: the mathematics of every step, from vectors to agents, in moving pictures",
+  "r": "maths-overview"
+ },
+ {
+  "d": "2026-12-31",
+  "t": "New: how results are measured, from one number to a surface, with examples from papers",
+  "r": "measures-overview"
+ },
+ {
+  "d": "2026-12-31",
+  "t": "The pipeline walk now has eight examples: gears, rotor, motor, pump, wind turbine, belt, piston engine and bearing",
+  "r": "flow-overview"
+ },
+ {
+  "d": "2026-12-31",
   "t": "New in Research: what is new in the papers of each day, one column for each journal, side by side.",
   "r": "research-novelty"
  },
@@ -38,25 +58,5 @@
   "d": "2026-12-31",
   "t": "The mission game speaks nine languages with English beside it, brings 54 Chinese idioms, and never runs out of new questions. New: a quick quiz",
   "r": "tools-game"
- },
- {
-  "d": "2026-12-30",
-  "t": "Thirty new machines, now 99: excavator, tower crane, cable car, Mars helicopter, icebreaker, mechanical watch and more, each with 3D model and manual",
-  "r": "world-all"
- },
- {
-  "d": "2026-12-30",
-  "t": "All concept drawings are now isometric, and the machine map stands on solid ground",
-  "r": "world-all"
- },
- {
-  "d": "2026-12-30",
-  "t": "Research copilot: tell it your machine and signals, it suggests open questions with data, a fair test and a plan",
-  "r": "research-copilot"
- },
- {
-  "d": "2026-12-30",
-  "t": "The famous curves: bathtub, P-F, Weibull, Wöhler, Paris, Stribeck, Campbell and 19 more, all with sliders",
-  "r": "intro-curves"
  }
 ]

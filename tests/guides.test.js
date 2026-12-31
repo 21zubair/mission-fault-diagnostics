@@ -6,7 +6,7 @@ test('every reading guide has four parts and belongs to a lab that is in use', (
 test('every lab that draws a graph has a reading guide', () => {
   const H = new Set(Object.keys(J('howto.json')).map(k => k.split(':')[0])), src = fs.readdirSync(R + '/assets/js/labs').map(f => fs.readFileSync(`${R}/assets/js/labs/${f}`, 'utf8')).join('\n');
   /* drawings that move and explain themselves step by step, or pictures without axes */
-  const free = new Set(['concept', 'solved', 'agentrun', 'graphkinds', 'calc', 'craftstep']), miss = [];
+  const free = new Set(['concept', 'solved', 'agentrun', 'graphkinds', 'calc', 'craftstep', 'formulabook', 'measureboard', 'ablplan', 'studied']), miss = [];
   [...src.matchAll(/define\('([\w-]+)'[\s\S]*?(?=\n\s*define\('|$)/g)].forEach(m => { if (used.has(m[1]) && !free.has(m[1]) && /L\.canvas\(/.test(m[0]) && !H.has(m[1])) miss.push(m[1]); });
   assert.deepEqual(miss, []);
 });

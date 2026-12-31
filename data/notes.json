@@ -876,5 +876,83 @@
  "research-novelty": [
   "New is not the same as better: look for the proof.",
   "Follow three or four journals every day rather than thirty now and then."
+ ],
+ "measures-overview": [
+  "Choose the measure **before** you see the results.",
+  "Never one number alone: add the scatter or the curve."
+ ],
+ "measures-confusion": [
+  "Rows are the truth, columns are the answers.",
+  "Accuracy is blind when one class is large."
+ ],
+ "measures-scores": [
+  "A result is a crowd of points, not a point.",
+  "Say what the line on the column means: SD, SE or range."
+ ],
+ "measures-curves": [
+  "The limit belongs to the method. Report how it was chosen.",
+  "Rare faults: look at the precision."
+ ],
+ "measures-maps": [
+  "A map is a question, not a proof.",
+  "Colour it by recording as well."
+ ],
+ "measures-surfaces": [
+  "Take the middle of a wide hill, not the highest cell."
+ ],
+ "measures-forecast": [
+  "First the coverage, then the width.",
+  "Too late is worse than too early."
+ ],
+ "measures-papers": [
+  "Numbers from different splits do not belong in one table."
+ ],
+ "measures-exercises": [
+  "Write the unit beside every result."
+ ],
+ "maths-overview": [
+  "Write the **size** of the data beside every step."
+ ],
+ "maths-book": [
+  "A formula without its symbols is only decoration."
+ ],
+ "maths-linear": [
+  "Nearly everything is a dot product.",
+  "Small directions can hold the fault."
+ ],
+ "maths-calculus": [
+  "The slope says where, the step says how far."
+ ],
+ "maths-probability": [
+  "Ask first: how frequent is the fault?"
+ ],
+ "maths-signals": [
+  "Sharp lines need long windows."
+ ],
+ "maths-learning": [
+  "Look at the landscape, not only at the score."
+ ],
+ "maths-deep": [
+  "How much of the signal does the last layer see?"
+ ],
+ "maths-agents": [
+  "Chances multiply: keep the chain short."
+ ],
+ "maths-prognosis": [
+  "A life is a curve, not a date."
+ ],
+ "maths-exercises": [
+  "Check the unit, then the size."
+ ],
+ "params-ablation": [
+  "One part at a time, the same splits for all.",
+  "A part that does not help is a result."
+ ],
+ "params-studied": [
+  "Look what is known before you start to measure."
+ ],
+ "params-depth": [
+  "The best of many is partly luck.",
+  "First repeats, then finer steps."
  ]
 }

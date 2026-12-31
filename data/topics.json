@@ -6,7 +6,8 @@
    "sections": [
     "intro",
     "engineering",
-    "physics"
+    "physics",
+    "maths"
    ]
   },
   {
@@ -67,6 +68,7 @@
     "signals",
     "features",
     "learning",
+    "measures",
     "params",
     "platform",
     "nets",
@@ -858,6 +860,91 @@
      "words": "practice problems homework calculate physics solution",
      "related": {},
      "group": "Your turn"
+    }
+   ]
+  },
+  {
+   "id": "maths",
+   "title": "Mathematics",
+   "icon": "maths-overview",
+   "blurb": "Every step from the signal to the repair in formulas, with moving pictures: linear algebra, calculus, probability, signals, machine learning, deep learning, agents, prognosis.",
+   "topics": [
+    {
+     "id": "overview",
+     "title": "The pipeline in formulas",
+     "words": "mathematics pipeline formulas every step numbers",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "book",
+     "title": "Formula book",
+     "words": "formulas all methods list symbols",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "linear",
+     "title": "Linear algebra",
+     "words": "vector matrix dot product determinant eigenvalue eigenvector pca svd least squares",
+     "related": {},
+     "group": "The tools"
+    },
+    {
+     "id": "calculus",
+     "title": "Calculus and optimisation",
+     "words": "derivative integral gradient descent momentum adam loss",
+     "related": {},
+     "group": "The tools"
+    },
+    {
+     "id": "probability",
+     "title": "Probability and statistics",
+     "words": "bayes normal distribution expectation variance entropy likelihood",
+     "related": {},
+     "group": "The tools"
+    },
+    {
+     "id": "signals",
+     "title": "Mathematics of signals",
+     "words": "fourier transform dft helix convolution envelope wavelet",
+     "related": {},
+     "group": "The tools"
+    },
+    {
+     "id": "learning",
+     "title": "Mathematics of machine learning",
+     "words": "svm logistic lda tree forest kernel loss regularisation",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "deep",
+     "title": "Mathematics of deep learning",
+     "words": "convolution backpropagation chain rule attention softmax weights",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "agents",
+     "title": "Mathematics of agentic AI",
+     "words": "softmax temperature retrieval cosine vote expected cost bellman agent",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "prognosis",
+     "title": "Mathematics of prognosis",
+     "words": "wiener process inverse gaussian weibull paris kalman hazard",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "exercises",
+     "title": "Exercises",
+     "words": "exercises numericals mathematics",
+     "related": {},
+     "group": "The methods"
     }
    ]
   },
@@ -2329,15 +2416,107 @@
    "icon": "deep-learning"
   },
   {
+   "id": "measures",
+   "title": "How results are measured",
+   "icon": "measures-overview",
+   "blurb": "Every measure of diagnosis and prognosis: one number, a curve, a surface. What it says, how it is calculated, how it misleads, and what published papers show.",
+   "topics": [
+    {
+     "id": "overview",
+     "title": "All measures",
+     "words": "measure metric evaluation accuracy f1 recall precision auc rmse overview 1D 2D 3D",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "papers",
+     "title": "Numbers from papers",
+     "words": "examples published results references papers accuracy rmse coverage",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "confusion",
+     "title": "The confusion matrix",
+     "words": "confusion matrix accuracy precision recall f1 mcc kappa balanced",
+     "related": {},
+     "group": "Is it a fault, and which?"
+    },
+    {
+     "id": "scores",
+     "title": "One number: scores",
+     "words": "violin box plot raincloud mean standard deviation repeats seeds confidence interval 1D",
+     "related": {},
+     "group": "Is it a fault, and which?"
+    },
+    {
+     "id": "curves",
+     "title": "Curves and planes",
+     "words": "roc pr det calibration reliability coverage threshold cost 2D",
+     "related": {},
+     "group": "Is it a fault, and which?"
+    },
+    {
+     "id": "maps",
+     "title": "Maps: PCA and t-SNE",
+     "words": "t-sne tsne umap pca silhouette purity neighbours clusters embedding",
+     "related": {},
+     "group": "Is it a fault, and which?"
+    },
+    {
+     "id": "surfaces",
+     "title": "Surfaces",
+     "words": "surface two settings heat map 3D parameter hill",
+     "related": {},
+     "group": "Is it a fault, and which?"
+    },
+    {
+     "id": "forecast",
+     "title": "Measures of a forecast",
+     "words": "rul prognostic horizon alpha lambda relative accuracy convergence crps coverage nasa score rmse",
+     "related": {},
+     "group": "How long does it last?"
+    },
+    {
+     "id": "exercises",
+     "title": "Exercises",
+     "words": "exercises numericals metrics confusion matrix rmse",
+     "related": {},
+     "group": "How long does it last?"
+    }
+   ]
+  },
+  {
    "id": "params",
-   "title": "Parameter studies",
+   "title": "Ablation and parameter studies",
    "icon": "params-overview",
-   "blurb": "Every setting of every method: what it does, which values are usual, and what happens on real recordings when you turn it.",
+   "blurb": "What each part of a method is worth, what others have already studied, and every setting of every method on real data.",
    "topics": [
     {
      "id": "overview",
      "title": "All parameters",
      "words": "parameter study table settings hyperparameter usual values range sensitivity all algorithms",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "ablation",
+     "title": "Ablation studies",
+     "words": "ablation study remove part shapley factorial component",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "studied",
+     "title": "What has been studied so far",
+     "words": "studied so far papers ablation parameter findings",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "depth",
+     "title": "How deep?",
+     "words": "depth of parameter study nested validation repeats luck winner curse",
      "related": {},
      "group": "Start here"
     },

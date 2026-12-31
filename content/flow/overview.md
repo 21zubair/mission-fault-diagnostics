@@ -1,6 +1,6 @@
 # Walk the pipeline
 
-From the raw signal to the repair in eight steps, with one simulated bearing. Choose a step: it lights up, the others step back, and its kinds appear. Choose a kind to see what it is good for and what is new in it. Every picture and every number moves with the bearing that you set.
+From the raw signal to the repair in eight steps. Choose an example first: gear pair, rotor, electric motor, pump, wind turbine rotor, belt drive, piston engine or ball bearing, each with three faults of its own. Then choose a step: it lights up, the others step back, and its kinds appear. Choose a kind to see what it is good for and what is new in it. Every picture and every number moves with the machine that you set.
 
 [lab:pipewalk]
 
@@ -8,9 +8,23 @@ From the raw signal to the repair in eight steps, with one simulated bearing. Ch
 
 1. **Find the twin.** Step 5: the program leaves out a good feature. Why? It says the same as another one.
 2. **Make it fail.** Set a small damage and much noise. At which noise does step 6 give the wrong answer, and how sure is it then?
-3. **Look for the rhythm.** Choose *Outer ring*, then *Inner ring*, and stay at step 3. The line jumps to another place, because the inner ring is hit more often.
+3. **Look for the rhythm.** Choose the gear pair and stay at step 3. A broken tooth knocks once in a turn. A wheel off centre presses once in a turn of the *large* wheel, so its line stands lower. Then take the bearing: the inner ring is hit more often than the outer one.
+4. **See cleaning do harm.** Choose the pump with cavitation and go to step 2. The bursting bubbles look like errors of the recording, and the program cuts some of them away.
 
-> **What is real here?** The bearing, its noise and the false spikes are simulated. The cleaning, the spectra, the features, the selection and the answers are calculated from that signal while you watch. A simulated bearing is much more regular than a real one, so the answers here are better than in a plant.
+## The same steps, other machines
+
+| Example | Signal | Look for | Special care |
+|---|---|---|---|
+| Gear pair | vibration | teeth × turns, and lines beside it | the healthy tone of the teeth is loud |
+| Rotor | vibration | one, two and half times the speed | needs no trick, only a clean spectrum |
+| Electric motor | current | beats around the supply frequency | long windows, because the beat is slow |
+| Pump | vibration | vanes × turns, hiss, slow surge | cavitation is noise with a rhythm |
+| Wind turbine rotor | slow vibration | one and two per turn | one window lasts half a minute |
+| Belt drive | vibration | rhythm of the belt, below the shaft speed | belt and shaft turn at different speeds |
+| Piston engine | vibration | half a turn: one cycle takes two turns | every healthy stroke is already a knock |
+| Ball bearing | vibration | rhythm of the balls in the outline | hidden in high tones, so use the envelope |
+
+> **What is real here?** The machines, their noise and the false spikes are simulated in a simple way: the rates are right, the heights are chosen for teaching. The cleaning, the spectra, the features, the selection and the answers are calculated from that signal while you watch. A simulated machine is much more regular than a real one, so the answers here are better than in a plant.
 
 ## The same with a real recording
 

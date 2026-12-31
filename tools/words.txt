@@ -24,6 +24,7 @@ adrr
 adsb
 adsbdb
 advengsoft
+adversar
 advs
 aeafca
 aeafcb
@@ -46,6 +47,7 @@ agbf
 agbgears
 agbhouse
 agentic
+agentmath
 agentrun
 agentteam
 agge
@@ -58,6 +60,7 @@ ajala
 ajets
 ajpheart
 alaikum
+ality
 alternans
 altimg
 aluminide
@@ -66,6 +69,7 @@ amns
 amud
 ancora
 anni
+anomal
 antialias
 antiresonances
 antoni
@@ -77,8 +81,11 @@ apec
 apenergy
 apnoea
 apos
+appl
+applic
 araset
 arcontrol
+arduino
 aresmiki
 arif
 armjoint
@@ -103,6 +110,7 @@ attcalc
 auditable
 autcon
 autest
+autoenc
 autoencoder
 autoencoders
 autoencoding
@@ -112,7 +120,9 @@ automaticamente
 automatico
 autoregressive
 autoresonance
+availab
 avanzata
+averag
 avfl
 awacs
 awwalan
@@ -129,12 +139,14 @@ badbot
 ballonets
 ballspall
 bandpass
+bandsel
 bandt
 banta
 baraka
 baraniuk
 basescore
 bauler
+bayescubes
 bcal
 bcalp
 bdisc
@@ -145,6 +157,7 @@ bearng
 bebinim
 beei
 beforeend
+behavio
 beler
 bene
 bently
@@ -153,6 +166,7 @@ bevelc
 bewarea
 bhalo
 bharta
+bibliometric
 bibtex
 bicoheren
 bicoherence
@@ -244,6 +258,7 @@ cenr
 centred
 cepi
 cepo
+cepstr
 cepstral
 cepstrum
 certificati
@@ -287,6 +302,7 @@ coderun
 codit
 cogen
 cogsys
+coher
 cointegration
 colab
 combcase
@@ -300,6 +316,7 @@ compwheel
 concat
 conengprac
 conf
+confusione
 connectionist
 connexionist
 conoscenza
@@ -310,6 +327,7 @@ contactors
 contourpy
 contrib
 conv
+conver
 convf
 convolutional
 cooltower
@@ -323,6 +341,7 @@ corsi
 corso
 coulombic
 coupf
+coupl
 coupm
 courseplan
 crackgrowth
@@ -335,6 +354,7 @@ craftsign
 craftstep
 crazypad
 crit
+crps
 crti
 cryo
 cscwd
@@ -350,6 +370,7 @@ cyber
 cybersecurity
 cyclo
 cycloidal
+cyclostation
 cyclostationarity
 cyclostationary
 damlaya
@@ -375,6 +396,7 @@ decoherence
 decomp
 deconv
 deconvolution
+deepnet
 deepvib
 deepxde
 dekhiye
@@ -382,9 +404,12 @@ dekhte
 delam
 demag
 demi
+demod
+demodulat
 demodulations
 demped
 denois
+denoise
 denoiser
 denoising
 detrend
@@ -392,6 +417,7 @@ detrended
 devel
 dfourer
 diag
+diagnos
 diagnosi
 dict
 digitraffic
@@ -434,10 +460,12 @@ dronepilot
 drsn
 dsatools
 dteees
+dtree
 dudeulgyeo
 dura
 dvwu
 dynamicslab
+dynmodel
 ecce
 ecmx
 ectc
@@ -463,6 +491,7 @@ elliptische
 embrittlement
 emotor
 enciclopedia
+encod
 enconman
 endian
 endif
@@ -475,6 +504,7 @@ ensembling
 entlist
 entm
 entmap
+entrop
 entropies
 entropyhub
 envread
@@ -489,6 +519,7 @@ epjp
 epjqt
 epsr
 eqbook
+equali
 equivarian
 equivariant
 ercmvmde
@@ -497,11 +528,13 @@ escnn
 esime
 espoir
 essere
+estimat
 estogu
 eswa
 etran
 eurocon
 euromechsol
+evaluat
 evelope
 eventi
 evtol
@@ -536,6 +569,7 @@ fenrg
 fenske
 ferma
 fermenters
+ferrograph
 fesi
 fewlives
 fewshot
@@ -571,8 +605,10 @@ fraope
 frbu
 freehire
 freq
+frequenc
 frontbrg
 frrz
+fsel
 fsens
 fskd
 fsqe
@@ -786,6 +822,7 @@ icsenst
 icsmc
 icuas
 icwapr
+identif
 identifiability
 idlerbrg
 idxl
@@ -838,12 +875,14 @@ ijsse
 ilaj
 imac
 imag
+imageenc
 imagingsci
 imai
 imaman
 imani
 imao
 imar
+imbalanc
 imbc
 imbi
 imbo
@@ -880,6 +919,7 @@ insi
 intechopen
 intelli
 intelligente
+interferomet
 interpretab
 interpretability
 interpretml
@@ -887,6 +927,7 @@ intershaft
 intra
 intraclass
 intro
+invari
 invarian
 involutes
 ipec
@@ -933,6 +974,7 @@ jetia
 jetpilot
 jfranklin
 jiang
+jiangnan
 jiaxiang
 jifs
 jigpal
@@ -1015,6 +1057,7 @@ kurtogram
 kvejxbg
 kvgarlic
 kymatio
+laborator
 lacasa
 laminarity
 landplane
@@ -1053,8 +1096,10 @@ lkurt
 lmtd
 lnlm
 loadshift
+locali
 logit
 lontano
+lossball
 lpcd
 lpcr
 lpcs
@@ -1075,6 +1120,7 @@ luque
 lyac
 lyai
 lyao
+lyapunov
 lyar
 lybc
 lybi
@@ -1091,6 +1137,7 @@ magnetomechanical
 magnif
 mahalanobis
 mainbrg
+maint
 manis
 mano
 manoeuvre
@@ -1108,11 +1155,13 @@ maskinelement
 mastb
 matcom
 matecconf
+mathpipe
 maths
 matlab
 matmap
 matplotlib
 matrank
+matrice
 matwhere
 maudslay
 mbar
@@ -1136,6 +1185,7 @@ memd
 menjadi
 mesi
 metadata
+metaheuristic
 metroaerospace
 mfcc
 mfglet
@@ -1165,11 +1215,15 @@ misalign
 misalignments
 mises
 missione
+misurano
+misure
 mkcalc
 mline
 mlpa
 mmol
 mmshm
+modeid
+modi
 mohyunho
 mokai
 monobloc
@@ -1250,6 +1304,7 @@ ndteint
 nduction
 neepu
 negentropy
+neighbou
 nesk
 netmap
 nettrain
@@ -1269,6 +1324,8 @@ nirapotta
 nist
 nitrided
 nleng
+nois
+nolabel
 nolds
 noncontact
 nonconvex
@@ -1280,6 +1337,7 @@ nonstationary
 noopener
 normali
 notsebastiano
+novelboard
 noverlap
 novic
 noweb
@@ -1302,6 +1360,7 @@ ochieng
 octocopter
 oggi
 oilfilter
+oilp
 oilpump
 oiltank
 oilwell
@@ -1345,6 +1404,7 @@ oubr
 overfit
 overfits
 overfitting
+oversampl
 oversampled
 overspeed
 overtemperature
@@ -1356,6 +1416,8 @@ padwear
 pagina
 palgrave
 pallidus
+paperfigs
+param
 parameterized
 parameterless
 parametri
@@ -1441,9 +1503,11 @@ pmot
 pnas
 pnucene
 pocketsphinx
+poincar
 pointerdown
 pointermove
 polic
+politecnico
 polyadic
 polytope
 poprobuy
@@ -1470,6 +1534,7 @@ prevenir
 prezhde
 prima
 priori
+prob
 probengmech
 probs
 procir
@@ -1487,6 +1552,7 @@ progressbar
 promfg
 pronostic
 pronti
+propagat
 propfans
 proprotor
 proprotors
@@ -1524,9 +1590,12 @@ quadcopter
 quadcopters
 quadrotor
 qualcosa
+quanti
+quantif
 quantile
 qubit
 qubits
+quefrency
 questo
 rabotayet
 raggiungibile
@@ -1549,6 +1618,7 @@ receptance
 receptances
 recip
 recp
+reduc
 refbrowse
 refpeople
 reftop
@@ -1566,6 +1636,7 @@ renyi
 repo
 repr
 reproducib
+resampl
 resample
 resampled
 resampling
@@ -1574,6 +1645,7 @@ reservoirpy
 resize
 resk
 resnet
+resonan
 ress
 reversers
 reweighted
@@ -1593,6 +1665,7 @@ ringscrews
 ringwear
 rinp
 riprova
+risultati
 rivista
 rlabbe
 rmse
@@ -1632,6 +1705,7 @@ saconet
 sadm
 sagar
 salama
+salp
 samp
 sampen
 sampl
@@ -1685,9 +1759,11 @@ severities
 shao
 shap
 shapelet
+shapley
 sharex
 sharma
 shavad
+shearlet
 shellcrack
 shen
 shephard
@@ -1747,8 +1823,10 @@ spazio
 specgram
 specread
 spect
+spectr
 spectro
 speechbrain
+speedfree
 speedp
 spikelab
 spikingjelly
@@ -1783,6 +1861,7 @@ strashnogo
 strateg
 streser
 stringify
+studi
 subarachnoid
 subarray
 subband
@@ -1800,6 +1879,7 @@ superalloy
 superalloys
 superfinishing
 supergen
+supervis
 susu
 sutho
 svgd
@@ -1815,6 +1895,7 @@ sylvain
 symplectic
 synchroextracting
 synchroni
+synchrosqueez
 synchrosqueezed
 synchrosqueezing
 syncw
@@ -1823,6 +1904,7 @@ synergizing
 synh
 synr
 synrel
+synthe
 systol
 tabindex
 tabpfn
@@ -1844,6 +1926,7 @@ tcsme
 tcst
 tcyb
 tdsc
+teager
 tech
 technischer
 technol
@@ -1906,6 +1989,7 @@ toothbreak
 toothcrack
 topdrive
 topo
+topolog
 torchdiffeq
 torchhd
 tpel
@@ -1915,6 +1999,7 @@ tradotto
 tradurre
 trafo
 trans
+transparen
 trendability
 trendable
 triangularis
@@ -1935,6 +2020,7 @@ tsmc
 tsmca
 tsmcb
 tsmcc
+tsne
 tspider
 tsue
 tuoi
@@ -1962,14 +2048,18 @@ ujoint
 ukhra
 ukuta
 ultraefficient
+umap
+uncert
 underdamped
 underdetermined
 unida
 unifault
 uninterruptible
 univariate
+unlabel
 unshift
 unsup
+unsupervis
 unsw
 uoemd
 uored
@@ -2048,6 +2138,7 @@ wmag
 workflow
 workroll
 wpent
+wronglabel
 xckgcfn
 xgboost
 xiandata

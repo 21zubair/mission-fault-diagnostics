@@ -1,0 +1,261 @@
+{
+ "studies": [
+  {
+   "s": "signal",
+   "m": "Bearing",
+   "q": "How slowly may one sample?",
+   "f": "At 4 kHz instead of 12 kHz a simple method still reached 0.72 on a damage size it had never seen, but the three repeats went from 0.41 to 1.00. The authors keep the filter before slowing down.",
+   "d": "10.9734/ajrcos/2026/v19i12951",
+   "j": "Asian Journal of Research in Computer Science",
+   "y": 2026
+  },
+  {
+   "s": "signal",
+   "m": "Aircraft pump",
+   "q": "Which sensors are needed?",
+   "f": "All sets of four pressure and three vibration channels were tried. One of two pressure channels alone reached 0.95 to 0.99.",
+   "d": "10.1177/09544100261521186",
+   "j": "Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering",
+   "y": 2026
+  },
+  {
+   "s": "signal",
+   "m": "Gearbox",
+   "q": "Vibration, sound or both?",
+   "f": "Vibration alone was best for one classifier, both together for another. The order depends on the speed.",
+   "d": "10.47772/ijriss.2026.101100268",
+   "j": "International Journal of Research and Innovation in Social Science",
+   "y": 2026
+  },
+  {
+   "s": "clean",
+   "m": "Bearing",
+   "q": "Does cleaning help?",
+   "f": "Band, median and spike filters were compared. A spike filter helped against false knocks under one load and did harm under two others, and it takes three times as long.",
+   "d": "10.1088/2631-8695/aec8f5",
+   "j": "Engineering Research Express",
+   "y": 2026
+  },
+  {
+   "s": "clean",
+   "m": "Motors of drones",
+   "q": "Noise in the training?",
+   "f": "Training with pink noise gave three sound networks 9 to 18 points back, at the price of a shift between false alarms and missed faults.",
+   "d": "10.29109/gujsc.2034266",
+   "j": "Gazi Üniversitesi Fen Bilimleri Dergisi Part C: Tasarım ve Teknoloji",
+   "y": 2026
+  },
+  {
+   "s": "transform",
+   "m": "Bearing",
+   "q": "Hertz or orders?",
+   "f": "The same network found 91 instead of 56 percent at a new speed when the spectrum counted turns. At low speed the false alarms rose.",
+   "d": "10.1088/1361-6501/aecc65",
+   "j": "Measurement Science and Technology",
+   "y": 2026
+  },
+  {
+   "s": "extract",
+   "m": "Rotor",
+   "q": "Which part of a new feature set matters?",
+   "f": "Weights for the size of the signal: 11 points. A new form of curvature: none. One more term: none.",
+   "d": "10.3390/app162311612",
+   "j": "Applied Sciences",
+   "y": 2026
+  },
+  {
+   "s": "extract",
+   "m": "Gearbox",
+   "q": "Which of 85 many-scale methods?",
+   "f": "One test for all of them, with accuracy against computing time. The authors warn: one data set, no general order.",
+   "d": "10.3390/e28080851",
+   "j": "Entropy",
+   "y": 2026
+  },
+  {
+   "s": "extract",
+   "m": "Electric motor",
+   "q": "Features or classifier?",
+   "f": "Better features brought 17.8 points, a better classifier 2.0. On a second data set the effect was gone.",
+   "d": "10.3390/signals7060119",
+   "j": "Signals",
+   "y": 2026
+  },
+  {
+   "s": "decide",
+   "m": "Roller bearing",
+   "q": "How deep must the network be?",
+   "f": "One layer instead of five: 3 points less, with 37 percent of the weights, and better in strong noise.",
+   "d": "10.31185/wjes.v14.i4.1028",
+   "j": "Wasit Journal of Engineering Sciences",
+   "y": 2026
+  },
+  {
+   "s": "decide",
+   "m": "Drone propeller",
+   "q": "New network or simple network?",
+   "f": "The new one won with its own features. With richer features and five starts the simple one was ahead by 0.3 points.",
+   "d": "10.1371/journal.pone.0364700",
+   "j": "PLOS One",
+   "y": 2026
+  },
+  {
+   "s": "decide",
+   "m": "Wind turbine",
+   "q": "Join sensors early or late?",
+   "f": "Joining the features was the best simple way. Stacking models was 7 points worse. All with simulated data.",
+   "d": "10.3390/technologies14120817",
+   "j": "Technologies",
+   "y": 2026
+  },
+  {
+   "s": "check",
+   "m": "Bearing",
+   "q": "How large is the leak through mixed windows?",
+   "f": "From 0.99 down to about 0.6 when the bearings of one damage size stay out. The list of important features hardly changed, so it does not warn.",
+   "d": "10.5152/electrica.2026.26128",
+   "j": "ELECTRICA",
+   "y": 2026
+  },
+  {
+   "s": "check",
+   "m": "Bearing",
+   "q": "What makes few examples look easy?",
+   "f": "Most of the gain comes from training data that windows of the same recording supply in secret.",
+   "d": "10.1371/journal.pone.0360519",
+   "j": "PLOS One",
+   "y": 2026
+  },
+  {
+   "s": "check",
+   "m": "Electric motor",
+   "q": "Does the order of models hold?",
+   "f": "With whole recordings kept apart a simple logistic model beat all larger ones at three speeds.",
+   "d": "10.11591/ijape.v15.i4.pp1918-1929",
+   "j": "International Journal of Applied Power Engineering (IJAPE)",
+   "y": 2026
+  },
+  {
+   "s": "check",
+   "m": "Bearing",
+   "q": "Does another choice of test bearings change the winner?",
+   "f": "Yes. Four allocations gave different winners under the same careful rules.",
+   "d": "10.5755/j02.mech.45697",
+   "j": "Mechanics",
+   "y": 2026
+  },
+  {
+   "s": "life",
+   "m": "Aircraft engine",
+   "q": "What is the flight condition worth?",
+   "f": "Without it the error rises by 5.0 and 3.1 cycles on the two mixed parts of the data.",
+   "d": "10.36001/ijphm.2026.v17i2.5083",
+   "j": "International Journal of Prognostics and Health Management",
+   "y": 2026
+  },
+  {
+   "s": "life",
+   "m": "Wind turbine",
+   "q": "Which of three settings matters most?",
+   "f": "Input window, width of the layer and number of rounds were tuned one after the other. The rounds had the largest effect and no plateau was seen.",
+   "d": "10.3390/wind6040068",
+   "j": "Wind",
+   "y": 2026
+  },
+  {
+   "s": "life",
+   "m": "Bearing",
+   "q": "Target, training list or model?",
+   "f": "The order of the models changed when only the list of training files or the target was changed.",
+   "d": "10.3390/machines0004770232",
+   "j": "Machines",
+   "y": 2026
+  }
+ ],
+ "parts": [
+  [
+   "signal",
+   "Sensors",
+   "one channel",
+   "Is every sensor worth its cable?"
+  ],
+  [
+   "signal",
+   "Length of the window",
+   "half and double length",
+   "How much signal does one answer need?"
+  ],
+  [
+   "clean",
+   "Cleaning",
+   "the raw signal",
+   "Does cleaning help, or does it hide the fault?"
+  ],
+  [
+   "clean",
+   "Scaling",
+   "no scaling",
+   "Is it the method or the size of the numbers?"
+  ],
+  [
+   "transform",
+   "The view (spectrum, envelope, map)",
+   "the plain signal",
+   "Does the new view bring more than the old one?"
+  ],
+  [
+   "extract",
+   "New feature",
+   "the same number of old features",
+   "Is it the idea, or only one more number?"
+  ],
+  [
+   "extract",
+   "A family of features",
+   "leave the family out",
+   "Which family carries the result?"
+  ],
+  [
+   "select",
+   "Selection",
+   "all features",
+   "Does choosing help, or only save time?"
+  ],
+  [
+   "decide",
+   "New block of the network",
+   "a simple block with as many weights",
+   "Is it the idea, or only the size?"
+  ],
+  [
+   "decide",
+   "Attention or fusion",
+   "the plain mean",
+   "Do learned weights beat equal weights?"
+  ],
+  [
+   "decide",
+   "Extra term in the loss",
+   "weight zero",
+   "What does the term add?"
+  ],
+  [
+   "decide",
+   "Transfer step",
+   "no transfer",
+   "Does it help on the new machine, or only on the old one?"
+  ],
+  [
+   "decide",
+   "Pretraining or made examples",
+   "start from nothing",
+   "How much comes from outside data?"
+  ],
+  [
+   "life",
+   "Cap or stages of the life",
+   "the plain life",
+   "Does the trick help the forecast or only the number?"
+  ]
+ ]
+}

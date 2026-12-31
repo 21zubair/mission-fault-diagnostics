@@ -36,10 +36,10 @@
   "Attention shows where the model looked. It does not prove why it decided."
  ],
  "backprop": [
-  "Left: circles are neurons, the numbers on the lines are weights. Upper right: steps to the right, error up. Lower right: every dot is a window, the colour is the opinion of the network.",
-  "Does the error fall smoothly, stay flat or jump?",
-  "Smooth and falling: the step size fits. Jumping: the steps are too large. Flat: too small, or nothing left to learn.",
-  "A small error on the training data says nothing yet about new data."
+  "Circles hold the numbers of the neurons, lines are weights. Thick lines have a large slope; red ones go down, blue ones go up.",
+  "Which weight would you change first?",
+  "The error gets smaller with each step.",
+  "A real network learns from thousands of examples at once."
  ],
  "bearing": [
   "Upper graph: time in shaft turns, acceleration up. Lower graph: frequency to the right, strength of the envelope up. Dashed lines are calculated from the geometry.",
@@ -1011,6 +1011,120 @@
   "The left graph shows the data before the chosen step, the right one after it. The numbers 1 to 12 are the features; point at a bar for its name.",
   "What disappears from left to right, and what steps out? The red parts are far from healthy.",
   "A good step makes the fault easier to see and nothing else harder.",
-  "The bearing is simulated. Real machines have more lines, more noise and damage of irregular form."
+  "The machine is simulated. Real machines have more lines, more noise and damage of irregular form."
+ ],
+ "confmat3": [
+  "Each row is one true class, each column one answer. The height of a column is the number of windows. Strong colour: counted; light: compared; grey: not used.",
+  "Are the high columns on the diagonal? Which column beside it is the highest?",
+  "An empty first column below the first row means: no fault was missed.",
+  "The numbers are made up for practice. Click on a column to change them."
+ ],
+ "scores3": [
+  "Six versions of one method from left to right, the score goes up. The strong colour marks the best mean.",
+  "How much do the groups overlap? A small step between two wide groups proves little.",
+  "High and narrow is good. High and wide means: it depends on the split.",
+  "Real results on 20 bearings of one test rig. Another rig can give another order."
+ ],
+ "curves3": [
+  "Left: how many windows get which score, blue healthy, red faulty; the glass plate is the limit. Right: the curve of all limits, the red ball is yours.",
+  "Move the limit and follow the ball. Then change the share of faulty windows.",
+  "A good detector keeps the two hills apart, and the curve bends into its good corner.",
+  "440 real windows with added noise, 20 recordings. The curves have steps because there are few healthy windows."
+ ],
+ "maps3": [
+  "Each ball is one window. Near on the floor means similar features. The height is the share of the ten nearest windows of other recordings with the same fault.",
+  "Choose the colour recording. Which islands are only one recording?",
+  "High islands of one colour, made of several recordings, are good news.",
+  "Distances between islands of a t-SNE map mean nothing, and another start gives another map."
+ ],
+ "surface3": [
+  "The two settings run along the floor, the score goes up. Dark is good. The red pin marks the best cell, the blue pin the middle of the best region.",
+  "Is the best cell alone, or are its neighbours good as well?",
+  "A wide, flat top means that the method forgives a wrong setting.",
+  "Each cell is a mean over a few repeats, so differences of two or three points can be luck."
+ ],
+ "life3": [
+  "Time runs along one edge, remaining life along the other. Each hill is a forecast, high where it is most likely. The line on the floor is the truth, the light wedge the allowed error.",
+  "From when on do all hills stay in the wedge? Do they get narrower?",
+  "Blue hills over the line, early and narrow, make a repair easy to plan.",
+  "The machine and the forecasts are simulated. A real forecast often jumps when the damage changes."
+ ],
+ "paperfigs": [
+  "Each column is a value from the abstract, the number stands on top. A block that floats shows a range from the lowest to the highest value.",
+  "What changed between the columns: the method, the data, or only the test?",
+  "A small loss from left to right means that the method travels well.",
+  "Only the abstract was used. Some values are sums or differences of published ones; the text says so."
+ ],
+ "mathpipe": [
+  "Eight towers stand for the data after each step. The number below says how many values are left.",
+  "Where does the largest cut happen, and what is thrown away there?",
+  "The tower gets small, but the answer stays right.",
+  "The window is simulated. The towers show the largest values of each piece, not every number."
+ ],
+ "linear3": [
+  "Arrows are vectors, the floor is a plane. Blue, red and green are the three axes or the three directions.",
+  "Which arrow keeps its direction, and which one gets longer?",
+  "A cube with volume left can be turned back into the old one.",
+  "Real tables have hundreds of directions. Three are only for the eye."
+ ],
+ "lossball": [
+  "The two directions on the floor are two weights, the height is the error. Three balls start at the same place.",
+  "Which ball bounces, which one rolls along the valley, which one flies away?",
+  "All balls end at the deepest point.",
+  "A real network has millions of weights, and nobody can draw its landscape."
+ ],
+ "bayescubes": [
+  "Each cube is one machine. Red: damaged. Blue: healthy with a false alarm. Grey: healthy and quiet.",
+  "Show only the alarms. Are there more red or more blue cubes?",
+  "Mostly red among the alarms: one can trust the monitor.",
+  "The lab rounds to whole machines, so small shares jump."
+ ],
+ "helix": [
+  "The signal is wound around the long axis. The red arrow at the end is the mean of all points, seen from the end.",
+  "Move the test frequency slowly. When does the arrow grow?",
+  "A long arrow means that this tone is in the signal.",
+  "The signals are drawn from formulas and hold no noise."
+ ],
+ "learn3": [
+  "The two features lie on the floor, the height is the probability of a fault. Round points are healthy, square ones faulty.",
+  "Does the landscape follow the points, or does it invent hills where no point lies?",
+  "A smooth slope between the groups is a good sign.",
+  "90 invented points and two features. With many features the picture cannot be seen any more."
+ ],
+ "layer3": [
+  "Each block is the data after one layer: long means many samples, high means many channels.",
+  "Which layer has most weights, and which one most work?",
+  "The last layer sees a large part of the window.",
+  "Only the arithmetic is shown; this network is not trained here."
+ ],
+ "attention3": [
+  "Each row is a word that asks, each column a word it listens to. The height is the share, and each row adds up to one.",
+  "Whom does the chosen word listen to most?",
+  "High columns between words that belong together.",
+  "The word numbers are made up. Real models learn hundreds of numbers for each word."
+ ],
+ "agentmath": [
+  "Choose a question. The columns are chances or costs, red marks the one to notice.",
+  "Move the slider from left to right. Where does the best answer change?",
+  "The best column stays best over a wide range.",
+  "Marks, prices and texts are examples. Real answers of one model are not independent."
+ ],
+ "wiener3": [
+  "Time runs to the right, damage goes up to the glass plate, which is the limit. The hill on the plate counts the days of failure.",
+  "How wide is the hill compared with its distance from today?",
+  "A narrow hill makes planning easy.",
+  "The growth is the same on average all the time. Real damage often gets faster."
+ ],
+ "ablate3": [
+  "Each column is one part of the method. Upwards: the part helps. Red and downwards: it does harm. Switch parts above the picture.",
+  "Which part carries most? What happens to the others when you switch it off?",
+  "A few high columns and none in red.",
+  "Two small studies with 40 repeats. Differences below one flight or two points can be luck."
+ ],
+ "depth3": [
+  "Each column is one setting with its measured score. The line shows the truth, the red column is the one that would be chosen.",
+  "How far does the red column stand above the line?",
+  "The columns follow the line closely.",
+  "A single training scatters by 4 points here. In your study it can be more or less."
  ]
 }

@@ -37,6 +37,10 @@
       "Three axes",
       "one sensor listens in three directions"
      ]
+    ],
+    "m": [
+     "a(t)=\\ddot s(t)=-(2\\pi f)^2\\,s(t)",
+     "s: way; a: acceleration; f: frequency. Ten times the frequency gives a hundred times the acceleration"
     ]
    },
    {
@@ -65,6 +69,10 @@
       "Ultrasound",
       "leaks, dry bearings, electric discharge"
      ]
+    ],
+    "m": [
+     "L_p=20\\log_{10}\\dfrac{p}{20\\,\\mu\\text{Pa}}",
+     "p: sound pressure; L_p: level in dB"
     ]
    },
    {
@@ -89,6 +97,10 @@
       "Voltage and power",
       "load, quality of the supply"
      ]
+    ],
+    "m": [
+     "i(t)=\\bigl(1+m\\cos 2\\pi f_m t\\bigr)\\,\\hat\\imath\\cos 2\\pi f_1t",
+     "f_1: supply frequency; f_m: beat of the fault; m: its depth"
     ]
    },
    {
@@ -113,6 +125,10 @@
       "Bearing temperature",
       "often late, when damage is large"
      ]
+    ],
+    "m": [
+     "\\dot q=\\varepsilon\\sigma T^4",
+     "q: radiated heat; ε: how well the surface radiates; σ: Stefan-Boltzmann constant; T: temperature in kelvin"
     ]
    },
    {
@@ -137,6 +153,10 @@
       "Water and viscosity",
       "tell the state of the oil"
      ]
+    ],
+    "m": [
+     "\\text{ISO code}=\\left\\lceil\\log_2\\dfrac{n}{0.01}\\right\\rceil",
+     "n: particles in one millilitre; each step of the code doubles the number"
     ]
    },
    {
@@ -161,6 +181,10 @@
       "Torque and load",
       "explain why the level changes"
      ]
+    ],
+    "m": [
+     "\\omega=\\dfrac{2\\pi}{Z\\,\\Delta t}",
+     "Z: marks on the wheel; Δt: time from mark to mark"
     ]
    },
    {
@@ -185,6 +209,10 @@
       "Control data",
       "one value each second to every ten minutes"
      ]
+    ],
+    "m": [
+     "\\eta=\\dfrac{P_{\\text{out}}}{P_{\\text{in}}}=\\dfrac{\\rho gQH}{P_{\\text{in}}}",
+     "Q: flow; H: head; ρ: density; g: gravity. Falling efficiency is a sign of wear"
     ]
    },
    {
@@ -213,8 +241,16 @@
       "Event camera",
       "sees only changes, thousands of times each second"
      ]
+    ],
+    "m": [
+     "I'(u,v)=\\sum_{i,j}k(i,j)\\,I(u-i,v-j)",
+     "I: picture; k: small filter that moves over it"
     ]
    }
+  ],
+  "m": [
+   "x[n]=x(nT_s),\\quad T_s=1/f_s,\\quad n=0,\\dots,N-1",
+   "x: signal; T_s: time between two samples; f_s: sampling rate; N: length of the window"
   ]
  },
  {
@@ -251,6 +287,10 @@
       "Clipping",
       "the sensor was at its limit. Record again"
      ]
+    ],
+    "m": [
+     "\\hat x[n]=\\dfrac{x[n-1]+x[n+1]}2\\ \\text{ if }\\ \\lvert x[n]-\\operatorname{med}\\rvert>4\\cdot1.483\\,\\text{MAD}",
+     "med: median of the neighbours; MAD: median of the distances to it"
     ]
    },
    {
@@ -275,6 +315,10 @@
       "Hum",
       "fit a sine of 50 or 60 Hz and subtract it"
      ]
+    ],
+    "m": [
+     "\\min_c\\sum_n\\bigl(y[n]-c_0-c_1n-c_2n^2\\bigr)^2\\;\\Rightarrow\\;c=(B^\\top B)^{-1}B^\\top y",
+     "B: table with the columns 1, n and n²; c: the three heights"
     ]
    },
    {
@@ -303,6 +347,10 @@
       "Learned filter",
       "trained with clean and noisy examples"
      ]
+    ],
+    "m": [
+     "\\hat d=\\operatorname{sgn}(d)\\,\\max(\\lvert d\\rvert-\\lambda,0),\\quad \\lambda=\\sigma\\sqrt{2\\ln N}",
+     "d: wavelet numbers; λ: limit; σ: size of the noise"
     ]
    },
    {
@@ -327,6 +375,10 @@
       "Speed from the signal",
       "follow a strong line"
      ]
+    ],
+    "m": [
+     "\\theta(t)=2\\pi\\int f_r\\,dt,\\qquad x(\\theta_k)=x\\bigl(t(\\theta_k)\\bigr)",
+     "f_r: speed; θ: angle of the shaft; equal steps in angle instead of time"
     ]
    },
    {
@@ -351,6 +403,10 @@
       "Cepstrum editing",
       "removes families of lines"
      ]
+    ],
+    "m": [
+     "e[n]=x[n]-\\sum_kw_k\\,x[n-\\Delta-k],\\qquad w\\leftarrow w+\\mu\\,e[n]\\,x",
+     "w: weights of a filter that guesses the regular part; e: what it cannot guess; Δ: delay"
     ]
    },
    {
@@ -375,6 +431,10 @@
       "Same recording",
       "all its windows stay on one side of the test"
      ]
+    ],
+    "m": [
+     "K=\\left\\lfloor\\dfrac{L-N}{H}\\right\\rfloor+1",
+     "L: length of the recording; N: window; H: step; K: number of windows"
     ]
    },
    {
@@ -399,8 +459,16 @@
       "Each window alone",
       "the size of the vibration is lost"
      ]
+    ],
+    "m": [
+     "z=\\dfrac{x-\\mu_{\\text{train}}}{\\sigma_{\\text{train}}}",
+     "μ, σ: mean and scatter of the training data only"
     ]
    }
+  ],
+  "m": [
+   "y=x+\\underbrace{d}_{\\text{drift}}+\\underbrace{h}_{\\text{hum}}+\\underbrace{e}_{\\text{spikes}}+\\underbrace{n}_{\\text{noise}}\\;\\Rightarrow\\;\\hat x=y-\\hat d-\\hat h-\\hat e",
+   "y: recorded; x: machine; hats: estimates"
   ]
  },
  {
@@ -433,6 +501,10 @@
       "Distance of hits",
       "gives the fault frequency by hand"
      ]
+    ],
+    "m": [
+     "y[n]=\\sum_kh[k]\\,x[n-k]",
+     "h: filter; y: filtered signal"
     ]
    },
    {
@@ -457,6 +529,10 @@
       "Raised floor",
       "friction, flow, late damage"
      ]
+    ],
+    "m": [
+     "X[k]=\\sum_{n=0}^{N-1}x[n]\\,e^{-2\\pi ikn/N},\\qquad \\Delta f=\\dfrac{f_s}{N}",
+     "k: number of the line; Δf: distance of two lines"
     ]
    },
    {
@@ -481,6 +557,10 @@
       "Spectrum of the outline",
       "lines at the fault frequency"
      ]
+    ],
+    "m": [
+     "a(t)=\\bigl\\lvert x(t)+i\\,\\mathcal H\\{x\\}(t)\\bigr\\rvert,\\qquad E=\\lvert\\text{FFT}(a-\\bar a)\\rvert",
+     "H: Hilbert transform; a: outline; E: its spectrum"
     ]
    },
    {
@@ -505,6 +585,10 @@
       "Squeezed maps",
       "energy is moved to the true line"
      ]
+    ],
+    "m": [
+     "S(m,k)=\\Bigl\\lvert\\sum_nx[n]\\,w[n-mH]\\,e^{-2\\pi ikn/N}\\Bigr\\rvert^2",
+     "w: short window; m: place; k: frequency"
     ]
    },
    {
@@ -529,6 +613,10 @@
       "Packets",
       "divides also the upper half"
      ]
+    ],
+    "m": [
+     "W(a,b)=\\dfrac1{\\sqrt a}\\int x(t)\\,\\psi^*\\!\\left(\\dfrac{t-b}a\\right)dt",
+     "ψ: wavelet; a: stretch; b: place"
     ]
    },
    {
@@ -553,6 +641,10 @@
       "Singular spectrum",
       "strong patterns first"
      ]
+    ],
+    "m": [
+     "\\min_{\\{u_k\\},\\{\\omega_k\\}}\\sum_k\\Bigl\\lVert\\partial_t\\bigl[(\\delta+\\tfrac{i}{\\pi t})*u_k\\bigr]e^{-i\\omega_kt}\\Bigr\\rVert^2\\ \\text{ with }\\ \\sum_ku_k=x",
+     "u_k: part k; ω_k: its middle frequency. The form of variational mode decomposition"
     ]
    },
    {
@@ -577,6 +669,10 @@
       "Squared envelope spectrum",
       "the short way"
      ]
+    ],
+    "m": [
+     "S(\\alpha,f)=\\lim_{W\\to\\infty}\\dfrac1W\\,E\\bigl[X_W(f)\\,X_W^*(f-\\alpha)\\bigr]",
+     "α: how often the power swells; f: where the power lies"
     ]
    },
    {
@@ -597,8 +693,16 @@
       "Rest signal",
       "take the normal teeth away, see the crack"
      ]
+    ],
+    "m": [
+     "\\bar x[n]=\\dfrac1M\\sum_{m=0}^{M-1}x[n+mP],\\qquad \\text{SNR}\\times M",
+     "P: samples in one turn; M: number of turns"
     ]
    }
+  ],
+  "m": [
+   "X=\\Phi x",
+   "Φ: a table whose rows are the forms that one looks for (waves, wavelets, atoms)"
   ]
  },
  {
@@ -680,6 +784,10 @@
        "medk"
       ]
      }
+    ],
+    "m": [
+     "\\text{RMS}=\\sqrt{\\tfrac1N\\sum x^2},\\qquad K=\\dfrac{\\frac1N\\sum(x-\\bar x)^4}{\\bigl(\\frac1N\\sum(x-\\bar x)^2\\bigr)^2}",
+     "K: kurtosis; 3 for normal noise, more for knocks"
     ]
    },
    {
@@ -740,6 +848,10 @@
        "mf3"
       ]
      }
+    ],
+    "m": [
+     "f_c=\\dfrac{\\sum f_k\\lvert X_k\\rvert^2}{\\sum\\lvert X_k\\rvert^2},\\qquad H=-\\dfrac{\\sum p_k\\ln p_k}{\\ln K}",
+     "f_c: centre; p_k: share of line k; H: spectral entropy"
     ]
    },
    {
@@ -830,6 +942,10 @@
        "recp"
       ]
      }
+    ],
+    "m": [
+     "E_j=\\dfrac{\\sum_nd_j[n]^2}{\\sum_j\\sum_nd_j[n]^2}",
+     "d_j: wavelet numbers of band j; E_j: its share of the energy"
     ]
    },
    {
@@ -871,6 +987,10 @@
        "hnr"
       ]
      }
+    ],
+    "m": [
+     "L=\\dfrac{E(f_{\\text{fault}})}{\\operatorname{med}E},\\qquad f_{\\text{gear}}=Z\\,f_r,\\quad f_{\\text{vane}}=B\\,f_r",
+     "Z: teeth; B: vanes; f_r: turns in a second"
     ]
    },
    {
@@ -911,6 +1031,10 @@
        "nes"
       ]
      }
+    ],
+    "m": [
+     "G=1-2\\sum_{n=1}^{N}\\dfrac{a_{(n)}}{\\lVert a\\rVert_1}\\cdot\\dfrac{N-n+\\frac12}{N}",
+     "a sorted from small to large; G: Gini index; 0 all equal, near 1 a few high ones"
     ]
    },
    {
@@ -1006,6 +1130,10 @@
        "mvde"
       ]
      }
+    ],
+    "m": [
+     "H_p=-\\dfrac1{\\ln m!}\\sum_\\pi p(\\pi)\\ln p(\\pi)",
+     "π: order of m neighbouring points; p: how often it comes. Permutation entropy as one example of many"
     ]
    },
    {
@@ -1054,6 +1182,10 @@
        "topo"
       ]
      }
+    ],
+    "m": [
+     "C(r)\\propto r^{D},\\qquad \\lvert\\delta(t)\\rvert\\approx\\lvert\\delta_0\\rvert\\,e^{\\lambda t}",
+     "C: share of point pairs closer than r; D: dimension; λ: speed at which neighbours part"
     ]
    },
    {
@@ -1151,6 +1283,10 @@
        "thermo"
       ]
      }
+    ],
+    "m": [
+     "\\text{FM4}=\\dfrac{N\\sum(d-\\bar d)^4}{\\bigl(\\sum(d-\\bar d)^2\\bigr)^2}",
+     "d: gear signal without the regular tones of the teeth"
     ]
    },
    {
@@ -1193,8 +1329,16 @@
        "rock"
       ]
      }
+    ],
+    "m": [
+     "h=\\sigma(W x+b),\\qquad \\min_W\\sum_i\\ell\\bigl(g(h_i),y_i\\bigr)",
+     "W, b: learned weights; σ: bend; ℓ: loss"
     ]
    }
+  ],
+  "m": [
+   "f=\\varphi(x):\\ \\mathbb R^{N}\\to\\mathbb R^{p},\\quad p\\ll N",
+   "x: window with N numbers; f: row with p features"
   ]
  },
  {
@@ -1235,6 +1379,10 @@
       "Monotony",
       "for life prediction, does it only go up?"
      ]
+    ],
+    "m": [
+     "F_j=\\dfrac{\\sum_cn_c(\\mu_{cj}-\\mu_j)^2}{\\sum_cn_c\\sigma_{cj}^2}",
+     "μ, σ: mean and scatter of feature j in class c"
     ]
    },
    {
@@ -1259,6 +1407,10 @@
       "Search by evolution",
       "mix good sets"
      ]
+    ],
+    "m": [
+     "S_{k+1}=S_k\\cup\\arg\\max_{j\\notin S_k}\\text{score}(S_k\\cup\\{j\\})",
+     "step by step: always add the feature that helps most"
     ]
    },
    {
@@ -1283,6 +1435,10 @@
       "Attention",
       "a network weighs its inputs"
      ]
+    ],
+    "m": [
+     "\\min_\\beta\\lVert y-X\\beta\\rVert^2+\\lambda\\sum_j\\lvert\\beta_j\\rvert",
+     "λ: price for each weight; many β become exactly zero"
     ]
    },
    {
@@ -1303,6 +1459,10 @@
       "mRMR",
       "much about the fault, little in common"
      ]
+    ],
+    "m": [
+     "r_{jk}=\\dfrac{\\operatorname{cov}(f_j,f_k)}{\\sigma_j\\sigma_k},\\qquad \\lvert r_{jk}\\rvert>0.85\\Rightarrow\\text{drop one}",
+     "r: correlation of two features"
     ]
    },
    {
@@ -1331,6 +1491,10 @@
       "t-SNE and UMAP",
       "for the eye, not for the classifier"
      ]
+    ],
+    "m": [
+     "C=\\tfrac1NZ^\\top Z,\\quad Cv_j=\\lambda_jv_j,\\quad t_j=Zv_j",
+     "v: direction of the largest spread; λ: spread along it"
     ]
    },
    {
@@ -1355,6 +1519,10 @@
       "Missing sensor",
       "rebuild it, or go on without it"
      ]
+    ],
+    "m": [
+     "z=[\\,z_1;z_2;\\dots\\,]\\quad\\text{or}\\quad p=\\sum_s\\alpha_sp_s,\\ \\sum\\alpha_s=1",
+     "z_s: features of sensor s; α: trust in it"
     ]
    },
    {
@@ -1379,8 +1547,16 @@
       "Stable choice",
       "the same features on another machine?"
      ]
+    ],
+    "m": [
+     "\\phi_j=\\sum_{S\\not\\ni j}\\dfrac{\\lvert S\\rvert!\\,(p-\\lvert S\\rvert-1)!}{p!}\\bigl[v(S\\cup j)-v(S)\\bigr]",
+     "φ: Shapley share of feature j; v: score of a set"
     ]
    }
+  ],
+  "m": [
+   "S^*=\\arg\\max_{S\\subset\\{1..p\\},\\,\\lvert S\\rvert\\le k}J(S)",
+   "J: mark of a set; there are 2^p sets, so nobody tries them all"
   ]
  },
  {
@@ -1417,6 +1593,10 @@
       "Trend",
       "how fast does it grow?"
      ]
+    ],
+    "m": [
+     "\\text{alarm if }x>\\mu_0+3\\sigma_0",
+     "μ, σ of the healthy machine"
     ]
    },
    {
@@ -1441,6 +1621,10 @@
       "Autoencoder",
       "large error means unknown"
      ]
+    ],
+    "m": [
+     "D^2=(f-\\mu)^\\top\\Sigma^{-1}(f-\\mu)>\\chi^2_{p,\\,0.99}",
+     "D: distance from healthy that knows the scatter and the correlations"
     ]
    },
    {
@@ -1465,6 +1649,10 @@
       "Random forest",
       "many trees vote"
      ]
+    ],
+    "m": [
+     "\\min_{w,b}\\tfrac12\\lVert w\\rVert^2+C\\sum_i\\max\\bigl(0,1-y_i(w^\\top f_i+b)\\bigr)",
+     "vector machine: wide street, few mistakes; C: price of a mistake"
     ]
    },
    {
@@ -1493,6 +1681,10 @@
       "Graph network",
       "relations between sensors or samples"
      ]
+    ],
+    "m": [
+     "P(c\\mid x)=\\dfrac{e^{z_c}}{\\sum_je^{z_j}},\\qquad z=W_L\\,\\sigma(\\cdots\\sigma(W_1x))",
+     "z: marks of the last layer"
     ]
    },
    {
@@ -1517,6 +1709,10 @@
       "Unknown faults",
       "say \"I do not know this\""
      ]
+    ],
+    "m": [
+     "\\min\\ \\ell_{\\text{source}}+\\lambda\\Bigl\\lVert\\tfrac1n\\sum\\phi(x^s)-\\tfrac1m\\sum\\phi(x^t)\\Bigr\\rVert^2",
+     "φ: features; the second part pulls the two machines together"
     ]
    },
    {
@@ -1541,6 +1737,10 @@
       "Language model",
       "reads manuals and explains"
      ]
+    ],
+    "m": [
+     "\\min\\ \\ell_{\\text{data}}+\\lambda\\,\\lVert m\\ddot x+c\\dot x+kx-F\\rVert^2",
+     "the second part is small when the law of motion holds"
     ]
    },
    {
@@ -1565,6 +1765,10 @@
       "Two faults together",
       "the hard case"
      ]
+    ],
+    "m": [
+     "r_i=\\dfrac{\\lvert x_i-\\hat x_i\\rvert}{\\sigma_i},\\qquad i^*=\\arg\\max_ir_i",
+     "the sensor with the largest rest points to the place"
     ]
    },
    {
@@ -1589,8 +1793,16 @@
       "Evidence theory",
       "also counts doubt"
      ]
+    ],
+    "m": [
+     "\\hat y=\\arg\\max_c\\sum_mw_m\\mathbb 1[h_m(f)=c]",
+     "h_m: judge m; w_m: weight of its vote"
     ]
    }
+  ],
+  "m": [
+   "\\hat y=\\arg\\max_cP(c\\mid f)=\\arg\\max_cP(f\\mid c)\\,P(c)",
+   "rule of Bayes: how well does the row fit, times how frequent is the class"
   ]
  },
  {
@@ -1627,6 +1839,10 @@
       "By time",
       "train on the past, test on the future"
      ]
+    ],
+    "m": [
+     "\\text{groups}(\\text{Train})\\cap\\text{groups}(T)=\\varnothing",
+     "group: recording, machine or day"
     ]
    },
    {
@@ -1655,6 +1871,10 @@
       "F1",
       "both in one number"
      ]
+    ],
+    "m": [
+     "F_1=\\dfrac{2\\,TP}{2\\,TP+FP+FN}",
+     "TP found; FP false alarm; FN missed"
     ]
    },
    {
@@ -1679,6 +1899,10 @@
       "Lost sensor",
       "does it still answer?"
      ]
+    ],
+    "m": [
+     "x'=x+\\sigma n,\\qquad \\sigma=\\sqrt{\\dfrac{\\overline{x^2}}{10^{\\text{SNR}/10}}}",
+     "SNR in dB; n: noise of size one"
     ]
    },
    {
@@ -1703,6 +1927,10 @@
       "Several runs",
       "mean and scatter"
      ]
+    ],
+    "m": [
+     "t=\\dfrac{\\bar d}{\\sqrt{(\\frac1n+\\frac{n_{te}}{n_{tr}})s_d^2}}",
+     "d: differences on the same splits"
     ]
    },
    {
@@ -1727,6 +1955,10 @@
       "Wrong reasons",
       "it may have learned the sensor"
      ]
+    ],
+    "m": [
+     "g_j=\\dfrac{\\partial z_c}{\\partial x_j}\\,x_j",
+     "how much the mark of class c hangs on input j"
     ]
    },
    {
@@ -1751,8 +1983,16 @@
       "Unknown data",
       "notice them"
      ]
+    ],
+    "m": [
+     "\\hat q=\\text{quantile}_{1-\\alpha}(s_1,\\dots,s_n),\\qquad C(x)=\\{c:s(x,c)\\le\\hat q\\}",
+     "s: how strange an answer is; C: set of answers that holds the truth in 1−α of the cases"
     ]
    }
+  ],
+  "m": [
+   "\\hat e=\\dfrac1{\\lvert T\\rvert}\\sum_{i\\in T}\\mathbb 1[\\hat y_i\\ne y_i],\\qquad T\\cap\\text{Train}=\\varnothing",
+   "T: test data; no machine stands on both sides"
   ]
  },
  {
@@ -1789,6 +2029,10 @@
       "Good curve",
       "goes one way, little scatter"
      ]
+    ],
+    "m": [
+     "\\text{HI}(t)=1-\\dfrac{D^2(t)}{D^2_{\\text{limit}}}",
+     "1 healthy, 0 at the limit"
     ]
    },
    {
@@ -1813,6 +2057,10 @@
       "Networks",
       "learn from complete lives"
      ]
+    ],
+    "m": [
+     "dD=\\mu\\,dt+\\sigma\\,dB\\;\\Rightarrow\\;E[\\text{RUL}]=\\dfrac{D_{\\text{limit}}-D}{\\mu}",
+     "μ: mean growth; σB: random walk around it"
     ]
    },
    {
@@ -1837,6 +2085,10 @@
       "Spare parts",
       "order in time"
      ]
+    ],
+    "m": [
+     "\\min_T\\ \\dfrac{c_pR(T)+c_f\\,(1-R(T))}{\\int_0^TR(t)\\,dt}",
+     "c_p: planned repair; c_f: breakdown; R: chance to live until T"
     ]
    },
    {
@@ -1861,8 +2113,16 @@
       "Changed machine",
       "learn normal again"
      ]
+    ],
+    "m": [
+     "P(\\theta\\mid\\text{new})\\propto P(\\text{new}\\mid\\theta)\\,P(\\theta)",
+     "θ: what the model believes; each repair is new evidence"
     ]
    }
+  ],
+  "m": [
+   "\\text{RUL}(t)=\\inf\\{h\\ge0:D(t+h)\\ge D_{\\text{limit}}\\}",
+   "D: damage; h: time until it reaches the limit"
   ]
  }
 ]
