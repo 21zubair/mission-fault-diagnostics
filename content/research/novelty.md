@@ -25,9 +25,9 @@ Mixtures are the most frequent kind. A new proof is rare, and it often teaches m
 ## How the robot finds the novelty
 
 1. **It reads** the title and, where the publisher gives it to Crossref or arXiv, the abstract. Many publishers do not, so many cards carry the words *Title only*.
-2. **It looks for words** from a list: 61 kinds of ideas, 21 problems and 16 known data sets. Words in sentences about other people's work do not count.
+2. **It looks for words** from a list: 62 kinds of ideas, 21 problems and 16 known data sets. Words in sentences about other people's work do not count.
 3. **It writes** the card in our own words. It copies no sentence of the abstract.
 
-> **Take care.** A robot does not understand a paper. It can miss the point, and it cannot judge quality. *Claims* repeats a number of the authors that nobody here has checked. Before you cite a paper, read it.
+> **Take care.** A robot does not understand a paper. It can miss the point, and it cannot judge quality. The number of right answers is repeated from the abstract; nobody here has checked it. Before you cite a paper, read it.
 
 Your journals and marks stay in this browser and are sent to nobody. All new papers in one list: [new papers](#research-latest).

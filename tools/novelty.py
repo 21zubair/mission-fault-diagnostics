@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 BOOK = json.loads((Path(__file__).resolve().parent.parent / "data" / "novelty.json").read_text(encoding="utf-8"))
-LIMIT, BATCH, VERSION = 600, 30, 1
+LIMIT, BATCH, VERSION = 900, 30, 2
 C = {k: [(r[0], re.compile(r[-1], re.I)) for r in BOOK[k]] for k in ("ideas", "goals", "sets", "places", "checks")}
 # "X outperforms attention networks" is about others; sentences on earlier work and on rivals do not count as an idea of this paper
 RIVAL = re.compile(r"\b(compared (with|to)|outperform\w*|superior to|existing|traditional|conventional|previous|recent(ly)?|state-of-the-art|in recent years|however|although|remains?|suffer\w*|widely used|limited by|challeng\w*|difficult\w*)\b", re.I)
@@ -35,7 +35,7 @@ def read(title, abstract=""):
     first = hits("ideas", title, 6)
     if "review" in first:
         first = ["review"] + [i for i in first if i != "review"]
-    ideas = first + [i for i in hits("ideas", own, 12) if i not in first and i not in ("review", "bench", "features", "indicator", "maint")]
+    ideas = first + [i for i in hits("ideas", own, 12) if i not in first and i not in ("review", "bench", "features", "indicator", "maint", "dataset", "sensor")]
     goals = hits("goals", title, 3)
     goals += [g for g in hits("goals", abstract, 9) if g not in goals and g not in ("field", "small", "size")]
     out = {"i": ideas[:4], "g": goals[:3], "v": VERSION}

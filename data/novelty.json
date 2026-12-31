@@ -52,7 +52,7 @@
    "separate",
    "clean",
    "separation of the sources",
-   "source separation|signal separation|cepstr|discrete.random|synchronous averag"
+   "source separation|signal separation|discrete.random|synchronous averag"
   ],
   [
    "imputation",
@@ -95,6 +95,12 @@
    "transform",
    "the repetition map",
    "cyclostation|cyclic (spectr|corr|coher)|spectral (corr|coher)"
+  ],
+  [
+   "cepstrum",
+   "transform",
+   "the cepstrum (the spectrum of a spectrum)",
+   "cepstr(um|al)|\\bMFCCs?\\b|quefrency|liftering"
   ],
   [
    "tfmap",
@@ -142,7 +148,7 @@
    "features",
    "extract",
    "a new set of features",
-   "feature (extraction|engineering|set|construct|learning|represent|enhance)|statistical feature|hand-?crafted|MFCC|multi-?scale feature|multi-?domain feature"
+   "feature (extraction|engineering|set|construct|learning|represent|enhance)|statistical feature|hand-?crafted|multi-?scale feature|multi-?domain feature"
   ],
   [
    "fsel",
@@ -220,7 +226,7 @@
    "generative",
    "decide",
    "made examples of faults",
-   "generative|\\bW?C?GANs?\\b|diffusion|data augment|synthe(tic|si[sz])|oversampl|\\bSMOTE\\b|sample generation|virtual sample"
+   "generative|(?-i:\\b\\w*GANs?\\d*\\b)|diffusion|data augment|synthe(tic|si[sz])|oversampl|\\bSMOTE\\b|sample generation|virtual sample"
   ],
   [
    "ssl",

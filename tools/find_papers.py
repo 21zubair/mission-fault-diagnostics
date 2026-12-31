@@ -34,7 +34,7 @@ STRONG = r"fault (diagnos|detect|classif)|remaining useful life|\bRUL\b|prognos"
 NOT = (r"^(retract|corrigend|errat|correction|editorial|withdrawn|expression of concern|comment on|reply to)|retraction|patient|clinical|cancer|cardi[ao]|seism|earthquake|tectonic|geolog|fault slip|\brift|\bbasin|"
        r"software|battery|batteries|photovoltaic|\bpv\b|solar|transformer (oil|winding|fault)|power transformer|transmission line|distribution (line|network)|ride.through|weak grid|"
        r"inverter|sensorless|bearingless|(current|speed|position) sensor|fault.tolerant control|heat pump|sheet glass|"
-       r"\bbridges\b|bridge (bearing|deck|health)|\bbuildings\b|soil|\bpiles?\b|satellite image|\bcrops?\b|\bleaf\b|orthop|\bknee\b|spin(e|al)\b|ore.bearing|bearing capacity|load.bearing|hydrocarbon")
+       r"\bbridges\b|bridge (bearing|deck|health)|\bbuildings\b|soil|\bpiles?\b|satellite image|\bcrops?\b|\bleaf\b|stroke\b|rehabilit|epilep|parasomni|kernicterus|infection|escherichia|protein|efflux|masonry|clay.bearing|voltage recovery|high.voltage circuit breaker|disconnector|orthop|\bknee\b|spin(e|al)\b|ore.bearing|bearing capacity|load.bearing|hydrocarbon")
 TOPIC = {
     "entropy": r"entrop", "federated": r"federat", "llm": r"language model|\bLLM|\bagent(s|ic)?\b|\bGPT", "foundation": r"foundation model|pre-?train|self-supervised", "transfer": r"transfer|domain (adapt|general|shift|invari)|cross-(domain|condition|machine|device)|unseen|zero-shot|few-shot|open-set|generaliz|variable (speed|working|operating)|varying",
     "xai": r"explain|interpretab|\bXAI|\bSHAP|shapley|grad-cam", "twin": r"digital twin", "generative": r"generative|\bGAN|diffusion|augment", "fusion": r"fusion|multi-?(modal|sensor|source|channel|view)|heterogeneous", "physics": r"physic|mechanism|dynamic model|prior|knowledge",
@@ -53,7 +53,7 @@ def hit(pattern, text):
 
 
 def relevant(title, source=""):
-    if hit(NOT, title):
+    if hit(NOT, title) or (hit(r"fault.tolerant", title) and not hit(r"diagnos|detect|prognos|monitor|remaining useful", title)):
         return False
     if source == "preprint" and hit(STRONG, title):
         return True
@@ -113,7 +113,7 @@ def merge(old, found, library, today):
         urls.add(p["url"].lower()); titles.add(key(p))
         fresh.append(dict(p, **label(p["title"]), found=today.isoformat()))
     limit = (today - datetime.timedelta(KEEP_DAYS)).isoformat()
-    stay = [p for p in old + fresh if p["date"] >= limit and p["url"].lower() not in lib_urls and key(p) not in lib_titles]
+    stay = [p for p in old + fresh if p["date"] >= limit and relevant(p["title"], p.get("source")) and p["url"].lower() not in lib_urls and key(p) not in lib_titles]
     return sorted(stay, key=lambda p: (p["date"], p["title"]), reverse=True)[:KEEP_MAX], fresh
 
 
