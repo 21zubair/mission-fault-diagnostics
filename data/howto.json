@@ -1126,5 +1126,35 @@
   "How far does the red column stand above the line?",
   "The columns follow the line closely.",
   "A single training scatters by 4 points here. In your study it can be more or less."
+ ],
+ "riskcube": [
+  "Each column is a pair of severity and occurrence, its height is the risk number. Your choice carries its number, other coloured columns have the same number.",
+  "Do these columns stand for risks that you would treat the same way?",
+  "The most severe rows are looked at first, even when they are low.",
+  "The marks are agreed ranks and no measured amounts."
+ ],
+ "fmeasheet": [
+  "Each column in the picture is a failure mode: back rows are severe, columns to the right are frequent, high columns are hard to detect.",
+  "Which columns stand on the red field, and are they high as well?",
+  "Few columns on red, and those are low.",
+  "Starting marks come from a rule for practice. Only a team can fill in a real sheet."
+ ],
+ "stresslab": [
+  "The colour shows the stress: the warning colour is high pull, the calm colour is low. The ball marks the highest place.",
+  "Where is the red place, and what happens when the radius gets larger?",
+  "Safety well above 1.5 and a long life even with a small crack.",
+  "Simple shapes and typical materials. The movement is drawn far too large on purpose."
+ ],
+ "diagmat": [
+  "One row for each failure mode, one column for each kind of sensor. High means: this sensor sees it well.",
+  "Choose the best two. Which failures stay in the dark?",
+  "Every row has at least one high column.",
+  "The heights are a judgement for each kind of failure, not a measurement on your machine."
+ ],
+ "pfwindow": [
+  "The curve is the condition of the part. The red field lies between the first sign and the failure, each plate is one check.",
+  "How many plates stand in the red field?",
+  "At least two or three checks before the failure.",
+  "The time between sign and failure scatters a lot from machine to machine."
  ]
 }

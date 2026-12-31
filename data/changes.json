@@ -1,6 +1,11 @@
 [
  {
   "d": "2026-12-31",
+  "t": "New chapter: failure mode analysis. Theory, a worksheet with 203 failure modes of 28 parts, a stress calculation for every part in the browser, sensors against failures, and how often to check.",
+  "r": "fmea-overview"
+ },
+ {
+  "d": "2026-12-31",
   "t": "New: ablation studies, what has been studied, and how deep a parameter study should go",
   "r": "params-ablation"
  },
@@ -53,10 +58,5 @@
   "d": "2026-12-31",
   "t": "Choose your language at the top: menus in Chinese, Urdu, Sindhi, Arabic, Persian, Bengali, Italian and Russian, and whole pages through Google Translate",
   "r": "intro-what"
- },
- {
-  "d": "2026-12-31",
-  "t": "The mission game speaks nine languages with English beside it, brings 54 Chinese idioms, and never runs out of new questions. New: a quick quiz",
-  "r": "tools-game"
  }
 ]

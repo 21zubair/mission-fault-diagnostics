@@ -954,5 +954,26 @@
  "params-depth": [
   "The best of many is partly luck.",
   "First repeats, then finer steps."
+ ],
+ "fmea-overview": [
+  "Severity 9 or 10 comes first, whatever the product says.",
+  "Mechanism before mark: know **why** it fails."
+ ],
+ "fmea-tree": [
+  "One member in a cut set: a single point of failure.",
+  "Common causes break every calculation with \"independent\"."
+ ],
+ "fmea-sheet": [
+  "Fill it in as a team, with the repair list on the table."
+ ],
+ "fmea-stress": [
+  "Red place: here it starts, here one must look.",
+  "A picture of stress is no proof of safety."
+ ],
+ "fmea-use": [
+  "Seen is not enough. Seen **in time** counts."
+ ],
+ "fmea-exercises": [
+  "Estimate first, then calculate."
  ]
 }

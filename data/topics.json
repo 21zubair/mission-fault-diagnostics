@@ -82,7 +82,8 @@
    "title": "Maintenance",
    "icon": "smart-overview",
    "sections": [
-    "smart"
+    "smart",
+    "fmea"
    ]
   },
   {
@@ -3371,6 +3372,56 @@
      "words": "maintenance exercises numerical problems",
      "related": {},
      "group": "Use"
+    }
+   ]
+  },
+  {
+   "id": "fmea",
+   "title": "Failure mode analysis",
+   "icon": "fmea-overview",
+   "blurb": "What can fail, why, how bad is it, and how does one notice it in time? Theory, a worksheet for 28 parts, and a stress calculation in the browser.",
+   "topics": [
+    {
+     "id": "overview",
+     "title": "Theory",
+     "words": "fmea fmeca fmmea theory rpn severity occurrence detection standard",
+     "related": {},
+     "group": "Theory"
+    },
+    {
+     "id": "tree",
+     "title": "From single faults to the system",
+     "words": "fault tree cut set gate redundancy common cause",
+     "related": {},
+     "group": "Theory"
+    },
+    {
+     "id": "sheet",
+     "title": "Worksheet for 28 parts",
+     "words": "fmea worksheet table rpn csv all parts",
+     "related": {},
+     "group": "Application"
+    },
+    {
+     "id": "stress",
+     "title": "Stress in every part",
+     "words": "ansys finite element stress concentration hertz safety factor crack life simulation",
+     "related": {},
+     "group": "Application"
+    },
+    {
+     "id": "use",
+     "title": "From failure mode to sensor",
+     "words": "sensor diagnosability p-f interval inspection detection prognosis",
+     "related": {},
+     "group": "Application"
+    },
+    {
+     "id": "exercises",
+     "title": "Exercises",
+     "words": "exercises fmea stress crack",
+     "related": {},
+     "group": "Application"
     }
    ]
   },

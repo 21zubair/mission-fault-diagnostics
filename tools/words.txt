@@ -6,6 +6,7 @@ abar
 abboud
 abcm
 abdallah
+ablplan
 abox
 abrad
 acar
@@ -29,6 +30,7 @@ advs
 aeafca
 aeafcb
 aebaac
+aecede
 aelab
 aereo
 aerocompete
@@ -59,6 +61,7 @@ aithe
 ajala
 ajets
 ajpheart
+ajrcos
 alaikum
 ality
 alternans
@@ -70,6 +73,7 @@ amud
 ancora
 anni
 anomal
+ansys
 antialias
 antiresonances
 antoni
@@ -133,6 +137,7 @@ axonopathy
 axvline
 azami
 baat
+bacc
 backprop
 backpropagation
 badbot
@@ -314,6 +319,7 @@ componenti
 comput
 compwheel
 concat
+cond
 conengprac
 conf
 confusione
@@ -417,7 +423,9 @@ detrended
 devel
 dfourer
 diag
+diagmat
 diagnos
+diagnosability
 diagnosi
 dict
 digitraffic
@@ -475,6 +483,7 @@ efft
 egyr
 eigenstructure
 eigenvector
+eigenvectors
 eines
 ejaset
 ejor
@@ -483,6 +492,7 @@ ekhoni
 ekta
 elasto
 elec
+electrica
 electrochemiluminescence
 electrohydraulic
 electrolyser
@@ -556,6 +566,7 @@ faultlab
 faulttree
 fchips
 fclog
+fday
 featcalc
 featmap
 fedanchor
@@ -594,10 +605,14 @@ fmats
 fmax
 fmcw
 fmea
+fmeasheet
+fmeca
 fmech
 fmed
+fmmea
 fmre
 fneur
+formulabook
 fpga
 fract
 frai
@@ -688,6 +703,7 @@ guasti
 guasto
 gudhi
 guet
+gujsc
 guqin
 gyrodrift
 gyrodynes
@@ -836,6 +852,7 @@ ifsp
 ijaac
 ijacsa
 ijaidsml
+ijape
 ijav
 ijcis
 ijcnn
@@ -1098,6 +1115,7 @@ lnlm
 loadshift
 locali
 logit
+logl
 lontano
 lossball
 lpcd
@@ -1169,6 +1187,7 @@ mblade
 mbolts
 mcost
 mcsa
+measureboard
 meca
 mech
 mechatronic
@@ -1342,6 +1361,7 @@ noverlap
 novic
 noweb
 nowrap
+npar
 npsh
 nrel
 nucengdes
@@ -1459,6 +1479,7 @@ petrobras
 pezzo
 pfauter
 pfeat
+pfwindow
 pgmpy
 phasei
 phasor
@@ -1499,6 +1520,7 @@ planspall
 plantfam
 pline
 pmaps
+pmatrix
 pmot
 pnas
 pnucene
@@ -1517,6 +1539,7 @@ posmotrim
 postdocs
 posto
 ppin
+prec
 prediktivt
 preload
 preloaded
@@ -1537,6 +1560,7 @@ priori
 prob
 probengmech
 probs
+proc
 procir
 procs
 proeng
@@ -1593,6 +1617,7 @@ qualcosa
 quanti
 quantif
 quantile
+quantiles
 qubit
 qubits
 quefrency
@@ -1665,6 +1690,7 @@ ringscrews
 ringwear
 rinp
 riprova
+riskcube
 risultati
 rivista
 rlabbe
@@ -1860,6 +1886,7 @@ stockwear
 strashnogo
 strateg
 streser
+stresslab
 stringify
 studi
 subarachnoid
@@ -2134,6 +2161,7 @@ windgear
 windhist
 wiqaya
 wireframe
+wjes
 wmag
 workflow
 workroll
