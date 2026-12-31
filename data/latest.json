@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
   {
    "title": "TD-critic-guided adaptive hierarchical multimodal fusion for rotating-machinery fault diagnosis under load, fault-severity, and sensor-availability shifts",
@@ -152,6 +152,30 @@
    }
   },
   {
+   "title": "Early Warning and Diagnosis of Gas Turbine Units via Correlated Measurement Prediction and an Expert Knowledge Base",
+   "authors": "",
+   "year": 2026,
+   "venue": "Academic Journal of Engineering and Technology Science 9(4)",
+   "url": "https://doi.org/10.25236/ajets.2026.090417",
+   "date": "2026-12-30",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "physics"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "found": "2026-12-31",
+   "nov": {
+    "g": [
+     "early",
+     "small"
+    ],
+    "v": 1
+   }
+  },
+  {
    "title": "Continuous health assessment for gearbox degradation using an ordered multi-axis probabilistic state space",
    "authors": "C. Li, W. Feng, Y. Cao, X. Meng, Y. Ma",
    "year": 2026,
@@ -204,6 +228,38 @@
     ],
     "v": 1,
     "a": 1
+   }
+  },
+  {
+   "title": "A multi-channel frequency-aware feature reconstruction network for few-shot gear fault diagnosis across operating conditions",
+   "authors": "S. Ning, Z. Dong, X. Li, H. Li, L. Zhou",
+   "year": 2026,
+   "venue": "Journal of Vibration and Control, 10775463261521862",
+   "url": "https://doi.org/10.1177/10775463261521862",
+   "date": "2026-12-30",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "transfer",
+    "fusion",
+    "deep"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "found": "2026-12-31",
+   "nov": {
+    "i": [
+     "fusion",
+     "meta"
+    ],
+    "g": [
+     "few",
+     "load"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 99.6
    }
   },
   {
@@ -17127,12 +17183,20 @@
    "nov": {
     "i": [
      "transfer",
-     "rulm"
+     "rulm",
+     "graph",
+     "hi"
     ],
     "g": [
-     "load"
+     "load",
+     "machine",
+     "few"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "C-MAPSS engines"
+    ]
    }
   },
   {
@@ -17156,7 +17220,12 @@
     "i": [
      "dynmodel"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig",
+     "simulation"
+    ]
    }
   },
   {
@@ -17181,7 +17250,7 @@
      "tfmap",
      "physics"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17207,7 +17276,7 @@
      "few",
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17225,10 +17294,18 @@
    ],
    "found": "2026-12-26",
    "nov": {
-    "g": [
-     "noise"
+    "i": [
+     "decomp"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings"
+    ]
    }
   },
   {
@@ -17254,7 +17331,7 @@
      "fusion",
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17274,9 +17351,17 @@
    "nov": {
     "g": [
      "noise",
-     "wronglabel"
+     "wronglabel",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -17305,7 +17390,7 @@
      "machine",
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17329,7 +17414,7 @@
     "i": [
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17360,7 +17445,7 @@
     "g": [
      "machine"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17384,12 +17469,16 @@
     "i": [
      "transformer",
      "cnn",
-     "physics"
+     "physics",
+     "deepnet"
     ],
     "g": [
-     "noise"
+     "noise",
+     "speed",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -17411,7 +17500,16 @@
     "i": [
      "entropy"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "few"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ],
+    "r": 99.67
    }
   },
   {
@@ -17434,7 +17532,7 @@
     "i": [
      "tfmap"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17459,7 +17557,17 @@
      "wavelet",
      "deepnet"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Ottawa bearings"
+    ],
+    "r": 90.14
    }
   },
   {
@@ -17478,9 +17586,20 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "rulm"
+     "rulm",
+     "kgraph",
+     "hi"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "box",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "IMS bearings"
+    ]
    }
   },
   {
@@ -17504,7 +17623,19 @@
      "decomp",
      "features"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig",
+     "real plant"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -17523,12 +17654,18 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "transfer"
+     "transfer",
+     "uncert"
     ],
     "g": [
-     "load"
+     "load",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "IMS bearings"
+    ]
    }
   },
   {
@@ -17552,9 +17689,14 @@
      "decomp"
     ],
     "g": [
-     "early"
+     "early",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -17573,9 +17715,16 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "decomp"
+     "decomp",
+     "optim",
+     "rnn"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "box"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -17599,9 +17748,12 @@
    "nov": {
     "i": [
      "fusion",
-     "attention"
+     "attention",
+     "light"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 99.46
    }
   },
   {
@@ -17621,7 +17773,8 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -17645,9 +17798,14 @@
      "generative"
     ],
     "g": [
-     "imbalance"
+     "imbalance",
+     "few"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -17670,12 +17828,20 @@
    "nov": {
     "i": [
      "decomp",
-     "transfer"
+     "transfer",
+     "transformer",
+     "cnn"
     ],
     "g": [
-     "load"
+     "load",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -17699,7 +17865,20 @@
      "attention",
      "cnn"
     ],
-    "v": 0
+    "g": [
+     "few"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings",
+     "XJTU-SY bearings",
+     "JNU bearings"
+    ],
+    "c": [
+     "ablation"
+    ],
+    "r": 99.94
    }
   },
   {
@@ -17725,7 +17904,15 @@
      "kan",
      "ensemble"
     ],
-    "v": 0
+    "g": [
+     "noise"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ]
    }
   },
   {
@@ -17747,7 +17934,7 @@
     "i": [
      "current"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17765,7 +17952,8 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -17792,9 +17980,18 @@
      "deepnet"
     ],
     "g": [
-     "unknown"
+     "unknown",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "c": [
+     "ablation"
+    ],
+    "r": 97.72
    }
   },
   {
@@ -17819,9 +18016,23 @@
     "i": [
      "decomp",
      "rulm",
-     "deepnet"
+     "deepnet",
+     "cnn"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "load"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "FEMTO bearings"
+    ],
+    "c": [
+     "ablation",
+     "unseen"
+    ]
    }
   },
   {
@@ -17853,7 +18064,7 @@
      "few",
      "private"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17882,7 +18093,7 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17905,7 +18116,7 @@
     "i": [
      "fusion"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17936,7 +18147,7 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -17961,7 +18172,15 @@
     "i": [
      "sensor"
     ],
-    "v": 0
+    "g": [
+     "noise"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ],
+    "r": 69.27
    }
   },
   {
@@ -17986,7 +18205,7 @@
      "noise",
      "wronglabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18008,12 +18227,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "transfer"
+     "transfer",
+     "ssl"
     ],
     "g": [
-     "load"
+     "load",
+     "nolabel"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "JNU bearings"
+    ]
    }
   },
   {
@@ -18042,7 +18268,7 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18070,7 +18296,7 @@
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18095,7 +18321,7 @@
      "fusion",
      "ssl"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18121,9 +18347,16 @@
      "meta"
     ],
     "g": [
-     "load"
+     "load",
+     "machine",
+     "private"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "public data",
+     "real plant"
+    ]
    }
   },
   {
@@ -18149,7 +18382,7 @@
     "g": [
      "few"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18167,7 +18400,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18191,7 +18424,7 @@
      "review",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18211,7 +18444,14 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "i": [
+     "transfer"
+    ],
+    "g": [
+     "single"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -18233,9 +18473,16 @@
      "transfer"
     ],
     "g": [
-     "load"
+     "load",
+     "nolabel"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings",
+     "PHM 2009 gearbox"
+    ],
+    "r": 89.32
    }
   },
   {
@@ -18263,9 +18510,18 @@
      "twin"
     ],
     "g": [
-     "unknown"
+     "unknown",
+     "noise",
+     "few"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -18291,7 +18547,17 @@
      "transformer",
      "rulm"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "missing",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ],
+    "r": 95.2
    }
   },
   {
@@ -18321,7 +18587,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18350,7 +18616,7 @@
      "cnn",
      "rnn"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18378,7 +18644,7 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18401,12 +18667,21 @@
    "nov": {
     "i": [
      "cnn",
-     "light"
+     "light",
+     "deepnet"
     ],
     "g": [
-     "small"
+     "small",
+     "noise",
+     "machine"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "HUST bearings"
+    ],
+    "r": 99.0
    }
   },
   {
@@ -18433,9 +18708,14 @@
      "rulm"
     ],
     "g": [
-     "box"
+     "box",
+     "compound"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "C-MAPSS engines"
+    ]
    }
   },
   {
@@ -18463,7 +18743,7 @@
      "load",
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18489,7 +18769,7 @@
      "fusion",
      "mamba"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18517,9 +18797,16 @@
      "transfer"
     ],
     "g": [
-     "load"
+     "load",
+     "speed",
+     "box"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ],
+    "r": 94.4
    }
   },
   {
@@ -18543,7 +18830,7 @@
     "i": [
      "dynmodel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18573,7 +18860,7 @@
     "g": [
      "compound"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18599,7 +18886,7 @@
     "g": [
      "machine"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18623,7 +18910,7 @@
      "decomp",
      "light"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18645,9 +18932,11 @@
      "deepnet"
     ],
     "g": [
-     "load"
+     "load",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -18676,7 +18965,7 @@
      "speed",
      "slow"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18699,13 +18988,22 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "physics"
+     "physics",
+     "tfmap",
+     "cnn",
+     "generative"
     ],
     "g": [
      "noise",
-     "missing"
+     "missing",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig",
+     "simulation"
+    ]
    }
   },
   {
@@ -18730,13 +19028,16 @@
     "i": [
      "fusion",
      "cnn",
-     "light"
+     "light",
+     "sensor"
     ],
     "g": [
      "compound",
-     "small"
+     "small",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -18755,7 +19056,11 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -18781,9 +19086,20 @@
      "meta"
     ],
     "g": [
-     "few"
+     "few",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "SEU gearbox"
+    ],
+    "c": [
+     "unseen"
+    ],
+    "r": 57.0
    }
   },
   {
@@ -18812,7 +19128,14 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "XJTU-SY bearings"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -18843,7 +19166,7 @@
      "machine",
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18867,7 +19190,14 @@
     "i": [
      "twin"
     ],
-    "v": 0
+    "g": [
+     "few"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -18890,7 +19220,7 @@
     "g": [
      "speed"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18912,7 +19242,12 @@
     "i": [
      "rulm"
     ],
-    "v": 0
+    "g": [
+     "early",
+     "drift"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -18938,7 +19273,7 @@
      "fusion",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -18960,12 +19295,18 @@
    "nov": {
     "i": [
      "light",
-     "deepnet"
+     "deepnet",
+     "cnn",
+     "transfer"
     ],
     "g": [
-     "small"
+     "small",
+     "speed",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 99.48
    }
   },
   {
@@ -18992,9 +19333,11 @@
     ],
     "g": [
      "imbalance",
-     "box"
+     "box",
+     "few"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19018,7 +19361,7 @@
     "i": [
      "dynmodel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19039,7 +19382,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19069,7 +19412,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19087,7 +19430,7 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19103,7 +19446,16 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "load",
+     "few",
+     "private"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "public data"
+    ]
    }
   },
   {
@@ -19125,12 +19477,15 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "deconv"
+     "deconv",
+     "demod"
     ],
     "g": [
-     "noise"
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19149,9 +19504,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "review"
+     "review",
+     "physics"
     ],
-    "v": 0
+    "g": [
+     "private",
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ],
+    "r": 98.0
    }
   },
   {
@@ -19169,7 +19534,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19198,7 +19563,7 @@
     "g": [
      "noise"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19226,7 +19591,7 @@
      "physics",
      "maint"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19256,7 +19621,7 @@
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19277,7 +19642,7 @@
     "i": [
      "sensor"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19301,7 +19666,7 @@
      "fsel",
      "generative"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19328,7 +19693,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19357,7 +19722,7 @@
      "machine",
      "nolabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19380,7 +19745,7 @@
     "g": [
      "early"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19405,9 +19770,16 @@
     "i": [
      "features",
      "fusion",
-     "ml"
+     "ml",
+     "denoise"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "slow"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 95.86
    }
   },
   {
@@ -19432,12 +19804,16 @@
    "nov": {
     "i": [
      "tfmap",
-     "fusion"
+     "fusion",
+     "attention"
     ],
     "g": [
-     "speed"
+     "speed",
+     "machine",
+     "missing"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19466,7 +19842,9 @@
      "size",
      "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 61.7
    }
   },
   {
@@ -19490,9 +19868,15 @@
      "light"
     ],
     "g": [
-     "small"
+     "small",
+     "unknown"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ]
    }
   },
   {
@@ -19510,7 +19894,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19536,9 +19920,11 @@
     ],
     "g": [
      "speed",
-     "small"
+     "small",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19567,7 +19953,16 @@
      "rnn",
      "physics"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 94.0
    }
   },
   {
@@ -19597,7 +19992,7 @@
      "box",
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19621,7 +20016,12 @@
      "physics",
      "twin"
     ],
-    "v": 0
+    "g": [
+     "early",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19645,7 +20045,7 @@
     "i": [
      "ensemble"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19670,7 +20070,19 @@
      "wavelet",
      "demod"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "load",
+     "machine"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings"
+    ],
+    "c": [
+     "unseen"
+    ]
    }
   },
   {
@@ -19691,9 +20103,14 @@
    "found": "2026-12-29",
    "nov": {
     "g": [
-     "speed"
+     "speed",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ]
    }
   },
   {
@@ -19711,7 +20128,8 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19731,14 +20149,16 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "transfer"
+     "transfer",
+     "zero"
     ],
     "g": [
      "few",
      "early",
      "small"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19765,7 +20185,8 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19788,7 +20209,13 @@
      "generative",
      "llm"
     ],
-    "v": 0
+    "g": [
+     "speed",
+     "few",
+     "imbalance"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19815,9 +20242,14 @@
     ],
     "g": [
      "load",
-     "small"
+     "small",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -19841,12 +20273,15 @@
     "i": [
      "kgraph",
      "uncert",
-     "rulm"
+     "rulm",
+     "decomp"
     ],
     "g": [
-     "doubt"
+     "doubt",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19875,9 +20310,12 @@
      "deepnet"
     ],
     "g": [
-     "doubt"
+     "doubt",
+     "compound",
+     "box"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -19899,9 +20337,18 @@
    "nov": {
     "i": [
      "cnn",
-     "light"
+     "light",
+     "deepnet"
     ],
-    "v": 0
+    "g": [
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 99.45
    }
   },
   {
@@ -19919,7 +20366,7 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -19943,12 +20390,20 @@
     "i": [
      "transformer",
      "transfer",
-     "deepnet"
+     "deepnet",
+     "ssl"
     ],
     "g": [
-     "load"
+     "load",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "HUST bearings"
+    ]
    }
   },
   {
@@ -19970,9 +20425,17 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "transfer"
+     "transfer",
+     "kgraph"
     ],
-    "v": 0
+    "g": [
+     "imbalance"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings"
+    ]
    }
   },
   {
@@ -19990,9 +20453,18 @@
    "nov": {
     "i": [
      "tfmap",
-     "features"
+     "features",
+     "bandsel"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -20020,9 +20492,16 @@
      "ensemble"
     ],
     "g": [
-     "machine"
+     "machine",
+     "box",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings",
+     "MFPT bearings"
+    ]
    }
   },
   {
@@ -20046,7 +20525,16 @@
      "meta",
      "rulm"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "missing"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "FEMTO bearings"
+    ]
    }
   },
   {
@@ -20073,7 +20561,7 @@
      "cnn",
      "rnn"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20096,7 +20584,7 @@
     "i": [
      "cnn"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20121,7 +20609,7 @@
      "fusion",
      "attention"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20145,7 +20633,7 @@
     "i": [
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20174,9 +20662,19 @@
      "deepnet"
     ],
     "g": [
-     "load"
+     "load",
+     "nolabel",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ],
+    "c": [
+     "unseen"
+    ]
    }
   },
   {
@@ -20199,7 +20697,7 @@
     "i": [
      "maint"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20226,7 +20724,7 @@
     "g": [
      "unknown"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20252,9 +20750,15 @@
     ],
     "g": [
      "imbalance",
-     "small"
+     "small",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ],
+    "r": 93.1
    }
   },
   {
@@ -20280,7 +20784,7 @@
      "cnn",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20302,12 +20806,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "light"
+     "light",
+     "entropy"
     ],
     "g": [
-     "small"
+     "small",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "SEU gearbox",
+     "HUST bearings"
+    ]
    }
   },
   {
@@ -20324,9 +20835,18 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "features"
+     "features",
+     "ssl",
+     "transfer",
+     "meta"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "load",
+     "machine"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -20349,9 +20869,16 @@
    "nov": {
     "i": [
      "transformer",
-     "generative"
+     "generative",
+     "transfer"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "few",
+     "imbalance"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -20373,13 +20900,20 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "transfer"
+     "transfer",
+     "demod"
     ],
     "g": [
      "load",
-     "machine"
+     "machine",
+     "single"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "unseen"
+    ],
+    "r": 65.69
    }
   },
   {
@@ -20400,7 +20934,7 @@
     "i": [
      "sensor"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20426,7 +20960,11 @@
      "rulm",
      "maint"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "XJTU-SY bearings"
+    ]
    }
   },
   {
@@ -20449,13 +20987,19 @@
     "i": [
      "fusion",
      "transfer",
-     "uncert"
+     "uncert",
+     "deepnet"
     ],
     "g": [
      "load",
-     "doubt"
+     "doubt",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "unseen"
+    ]
    }
   },
   {
@@ -20477,7 +21021,17 @@
      "tfmap",
      "physics"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "IMS bearings"
+    ],
+    "r": 88.75
    }
   },
   {
@@ -20501,7 +21055,11 @@
     "i": [
      "wavelet"
     ],
-    "v": 0
+    "g": [
+     "box"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -20529,7 +21087,7 @@
      "speed",
      "machine"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20552,7 +21110,15 @@
     "i": [
      "cnn"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -20572,7 +21138,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20597,9 +21163,15 @@
      "review"
     ],
     "g": [
-     "noise"
+     "noise",
+     "load",
+     "few"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -20623,7 +21195,13 @@
      "bench",
      "deepnet"
     ],
-    "v": 0
+    "g": [
+     "speed",
+     "early",
+     "box"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -20651,7 +21229,7 @@
      "load",
      "missing"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20674,7 +21252,13 @@
     "i": [
      "current"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 98.09
    }
   },
   {
@@ -20706,7 +21290,7 @@
      "few",
      "nolabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20725,7 +21309,13 @@
     "i": [
      "review"
     ],
-    "v": 0
+    "g": [
+     "speed",
+     "load",
+     "drift"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -20743,7 +21333,11 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -20767,7 +21361,13 @@
      "features",
      "rulm"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "XJTU-SY bearings",
+     "IMS bearings",
+     "FEMTO bearings"
+    ]
    }
   },
   {
@@ -20795,7 +21395,7 @@
      "llm",
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20819,7 +21419,7 @@
      "denoise",
      "tfmap"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20847,7 +21447,11 @@
     "g": [
      "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -20876,9 +21480,18 @@
     ],
     "g": [
      "box",
-     "doubt"
+     "doubt",
+     "machine"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "FEMTO bearings"
+    ],
+    "c": [
+     "ablation",
+     "unseen"
+    ]
    }
   },
   {
@@ -20903,7 +21516,11 @@
      "tfmap",
      "attention"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -20931,7 +21548,7 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20949,7 +21566,18 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "c": [
+     "ablation"
+    ],
+    "r": 98.0
    }
   },
   {
@@ -20971,7 +21599,7 @@
      "review",
      "sensor"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -20996,7 +21624,7 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21016,7 +21644,15 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -21043,7 +21679,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21072,7 +21708,7 @@
      "load",
      "few"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21101,9 +21737,18 @@
     ],
     "g": [
      "machine",
-     "few"
+     "few",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -21127,7 +21772,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21152,9 +21797,16 @@
      "fusion"
     ],
     "g": [
-     "noise"
+     "noise",
+     "few",
+     "imbalance"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ]
    }
   },
   {
@@ -21176,12 +21828,17 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "fusion"
+     "fusion",
+     "current",
+     "uncert"
     ],
     "g": [
-     "early"
+     "early",
+     "noise",
+     "single"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -21202,7 +21859,7 @@
     "i": [
      "dynmodel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21231,7 +21888,12 @@
      "ml",
      "bench"
     ],
-    "v": 0
+    "g": [
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 98.95
    }
   },
   {
@@ -21256,7 +21918,9 @@
     "g": [
      "imbalance"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 91.8
    }
   },
   {
@@ -21277,7 +21941,7 @@
     "i": [
      "meta"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21297,7 +21961,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21317,7 +21981,14 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 87.3
    }
   },
   {
@@ -21340,12 +22011,15 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "maint"
+     "maint",
+     "hi",
+     "rulm"
     ],
     "g": [
      "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -21363,10 +22037,16 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "g": [
-     "small"
+    "i": [
+     "continual"
     ],
-    "v": 0
+    "g": [
+     "small",
+     "private",
+     "drift"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -21393,9 +22073,16 @@
     ],
     "g": [
      "load",
-     "few"
+     "few",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "XJTU-SY bearings"
+    ],
+    "r": 97.58
    }
   },
   {
@@ -21419,9 +22106,15 @@
      "fusion"
     ],
     "g": [
-     "imbalance"
+     "imbalance",
+     "few",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -21445,7 +22138,7 @@
      "entropy",
      "features"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21469,14 +22162,17 @@
     "i": [
      "ssl",
      "transfer",
-     "meta"
+     "meta",
+     "entropy"
     ],
     "g": [
      "load",
      "few",
      "nolabel"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 94.1
    }
   },
   {
@@ -21503,7 +22199,7 @@
     "g": [
      "early"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21528,7 +22224,7 @@
      "autoenc",
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21552,7 +22248,12 @@
      "ml",
      "rulm"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ],
+    "r": 80.08
    }
   },
   {
@@ -21582,7 +22283,7 @@
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21606,7 +22307,14 @@
     "i": [
      "physics"
     ],
-    "v": 0
+    "g": [
+     "few"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -21629,7 +22337,7 @@
      "imbalance",
      "nolabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21657,9 +22365,13 @@
      "transfer"
     ],
     "g": [
-     "load"
+     "load",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 98.85
    }
   },
   {
@@ -21688,7 +22400,13 @@
      "attention",
      "cnn"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "few",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -21721,7 +22439,7 @@
      "small",
      "field"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21744,12 +22462,16 @@
    "nov": {
     "i": [
      "transfer",
-     "federated"
+     "federated",
+     "meta"
     ],
     "g": [
-     "private"
+     "private",
+     "few",
+     "imbalance"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -21777,9 +22499,11 @@
     ],
     "g": [
      "box",
-     "drift"
+     "drift",
+     "unknown"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -21798,7 +22522,14 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "i": [
+     "current"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -21828,7 +22559,12 @@
      "load",
      "single"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "unseen"
+    ],
+    "r": 93.6
    }
   },
   {
@@ -21846,7 +22582,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -21867,10 +22603,22 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "g": [
-     "noise"
+    "i": [
+     "sensor",
+     "fusion",
+     "ensemble"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "compound",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ],
+    "r": 89.4
    }
   },
   {
@@ -21893,9 +22641,20 @@
    "nov": {
     "i": [
      "cnn",
-     "physics"
+     "physics",
+     "demod"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "load"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "HUST bearings"
+    ]
    }
   },
   {
@@ -21915,9 +22674,21 @@
    "nov": {
     "i": [
      "attention",
-     "deepnet"
+     "deepnet",
+     "decomp"
     ],
-    "v": 0
+    "g": [
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "HUST bearings"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -21940,12 +22711,25 @@
     "i": [
      "attention",
      "cnn",
-     "light"
+     "light",
+     "deepnet"
     ],
     "g": [
-     "small"
+     "small",
+     "speed",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ],
+    "c": [
+     "ablation",
+     "unseen"
+    ],
+    "r": 95.98
    }
   },
   {
@@ -21969,9 +22753,17 @@
      "transfer"
     ],
     "g": [
-     "load"
+     "load",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -21991,7 +22783,8 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -22015,7 +22808,7 @@
     "g": [
      "unknown"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22037,12 +22830,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "speedfree"
+     "speedfree",
+     "decomp",
+     "sparse"
     ],
     "g": [
-     "speed"
+     "speed",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Ottawa bearings"
+    ]
    }
   },
   {
@@ -22064,7 +22864,17 @@
      "cnn",
      "meta"
     ],
-    "v": 0
+    "g": [
+     "noise"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings",
+     "MFPT bearings"
+    ],
+    "r": 99.59
    }
   },
   {
@@ -22090,9 +22900,11 @@
     ],
     "g": [
      "small",
-     "slow"
+     "slow",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -22118,7 +22930,7 @@
      "rulm",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22141,9 +22953,14 @@
    "nov": {
     "i": [
      "transformer",
-     "transfer"
+     "transfer",
+     "bandsel"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -22168,12 +22985,17 @@
     "i": [
      "kan",
      "xai",
-     "rulm"
+     "rulm",
+     "rnn"
     ],
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "C-MAPSS engines"
+    ]
    }
   },
   {
@@ -22195,12 +23017,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "transfer"
+     "transfer",
+     "current",
+     "cnn",
+     "light"
     ],
     "g": [
-     "load"
+     "load",
+     "speed",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 81.2
    }
   },
   {
@@ -22230,7 +23059,7 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22255,9 +23084,15 @@
     "i": [
      "denoise",
      "features",
-     "ml"
+     "ml",
+     "wavelet"
     ],
-    "v": 0
+    "g": [
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 98.4
    }
   },
   {
@@ -22278,7 +23113,14 @@
     "i": [
      "ml"
     ],
-    "v": 0
+    "g": [
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -22302,7 +23144,7 @@
      "dynmodel",
      "decomp"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22329,7 +23171,7 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22355,7 +23197,7 @@
      "sensor",
      "transformer"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22379,7 +23221,7 @@
     "i": [
      "fusion"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22404,7 +23246,7 @@
      "llm",
      "maint"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22427,12 +23269,18 @@
    "nov": {
     "i": [
      "transfer",
-     "physics"
+     "physics",
+     "ssl"
     ],
     "g": [
-     "load"
+     "load",
+     "nolabel"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings"
+    ]
    }
   },
   {
@@ -22452,13 +23300,22 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "continual"
+     "continual",
+     "generative",
+     "meta",
+     "light"
     ],
     "g": [
      "speed",
-     "drift"
+     "drift",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "HUST bearings"
+    ]
    }
   },
   {
@@ -22483,12 +23340,19 @@
     "i": [
      "attention",
      "physics",
-     "rulm"
+     "rulm",
+     "deepnet"
     ],
     "g": [
-     "small"
+     "small",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "IMS bearings",
+     "FEMTO bearings"
+    ]
    }
   },
   {
@@ -22513,12 +23377,21 @@
    "nov": {
     "i": [
      "fusion",
-     "xai"
+     "xai",
+     "dynmodel",
+     "graph"
     ],
     "g": [
-     "box"
+     "box",
+     "noise",
+     "imbalance"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ],
+    "r": 97.8
    }
   },
   {
@@ -22547,9 +23420,15 @@
     ],
     "g": [
      "load",
-     "nolabel"
+     "nolabel",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings",
+     "HUST bearings"
+    ]
    }
   },
   {
@@ -22578,7 +23457,7 @@
     "g": [
      "nolabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22601,7 +23480,7 @@
     "g": [
      "imbalance"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22627,7 +23506,13 @@
      "features",
      "fusion"
     ],
-    "v": 0
+    "g": [
+     "speed",
+     "few",
+     "compound"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -22651,7 +23536,7 @@
     "i": [
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22671,7 +23556,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22699,7 +23584,7 @@
     "g": [
      "unknown"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22721,7 +23606,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22739,7 +23624,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22771,7 +23656,7 @@
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22795,13 +23680,21 @@
    "nov": {
     "i": [
      "generative",
-     "physics"
+     "physics",
+     "denoise",
+     "deepnet"
     ],
     "g": [
      "few",
-     "imbalance"
+     "imbalance",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ],
+    "r": 90.0
    }
   },
   {
@@ -22825,7 +23718,7 @@
      "sparse",
      "cnn"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22850,7 +23743,7 @@
      "features",
      "fusion"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22878,7 +23771,16 @@
      "meta",
      "rulm"
     ],
-    "v": 0
+    "g": [
+     "load",
+     "machine",
+     "few"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "XJTU-SY bearings"
+    ]
    }
   },
   {
@@ -22906,7 +23808,7 @@
      "transfer",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22924,7 +23826,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -22950,7 +23852,15 @@
      "graph",
      "cnn"
     ],
-    "v": 0
+    "g": [
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ],
+    "r": 93.75
    }
   },
   {
@@ -22977,7 +23887,17 @@
      "physics",
      "deepnet"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "load"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "public data",
+     "real plant"
+    ]
    }
   },
   {
@@ -22999,12 +23919,19 @@
    "nov": {
     "i": [
      "physics",
-     "anomaly"
+     "anomaly",
+     "autoenc",
+     "transfer"
     ],
     "g": [
-     "size"
+     "size",
+     "few"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ]
    }
   },
   {
@@ -23027,12 +23954,22 @@
    "nov": {
     "i": [
      "sparse",
-     "transfer"
+     "transfer",
+     "entropy",
+     "physics"
     ],
     "g": [
-     "machine"
+     "machine",
+     "speed",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig",
+     "simulation"
+    ],
+    "r": 94.04
    }
   },
   {
@@ -23065,7 +24002,13 @@
      "few",
      "small"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ],
+    "r": 87.62
    }
   },
   {
@@ -23086,9 +24029,17 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "rnn"
+     "rnn",
+     "optim"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "load"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 96.87
    }
   },
   {
@@ -23119,7 +24070,7 @@
      "machine",
      "few"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23144,7 +24095,7 @@
      "small",
      "private"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23165,9 +24116,16 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "ml"
+     "ml",
+     "zero"
     ],
-    "v": 0
+    "g": [
+     "unknown",
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 90.0
    }
   },
   {
@@ -23185,7 +24143,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23207,12 +24165,18 @@
    "nov": {
     "i": [
      "uncert",
-     "rulm"
+     "rulm",
+     "tfmap",
+     "ml"
     ],
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "C-MAPSS engines"
+    ]
    }
   },
   {
@@ -23238,9 +24202,14 @@
     ],
     "g": [
      "load",
-     "few"
+     "few",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -23262,7 +24231,7 @@
     "i": [
      "sensor"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23292,7 +24261,7 @@
      "machine",
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23317,9 +24286,15 @@
      "llm"
     ],
     "g": [
-     "small"
+     "small",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ],
+    "r": 99.16
    }
   },
   {
@@ -23338,7 +24313,7 @@
     "i": [
      "meta"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23365,9 +24340,16 @@
      "uncert"
     ],
     "g": [
-     "speed"
+     "speed",
+     "few"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig",
+     "simulation"
+    ],
+    "r": 87.8
    }
   },
   {
@@ -23389,9 +24371,16 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "graph"
+     "graph",
+     "deepnet"
     ],
-    "v": 0
+    "g": [
+     "compound",
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 97.7
    }
   },
   {
@@ -23414,12 +24403,23 @@
     "i": [
      "attention",
      "cnn",
-     "rnn"
+     "rnn",
+     "deepnet"
     ],
     "g": [
-     "noise"
+     "noise",
+     "speed",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ],
+    "c": [
+     "ablation"
+    ],
+    "r": 99.92
    }
   },
   {
@@ -23439,9 +24439,16 @@
    "found": "2026-12-29",
    "nov": {
     "g": [
-     "speed"
+     "speed",
+     "noise",
+     "machine"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Ottawa bearings"
+    ],
+    "r": 98.98
    }
   },
   {
@@ -23464,7 +24471,7 @@
     "i": [
      "fusion"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23489,7 +24496,7 @@
      "fusion",
      "transfer"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23515,9 +24522,12 @@
     ],
     "g": [
      "noise",
-     "speed"
+     "speed",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 98.3
    }
   },
   {
@@ -23543,7 +24553,7 @@
      "small",
      "field"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23571,7 +24581,11 @@
      "speed",
      "box"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ]
    }
   },
   {
@@ -23597,9 +24611,15 @@
     ],
     "g": [
      "speed",
-     "unknown"
+     "unknown",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 99.72
    }
   },
   {
@@ -23623,7 +24643,15 @@
      "review",
      "llm"
     ],
-    "v": 0
+    "g": [
+     "speed",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -23654,7 +24682,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23682,7 +24710,7 @@
     "g": [
      "speed"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23700,7 +24728,7 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23721,7 +24749,7 @@
     "i": [
      "dynmodel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23742,7 +24770,11 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "noise"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -23760,7 +24792,11 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -23786,7 +24822,7 @@
      "load",
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23807,7 +24843,7 @@
     "g": [
      "size"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23829,9 +24865,16 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "review"
+     "review",
+     "fusion"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "load",
+     "early"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -23854,7 +24897,7 @@
     "i": [
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23878,12 +24921,20 @@
    "nov": {
     "i": [
      "tfmap",
-     "transfer"
+     "transfer",
+     "fsel",
+     "transformer"
     ],
     "g": [
-     "load"
+     "load",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "public data"
+    ]
    }
   },
   {
@@ -23911,7 +24962,8 @@
     "g": [
      "few"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -23940,7 +24992,7 @@
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -23960,13 +25012,20 @@
    "nov": {
     "i": [
      "review",
-     "transfer"
+     "transfer",
+     "tfmap",
+     "light"
     ],
     "g": [
      "machine",
-     "few"
+     "few",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "unseen"
+    ]
    }
   },
   {
@@ -23987,7 +25046,9 @@
     "i": [
      "decomp"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 97.5578
    }
   },
   {
@@ -24008,12 +25069,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "rulm"
+     "rulm",
+     "physics"
     ],
     "g": [
-     "speed"
+     "speed",
+     "nolabel",
+     "box"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -24029,7 +25097,15 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -24050,7 +25126,7 @@
     "g": [
      "speed"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24078,7 +25154,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24099,9 +25175,14 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "rulm"
+     "rulm",
+     "separate"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ]
    }
   },
   {
@@ -24127,12 +25208,20 @@
     "i": [
      "generative",
      "transfer",
-     "meta"
+     "meta",
+     "ssl"
     ],
     "g": [
-     "load"
+     "load",
+     "speed",
+     "nolabel"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ]
    }
   },
   {
@@ -24159,7 +25248,7 @@
     "g": [
      "compound"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24183,7 +25272,15 @@
     "i": [
      "rulm"
     ],
-    "v": 0
+    "g": [
+     "early",
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -24208,7 +25305,11 @@
      "ensemble",
      "rulm"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Ottawa bearings"
+    ]
    }
   },
   {
@@ -24233,7 +25334,7 @@
     "i": [
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24254,9 +25355,16 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "deepnet"
+     "deepnet",
+     "fusion"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "load"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -24282,7 +25390,7 @@
      "attention",
      "graph"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24306,7 +25414,15 @@
      "features",
      "fusion"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "single"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -24330,9 +25446,19 @@
    "nov": {
     "i": [
      "denoise",
-     "wavelet"
+     "wavelet",
+     "decomp",
+     "ensemble"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -24353,7 +25479,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24371,7 +25497,23 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "i": [
+     "dynmodel",
+     "decomp",
+     "demod",
+     "imageenc"
+    ],
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ],
+    "r": 98.87
    }
   },
   {
@@ -24392,7 +25534,15 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "speed",
+     "missing"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -24414,9 +25564,25 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "maint"
+     "maint",
+     "fusion",
+     "attention",
+     "deepnet"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "compound",
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings"
+    ],
+    "c": [
+     "ablation"
+    ],
+    "r": 99.05
    }
   },
   {
@@ -24436,9 +25602,14 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "entropy"
+     "entropy",
+     "demod"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -24461,7 +25632,7 @@
     "i": [
      "graph"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24483,9 +25654,15 @@
      "llm"
     ],
     "g": [
-     "compound"
+     "compound",
+     "machine",
+     "unknown"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "unseen"
+    ]
    }
   },
   {
@@ -24506,12 +25683,18 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "deconv"
+     "deconv",
+     "separate"
     ],
     "g": [
-     "speed"
+     "speed",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -24538,7 +25721,7 @@
      "small",
      "drift"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24566,7 +25749,8 @@
     "g": [
      "nolabel"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -24586,7 +25770,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24613,7 +25797,7 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24640,9 +25824,14 @@
     ],
     "g": [
      "speed",
-     "field"
+     "field",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ]
    }
   },
   {
@@ -24671,7 +25860,7 @@
      "few",
      "size"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24690,9 +25879,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "decomp"
+     "decomp",
+     "wavelet"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "early",
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -24713,12 +25912,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "attention"
+     "attention",
+     "tfmap",
+     "fsel"
     ],
     "g": [
-     "compound"
+     "compound",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -24741,7 +25947,8 @@
      "fusion",
      "maint"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -24765,9 +25972,14 @@
     "i": [
      "graph",
      "cnn",
-     "deepnet"
+     "deepnet",
+     "transfer"
     ],
-    "v": 0
+    "g": [
+     "load"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -24788,9 +26000,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "deepnet"
+     "deepnet",
+     "fsel",
+     "ensemble"
     ],
-    "v": 0
+    "g": [
+     "few",
+     "imbalance"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ]
    }
   },
   {
@@ -24819,7 +26041,11 @@
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "IMS bearings"
+    ]
    }
   },
   {
@@ -24849,7 +26075,7 @@
      "load",
      "nolabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24871,7 +26097,7 @@
     "i": [
      "sensor"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24894,12 +26120,21 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "fusion"
+     "fusion",
+     "sensor",
+     "cnn"
     ],
     "g": [
-     "noise"
+     "noise",
+     "speed",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ],
+    "r": 99.68
    }
   },
   {
@@ -24926,7 +26161,7 @@
      "cnn",
      "transfer"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -24952,7 +26187,17 @@
      "cnn",
      "rnn"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "compound"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 98.0
    }
   },
   {
@@ -24978,7 +26223,7 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25001,12 +26246,23 @@
     "i": [
      "attention",
      "transfer",
-     "deepnet"
+     "deepnet",
+     "cnn"
     ],
     "g": [
-     "load"
+     "load",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ],
+    "c": [
+     "unseen"
+    ],
+    "r": 98.93
    }
   },
   {
@@ -25034,7 +26290,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25061,7 +26317,7 @@
     "g": [
      "few"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25082,7 +26338,11 @@
     "g": [
      "field"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -25104,7 +26364,7 @@
      "speed",
      "early"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25130,7 +26390,7 @@
      "fusion",
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25153,9 +26413,15 @@
    "nov": {
     "i": [
      "rulm",
-     "deepnet"
+     "deepnet",
+     "transformer"
     ],
-    "v": 0
+    "g": [
+     "speed",
+     "box"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -25173,7 +26439,18 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "noise",
+     "imbalance",
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig",
+     "real plant"
+    ],
+    "r": 96.25
    }
   },
   {
@@ -25191,7 +26468,21 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "load",
+     "few",
+     "imbalance"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant",
+     "simulation"
+    ],
+    "c": [
+     "ablation"
+    ],
+    "r": 99.92
    }
   },
   {
@@ -25220,7 +26511,7 @@
     "g": [
      "few"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25250,7 +26541,7 @@
     "g": [
      "machine"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25272,9 +26563,20 @@
    "nov": {
     "i": [
      "features",
-     "fusion"
+     "fusion",
+     "tfmap",
+     "attention"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "load",
+     "few"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -25295,12 +26597,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "decomp"
+     "decomp",
+     "optim"
     ],
     "g": [
-     "noise"
+     "noise",
+     "box"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 99.47
    }
   },
   {
@@ -25328,7 +26637,7 @@
     "g": [
      "speed"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25359,7 +26668,7 @@
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25381,9 +26690,20 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "fusion"
+     "fusion",
+     "transformer",
+     "deepnet"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "load"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "HUST bearings"
+    ],
+    "r": 98.7
    }
   },
   {
@@ -25409,7 +26729,14 @@
      "fusion",
      "deepnet"
     ],
-    "v": 0
+    "g": [
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -25433,7 +26760,11 @@
      "rnn",
      "autoenc"
     ],
-    "v": 0
+    "g": [
+     "speed"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -25455,9 +26786,19 @@
      "uncert"
     ],
     "g": [
-     "doubt"
+     "doubt",
+     "speed",
+     "machine"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "HUST bearings"
+    ],
+    "c": [
+     "unseen"
+    ],
+    "r": 80.0
    }
   },
   {
@@ -25480,13 +26821,20 @@
    "nov": {
     "i": [
      "cnn",
-     "ml"
+     "ml",
+     "demod"
     ],
     "g": [
      "noise",
-     "speed"
+     "speed",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 99.87
    }
   },
   {
@@ -25516,7 +26864,7 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25545,7 +26893,7 @@
      "fusion",
      "cnn"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25565,7 +26913,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25587,7 +26935,11 @@
      "generative",
      "uncert"
     ],
-    "v": 0
+    "g": [
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -25612,9 +26964,15 @@
     ],
     "g": [
      "speed",
-     "box"
+     "box",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "unseen"
+    ],
+    "r": 97.3
    }
   },
   {
@@ -25640,9 +26998,19 @@
      "ml"
     ],
     "g": [
-     "compound"
+     "compound",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ],
+    "c": [
+     "unseen"
+    ],
+    "r": 80.67
    }
   },
   {
@@ -25667,7 +27035,7 @@
     "g": [
      "nolabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25696,7 +27064,7 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25720,9 +27088,12 @@
      "features"
     ],
     "g": [
-     "early"
+     "early",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -25744,13 +27115,20 @@
    "nov": {
     "i": [
      "graph",
-     "kgraph"
+     "kgraph",
+     "attention",
+     "xai"
     ],
     "g": [
      "small",
-     "field"
+     "field",
+     "box"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ]
    }
   },
   {
@@ -25777,7 +27155,7 @@
     "g": [
      "size"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25799,13 +27177,18 @@
    "nov": {
     "i": [
      "ssl",
-     "transfer"
+     "transfer",
+     "tfmap",
+     "light"
     ],
     "g": [
      "load",
-     "nolabel"
+     "nolabel",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 99.0
    }
   },
   {
@@ -25830,9 +27213,15 @@
     "i": [
      "wavelet",
      "tfmap",
-     "deepnet"
+     "deepnet",
+     "cnn"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "compound"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -25861,9 +27250,15 @@
      "hi"
     ],
     "g": [
-     "unknown"
+     "unknown",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -25883,9 +27278,18 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "tfmap"
+     "tfmap",
+     "entropy"
     ],
-    "v": 0
+    "g": [
+     "speed",
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -25910,7 +27314,8 @@
      "decomp",
      "bench"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -25939,7 +27344,7 @@
     "g": [
      "nolabel"
     ],
-    "v": 0,
+    "v": 1,
     "d": [
      "IMS bearings"
     ]
@@ -25965,7 +27370,7 @@
     "i": [
      "demod"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -25991,7 +27396,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26014,7 +27419,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26044,7 +27449,11 @@
      "few",
      "drift"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -26069,9 +27478,16 @@
      "cnn"
     ],
     "g": [
-     "noise"
+     "noise",
+     "early",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings"
+    ],
+    "r": 99.86
    }
   },
   {
@@ -26099,7 +27515,7 @@
     "g": [
      "noise"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26123,12 +27539,24 @@
    "nov": {
     "i": [
      "wavelet",
-     "transformer"
+     "transformer",
+     "tfmap",
+     "attention"
     ],
     "g": [
-     "size"
+     "size",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "c": [
+     "ablation"
+    ],
+    "r": 93.3
    }
   },
   {
@@ -26146,7 +27574,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26169,12 +27597,15 @@
     "i": [
      "deconv",
      "cnn",
-     "transfer"
+     "transfer",
+     "tfmap"
     ],
     "g": [
-     "load"
+     "load",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -26204,7 +27635,7 @@
      "nolabel",
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26231,7 +27662,12 @@
      "ml",
      "ensemble"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "load"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -26247,7 +27683,15 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "i": [
+     "generative"
+    ],
+    "g": [
+     "noise",
+     "early"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -26265,7 +27709,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26297,7 +27741,7 @@
      "speed",
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26318,9 +27762,14 @@
    "found": "2026-12-29",
    "nov": {
     "g": [
-     "size"
+     "size",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -26343,12 +27792,21 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "physics"
+     "physics",
+     "uncert",
+     "deepnet"
     ],
     "g": [
-     "load"
+     "load",
+     "noise",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ],
+    "r": 86.84
    }
   },
   {
@@ -26373,7 +27831,13 @@
      "graph",
      "deepnet"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "r": 96.78
    }
   },
   {
@@ -26392,7 +27856,7 @@
     "i": [
      "transfer"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26414,12 +27878,22 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "transfer"
+     "transfer",
+     "fusion",
+     "attention",
+     "cnn"
     ],
     "g": [
-     "load"
+     "load",
+     "speed",
+     "machine"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ]
    }
   },
   {
@@ -26439,7 +27913,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26464,7 +27938,7 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26482,7 +27956,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26504,7 +27978,7 @@
      "review",
      "sensor"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26530,7 +28004,7 @@
     "g": [
      "private"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26559,7 +28033,12 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ],
+    "r": 87.62
    }
   },
   {
@@ -26578,7 +28057,7 @@
     "g": [
      "imbalance"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26607,7 +28086,7 @@
      "compound",
      "drift"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26628,7 +28107,11 @@
     "i": [
      "decomp"
     ],
-    "v": 0
+    "g": [
+     "compound"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -26655,9 +28138,15 @@
      "xai"
     ],
     "g": [
-     "box"
+     "box",
+     "noise",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -26682,7 +28171,7 @@
      "features",
      "ml"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26700,7 +28189,7 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26718,7 +28207,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26746,7 +28235,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26768,9 +28257,12 @@
      "ml"
     ],
     "g": [
-     "small"
+     "small",
+     "noise",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -26791,7 +28283,7 @@
     "i": [
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26816,7 +28308,7 @@
      "fusion",
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26840,13 +28332,17 @@
     "i": [
      "fusion",
      "transfer",
-     "meta"
+     "meta",
+     "wavelet"
     ],
     "g": [
      "load",
-     "few"
+     "few",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 89.7
    }
   },
   {
@@ -26873,7 +28369,19 @@
      "cnn",
      "rnn"
     ],
-    "v": 0
+    "g": [
+     "speed",
+     "few",
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "HUST bearings"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -26898,7 +28406,7 @@
      "ml",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26927,9 +28435,14 @@
      "xai"
     ],
     "g": [
-     "box"
+     "box",
+     "doubt"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "C-MAPSS engines"
+    ]
    }
   },
   {
@@ -26955,7 +28468,7 @@
     "g": [
      "noise"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -26978,7 +28491,16 @@
     "i": [
      "rulm"
     ],
-    "v": 0
+    "g": [
+     "few"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings",
+     "XJTU-SY bearings"
+    ],
+    "r": 76.4
    }
   },
   {
@@ -26999,12 +28521,18 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "twin"
+     "twin",
+     "dynmodel",
+     "physics"
     ],
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -27032,7 +28560,7 @@
     "g": [
      "private"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27064,7 +28592,12 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "unseen"
+    ],
+    "r": 97.27
    }
   },
   {
@@ -27088,7 +28621,15 @@
      "sparse",
      "fusion"
     ],
-    "v": 0
+    "g": [
+     "noise"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "SEU gearbox"
+    ],
+    "r": 99.94
    }
   },
   {
@@ -27109,13 +28650,20 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "cnn"
+     "cnn",
+     "attention",
+     "deepnet"
     ],
     "g": [
      "noise",
-     "load"
+     "load",
+     "early"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -27139,7 +28687,8 @@
     "g": [
      "size"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -27168,7 +28717,7 @@
      "bench",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27195,9 +28744,13 @@
      "anomaly"
     ],
     "g": [
-     "early"
+     "early",
+     "speed",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 96.6
    }
   },
   {
@@ -27227,7 +28780,7 @@
      "speed",
      "load"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27257,7 +28810,7 @@
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27275,7 +28828,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27298,9 +28851,14 @@
     "i": [
      "decomp",
      "cnn",
-     "rnn"
+     "rnn",
+     "fractal"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "SEU gearbox"
+    ]
    }
   },
   {
@@ -27323,13 +28881,20 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "xai"
+     "xai",
+     "transfer"
     ],
     "g": [
      "speed",
-     "box"
+     "box",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ],
+    "r": 95.0
    }
   },
   {
@@ -27356,7 +28921,7 @@
      "bandsel",
      "tfmap"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27374,7 +28939,19 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "i": [
+     "transfer"
+    ],
+    "g": [
+     "load",
+     "few"
+    ],
+    "v": 1,
+    "a": 1,
+    "c": [
+     "ablation"
+    ],
+    "r": 99.0
    }
   },
   {
@@ -27404,7 +28981,7 @@
     "g": [
      "noise"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27426,9 +29003,19 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "twin"
+     "twin",
+     "sensor",
+     "fusion",
+     "ml"
     ],
-    "v": 0
+    "g": [
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -27456,7 +29043,7 @@
     "g": [
      "compound"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27478,9 +29065,15 @@
    "nov": {
     "i": [
      "cnn",
-     "physics"
+     "physics",
+     "anomaly"
     ],
-    "v": 0
+    "g": [
+     "box",
+     "drift"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -27513,7 +29106,7 @@
      "load",
      "private"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27536,9 +29129,22 @@
    "nov": {
     "i": [
      "fusion",
-     "cnn"
+     "cnn",
+     "deepnet"
     ],
-    "v": 0
+    "g": [
+     "speed",
+     "load"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "MFPT bearings"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -27565,9 +29171,11 @@
      "ml"
     ],
     "g": [
-     "early"
+     "early",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -27595,7 +29203,7 @@
     "g": [
      "speed"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27619,9 +29227,18 @@
      "light"
     ],
     "g": [
-     "small"
+     "small",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ],
+    "c": [
+     "ablation"
+    ],
+    "r": 97.8
    }
   },
   {
@@ -27645,12 +29262,19 @@
     "i": [
      "tfmap",
      "attention",
-     "light"
+     "light",
+     "cnn"
     ],
     "g": [
-     "small"
+     "small",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 98.75
    }
   },
   {
@@ -27674,9 +29298,15 @@
     "i": [
      "attention",
      "cnn",
-     "rnn"
+     "rnn",
+     "optim"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "SEU gearbox"
+    ],
+    "r": 97.03
    }
   },
   {
@@ -27702,7 +29332,7 @@
      "attention",
      "graph"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27733,7 +29363,7 @@
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27757,9 +29387,19 @@
     "i": [
      "physics",
      "kgraph",
-     "rulm"
+     "rulm",
+     "rnn"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "load"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "FEMTO bearings"
+    ]
    }
   },
   {
@@ -27780,12 +29420,20 @@
    "nov": {
     "i": [
      "tfmap",
-     "light"
+     "light",
+     "wavelet",
+     "demod"
     ],
     "g": [
      "small"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings",
+     "IMS bearings"
+    ]
    }
   },
   {
@@ -27810,7 +29458,7 @@
      "demod",
      "bandsel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27833,7 +29481,7 @@
     "g": [
      "speed"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27855,7 +29503,15 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "load",
+     "compound"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -27885,7 +29541,7 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -27909,9 +29565,14 @@
      "rulm"
     ],
     "g": [
-     "field"
+     "field",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "real plant"
+    ]
    }
   },
   {
@@ -27931,7 +29592,18 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "i": [
+     "hi"
+    ],
+    "g": [
+     "early",
+     "drift"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "C-MAPSS engines"
+    ]
    }
   },
   {
@@ -27956,7 +29628,11 @@
      "rnn",
      "rulm"
     ],
-    "v": 0
+    "g": [
+     "drift"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -27983,7 +29659,17 @@
      "kan",
      "rulm"
     ],
-    "v": 0
+    "g": [
+     "noise"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "XJTU-SY bearings"
+    ],
+    "c": [
+     "ablation"
+    ]
    }
   },
   {
@@ -28012,9 +29698,14 @@
     ],
     "g": [
      "size",
-     "doubt"
+     "doubt",
+     "box"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -28038,7 +29729,7 @@
     "i": [
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28060,7 +29751,7 @@
     "i": [
      "deconv"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28088,7 +29779,7 @@
      "attention",
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28109,7 +29800,16 @@
     "i": [
      "fractal"
     ],
-    "v": 0
+    "g": [
+     "load",
+     "single",
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -28132,7 +29832,7 @@
     "i": [
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28158,7 +29858,7 @@
      "cnn",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28182,9 +29882,12 @@
     "i": [
      "cnn",
      "ml",
-     "deepnet"
+     "deepnet",
+     "ensemble"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 98.91
    }
   },
   {
@@ -28203,7 +29906,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28224,9 +29927,21 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "rulm"
+     "rulm",
+     "xai",
+     "uncert"
     ],
-    "v": 0
+    "g": [
+     "few",
+     "box",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig",
+     "simulation"
+    ]
    }
   },
   {
@@ -28249,7 +29964,8 @@
     "i": [
      "deepnet"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -28271,7 +29987,11 @@
      "review",
      "rulm"
     ],
-    "v": 0
+    "g": [
+     "few"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -28293,7 +30013,7 @@
      "noise",
      "missing"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28321,7 +30041,7 @@
      "nolabel",
      "drift"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28352,7 +30072,7 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28374,7 +30094,7 @@
      "speed",
      "size"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28401,7 +30121,7 @@
     "g": [
      "load"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28428,7 +30148,7 @@
     "g": [
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28452,7 +30172,7 @@
      "fusion",
      "light"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28473,7 +30193,12 @@
     "i": [
      "entropy"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "SEU gearbox"
+    ]
    }
   },
   {
@@ -28504,7 +30229,7 @@
      "load",
      "few"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28526,9 +30251,18 @@
    "nov": {
     "i": [
      "features",
-     "deepnet"
+     "deepnet",
+     "light"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "box"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -28553,7 +30287,7 @@
     "g": [
      "few"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28581,7 +30315,7 @@
      "load",
      "few"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28602,9 +30336,20 @@
    "nov": {
     "i": [
      "transformer",
-     "deepnet"
+     "deepnet",
+     "decomp",
+     "fractal"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ],
+    "r": 95.0
    }
   },
   {
@@ -28627,12 +30372,16 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "fusion"
+     "fusion",
+     "transfer"
     ],
     "g": [
-     "early"
+     "early",
+     "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "r": 95.7
    }
   },
   {
@@ -28657,7 +30406,7 @@
      "fusion",
      "spiking"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28680,7 +30429,7 @@
     "i": [
      "ensemble"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28701,7 +30450,7 @@
     "i": [
      "meta"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28727,7 +30476,7 @@
     "g": [
      "size"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28756,7 +30505,7 @@
      "load",
      "nolabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28777,7 +30526,7 @@
     "i": [
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28804,9 +30553,16 @@
      "transfer"
     ],
     "g": [
-     "machine"
+     "machine",
+     "noise",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ],
+    "r": 95.62
    }
   },
   {
@@ -28824,7 +30580,12 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "speed",
+     "doubt"
+    ],
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -28847,7 +30608,7 @@
     "i": [
      "entropy"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28873,7 +30634,7 @@
      "physics",
      "anomaly"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28893,9 +30654,21 @@
    "nov": {
     "i": [
      "decomp",
-     "deepnet"
+     "deepnet",
+     "optim"
     ],
-    "v": 0
+    "g": [
+     "load",
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "SEU gearbox",
+     "JNU bearings"
+    ],
+    "r": 99.64
    }
   },
   {
@@ -28919,9 +30692,20 @@
     "i": [
      "denoise",
      "wavelet",
-     "cnn"
+     "cnn",
+     "xai"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "speed",
+     "compound"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ]
    }
   },
   {
@@ -28948,7 +30732,7 @@
      "load",
      "single"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28973,7 +30757,7 @@
      "graph",
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -28994,9 +30778,11 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "sensor"
+     "sensor",
+     "fusion"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -29021,9 +30807,15 @@
      "demod"
     ],
     "g": [
-     "speed"
+     "speed",
+     "noise",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ]
    }
   },
   {
@@ -29043,7 +30835,14 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "g": [
+     "few"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -29064,9 +30863,14 @@
    "found": "2026-12-29",
    "nov": {
     "i": [
-     "nas"
+     "nas",
+     "llm"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "simulation"
+    ]
    }
   },
   {
@@ -29092,7 +30896,7 @@
      "tfmap",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29116,7 +30920,7 @@
     "g": [
      "nolabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29141,7 +30945,7 @@
      "dynmodel",
      "bench"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29159,10 +30963,20 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "g": [
-     "noise"
+    "i": [
+     "cnn",
+     "ml"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "early"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 95.0
    }
   },
   {
@@ -29186,7 +31000,7 @@
      "transformer",
      "kan"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29207,7 +31021,12 @@
     "i": [
      "llm"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 64.67
    }
   },
   {
@@ -29231,7 +31050,7 @@
      "cnn",
      "deepnet"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29256,7 +31075,7 @@
      "fractal",
      "fusion"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29280,7 +31099,7 @@
     "g": [
      "early"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29311,7 +31130,7 @@
      "small",
      "box"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29338,9 +31157,16 @@
     ],
     "g": [
      "noise",
-     "box"
+     "box",
+     "load"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings"
+    ],
+    "r": 90.4
    }
   },
   {
@@ -29359,7 +31185,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29384,7 +31210,7 @@
      "tfmap",
      "fusion"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29415,7 +31241,7 @@
      "machine",
      "nolabel"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29444,7 +31270,7 @@
      "load",
      "few"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29468,7 +31294,7 @@
     "i": [
      "rulm"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29490,9 +31316,20 @@
    "nov": {
     "i": [
      "features",
-     "fusion"
+     "fusion",
+     "deepnet"
     ],
-    "v": 0
+    "g": [
+     "noise",
+     "load",
+     "compound"
+    ],
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings"
+    ],
+    "r": 99.88
    }
   },
   {
@@ -29520,7 +31357,7 @@
     "g": [
      "doubt"
     ],
-    "v": 0
+    "v": 1
    }
   },
   {
@@ -29541,9 +31378,11 @@
    "found": "2026-12-29",
    "nov": {
     "g": [
-     "compound"
+     "compound",
+     "noise"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   },
   {
@@ -29561,7 +31400,11 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
    }
   },
   {
@@ -29583,12 +31426,23 @@
    "nov": {
     "i": [
      "physics",
-     "uncert"
+     "uncert",
+     "demod"
     ],
     "g": [
-     "doubt"
+     "doubt",
+     "machine"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1,
+    "d": [
+     "Paderborn bearings",
+     "Ottawa bearings"
+    ],
+    "c": [
+     "unseen"
+    ],
+    "r": 71.5
    }
   },
   {
@@ -29612,358 +31466,11 @@
      "cnn",
      "generative"
     ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Wind Turbine Blade Bolt Anomaly Detection Based on WInfoGAN-IJSGBDT",
-   "authors": "M. Tang, L. Duan, J. Tang, Z. Wang, Y. Wei",
-   "year": 2026,
-   "venue": "Cybernetics and Systems 57(8), 3019-3048",
-   "url": "https://doi.org/10.1080/01969722.2026.2736793",
-   "date": "2026-10-01",
-   "source": "journal",
-   "kind": "method",
-   "topics": [],
-   "machines": [
-    "wind-turbine"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "anomaly"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Stacking fault energy modulates softening mechanisms in FCC metals during ultrasonic normal vibration",
-   "authors": "P. Song, M. Cao, H. Hu, G. Liu, S. Wang, Y. Zhou, X. Zhang",
-   "year": 2026,
-   "venue": "Materials Characterization 240, 117121",
-   "url": "https://doi.org/10.1016/j.matchar.2026.117121",
-   "date": "2026-10-01",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "physics",
-    "signal"
-   ],
-   "machines": [],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "ensemble"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Multi-source imbalanced generalization wavelet network for heterogeneous imbalanced mechanical fault diagnosis under unknown time-varying working conditions",
-   "authors": "Y. Li, H. Jiang, X. Zhang, D. Han",
-   "year": 2026,
-   "venue": "ISA Transactions 178, 779-799",
-   "url": "https://doi.org/10.1016/j.isatra.2026.09.033",
-   "date": "2026-10-01",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "transfer",
-    "fusion",
-    "deep",
-    "signal"
-   ],
-   "machines": [],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "wavelet",
-     "fusion"
-    ],
     "g": [
-     "speed",
-     "imbalance"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "MBQG-Net: A Multi-Scale Bidirectional Query-Guided Gated Network for Aero-Engine Remaining Useful Life Prediction",
-   "authors": "X. Hu, H. Qi, J. Yu, C. Lu, L. Zhang",
-   "year": 2026,
-   "venue": "Entropy 28(10), 1082",
-   "url": "https://doi.org/10.3390/e28101082",
-   "date": "2026-10-01",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "prognostics",
-    "deep"
-   ],
-   "machines": [
-    "aero-engine"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "rulm",
-     "deepnet"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Learnable Band-Selective Envelope-Spectrum Residual Fusion for Bearing Fault Diagnosis Under Matched Noise Conditions",
-   "authors": "S. Wu, W. Zhang, Y. Sang, M. Guo, Y. Lu, Y. Zhang",
-   "year": 2026,
-   "venue": "Machines 14(10), 1137",
-   "url": "https://doi.org/10.3390/machines14101137",
-   "date": "2026-10-01",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "fusion",
-    "signal"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "demod"
-    ],
-    "g": [
-     "noise"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Industrial Fault Diagnosis: A Survey on Evolution Toward LLMs and Agentic Systems",
-   "authors": "Z. Qi, J. Ren, W. Gan, P. S. Yu",
-   "year": 2026,
-   "venue": "IEEE Internet of Things Journal 13(24), 62130-62154",
-   "url": "https://doi.org/10.1109/jiot.2026.3739695",
-   "date": "2026-10-01",
-   "source": "core",
-   "kind": "review",
-   "topics": [
-    "llm"
-   ],
-   "machines": [],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "review",
-     "llm"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Improved Hashin criterion for fatigue life prediction of composite drive shaft considering stiffness degradation",
-   "authors": "N. Wang, J. Luo, X. Liu, X. Wang",
-   "year": 2026,
-   "venue": "Transactions of the Canadian Society for Mechanical Engineering 50, 1-14",
-   "url": "https://doi.org/10.1139/tcsme-2025-0211",
-   "date": "2026-10-01",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "prognostics"
-   ],
-   "machines": [
-    "rotor"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "rulm"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Fuzzy-gated verification of LLM agents for industrial fault diagnosis: An evolutionary-optimized closed-loop framework",
-   "authors": "Y. Xiao, D. Xu, S. Li, W. Ding, Y. Huang",
-   "year": 2027,
-   "venue": "Applied Soft Computing 204, 116560",
-   "url": "https://doi.org/10.1016/j.asoc.2026.116560",
-   "date": "2026-10-01",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "llm"
-   ],
-   "machines": [],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "llm",
-     "ml"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Calibrating Prediction Timeliness Through Multi-Objective Hyperparameter Optimization for Remaining Useful Life Prediction",
-   "authors": "T. C. Hakyemez, E. U. Gokhan",
-   "year": 2026,
-   "venue": "arXiv 2610.01530",
-   "url": "https://arxiv.org/abs/2610.01530",
-   "date": "2026-10-01",
-   "source": "preprint",
-   "kind": "method",
-   "topics": [
-    "prognostics"
-   ],
-   "machines": [],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "optim",
-     "uncert",
-     "rulm"
-    ],
-    "g": [
-     "doubt"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Bearing Fault Diagnosis Using Dynamic–Static CNN Based on Multi-Sensor Fused Frequency Recursive Graph Under Complex Working Conditions",
-   "authors": "J. Chen, R. Bai, Q. Xu, Z. Meng, Y. Lu",
-   "year": 2026,
-   "venue": "Machines 14(10), 1134",
-   "url": "https://doi.org/10.3390/machines14101134",
-   "date": "2026-10-01",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "fusion",
-    "deep"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "fusion",
-     "graph",
-     "cnn"
-    ],
-    "g": [
-     "load"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Assessment of Industrial Motor Health Degradation Trend and Remaining Useful Life Prediction Based on PI-Prob TCN",
-   "authors": "S. Ding, C. Zhang, F. Ti, Y. Huang, W. Gong, Q. Wang",
-   "year": 2026,
-   "venue": "Journal of Physics: Conference Series 3312(1), 012002",
-   "url": "https://doi.org/10.1088/1742-6596/3312/1/012002",
-   "date": "2026-10-01",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "prognostics"
-   ],
-   "machines": [
-    "motor"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "rnn",
-     "hi",
-     "rulm"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "Artificial Neural Network and Machine Learning-Based Diagnosis of Bearing Faults in Turbogenerator System",
-   "authors": "S. Zaroual, E. Sabani, H. Mastouri, R. Errattahi, C. Ennawaoui",
-   "year": 2026,
-   "venue": "Eng 7(10), 506",
-   "url": "https://doi.org/10.3390/eng7100506",
-   "date": "2026-10-01",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "deep",
-    "ml"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "deepnet"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "AW-CKGI guided GWO-VMD and PA-MOMEDA for adaptive feature extraction of gearbox coupled faults",
-   "authors": "R. Ma, S. Zhang, Q. Chen, L. Qu",
-   "year": 2026,
-   "venue": "Measurement 292, 123384",
-   "url": "https://doi.org/10.1016/j.measurement.2026.123384",
-   "date": "2026-10-01",
-   "source": "core",
-   "kind": "method",
-   "topics": [],
-   "machines": [
-    "gearbox"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "decomp",
-     "deconv",
-     "features"
-    ],
-    "g": [
-     "compound"
-    ],
-    "v": 0
-   }
-  },
-  {
-   "title": "A New Demodulated Frequency Band-Assisted Mode Decomposition for Bearing Variable Speed Fault Diagnosis Containing Strong Noise",
-   "authors": "C. Qin, G. Shi, Z. Tong, S. Wang, Z. Zhang, C. Liu",
-   "year": 2026,
-   "venue": "IEEE Transactions on Industrial Informatics, 1-12",
-   "url": "https://doi.org/10.1109/tii.2026.3713042",
-   "date": "2026-10-01",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "transfer",
-    "signal"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "decomp",
-     "demod",
-     "bandsel"
-    ],
-    "g": [
-     "noise",
      "speed"
     ],
-    "v": 0
+    "v": 1,
+    "a": 1
    }
   }
  ],
@@ -32649,6 +34156,13 @@
     "date": "2026-12-30"
    },
    {
+    "title": "Cross domain pipeline leak detection based on class matching refinement under global physical constraints",
+    "authors": "Z. Dai, T. Wang, D. Yang, D. Ma",
+    "venue": "Energy, 143683",
+    "url": "https://doi.org/10.1016/j.energy.2026.143683",
+    "date": "2026-12-30"
+   },
+   {
     "title": "A Machine Learning-Driven Intelligent CI/CD Pipeline Optimisation Framework with Build-Failure Prediction and Test Case Prioritisation for Automated Software Deployment",
     "authors": "R. Vasanthasyam, B. Tarachand",
     "venue": "International Journal of Engineering Research and Science & Technology 20(3), 608-612",
@@ -33045,13 +34559,6 @@
     "authors": "A. M. Belete, F. T. Fikadie, L. M. Tassew, A. T. Tesfaye, B. Z. Chekol",
     "venue": "Scientific Reports",
     "url": "https://doi.org/10.1038/s41598-026-80940-0",
-    "date": "2026-12-02"
-   },
-   {
-    "title": "An experimental pressure-based leak detection and localization with AUC based leak size assessment for water pipelines",
-    "authors": "C. Chabira, M. Bentoumi, I. Shayea, H. Mohamad, R. Benyettou",
-    "venue": "Journal of Engineering Research",
-    "url": "https://doi.org/10.1016/j.jer.2026.12.001",
     "date": "2026-12-02"
    }
   ],
@@ -36335,6 +37842,11 @@
   ],
   "sf": [
    [
+    "Over 250 Peak Daily Flights: Why Denver Is Southwest Airlines' Largest Airport",
+    "https://simpleflying.com/over-250-peak-daily-flights-why-denver-southwest-airlines-largest-airport/",
+    1798675220
+   ],
+   [
     "US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35",
     "https://simpleflying.com/us-navy-pilots-training-carrier-landing-f-a-18-f-35/",
     1798671620
@@ -36418,11 +37930,6 @@
     "FAA Lifts Most Of Its Cuba Flight Ban, But Eastern Cuba Stays Off-Limits Until Wednesday",
     "https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/",
     1798583198
-   ],
-   [
-    "The Boeing 777 Was The 1st Jetliner Designed Entirely On Computer",
-    "https://simpleflying.com/boeing-777-1st-jetliner-designed-entirely-computer/",
-    1798581621
    ]
   ],
   "at": [
