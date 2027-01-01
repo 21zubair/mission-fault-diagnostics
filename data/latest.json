@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "title": "Fault feature extraction for rotating machinery using Bayesian-optimized convolutional sparse coding Promigram",
+   "authors": "T. Liu, T. Liu, K. Noman, Z. Wei, Y. Li, Y. Hu",
+   "year": 2027,
+   "venue": "Mechanical Systems and Signal Processing 264, 115468",
+   "url": "https://doi.org/10.1016/j.ymssp.2026.115468",
+   "date": "2027-01-01",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "bandsel",
+     "sparse",
+     "features",
+     "cnn"
+    ],
+    "v": 2
+   }
+  },
+  {
+   "title": "An Enhanced Self-Supervised Encoder for Rolling Bearing Fault Diagnosis under Limited Labels, Noise, and Varying Operating Conditions",
+   "authors": "Y. Wang, K. Huang, W. Li, C. Mo",
+   "year": 2026,
+   "venue": "Journal of Dynamics, Monitoring and Diagnostics",
+   "url": "https://doi.org/10.37965/jdmd.2026.2121",
+   "date": "2027-01-01",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "foundation",
+    "transfer"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "ssl",
+     "attention"
+    ],
+    "g": [
+     "noise",
+     "speed",
+     "few"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "SEU gearbox"
+    ],
+    "c": [
+     "ablation"
+    ],
+    "r": 99.3
+   }
+  },
   {
    "title": "Video-based vibration measurement for rotating machinery condition monitoring: a review of methods, diagnostic interfaces, and engineering challenges",
    "authors": "S. K. Liu, L. Dong, Z. S. Liu, W. H. Shi, Y. Wang, H. L. Liu",
@@ -20,6 +83,474 @@
      "review"
     ],
     "v": 2
+   }
+  },
+  {
+   "title": "Vibration-Based Fault Diagnosis Using Hybrid CNN-LSTM with Attention Mechanism",
+   "authors": "Y. V. Tej, D. Sowjanya, P. M. Rao, S. Beatrice, T. Harikala, S. Athinarayanan",
+   "year": 2026,
+   "venue": "Pertanika Journal of Science and Technology 34(6)",
+   "url": "https://doi.org/10.47836/pjst.34.6.15",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "physics",
+    "deep",
+    "signal"
+   ],
+   "machines": [],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "attention",
+     "cnn",
+     "rnn",
+     "deepnet"
+    ],
+    "g": [
+     "noise",
+     "speed"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 99.0
+   }
+  },
+  {
+   "title": "Time Synchronous Averaging for Intelligent Gearbox Fault Diagnosis Under Variable Speed: A Critical Review of Window Length Selection and Diagnostic Features",
+   "authors": "T. V. H. Nguyen, T. D. Nguyen, P. D. Nguyen, V. Q. Vu",
+   "year": 2026,
+   "venue": "Sensors 27(1), 90",
+   "url": "https://doi.org/10.3390/s0004757014",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "review",
+   "topics": [
+    "transfer"
+   ],
+   "machines": [
+    "gearbox"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "review",
+     "separate"
+    ],
+    "g": [
+     "speed"
+    ],
+    "v": 2,
+    "a": 1
+   }
+  },
+  {
+   "title": "Swin–InfoACGAN: A Swin Transformer–Based Generative Framework for Few‐Shot Rolling Bearing Fault Diagnosis",
+   "authors": "Y. Wang, Y. Liu, M. Liang, H. Wang, L. Zhong",
+   "year": 2026,
+   "venue": "Shock and Vibration 2026(1), 7348613",
+   "url": "https://doi.org/10.1155/vib/7348613",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "generative",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "transformer",
+     "generative"
+    ],
+    "g": [
+     "noise",
+     "few"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings",
+     "MFPT bearings"
+    ]
+   }
+  },
+  {
+   "title": "Rolling bearing fault diagnosis using three-channel feature fusion of multi-sensor signals based on FFC-ResNet",
+   "authors": "E. Huang, F. Cheng, D. Wang",
+   "year": 2027,
+   "venue": "Sensor Review, 1-14",
+   "url": "https://doi.org/10.1108/sr-04-2026-0417",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "fusion",
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "fusion",
+     "cnn",
+     "deepnet",
+     "transformer"
+    ],
+    "g": [
+     "noise",
+     "few",
+     "single"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "SEU gearbox"
+    ],
+    "r": 99.9
+   }
+  },
+  {
+   "title": "Reliability-calibrated active source selection for multi-source fusion in cross-condition early fault diagnosis of rotating Machinery",
+   "authors": "B. Yang, C. Wei, H. Huang, Y. Zhu, J. Long, R. Zhang, S. Luo, J. Luo",
+   "year": 2027,
+   "venue": "Mechanical Systems and Signal Processing 264, 115424",
+   "url": "https://doi.org/10.1016/j.ymssp.2026.115424",
+   "date": "2026-12-31",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "transfer",
+    "fusion"
+   ],
+   "machines": [],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "fusion",
+     "transfer",
+     "uncert"
+    ],
+    "g": [
+     "load",
+     "early",
+     "doubt"
+    ],
+    "v": 2
+   }
+  },
+  {
+   "title": "Reliability enhancement of bearing fault diagnosis in the rotating equipment using time domain vibration spectra analysis",
+   "authors": "D. K. Rao, J. Kumar, P. C. Kaushik, N. Singh, R. K. S. Gautam, A. K. Verma, P. Sahay, A. Kumar, M. Rahman, S. Upadhyay, P. Bhandari, L. Ranakoti, S. Sharma, A. Smerat, K. Ramaswamy",
+   "year": 2026,
+   "venue": "Mechanics Based Design of Structures and Machines 55(1), 2770829",
+   "url": "https://doi.org/10.1080/15397734.2026.2770829",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "v": 2
+   }
+  },
+  {
+   "title": "ReFCA-GAT-FFL: A Novel Bearing Fault Diagnosis Model Based on Graph Attention Network",
+   "authors": "J. Xu, Y. Wei, X. Wang",
+   "year": 2026,
+   "venue": "Electronics 16(1), 234",
+   "url": "https://doi.org/10.3390/electronics0004703768",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "attention",
+     "graph",
+     "xai",
+     "deepnet"
+    ],
+    "g": [
+     "machine",
+     "box"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "c": [
+     "unseen"
+    ]
+   }
+  },
+  {
+   "title": "Physics-Informed Time-Series Generative Adversarial Learning for Early Fault Diagnosis of Motor-Operated Valves in Nuclear Power Plants",
+   "authors": "Y. Liu, R. Yu, F. Tang, M. Xie, Y. Zhang",
+   "year": 2026,
+   "venue": "Sensors 27(1), 96",
+   "url": "https://doi.org/10.3390/s0004756733",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "generative",
+    "physics"
+   ],
+   "machines": [
+    "motor"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "generative",
+     "transfer",
+     "physics"
+    ],
+    "g": [
+     "early",
+     "load",
+     "few"
+    ],
+    "v": 2,
+    "a": 1,
+    "c": [
+     "ablation"
+    ]
+   }
+  },
+  {
+   "title": "HOW THE EVALUATION PROTOCOL SHAPES THE REPORTED ACCURACY OF BEARING FAULT DIAGNOSIS: A LEAKAGE-AWARE EXPERIMENT ON THE CWRU BENCHMARK",
+   "authors": "G. Shegenova",
+   "year": 2026,
+   "venue": "Industrial transport of Kazakhstan, 75",
+   "url": "https://doi.org/10.58420/ptk/2026.92.04.008",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "benchmark",
+   "topics": [
+    "xai",
+    "evaluation"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "xai",
+     "bench"
+    ],
+    "g": [
+     "box"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 50.5
+   }
+  },
+  {
+   "title": "Few-Shot Bearing Fault Diagnosis Method via Fusion of Attention and Mahalanobis Distance",
+   "authors": "Y. T. Y. Tang, X. Y. X. Yao, S. Y. S. Yuan, L. Q. L. Qiuyu",
+   "year": 2026,
+   "venue": "Eksploatacja i Niezawodność – Maintenance and Reliability",
+   "url": "https://doi.org/10.17531/ein/244155",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "transfer",
+    "fusion",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "fusion",
+     "attention",
+     "meta"
+    ],
+    "g": [
+     "few"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "CWRU bearings"
+    ],
+    "r": 86.2
+   }
+  },
+  {
+   "title": "Digital-Twin-Inspired Wind Turbine Condition Monitoring and Health-State Classification Using a Hybrid Transformer–GRU Model",
+   "authors": "A. Alqahtani, A. Alomran, A. Alanazi, M. Bhatia",
+   "year": 2026,
+   "venue": "IEEE Internet of Things Journal, 1-1",
+   "url": "https://doi.org/10.1109/jiot.2026.3769191",
+   "date": "2026-12-31",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "deep"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "transformer",
+     "rnn"
+    ],
+    "v": 2
+   }
+  },
+  {
+   "title": "Degradation assessment and RUL prediction of gear and bearing based on multi-scale modulation features and global local convolutional network",
+   "authors": "Y. Han, R. Jiang, M. Xu, F. Ya, X. Chen, F. Gu",
+   "year": 2026,
+   "venue": "Structural Health Monitoring, 14759217261516913",
+   "url": "https://doi.org/10.1177/14759217261516913",
+   "date": "2026-12-31",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "prognostics",
+    "deep"
+   ],
+   "machines": [
+    "bearing",
+    "gearbox"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "cnn",
+     "hi",
+     "rulm"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "own test rig"
+    ]
+   }
+  },
+  {
+   "title": "Cross-condition fault diagnosis of spindle bearing group based on feature orthogonal decoupling graph attention network",
+   "authors": "X. Huang, T. Jin, Z. Liu, C. Chen",
+   "year": 2026,
+   "venue": "ISA Transactions",
+   "url": "https://doi.org/10.1016/j.isatra.2026.12.032",
+   "date": "2026-12-31",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "transfer",
+    "deep"
+   ],
+   "machines": [
+    "bearing",
+    "rotor"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "attention",
+     "graph",
+     "transfer"
+    ],
+    "g": [
+     "load"
+    ],
+    "v": 2
+   }
+  },
+  {
+   "title": "Causal component analysis network for cross-machine domain generalization of bearing fault diagnosis",
+   "authors": "Y. Liu, W. Cheng, W. Wen, Q. Fang, H. Wu, Y. Wang",
+   "year": 2026,
+   "venue": "Neural Networks, 110113",
+   "url": "https://doi.org/10.1016/j.neunet.2026.110113",
+   "date": "2026-12-31",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "transfer",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "transfer",
+     "kgraph"
+    ],
+    "g": [
+     "load",
+     "machine"
+    ],
+    "v": 2
+   }
+  },
+  {
+   "title": "A novel fault diagnosis method for wind turbines based on binarized higher-order spectrum and YOLOv13",
+   "authors": "M. Haque, W. Liu, M. Zhang",
+   "year": 2026,
+   "venue": "Journal of Measurements in Engineering 14(4), 869-884",
+   "url": "https://doi.org/10.21595/jme.2026.26667",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "signal"
+   ],
+   "machines": [
+    "wind-turbine"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "cnn",
+     "zero",
+     "deepnet"
+    ],
+    "g": [
+     "unknown",
+     "early"
+    ],
+    "v": 2,
+    "a": 1
    }
   },
   {
@@ -44,6 +575,46 @@
      "small"
     ],
     "v": 2
+   }
+  },
+  {
+   "title": "A CWT‐Based Vision Transformer Framework for Bearing Fault Diagnosis Under Variable Operating Conditions",
+   "authors": "Y. Hu",
+   "year": 2026,
+   "venue": "Shock and Vibration 2026(1), 5623180",
+   "url": "https://doi.org/10.1155/vib/5623180",
+   "date": "2026-12-31",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "transfer",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-01",
+   "nov": {
+    "i": [
+     "transformer",
+     "bandsel",
+     "cnn",
+     "ssl"
+    ],
+    "g": [
+     "speed",
+     "noise",
+     "doubt"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "CWRU bearings",
+     "Paderborn bearings",
+     "MFPT bearings",
+     "JNU bearings"
+    ],
+    "r": 99.66
    }
   },
   {
@@ -26022,7 +26593,7 @@
      "speed",
      "box"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -26046,7 +26617,7 @@
      "imbalance",
      "box"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "own test rig",
@@ -26070,12 +26641,15 @@
    ],
    "found": "2026-12-29",
    "nov": {
+    "i": [
+     "generative"
+    ],
     "g": [
      "load",
      "few",
      "imbalance"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "real plant",
@@ -26113,7 +26687,7 @@
     "g": [
      "few"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26143,7 +26717,7 @@
     "g": [
      "machine"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26174,7 +26748,7 @@
      "load",
      "few"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -26206,7 +26780,7 @@
      "noise",
      "box"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -26239,7 +26813,7 @@
     "g": [
      "speed"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26270,7 +26844,7 @@
     "g": [
      "box"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26300,7 +26874,7 @@
      "noise",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "HUST bearings"
@@ -26334,7 +26908,7 @@
     "g": [
      "box"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "c": [
      "ablation"
@@ -26365,7 +26939,7 @@
     "g": [
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -26392,7 +26966,7 @@
      "speed",
      "machine"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "HUST bearings"
@@ -26431,7 +27005,7 @@
      "speed",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -26466,7 +27040,7 @@
     "g": [
      "doubt"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26495,7 +27069,7 @@
      "fusion",
      "cnn"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26515,7 +27089,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26540,7 +27114,7 @@
     "g": [
      "doubt"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -26569,7 +27143,7 @@
      "box",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "c": [
      "unseen"
@@ -26604,7 +27178,7 @@
      "noise",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "simulation"
@@ -26637,7 +27211,7 @@
     "g": [
      "nolabel"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26666,7 +27240,7 @@
     "g": [
      "doubt"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26694,7 +27268,7 @@
      "noise",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -26726,7 +27300,7 @@
      "field",
      "box"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "real plant"
@@ -26757,7 +27331,7 @@
     "g": [
      "size"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26788,7 +27362,7 @@
      "nolabel",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "r": 99.0
    }
@@ -26822,7 +27396,7 @@
      "noise",
      "compound"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -26856,7 +27430,7 @@
      "noise",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -26887,7 +27461,7 @@
      "speed",
      "box"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "simulation"
@@ -26916,7 +27490,7 @@
      "decomp",
      "bench"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -26946,7 +27520,7 @@
     "g": [
      "nolabel"
     ],
-    "v": 1,
+    "v": 2,
     "d": [
      "IMS bearings"
     ]
@@ -26972,7 +27546,7 @@
     "i": [
      "demod"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -26998,7 +27572,7 @@
     "g": [
      "small"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27021,7 +27595,7 @@
     "g": [
      "small"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27051,7 +27625,7 @@
      "few",
      "drift"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "simulation"
@@ -27084,7 +27658,7 @@
      "early",
      "doubt"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "Paderborn bearings"
@@ -27117,7 +27691,7 @@
     "g": [
      "noise"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27150,7 +27724,7 @@
      "noise",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -27176,7 +27750,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27206,7 +27780,7 @@
      "load",
      "noise"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -27237,7 +27811,7 @@
      "nolabel",
      "small"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27268,7 +27842,7 @@
      "noise",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -27292,7 +27866,7 @@
      "noise",
      "early"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -27311,7 +27885,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27343,7 +27917,7 @@
      "speed",
      "box"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27367,7 +27941,7 @@
      "size",
      "doubt"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -27403,7 +27977,7 @@
      "noise",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "simulation"
@@ -27437,7 +28011,7 @@
      "noise",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "r": 96.78
    }
@@ -27458,7 +28032,7 @@
     "i": [
      "transfer"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27490,7 +28064,7 @@
      "speed",
      "machine"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings",
@@ -27515,7 +28089,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27540,7 +28114,7 @@
     "g": [
      "load"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27558,7 +28132,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27580,7 +28154,7 @@
      "review",
      "sensor"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27606,7 +28180,7 @@
     "g": [
      "private"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27635,7 +28209,7 @@
     "g": [
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "c": [
      "ablation"
@@ -27659,7 +28233,7 @@
     "g": [
      "imbalance"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27688,7 +28262,7 @@
      "compound",
      "drift"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27712,7 +28286,7 @@
     "g": [
      "compound"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -27744,7 +28318,7 @@
      "noise",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "own test rig"
@@ -27773,7 +28347,7 @@
      "features",
      "ml"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27791,7 +28365,7 @@
    "machines": [],
    "found": "2026-12-29",
    "nov": {
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27809,7 +28383,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27837,7 +28411,7 @@
     "g": [
      "small"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27863,7 +28437,7 @@
      "noise",
      "doubt"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -27885,7 +28459,7 @@
     "i": [
      "rulm"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27910,7 +28484,7 @@
      "fusion",
      "rulm"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -27942,7 +28516,7 @@
      "few",
      "noise"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "r": 89.7
    }
@@ -27976,7 +28550,7 @@
      "few",
      "early"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "HUST bearings"
@@ -28008,7 +28582,7 @@
      "ml",
      "deepnet"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28040,7 +28614,7 @@
      "box",
      "doubt"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "C-MAPSS engines"
@@ -28070,7 +28644,7 @@
     "g": [
      "noise"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28096,7 +28670,7 @@
     "g": [
      "few"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "Paderborn bearings",
@@ -28130,7 +28704,7 @@
     "g": [
      "small"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "simulation"
@@ -28162,7 +28736,7 @@
     "g": [
      "private"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28194,7 +28768,7 @@
     "g": [
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "c": [
      "unseen"
@@ -28226,7 +28800,7 @@
     "g": [
      "noise"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "SEU gearbox"
@@ -28261,7 +28835,7 @@
      "load",
      "early"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "c": [
      "ablation"
@@ -28289,7 +28863,7 @@
     "g": [
      "size"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -28319,7 +28893,7 @@
      "bench",
      "deepnet"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28350,7 +28924,7 @@
      "speed",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "r": 96.6
    }
@@ -28382,7 +28956,7 @@
      "speed",
      "load"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28412,7 +28986,7 @@
     "g": [
      "box"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28438,7 +29012,7 @@
      "rnn",
      "fractal"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "SEU gearbox"
@@ -28473,7 +29047,7 @@
      "box",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "real plant"
@@ -28505,7 +29079,7 @@
      "bandsel",
      "tfmap"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28530,7 +29104,7 @@
      "load",
      "few"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "c": [
      "ablation"
@@ -28565,7 +29139,7 @@
     "g": [
      "noise"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28588,14 +29162,13 @@
    "nov": {
     "i": [
      "twin",
-     "sensor",
      "fusion",
      "ml"
     ],
     "g": [
      "early"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "simulation"
@@ -28627,7 +29200,7 @@
     "g": [
      "compound"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28656,7 +29229,7 @@
      "box",
      "drift"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -28690,7 +29263,7 @@
      "load",
      "private"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28720,7 +29293,7 @@
      "speed",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings",
@@ -28758,7 +29331,7 @@
      "early",
      "noise"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -28787,7 +29360,7 @@
     "g": [
      "speed"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28814,7 +29387,7 @@
      "small",
      "noise"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "simulation"
@@ -28853,7 +29426,7 @@
      "small",
      "noise"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -28885,7 +29458,7 @@
      "rnn",
      "optim"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "SEU gearbox"
@@ -28916,7 +29489,7 @@
      "attention",
      "graph"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28947,7 +29520,7 @@
     "g": [
      "small"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -28979,7 +29552,7 @@
      "speed",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "FEMTO bearings"
@@ -29011,7 +29584,7 @@
     "g": [
      "small"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings",
@@ -29042,7 +29615,7 @@
      "demod",
      "bandsel"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29065,7 +29638,7 @@
     "g": [
      "speed"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29091,7 +29664,7 @@
      "load",
      "compound"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "own test rig"
@@ -29125,7 +29698,7 @@
     "g": [
      "load"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29152,7 +29725,7 @@
      "field",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "real plant"
@@ -29183,7 +29756,7 @@
      "early",
      "drift"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "C-MAPSS engines"
@@ -29215,7 +29788,7 @@
     "g": [
      "drift"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -29246,7 +29819,7 @@
     "g": [
      "noise"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "XJTU-SY bearings"
@@ -29285,7 +29858,7 @@
      "doubt",
      "box"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "own test rig"
@@ -29313,7 +29886,7 @@
     "i": [
      "rulm"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29335,7 +29908,7 @@
     "i": [
      "deconv"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29363,7 +29936,7 @@
      "attention",
      "rulm"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29389,7 +29962,7 @@
      "single",
      "box"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -29416,7 +29989,7 @@
     "i": [
      "deepnet"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29442,7 +30015,7 @@
      "cnn",
      "deepnet"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29469,7 +30042,7 @@
      "deepnet",
      "ensemble"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "r": 98.91
    }
@@ -29490,7 +30063,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29520,7 +30093,7 @@
      "box",
      "doubt"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "own test rig",
@@ -29548,7 +30121,7 @@
     "i": [
      "deepnet"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -29574,7 +30147,7 @@
     "g": [
      "few"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -29597,7 +30170,7 @@
      "noise",
      "missing"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29625,7 +30198,7 @@
      "nolabel",
      "drift"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29656,7 +30229,7 @@
     "g": [
      "doubt"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29678,7 +30251,7 @@
      "speed",
      "size"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29705,7 +30278,7 @@
     "g": [
      "load"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29732,7 +30305,7 @@
     "g": [
      "box"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29756,7 +30329,7 @@
      "fusion",
      "light"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29777,7 +30350,7 @@
     "i": [
      "entropy"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings",
@@ -29813,7 +30386,7 @@
      "load",
      "few"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29842,7 +30415,7 @@
      "noise",
      "box"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -29871,7 +30444,7 @@
     "g": [
      "few"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29899,7 +30472,7 @@
      "load",
      "few"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -29928,7 +30501,7 @@
      "noise",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "own test rig"
@@ -29963,7 +30536,7 @@
      "early",
      "speed"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "r": 95.7
    }
@@ -29990,7 +30563,7 @@
      "fusion",
      "spiking"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30013,7 +30586,7 @@
     "i": [
      "ensemble"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30034,7 +30607,7 @@
     "i": [
      "meta"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30060,7 +30633,7 @@
     "g": [
      "size"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30089,7 +30662,7 @@
      "load",
      "nolabel"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30110,7 +30683,7 @@
     "i": [
      "deepnet"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30141,7 +30714,7 @@
      "noise",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "own test rig"
@@ -30168,7 +30741,7 @@
      "speed",
      "doubt"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -30192,7 +30765,7 @@
     "i": [
      "entropy"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30218,7 +30791,7 @@
      "physics",
      "anomaly"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30245,7 +30818,7 @@
      "load",
      "early"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings",
@@ -30284,7 +30857,7 @@
      "speed",
      "compound"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings",
@@ -30316,7 +30889,7 @@
      "load",
      "single"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30341,7 +30914,7 @@
      "graph",
      "rulm"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30365,7 +30938,7 @@
      "sensor",
      "fusion"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1
    }
   },
@@ -30395,7 +30968,7 @@
      "noise",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -30422,7 +30995,7 @@
     "g": [
      "few"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "simulation"
@@ -30452,7 +31025,7 @@
      "tfmap",
      "deepnet"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30476,7 +31049,7 @@
     "g": [
      "nolabel"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30501,7 +31074,7 @@
      "dynmodel",
      "bench"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30527,7 +31100,7 @@
      "noise",
      "early"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -30556,7 +31129,7 @@
      "transformer",
      "kan"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30577,7 +31150,7 @@
     "i": [
      "llm"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings"
@@ -30606,7 +31179,7 @@
      "cnn",
      "deepnet"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30631,7 +31204,7 @@
      "fractal",
      "fusion"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30655,7 +31228,7 @@
     "g": [
      "early"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30686,7 +31259,7 @@
      "small",
      "box"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30716,7 +31289,7 @@
      "box",
      "load"
     ],
-    "v": 1,
+    "v": 2,
     "a": 1,
     "d": [
      "CWRU bearings",
@@ -30741,7 +31314,7 @@
    ],
    "found": "2026-12-29",
    "nov": {
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30766,7 +31339,7 @@
      "tfmap",
      "fusion"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30797,7 +31370,7 @@
      "machine",
      "nolabel"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30826,7 +31399,7 @@
      "load",
      "few"
     ],
-    "v": 1
+    "v": 2
    }
   },
   {
@@ -30850,183 +31423,7 @@
     "i": [
      "rulm"
     ],
-    "v": 1
-   }
-  },
-  {
-   "title": "Multi-Modal Bearing Fault Diagnosis Based on Multiscale Feature Enhancement and Adaptive Fusion",
-   "authors": "W. Zhu, Z. Du, T. Liu, J. Huang, F. Jin, C. Zhang",
-   "year": 2026,
-   "venue": "Machines 14(10), 1143",
-   "url": "https://doi.org/10.3390/machines14101143",
-   "date": "2026-10-02",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "fusion"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "features",
-     "fusion",
-     "deepnet"
-    ],
-    "g": [
-     "noise",
-     "load",
-     "compound"
-    ],
-    "v": 1,
-    "a": 1,
-    "d": [
-     "Paderborn bearings"
-    ],
-    "r": 99.88
-   }
-  },
-  {
-   "title": "MSR-Mamba: A Response-Calibrated Mamba Framework for Bearing Fault Diagnosis With Multiscale Vibration Features",
-   "authors": "Q. Fu, Y. Liu, X. Yan, M. Zhao",
-   "year": 2026,
-   "venue": "IEEE Sensors Journal 26(23), 35933-35944",
-   "url": "https://doi.org/10.1109/jsen.2026.3738031",
-   "date": "2026-10-02",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "deep",
-    "signal"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "mamba",
-     "uncert"
-    ],
-    "g": [
-     "doubt"
-    ],
-    "v": 1
-   }
-  },
-  {
-   "title": "Diagnosis of compound fault of bearing with improve 1D local binary patterns and vector bispectrum",
-   "authors": "M. Yu, X. Wang, Z. Wang, F. Meng, W. Du",
-   "year": 2026,
-   "venue": "Review of Scientific Instruments 97(10), 105201",
-   "url": "https://doi.org/10.1063/5.0313200",
-   "date": "2026-10-02",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "signal"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "g": [
-     "compound",
-     "noise"
-    ],
-    "v": 1,
-    "a": 1
-   }
-  },
-  {
-   "title": "A Sensor Specification and Deployment Framework for Condition Monitoring of Existing Hydraulic Turbines",
-   "authors": "B. Paudel, C. Stephen, A. McNabola",
-   "year": 2026,
-   "venue": "Energies 19(19), 4669",
-   "url": "https://doi.org/10.3390/en19194669",
-   "date": "2026-10-02",
-   "source": "journal",
-   "kind": "method",
-   "topics": [],
-   "machines": [
-    "pump"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "v": 1,
-    "a": 1,
-    "d": [
-     "own test rig"
-    ]
-   }
-  },
-  {
-   "title": "A Physics-Guided Statistical Framework for Bearing Fault Diagnosis Under Unit Variability and Rotational Speed Uncertainty",
-   "authors": "M. F. Siddique, M. Wisal, M. Umar, S. Ali, M. M. Janjua, H. M. Khalid, Z. Haneef, N. Akhtar",
-   "year": 2026,
-   "venue": "Machines 14(10), 1140",
-   "url": "https://doi.org/10.3390/machines14101140",
-   "date": "2026-10-02",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "physics"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "physics",
-     "uncert",
-     "demod"
-    ],
-    "g": [
-     "doubt",
-     "machine"
-    ],
-    "v": 1,
-    "a": 1,
-    "d": [
-     "Paderborn bearings",
-     "Ottawa bearings"
-    ],
-    "c": [
-     "unseen"
-    ],
-    "r": 71.5
-   }
-  },
-  {
-   "title": "A Comprehensive Review of GAN ‐ CNN Hybrid Methods for Intelligent Fault Diagnosis of Rotating Machinery",
-   "authors": "T. T. Feisa, F. Kibrete, Y. G. Tadesse, A. M. Seid, S. Y. Enyew, G. G. Enyew, M. L. Tariku, Z. A. Mulat",
-   "year": 2026,
-   "venue": "Engineering Reports 8(10), e71097",
-   "url": "https://doi.org/10.1002/eng2.71097",
-   "date": "2026-10-02",
-   "source": "journal",
-   "kind": "review",
-   "topics": [
-    "generative",
-    "deep"
-   ],
-   "machines": [],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "review",
-     "cnn",
-     "generative"
-    ],
-    "g": [
-     "speed"
-    ],
-    "v": 1,
-    "a": 1
+    "v": 2
    }
   }
  ],
@@ -34120,6 +34517,13 @@
   ],
   "chem": [
    {
+    "title": "Internal State Assessment and Aging Prediction of Fuel Cells Degradation With Physics‐Constrained",
+    "authors": "F. Fan, H. Wu, X. Meng, F. Fan, C. Sun, K. Song",
+    "venue": "Fuel Cells 27(1), e70198",
+    "url": "https://doi.org/10.1002/fuce.70198",
+    "date": "2026-12-31"
+   },
+   {
     "title": "Crack evolution in the cathode catalyst layer of proton exchange membrane fuel cells: Linking microstructural degradation to performance decay over 5000 h of dynamic operation",
     "authors": "X. Hou, T. Chu, Z. Zhang, W. Zheng, B. Li, P. Ming",
     "venue": "eTransportation, 100676",
@@ -34531,16 +34935,16 @@
     "venue": "Chemometrics and Intelligent Laboratory Systems 281, 105949",
     "url": "https://doi.org/10.1016/j.chemolab.2026.105949",
     "date": "2026-11-28"
-   },
-   {
-    "title": "Bayesian network-based probabilistic risk assessment of coupled fault propagation in hydrogen fuel cell hybrid ship power systems",
-    "authors": "S. Li, G. Li, M. Zhou, Z. Zhang",
-    "venue": "Ocean Engineering 374, 129789",
-    "url": "https://doi.org/10.1016/j.oceaneng.2026.129789",
-    "date": "2026-11-28"
    }
   ],
   "atom": [
+   {
+    "title": "Physics-Informed Time-Series Generative Adversarial Learning for Early Fault Diagnosis of Motor-Operated Valves in Nuclear Power Plants",
+    "authors": "Y. Liu, R. Yu, F. Tang, M. Xie, Y. Zhang",
+    "venue": "Sensors 27(1), 96",
+    "url": "https://doi.org/10.3390/s0004756733",
+    "date": "2026-12-31"
+   },
    {
     "title": "Conceptual design of a collective Thomson scattering diagnostic for D/T ratio measurements in the Burning Plasma Experimental Superconducting Tokamak",
     "authors": "Y. Tian, P. Shi, X. Chen, A. Ti, J. Yao, X. Li, D. Xia, H. Liu",
@@ -34775,6 +35179,41 @@
   ],
   "power": [
    {
+    "title": "Lithium-ion battery state-of-health estimation using an uncertainty-aware adaptive multi-view graph neural network with temporal-frequency feature fusion",
+    "authors": "S. Li, X. Gao, F. Liang, Y. Wu",
+    "venue": "Journal of Energy Storage 190, 126530",
+    "url": "https://doi.org/10.1016/j.est.2026.126530",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Lithium-Ion Battery State of Health Prediction Using an Attention-Enhanced Residual Bidirectional Long Short-Term Memory Network",
+    "authors": "Y. Liu, S. Zou, Y. Su, Z. Jia",
+    "venue": "Energy and AI, 101014",
+    "url": "https://doi.org/10.1016/j.egyai.2026.101014",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Investigating the Effects of Knowledge Distillation and Model Compression on Explanation Quality in Photovoltaic Cell Fault Diagnosis",
+    "authors": "T. G. Altundoğan, A. Yıldız",
+    "venue": "International Journal of Innovative Engineering Applications 10(2), 337-350",
+    "url": "https://doi.org/10.46460/ijiea.2064599",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Empirical privacy-utility trade-offs of data transformations in power transformer condition monitoring: Statistical fidelity, fault diagnosis, and linkability",
+    "authors": "F. Kilibarda, U. Radoman",
+    "venue": "Zbornik radova Elektrotehnicki institut Nikola Tesla, 113-138",
+    "url": "https://doi.org/10.5937/zeint36-71436",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "An Unsupervised and Interpretable Fault Diagnosis Framework for Magnetically Operated Circuit Breakers Based on Acoustic Log-Mel Spectrograms and Integrated Grad-CAM",
+    "authors": "H. Wang, D. Fang, Y. Liu, J. Zhao, Y. Li, H. Guo, L. Ju",
+    "venue": "IEEE Transactions on Power Delivery, 1-13",
+    "url": "https://doi.org/10.1109/tpwrd.2026.3769620",
+    "date": "2026-12-31"
+   },
+   {
     "title": "AI-enhanced fault diagnosis for grid-connected photovoltaic systems using advanced signal processing techniques",
     "authors": "A. Hamada, S. A. Hussien, M. Abdel-fattah, M. Ahmed, M. Abdelrazek, H. Awad, S. Ali",
     "venue": "Energy Reports 17, 110086",
@@ -34800,6 +35239,13 @@
     "authors": "M. Waseem, W. Alam, G. S. Lakshmi, M. Ahmad",
     "venue": "International Journal of AI for Materials and Design 3(4), 026490038",
     "url": "https://doi.org/10.36922/ijamd026490038",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Machine learning for fault diagnosis in electrical photovoltaic systems: A critical state-of-the-art of field validation and deployment",
+    "authors": "L. A. Al-Haddad, A. M. Kshash, S. T. Kurdi, A. A. Jaber, A. A. F. Ogaili, M. I. Al-Karkhi, A. A. Al-Zubaidi",
+    "venue": "Solar Compass 21, 100214",
+    "url": "https://doi.org/10.1016/j.solcom.2026.100214",
     "date": "2026-12-30"
    },
    {
@@ -35151,51 +35597,16 @@
     "venue": "Power Research - A Journal of CPRI 22(1), 105-118",
     "url": "https://doi.org/10.33686/pwj.22.1.2026.105-118",
     "date": "2026-12-21"
-   },
-   {
-    "title": "Diagnosis of Inter-Turn Fault in the Transformer Winding using Wavelet Based AI Approaches",
-    "authors": "R. Rajeswari, N. Kamaraj",
-    "venue": "Power Research - A Journal of CPRI 5(1), 17-26",
-    "url": "https://doi.org/10.33686/pwj.v5i1.958",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Determining the Critical Cost Threshold of Risk-Controlled Automated Fault Diagnosis Based on Dissolved Gas Analysis in Power Transformers",
-    "authors": "M. Ertarğın, K. Doğan, A. Çalışkan, A. Atila",
-    "venue": "Applied Sciences 16(24), 12613",
-    "url": "https://doi.org/10.3390/app162412613",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Cross-Topology DC Series Arc Fault Detection in Photovoltaic Systems",
-    "authors": "H. L. Dang",
-    "venue": "IEEE Journal of Photovoltaics, 1-8",
-    "url": "https://doi.org/10.1109/jphotov.2026.3762638",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Cleaning-Robot-Assisted Fault Detection and Localization in Photovoltaic Systems Using a Physics-Informed HSMM",
-    "authors": "A. Krama, D. S. Pillai, S. Bayhan, B. Aissa",
-    "venue": "IEEE Transactions on Industrial Informatics, 1-12",
-    "url": "https://doi.org/10.1109/tii.2026.3760556",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Chemistry-dependent battery fault detection in LFP and NCM electric vehicles: A data-budget study",
-    "authors": "M. Ghiyami, M. A. Qeeyami",
-    "venue": "Future Batteries 13, 100235",
-    "url": "https://doi.org/10.1016/j.fub.2026.100235",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Adaptive Strong-Tracking Hybrid Kalman Filter for Robust Co-Estimation of Lithium-Ion Battery State of Charge and State of Health",
-    "authors": "C. Kuang, Y. Zhou, L. Chen, K. Wang, J. Mo",
-    "venue": "Journal of Visualized Experiments",
-    "url": "https://doi.org/10.3791/74978",
-    "date": "2026-12-21"
    }
   ],
   "chip": [
+   {
+    "title": "A Method for Predicting the Remaining Useful Life of Electronic Components Based on TCN-BiLSTM-AUKF",
+    "authors": "F. Xu, J. Cheng, X. Chu, C. Li",
+    "venue": "Mathematics 15(1), 54",
+    "url": "https://doi.org/10.3390/math0004658942",
+    "date": "2026-12-31"
+   },
    {
     "title": "Unraveling the Enigma of No-Fault-Found Wire Bond Pad Metal Lift-Off Failures on ENEPIG Finished Printed Circuit Boards",
     "authors": "P. Valentine, M. Debkowski",
@@ -35608,13 +36019,6 @@
     "venue": "Journal of Intelligent Manufacturing",
     "url": "https://doi.org/10.1007/s10845-026-03032-w",
     "date": "2026-11-13"
-   },
-   {
-    "title": "An Explainable AI-Based Computer Vision Framework for Printed Circuit Board Defect Detection Using YOLOv4",
-    "authors": "H. B. FOLORUNSHO, U. J. SAMUEL, A. I. YUSSUFF, O. A. OGUNDEJI, A. H. ADEYEYE",
-    "venue": "UNIABUJA Journal of Engineering and Technology 3(2), 365-374",
-    "url": "https://doi.org/10.70118/ujet.2026.0302.31",
-    "date": "2026-11-12"
    }
   ],
   "quant": [
@@ -36092,11 +36496,6 @@
     "CERN scientists finally find evidence of a particle decay so rare it took 40 years to detect",
     "https://www.sciencedaily.com/releases/2026/11/261119194530.htm",
     1795177403
-   ],
-   [
-    "A material just one atom thick reveals a strange quantum secret",
-    "https://www.sciencedaily.com/releases/2026/11/261115085554.htm",
-    1794878739
    ]
   ],
   "mm": [
@@ -36159,14 +36558,14 @@
     "Building blocks for a greener skyline",
     "https://news.mit.edu/2026/building-blocks-for-greener-skyline-miana-smith-1118",
     1794978000
-   ],
-   [
-    "MIT School of Engineering faculty and staff receive awards in summer 2026",
-    "https://news.mit.edu/2026/mit-engineering-faculty-staff-receive-awards-summer-2026-1116",
-    1794861900
    ]
   ],
   "pw": [
+   [
+    "The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027",
+    "https://www.powermag.com/the-intensifying-pursuit-of-power-six-forces-shaping-the-electricity-era-in-2027/",
+    1798750800
+   ],
    [
     "NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas",
     "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
@@ -36251,14 +36650,59 @@
     "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
     "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
     1798128129
-   ],
-   [
-    "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
-    "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
-    1798126079
    ]
   ],
   "pv": [
+   [
+    "Italian capacity market winners detail awards ahead of Terna report",
+    "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
+    1798722000
+   ],
+   [
+    "Swiss energy communities could unlock 650 MW of additional solar",
+    "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar/",
+    1798720200
+   ],
+   [
+    "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
+    "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
+    1798718400
+   ],
+   [
+    "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
+    "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
+    1798715700
+   ],
+   [
+    "Waaree expands solar glass supply with new manufacturing venture in India",
+    "https://www.pv-magazine.com/2026/12/31/waaree-expands-solar-glass-supply-with-new-manufacturing-venture-in-india/",
+    1798713900
+   ],
+   [
+    "South Korea designates 14 microgrid zones, four with flow batteries",
+    "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
+    1798711200
+   ],
+   [
+    "Qatari researchers slash solar yield prediction errors in desert climates",
+    "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/",
+    1798710300
+   ],
+   [
+    "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+    "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
+    1798707600
+   ],
+   [
+    "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+    "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+    1798704000
+   ],
+   [
+    "Chinese machines behind US solar push could add 30 GW of ingot capacity",
+    "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
+    1798702200
+   ],
    [
     "Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage",
     "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/",
@@ -36298,56 +36742,6 @@
     "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
     "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks/",
     1798622100
-   ],
-   [
-    "Solar Yearbook 2026: Southeast Asia accelerates PV expansion",
-    "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion/",
-    1798619400
-   ],
-   [
-    "Solar cooking beyond daylight with batteries, thermal storage",
-    "https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage/",
-    1798617600
-   ],
-   [
-    "1414 Degrees advances silicon anode material toward battery cell production",
-    "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production/",
-    1798555500
-   ],
-   [
-    "US residential solar market faces another year of consolidation",
-    "https://www.pv-magazine.com/2026/12/29/us-residential-solar-market-faces-another-year-of-consolidation/",
-    1798552800
-   ],
-   [
-    "Hitachi, Kyoto University build AI platform for lead-free perovskites",
-    "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/",
-    1798549200
-   ],
-   [
-    "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
-    "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile/",
-    1798545600
-   ],
-   [
-    "German researchers propose new designs for more sustainable, repairable solar modules",
-    "https://www.pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules/",
-    1798539300
-   ],
-   [
-    "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
-    "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
-    1798538400
-   ],
-   [
-    "Irrigation pumps soak up surplus PV and cut curtailment by 90%",
-    "https://www.pv-magazine.com/2026/12/29/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/",
-    1798536600
-   ],
-   [
-    "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
-    "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings/",
-    1798533900
    ]
   ],
   "es": [
@@ -36444,6 +36838,11 @@
   ],
   "wn": [
    [
+    "In quotes: What to watch out for in 2027",
+    "https://www.world-nuclear-news.org/articles/in-quotes-what-to-watch-out-for-in-2027",
+    1798729383
+   ],
+   [
     "Construction of innovative Chinese nuclear project fully under way",
     "https://www.world-nuclear-news.org/articles/construction-of-innovative-chinese-nuclear-project-fully-under-way",
     1798653405
@@ -36527,14 +36926,14 @@
     "Fuel loading under way for Sanmen 3",
     "https://www.world-nuclear-news.org/articles/fuel-loading-under-way-for-sanmen-3",
     1797860640
-   ],
-   [
-    "Amazon, Vistra, X-energy announce Pennsylvania SMR project",
-    "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
-    1797860524
    ]
   ],
   "ia": [
+   [
+    "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+    "https://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
+    1798715646
+   ],
    [
     "Update 381 – IAEA Director General Statement on Situation in Ukraine",
     "https://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
@@ -36728,14 +37127,24 @@
     "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
     "https://spectrum.ieee.org/sram-memory-z2ram",
     1795269602
-   ],
-   [
-    "Advanced Metrology for Defect Detection, Tool Health, and Semiconductor Yield Enhancement",
-    "https://event.on24.com/wcc/mr/7058967/655F0A675F5C3415546D597247025DA8?utm_source=evident122&utm_medium=IEEE&utm_campaign=series1",
-    1794826803
    ]
   ],
   "ee": [
+   [
+    "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+    "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+    1798747200
+   ],
+   [
+    "2026 in Review: Readers’ Top 10 Articles",
+    "https://www.eetimes.com/2026-in-review-readers-top-10-articles/",
+    1798731582
+   ],
+   [
+    "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
+    "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/",
+    1798709400
+   ],
    [
     "Can GlobalFoundries Take European-Developed FDX to North America?",
     "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/",
@@ -36814,6 +37223,21 @@
   ],
   "qi": [
    [
+    "French National Quantum Update: December 2026",
+    "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026/",
+    1798711274
+   ],
+   [
+    "Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network",
+    "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+    1798710525
+   ],
+   [
+    "U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography",
+    "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/",
+    1798709795
+   ],
+   [
     "The Quantum Insider’s Seven Predictions for 2027",
     "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
     1798636478
@@ -36891,6 +37315,36 @@
   ],
   "qr": [
    [
+    "EigenQ Enters Nasdaq as EIGQ Backed by $22.2M Secured Debt, Facing Pre-Revenue Commercialization Hurdles",
+    "https://quantumcomputingreport.com/eigenq-enters-nasdaq-as-eigq-backed-by-22-2m-secured-debt-facing-pre-revenue-commercialization-hurdles/",
+    1798720526
+   ],
+   [
+    "Canton Network and Zcash Activate Post-Quantum Digital Signatures on Mainnet",
+    "https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet/",
+    1798719287
+   ],
+   [
+    "Taiwan’s AhP-Tech Receives NIST SP 800-90B Validation for Photonic Quantum Entropy Source",
+    "https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source/",
+    1798718687
+   ],
+   [
+    "California Announces $30 Million Quantum Infrastructure Package Under Quantum California",
+    "https://quantumcomputingreport.com/california-announces-30-million-quantum-infrastructure-package-under-quantum-california/",
+    1798717852
+   ],
+   [
+    "IBM Collaborates with California on $5 Million Quantum FAST Challenge Awards Across 28 Campuses",
+    "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses/",
+    1798717780
+   ],
+   [
+    "Ojanvu Quantum Labs Opens Cloud Access to 336-Qubit Room-Temperature Photonic System Planck 2",
+    "https://quantumcomputingreport.com/ojanvu-quantum-labs-opens-cloud-access-to-336-qubit-room-temperature-photonic-system-planck-2/",
+    1798713151
+   ],
+   [
     "U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures",
     "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures/",
     1798679527
@@ -36949,16 +37403,6 @@
     "Zurich Instruments to Supply ZQCS Control System with Real-Time Branching for 150-Qubit UK ProQure Testbed",
     "https://quantumcomputingreport.com/zurich-instruments-to-supply-zqcs-control-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed/",
     1797981997
-   ],
-   [
-    "IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation",
-    "https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation/",
-    1797981555
-   ],
-   [
-    "Quantum Art and MegazoneCloud Partner to Bring Trapped-Ion Quantum Computing to South Korea",
-    "https://quantumcomputingreport.com/quantum-art-and-megazonecloud-partner-to-bring-trapped-ion-quantum-computing-to-south-korea/",
-    1797980096
    ]
   ],
   "sr": [
@@ -37021,19 +37465,14 @@
     "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
     "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
     1795195803
-   ],
-   [
-    "Can Robots Bring Stroke Surgery to Remote Hospitals?",
-    "https://spectrum.ieee.org/telesurgery-stroke",
-    1794837602
-   ],
-   [
-    "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
-    "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
-    1794823201
    ]
   ],
   "rr": [
+   [
+    "Is your organization ready for robots?",
+    "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+    1798751661
+   ],
    [
     "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
     "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
@@ -37122,6 +37561,61 @@
   ],
   "ms": [
    [
+    "Diploma in Marine Engineering (DME) Course, Sea Time & Class IV Certificate Explained",
+    "https://www.marineinsight.com/diploma-in-marine-engineering-dme/?utm_source=rss&utm_medium=rss&utm_campaign=diploma-in-marine-engineering-dme",
+    1798733121
+   ],
+   [
+    "Croatian Fast Ferry Officer Charged Over Yacht Collision That Killed 4 Off Split",
+    "https://www.marineinsight.com/krilo-eclipse-officer-charged-yacht-collision/?utm_source=rss&utm_medium=rss&utm_campaign=krilo-eclipse-officer-charged-yacht-collision",
+    1798718879
+   ],
+   [
+    "World’s First Methanol Car Carrier With Wing Sails Sets Off On Maiden Voyage To Brazil",
+    "https://www.marineinsight.com/cm-shang-hai-methanol-car-carrier-wing-sails/?utm_source=rss&utm_medium=rss&utm_campaign=cm-shang-hai-methanol-car-carrier-wing-sails",
+    1798718688
+   ],
+   [
+    "Car Carrier Loaded With 3,000 Cars Catches Fire After Projectile Strike Off UAE’s Fujairah",
+    "https://www.marineinsight.com/car-carrier-projectile-fire-fujairah/?utm_source=rss&utm_medium=rss&utm_campaign=car-carrier-projectile-fire-fujairah",
+    1798718631
+   ],
+   [
+    "China Completes 25 MW Offshore Wind Turbine Built To Withstand Category 17 Typhoons",
+    "https://www.marineinsight.com/china-25-mw-offshore-wind-turbine/?utm_source=rss&utm_medium=rss&utm_campaign=china-25-mw-offshore-wind-turbine",
+    1798718582
+   ],
+   [
+    "Australian Dredger Deliberately Sunk To Fight Toxic Algal Bloom Is Full Of Fish 3 Months Later",
+    "https://www.marineinsight.com/mv-andrew-wilson-scuttled-dredger-fish/?utm_source=rss&utm_medium=rss&utm_campaign=mv-andrew-wilson-scuttled-dredger-fish",
+    1798718363
+   ],
+   [
+    "18 Seafarers Including 11 Indians Refuse To Return To Fire-Damaged Tanker In Yemen",
+    "https://www.marineinsight.com/voyager-haven-crew-refuse-return-yemen/?utm_source=rss&utm_medium=rss&utm_campaign=voyager-haven-crew-refuse-return-yemen",
+    1798718249
+   ],
+   [
+    "Bulgaria Takes Over Removal Of 274-Metre Shadow Fleet Tanker After Hong Kong Owner Misses Deadline",
+    "https://www.marineinsight.com/bulgaria-takes-over-kairos-tanker-removal/?utm_source=rss&utm_medium=rss&utm_campaign=bulgaria-takes-over-kairos-tanker-removal",
+    1798718200
+   ],
+   [
+    "South Korea Moves Naval Unit Closer To Strait Of Hormuz As Iran Warns Of Consequences",
+    "https://www.marineinsight.com/south-korea-cheonghae-unit-hormuz-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=south-korea-cheonghae-unit-hormuz-expansion",
+    1798718105
+   ],
+   [
+    "India Launches First 2 Of 14 Coast Guard Fast Patrol Vessels With AI-Based Maintenance System",
+    "https://www.marineinsight.com/india-coast-guard-fpv-parakram-prashast/?utm_source=rss&utm_medium=rss&utm_campaign=india-coast-guard-fpv-parakram-prashast",
+    1798717975
+   ],
+   [
+    "China’s Biggest-Ever Carrier Could Outsize US Ford-Class As Satellite Images Show Rapid Progress",
+    "https://www.marineinsight.com/china-type-004-carrier-satellite-progress/?utm_source=rss&utm_medium=rss&utm_campaign=china-type-004-carrier-satellite-progress",
+    1798717929
+   ],
+   [
     "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
     "https://www.marineinsight.com/historic-schooner-roseway-submerged-maine-storm/?utm_source=rss&utm_medium=rss&utm_campaign=historic-schooner-roseway-submerged-maine-storm",
     1798635228
@@ -37155,64 +37649,19 @@
     "UK’s Largest Offshore Wind Turbines Start Generating Electricity In North Sea",
     "https://www.marineinsight.com/uk-largest-offshore-wind-turbines-inch-cape-first-power/?utm_source=rss&utm_medium=rss&utm_campaign=uk-largest-offshore-wind-turbines-inch-cape-first-power",
     1798634181
-   ],
-   [
-    "US Firm Restarts Floating LNG Plant Built On 3 Jack-Up Rigs After Months-Long Shutdown",
-    "https://www.marineinsight.com/new-fortress-energy-flng-1-restarts-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=new-fortress-energy-flng-1-restarts-mexico",
-    1798634146
-   ],
-   [
-    "Russia’s 27,000 Ton Nuclear Cruiser Admiral Nakhimov Returns From New Sea Trials In White Sea",
-    "https://www.marineinsight.com/admiral-nakhimov-returns-sea-trials-white-sea/?utm_source=rss&utm_medium=rss&utm_campaign=admiral-nakhimov-returns-sea-trials-white-sea",
-    1798633607
-   ],
-   [
-    "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
-    "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
-    1798633530
-   ],
-   [
-    "China Warns Shipping Companies Of Cargo Liquefaction Risk After Bulk Carrier Loaded With Iron Ore Concentrate Capsizes",
-    "https://www.marineinsight.com/china-msa-cargo-liquefaction-warning-iron-ore/?utm_source=rss&utm_medium=rss&utm_campaign=china-msa-cargo-liquefaction-warning-iron-ore",
-    1798633450
-   ],
-   [
-    "US Navy Amphibious Assault Ship Uses 3D Printing To Make Replacement Parts At Sea",
-    "https://www.marineinsight.com/us-navy-amphibious-ship-3d-printing-replacement-parts/?utm_source=rss&utm_medium=rss&utm_campaign=us-navy-amphibious-ship-3d-printing-replacement-parts",
-    1798633045
-   ],
-   [
-    "One Of The World’s Largest LNG Carriers Hit By Multiple Unidentified Objects In Hormuz",
-    "https://www.marineinsight.com/qatari-q-max-lng-carrier-bu-samra-damaged-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=qatari-q-max-lng-carrier-bu-samra-damaged-hormuz",
-    1798632998
-   ],
-   [
-    "Ship Rudder, Main Parts, Types & Working On Modern Merchant Ships",
-    "https://www.marineinsight.com/types-rudders-used-ships/?utm_source=rss&utm_medium=rss&utm_campaign=types-rudders-used-ships",
-    1798597688
-   ],
-   [
-    "US Aircraft Destroys Iranian Sea Drone Suspected Of Laying Mines In Strait Of Hormuz",
-    "https://www.marineinsight.com/us-aircraft-destroys-iranian-sea-drone-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=us-aircraft-destroys-iranian-sea-drone-hormuz",
-    1798546168
-   ],
-   [
-    "Cuba’s Havana Naval Shipyard Hit By 32 Bombs From 4 US F-35 Fighter Jets",
-    "https://www.marineinsight.com/cuba-havana-naval-shipyard-us-f35-bombs/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-havana-naval-shipyard-us-f35-bombs",
-    1798545955
-   ],
-   [
-    "Fire Breaks Out On 86,000-Ton Cruise Ship Oceania Sonata At Italian Shipyard",
-    "https://www.marineinsight.com/fire-cruise-ship-oceania-sonata-italy/?utm_source=rss&utm_medium=rss&utm_campaign=fire-cruise-ship-oceania-sonata-italy",
-    1798545785
-   ],
-   [
-    "22 Seafarers Including Indians Stranded In Kenya Without Pay For 5 Months",
-    "https://www.marineinsight.com/22-seafarers-stranded-kenya-mv-kavita-unpaid/?utm_source=rss&utm_medium=rss&utm_campaign=22-seafarers-stranded-kenya-mv-kavita-unpaid",
-    1798545725
    ]
   ],
   "sp": [
+   [
+    "COSCO rounds off year with $1bn boxship order",
+    "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
+    1798711666
+   ],
+   [
+    "Saipem lands $3bn offshore deal in Africa",
+    "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/",
+    1798711200
+   ],
    [
     "Evergreen promotes company veteran to president",
     "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
@@ -37292,19 +37741,29 @@
     "Wilson goes bigger with Indian newbuild quartet",
     "https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet/",
     1798445260
-   ],
-   [
-    "ADNOC L&S splashes $525m on VLGC quartet",
-    "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
-    1798444861
-   ],
-   [
-    "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-    "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
-    1798127058
    ]
   ],
   "ek": [
+   [
+    "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+    "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+    1798762113
+   ],
+   [
+    "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+    "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
+    1798725347
+   ],
+   [
+    "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+    "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
+    1798725176
+   ],
+   [
+    "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+    "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
+    1798721228
+   ],
    [
     "China just rolled out a massive 25 MW offshore wind turbine",
     "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
@@ -37374,29 +37833,59 @@
     "Reefer madness: Aussie double-reefer road train gets going with electric power",
     "https://electrek.co/2026/12/30/reefer-madness-aussie-double-reefer-road-train-gets-going-with-electric-power/",
     1798635851
-   ],
-   [
-    "E-quipment highlight: Volvo’s biggest electric excavator is built to move MOUNTAINS",
-    "https://electrek.co/2026/12/30/e-quipment-highlight-volvos-biggest-electric-excavator-is-built-to-move-mountains/",
-    1798633182
-   ],
-   [
-    "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
-    "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
-    1798595261
-   ],
-   [
-    "First-ever STIHL electric snow blower clears a 10 car driveway on a single charge",
-    "https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge/",
-    1798592900
-   ],
-   [
-    "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
-    "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
-    1798585884
    ]
   ],
   "sf": [
+   [
+    "The Rolls-Royce Engine Fix That Saves Airlines $450,000 Per Aircraft Every Year",
+    "https://simpleflying.com/rolls-royce-engine-fix-saves-airlines-year/",
+    1798772431
+   ],
+   [
+    "Airbus Wants To Stop Delivering Nearly 40% Of Jets In The Last 3 Months Of The Year, Report Finds",
+    "https://simpleflying.com/airbus-wants-stop-delivering-neary-40-percent-jets-last-3-months-year-report/",
+    1798769120
+   ],
+   [
+    "Why The Same Emirates Airbus A380 Business Class Seat Can Cost $2,500 Or $10,000 Depending On When You Book",
+    "https://simpleflying.com/why-same-emirates-airbus-a380-business-class-seat-cost-2500-10000-depending-book/",
+    1798768820
+   ],
+   [
+    "Is It True That The F-35 Program Will Cost Over $2 Trillion Across Its Lifetime?",
+    "https://simpleflying.com/true-f-35-program-cost-over-2-trillion-across-lifetime/",
+    1798765221
+   ],
+   [
+    "Cross-Country American Airlines Flight Forced to Divert to Fresno Due To 49 MPH Gusts At SFO",
+    "https://simpleflying.com/cross-country-american-airlines-flight-forced-divert-fresno-49-mph-gusts-sfo/",
+    1798763902
+   ],
+   [
+    "Why The Airbus A220's Economy Seats Are Naturally Larger Than Other Aircraft In The Market",
+    "https://simpleflying.com/why-airbus-a220-economy-seats-naturally-larger-other-aircraft-market/",
+    1798761620
+   ],
+   [
+    "The 7 Oldest United States Air Force Bases & Their Strategic Roles",
+    "https://simpleflying.com/the-7-oldest-united-states-air-force-bases-their-strategic-roles/",
+    1798758021
+   ],
+   [
+    "Senior Captains Earn $500,000 Because Airlines Spent The 2000s Scaring Pilots Away",
+    "https://simpleflying.com/senior-captains-earn-500000-airlines-spent-2000s-scaring-pilots-away/",
+    1798754421
+   ],
+   [
+    "Delta Air Lines Facing 2nd Lawsuit Over Alleged AI Surveillance Pricing",
+    "https://simpleflying.com/delta-air-lines-facing-2nd-lawsuit-over-alleged-ai-surveillance-pricing/",
+    1798753121
+   ],
+   [
+    "1 Minute Left In 2026: The Final 49 US Flights Of The Year",
+    "https://simpleflying.com/1-minute-left-in-2026-the-final-49-us-flights-of-the-year/",
+    1798751121
+   ],
    [
     "Which Airlines Provide Amenity Kits In Economy Class?",
     "https://simpleflying.com/airlines-provide-amenity-kits-economy-class/",
@@ -37436,59 +37925,39 @@
     "Air Canada Launching 12 International Routes In 2027: 1st-Ever Nonstops & Launch Dates",
     "https://simpleflying.com/air-canada-launching-12-international-routes-in-2027-1st-ever-nonstops-launch-dates/",
     1798661121
-   ],
-   [
-    "How Much A First Officer Earns In Their 1st Month Working At A US Airline",
-    "https://simpleflying.com/how-much-first-officer-earns-1st-month-working-us-airline/",
-    1798660821
-   ],
-   [
-    "Delta Air Lines Cuts 10 Routes From Major Hub For 2027: 2 Still Flying Early Next Year",
-    "https://simpleflying.com/delta-air-lines-cuts-10-routes-from-major-hub-for-2027-2-still-flying-early-next-year/",
-    1798653921
-   ],
-   [
-    "Finnair Eyes 2 New Nonstop US Routes: Which Cities Are Next?",
-    "https://simpleflying.com/finnair-eyes-2-new-nonstop-us-routes-which-cities-are-next/",
-    1798650323
-   ],
-   [
-    "What Are The Benefits Of Flying In Emirates' Business Class On The World’s Largest Commercial Aircraft?",
-    "https://simpleflying.com/what-are-the-benefits-of-flying-in-emirates-business-class-on-the-worlds-largest-commercial-aircraft/",
-    1798650022
-   ],
-   [
-    "Canada Has Just 2 Airlines Flying Widebodies Between North America & Asia",
-    "https://simpleflying.com/canada-2-airlines-flying-widebodies-north-america-asia/",
-    1798650022
-   ],
-   [
-    "40 Minutes Waiting Outside & Crew Stuck In Traffic: My Transavia Boeing 737 Flight",
-    "https://simpleflying.com/transavia-boeing-737-flight-review/",
-    1798648222
-   ],
-   [
-    "United Airlines’ 1st Long-Haul Flights From This US City: Here's The Catch",
-    "https://simpleflying.com/united-airlines-1st-long-haul-flights-from-this-us-city/",
-    1798646686
-   ],
-   [
-    "5 Reasons The United States Air Force Continues To Operate The F-15 Strike Eagle",
-    "https://simpleflying.com/5-reasons-usaf-operate-f-15-strike-eagle/",
-    1798598000
-   ],
-   [
-    "The A-10 Warthog's 30mm Cannon Fires 3,900 Rounds Per Minute",
-    "https://simpleflying.com/a-10-warthot-30mm-cannon-fires-3900-rounds-minute/",
-    1798588820
-   ],
-   [
-    "40 Boeing 757-200s Face Mandatory FAA Inspections Over Cracks That Could Cause Wing Separation",
-    "https://simpleflying.com/40-boeing-757-200-mandatory-faa-inspections-cracks-wing-separation/",
-    1798586265
    ]
   ],
   "at": [
+   [
+    "King Air crash kills two in Ecuador airport’s second accident in 83 days",
+    "https://www.aerotime.aero/articles/king-air-crash-ecuador-cuenca-airport-two-killed",
+    1798738241
+   ],
+   [
+    "US airlines urge Trump to drop proposed 10% tariff on Embraer jets",
+    "https://www.aerotime.aero/articles/us-airlines-trump-drop-10-percent-tariff-embraer-jets",
+    1798734527
+   ],
+   [
+    "US President signs ROTOR Act into law nearly two years after DCA midair tragedy",
+    "https://www.aerotime.aero/articles/us-president-donald-trump-signs-rotor-act-dca-midair-tragedy",
+    1798734200
+   ],
+   [
+    "Air Europa and AerCap form ‘innovative’ alliance to finance up to 17 A350s",
+    "https://www.aerotime.aero/articles/air-europa-aercap-joint-venture-finance-airbus-a350s",
+    1798727903
+   ],
+   [
+    "Turkish Airlines reshapes Airbus order, switches 25 A350-900s to A350-1000s",
+    "https://www.aerotime.aero/articles/turkish-airlines-reshapes-airbus-order-switches-25-a350-900s-to-a350-1000s",
+    1798723368
+   ],
+   [
+    "Trump gives supersonic flight major boost after signing breakthrough law",
+    "https://www.aerotime.aero/articles/trump-passes-supersonic-flight-law",
+    1798716255
+   ],
    [
     "Sri Lanka clears pilotless air taxis, regulator’s chairman buys first ticket",
     "https://www.aerotime.aero/articles/sri-lanka-pilotless-air-taxis-ehang-commercial-flights",
@@ -37548,36 +38017,6 @@
     "Thai Airways names 30-year veteran Varangkana Luerojvong as first female CEO",
     "https://www.aerotime.aero/articles/thai-airways-names-30-year-veteran-varangkana-luerojvong-as-first-female-ceo",
     1798544472
-   ],
-   [
-    "XEJet confirms sole survivor from Embraer ERJ-145 crash died in hospital",
-    "https://www.aerotime.aero/articles/embraer-erj-145-crash-nigeria-xejet-four-dead-one-sole-survivor",
-    1798541308
-   ],
-   [
-    "Qantas to launch first nonstop Sydney–Las Vegas flights, unveils NRL partnership",
-    "https://www.aerotime.aero/articles/qantas-to-launch-first-nonstop-sydney-las-vegas-flights-unveils-nrl-partnership",
-    1798538936
-   ],
-   [
-    "‘The industry is entering a critical phase.’ Vaeridion CEO on new funding round",
-    "https://www.aerotime.aero/articles/the-industry-is-entering-a-critical-phase-vaeridion-ceo-on-new-funding-round",
-    1798518720
-   ],
-   [
-    "Lufthansa cabin crew reject labor deal despite promise of 1,000 new jobs",
-    "https://www.aerotime.aero/articles/lufthansa-cabin-crew-reject-labor-deal-1000-jobs",
-    1798499069
-   ],
-   [
-    "Secret study finds US Air Force was unprepared for war with Iran",
-    "https://www.aerotime.aero/articles/us-air-force-iran-war-secret-rand-study",
-    1798497414
-   ],
-   [
-    "FAA extends Cuba flight ban as disruption spreads across Caribbean",
-    "https://www.aerotime.aero/articles/faa-extends-cuba-flight-ban-caribbean-travel-disruption",
-    1798480398
    ]
   ],
   "le": [
@@ -37633,6 +38072,21 @@
    ]
   ],
   "fr": [
+   [
+    "Airlines that launched operations in 2026",
+    "https://www.flightradar24.com/blog/aviation-news/airlines-that-launched-operations-in-2026/",
+    1798760710
+   ],
+   [
+    "December routes roundup: Japan Airlines adds Phoenix to its US footprint",
+    "https://www.flightradar24.com/blog/aviation-news/airline-news/airline-routes/december-routes-roundup-japan-airlines-adds-phoenix-to-its-us-footprint/",
+    1798747815
+   ],
+   [
+    "ROTOR Act becomes law",
+    "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/",
+    1798741846
+   ],
    [
     "Aircalin takes delivery of its first A350",
     "https://www.flightradar24.com/blog/aviation-news/aircalin-takes-delivery-of-its-first-a350/",
@@ -37822,6 +38276,11 @@
   ],
   "rz": [
    [
+    "All3 launches ambitious bid to industrialise construction through robotics",
+    "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
+    1798761694
+   ],
+   [
     "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
     "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
     1798657227
@@ -37905,11 +38364,6 @@
     "NGK says AI reduces industrial kiln-loading planning time by approximately 95 percent",
     "https://roboticsandautomationnews.com/2026/12/29/ngk-says-ai-reduces-industrial-kiln-loading-planning-time-by-approximately-95-percent/109434/",
     1798573201
-   ],
-   [
-    "Verne, Pony.ai and Uber prepare to test autonomous taxis in Berlin",
-    "https://roboticsandautomationnews.com/2026/12/29/verne-pony-ai-and-uber-prepare-to-test-autonomous-taxis-in-berlin/109433/",
-    1798573069
    ]
   ],
   "se": [
@@ -38173,6 +38627,21 @@
    ]
   ],
   "rj": [
+   [
+    "China opens around 800km of new railways",
+    "https://www.railjournal.com/passenger/high-speed/china-opens-around-800km-of-new-railways/",
+    1798717158
+   ],
+   [
+    "China steps up high-speed rail services",
+    "https://www.railjournal.com/passenger/high-speed/china-steps-up-high-speed-rail-services/",
+    1798715621
+   ],
+   [
+    "Nigeria postpones commissioning of standard-gauge projects",
+    "https://www.railjournal.com/passenger/main-line/nigeria-postpones-commissioning-of-standard-gauge-projects/",
+    1798702802
+   ],
    [
     "DB Regio to order Germany’s first tilting BEMUs",
     "https://www.railjournal.com/passenger/main-line/db-regio-to-order-germanys-first-tilting-bemus/",
