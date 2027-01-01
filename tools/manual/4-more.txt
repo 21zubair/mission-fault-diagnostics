@@ -388,3 +388,16 @@ N Never switch off the supply of the magnets while the shaft turns
 - backup | Ceramic balls that stand still in normal work, with a play of a fraction of a millimetre to the shaft. | bpfo 0.25 ; dn 30
 - motor | Strong magnets in a sleeve, cooled by the gas itself. | inv 2 ; torque 90
 - vanes | Small blades in front of the wheel turn and give the gas a swirl. | mesh 24
+@caes
+E air under pressure > heater > high-pressure turbine > heater > low-pressure turbine > generator
+B Measure pressure and water in the cavern air, heat store hot, oil pumps on, the long rotors turned slowly so that they stay straight
+S Warm the casings with a little air, pass the critical speeds quickly, reach 3,000 rpm, then connect to the grid
+R Temperature in front of and behind each turbine, vibration at each bearing, pressure left in the cavern
+T Lower the load, close the air valves, disconnect, and keep turning the shaft slowly until it is cool
+N Never run it with cold heaters: air that expands from room temperature leaves at about minus 55 °C and ice forms on the blades
+- hp | Short blades in dense air. Two expansions, with new heat between them, give half of the power. | tip 1 ; drop 670 250 0.9
+- lp | The air enters in the middle and leaves at both ends, so the two pushes along the shaft cancel. | tip 2.2 ; drop 670 250 0.9
+- seal | Many thin strips stand close to the shaft and slow the leaking air, without touching. | tip 0.6
+- journal | The shaft floats on oil. Below a few hundred rpm pumps must lift it. | film 400 300 150 25 300 ; whirl
+- coupling | Bolted flanges make one long shaft out of three rotors. | torque 300000 ; shear 300000 0.5 0
+- gen | Two poles at 3,000 rpm make 50 hertz. | inv 2 ; hoop 1.1 7850

@@ -70,6 +70,7 @@ wind | 3000 3 | Gearbox oil 15 65 | 1.5 | 100 at the hub | Wind m/s 12 1 | 30
 hydro | 200000 3 | Thrust bearing 20 55 | 1 | 90 in the turbine hall | Water flow m³/s 250 1 | 25
 steam | 600000 1 | Bearing metal 40 85 | 2 | 90 at 1 m | Steam pressure bar 180 1 | 40
 sco2 | 15000 2 | Turbine gas 35 500 | 2 | 95 at 1 m | Pressure in front of the turbine bar 200 1 | 60
+caes | 300000 1 | Air in front of the blades 20 180 | 2 | 95 at 1 m | Air flow kg/s 670 1 | 60
 gas | 250000 1 | Exhaust gas 25 610 | 2 | 95 at 1 m | Pressure ratio - 19 1.6 | 25
 nuclear | 6500 3 | Bearing water 40 65 | 2 | 95 at 1 m | Water flow t/h 22000 1 | 20
 directdrive | 6000 3 | Generator winding 15 100 | 1 | 100 at the hub | Wind m/s 12 1 | 30

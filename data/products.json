@@ -3,6 +3,45 @@
  "note": "New rotating machines in the world. Read from the page under u; figures are those of the maker. m = machine of the hangar that shows how this kind works. s: made = built and at work or for sale, test = prototype or trial, soon = announced. d = day of the event, found = day on which it came here. w = what an engineer would watch, our own thought. at = that day with the time (UTC), for the bell.",
  "items": [
   {
+   "id": "mol-harmony-winds",
+   "n": "Harmony Winds, bulk carrier with sails",
+   "by": "Oshima Shipbuilding for MOL, Japan",
+   "m": "rotorship",
+   "s": "made",
+   "d": "2026-12-11",
+   "t": "A cargo ship of 183 m with two turning rotor sails, each about 24.5 m high, and one hard sail at the bow. The owner expects 12 to 18 percent less fuel on average.",
+   "w": "A tall, slender cylinder that turns on a rolling ship: watch the unbalance and the lower bearing, and keep its speed away from the natural frequency of the tower.",
+   "u": "https://www.mol.co.jp/en/pr/2026/26053.html",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:42:13+00:00"
+  },
+  {
+   "id": "perigee-blue1s",
+   "n": "Blue 1S rocket engine with turbopump",
+   "by": "Perigee Aerospace, South Korea",
+   "m": "turbopump",
+   "s": "test",
+   "d": "2026-12-03",
+   "t": "An engine of the 3-tonne class for liquid methane, fed by a turbopump. On this day the company reported a successful firing test of the whole engine system. Nine of them shall lift its small rocket Blue Whale 1.",
+   "w": "Nine equal pumps side by side: compare them. The one whose speed or vibration leaves the group is the one to open.",
+   "u": "https://www.seoulz.com/news/perigee-aerospace-completes-koreas-first-turbopump-liquid-methane-engine",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:42:13+00:00"
+  },
+  {
+   "id": "cas-expander-600",
+   "n": "Air turbine of the 600 MW class for energy storage",
+   "by": "Chinese Academy of Sciences and ZCGN, China",
+   "m": "caes",
+   "s": "test",
+   "d": "2026-11-25",
+   "t": "It turns stored compressed air back into electricity. The makers report that it is assembled and has passed its mechanical tests. The first plant that will use it has not been named.",
+   "w": "A storage turbine starts nearly every day. Compare each start with the last one: a crack shows first while the speed rises.",
+   "u": "https://www.ess-news.com/2026/12/02/china-develops-worlds-first-600-mw-class-compressed-air-energy-storage-expander/",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:42:13+00:00"
+  },
+  {
    "id": "autoflight-v2000cg",
    "n": "V2000CG CarryAll cargo drone",
    "by": "AutoFlight, China",

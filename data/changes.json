@@ -1,6 +1,12 @@
 [
  {
   "d": "2027-01-02",
+  "t": "New machine number 102: a turbine that runs on compressed air from a salt cavern. Also new in the world list: a ship with rotor sails and a Korean rocket engine.",
+  "r": "live-products",
+  "at": "2027-01-01T20:42:13+00:00"
+ },
+ {
+  "d": "2027-01-02",
   "t": "The bell now opens all notifications, the newest first, with day and time",
   "r": "live-news",
   "at": "2027-01-01T20:25:48+00:00"

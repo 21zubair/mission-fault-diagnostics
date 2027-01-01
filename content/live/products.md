@@ -15,6 +15,7 @@ Which rotating machines are new? New engines, turbines, compressors, motors, dro
 
 - [Supercritical CO2 turbine](#machine-sco2): power from dense carbon dioxide.
 - [Oil-free chiller compressor](#machine-chiller): a shaft that floats in magnets.
+- [Compressed-air storage turbine](#machine-caes): a battery made of air in a salt cavern.
 
 ## Three questions for every new machine
 

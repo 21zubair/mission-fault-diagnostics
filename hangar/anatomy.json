@@ -499,6 +499,11 @@
   "examples": "steel plants with waste heat, test plants for solar and nuclear power",
   "wiki": "Supercritical carbon dioxide"
  },
+ "caes": {
+  "how": "Pressing air together makes it hot. This heat is kept in a tank of hot water, and the cool air waits in the cavern. Later the air takes the heat back in two heaters, before each turbine, expands and turns the shaft. The compressors stand in a building of their own and are not shown.",
+  "examples": "Huntorf in Germany, McIntosh in the USA, several plants in China",
+  "wiki": "Compressed-air_energy_storage"
+ },
  "chiller": {
   "how": "A motor between two wheels turns the shaft. Magnets on all sides hold it in the middle, corrected thousands of times a second. The wheels throw the gas outwards, slow it down and so raise its pressure. In the condenser it gives off its heat.",
   "examples": "cooling of offices, hospitals, data centres",

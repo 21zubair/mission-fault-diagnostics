@@ -6394,6 +6394,99 @@
    ]
   },
   {
+   "id": "caes",
+   "name": "Compressed-air storage turbine",
+   "group": "energy",
+   "kg": 400000,
+   "mass": "200 to 600 t",
+   "rpm": 3000,
+   "drawn": false,
+   "intro": "A battery made of air. When power is cheap, compressors press air into a salt cavern deep below. When power is needed, the air is warmed, flows back through two turbines and drives a generator for hours.",
+   "hard": "It starts and stops every day, sometimes twice. Each start warms and cools thick metal, and the pressure in the cavern falls all the time, so no two hours of running are alike.",
+   "learn": [
+    "machines-rotor",
+    "signals-order-tracking",
+    "signals-fourier"
+   ],
+   "datasets": [
+    "mafaulda",
+    "hdu-pt500"
+   ],
+   "find": [
+    "turbine",
+    "rotor",
+    "turbomachinery"
+   ],
+   "parts": [
+    {
+     "id": "hp",
+     "name": "High-pressure air turbine",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 40,
+     "rpm": 3000,
+     "fault": "crack",
+     "fails": "Every start heats and cools the blade roots; rust or salt from the cavern wears the edges.",
+     "found": "Vibration once per turn grows from start to start; tip timing."
+    },
+    {
+     "id": "lp",
+     "name": "Low-pressure air turbine",
+     "icon": "blisk",
+     "type": "blade",
+     "n": 60,
+     "rpm": 3000,
+     "fault": "icing",
+     "fails": "If the air was not warmed enough, it gets far colder than ice, and the water in it freezes on the last blades.",
+     "found": "Temperature behind the blades, sudden unbalance."
+    },
+    {
+     "id": "seal",
+     "name": "Labyrinth seal",
+     "icon": "seal",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 3000,
+     "fault": "rub",
+     "fails": "After a fast start the rotor is longer than the housing and touches the seal strips.",
+     "found": "Half orders in the spectrum, more air leaks at the shaft end."
+    },
+    {
+     "id": "journal",
+     "name": "Journal bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 5,
+     "rpm": 3000,
+     "fault": "wear",
+     "fails": "Many starts at low speed, before the oil film carries.",
+     "found": "Metal temperature, shaft position compared with the last start."
+    },
+    {
+     "id": "coupling",
+     "name": "Coupling",
+     "icon": "coupling",
+     "type": "couple",
+     "n": 12,
+     "rpm": 3000,
+     "fault": "misalign",
+     "fails": "The foundation sinks or warm pipes push the casings out of line.",
+     "found": "A strong line at twice the speed, vibration along the shaft."
+    },
+    {
+     "id": "gen",
+     "name": "Generator",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 2,
+     "rpm": 3000,
+     "fault": "electric",
+     "fails": "Daily warming and cooling loosens the winding and ages its insulation.",
+     "found": "Partial discharge, temperature of the coils, line at 100 Hz."
+    }
+   ]
+  },
+  {
    "id": "pump",
    "name": "Centrifugal pump",
    "group": "industry",

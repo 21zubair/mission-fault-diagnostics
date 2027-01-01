@@ -315,5 +315,9 @@
  "Motor housing": "Holds the coils and the magnets that carry the shaft. Cooling gas flows through it.",
  "First stage housing": "Leads the gas to the first wheel and slows it behind it, which raises the pressure.",
  "Second stage housing": "The gas comes in denser here, so wheel and passage are smaller.",
- "Electronics": "The converter feeds the motor, the controller holds the shaft in the middle and records every fault."
+ "Electronics": "The converter feeds the motor, the controller holds the shaft in the middle and records every fault.",
+ "Salt cavern": "A hollow washed out of salt, hundreds of metres below. In truth it is far larger than the whole machine hall. Salt is tight and closes small cracks by itself.",
+ "Air pipes": "Bring the air from the cavern to the heaters and turbines, and out through the roof. Dust and rust from below travel with it.",
+ "Air heaters": "Give the stored heat back to the air before each turbine. If a tube leaks, water reaches the blades.",
+ "Heat store": "A tank of hot water under pressure. It keeps the heat that the compressors made."
 }
