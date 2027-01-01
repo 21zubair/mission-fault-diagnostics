@@ -132,6 +132,10 @@ for t in read("data/path.json")["tracks"]:
     for x in t["steps"]: need(all(g in routes for g in x["go"]) and 0 <= x["r"] < len(x["a"]) and x["why"], f"path.json: {x['t']}")
 for i in read("data/results.json")["items"]: need(i["s"] and all(u.startswith("https://") for _, u in i["s"]) and i["h"] and i["k"], f"results.json: {i['t']}")
 
+mates = read("data/collab.json")
+need(len({x["id"] for x in mates["items"]}) == len(mates["items"]), "collab.json: an id stands twice")
+for x in mates["items"]: need(x["k"] in ("lab", "person", "net") and x["u"].startswith("https://") and x["topics"] and all(x[k] for k in ("n", "by", "where", "t", "ask")) and re.fullmatch(r"\d{4}-\d\d-\d\d", x["seen"]) and not re.search(r"\S@\S|\+\d{6,}", json.dumps(x)), f"collab.json: {x['id']}")
+
 made = read("data/products.json")
 need(len({p["id"] for p in made["items"]}) == len(made["items"]), "products.json: an id stands twice")
 for p in made["items"]: need(p["m"] in machine_ids and p["s"] in ("made", "test", "soon") and p["u"].startswith("http") and re.fullmatch(r"\d{4}-\d\d(-\d\d)?", p["d"]) and re.fullmatch(r"\d{4}-\d\d-\d\d", p["found"]) and all(p[k] for k in ("n", "by", "t", "w")), f"products.json: {p['id']}")

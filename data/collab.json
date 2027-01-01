@@ -1,0 +1,167 @@
+{
+ "checked": "2027-01-02",
+ "note": "Who invites research partners on the official page u. k: lab, person, net = network or partner search. topics: see TOPIC in assets/js/labs/collab.js. ask = what they are open for. who = only the leader, as named on that page. seen = day on which the invitation was last read, found and at = when it came here. No mail addresses or telephone numbers. A person only if the person invites partners on an own or official page, or asked for it.",
+ "items": [
+  {
+   "id": "ssad-pusan",
+   "k": "lab",
+   "n": "Smart System Analysis and Design Laboratory (SSAD)",
+   "by": "Pusan National University",
+   "who": "Prof. Yoojeong Noh",
+   "where": "South Korea",
+   "topics": [
+    "motor",
+    "bearing",
+    "turbine",
+    "phm",
+    "ai"
+   ],
+   "t": "Faults of electric motors and their severity, sound of air conditioners, turbo air compressors, and forecasts, much of it together with companies.",
+   "ask": "prospective students, industrial partners and visiting researchers.",
+   "u": "https://ssad.kr/",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:40:24+00:00"
+  },
+  {
+   "id": "caim-pretoria",
+   "k": "lab",
+   "n": "Centre for Asset Integrity Management (C-AIM)",
+   "by": "University of Pretoria",
+   "who": "Prof. Stephan Heyns",
+   "where": "South Africa",
+   "topics": [
+    "rotor",
+    "turbine",
+    "asset",
+    "phm"
+   ],
+   "t": "Vibration monitoring of rotating machines under changing load and speed, strength and life of power stations, mines and water works.",
+   "ask": "partners who want to look for a collaboration that serves both sides.",
+   "u": "https://www.up.ac.za/centre-for-asset-integrity-management",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:40:24+00:00"
+  },
+  {
+   "id": "vibration-usm",
+   "k": "lab",
+   "n": "The Vibration Lab",
+   "by": "Universiti Sains Malaysia",
+   "where": "Malaysia",
+   "topics": [
+    "rotor",
+    "ai"
+   ],
+   "t": "Vibration, noise and condition monitoring of machines, now joined with machine learning. The lab also runs its own conference.",
+   "ask": "collaboration with universities at home and abroad, and with industry.",
+   "u": "https://thevibrationlab.eng.usm.my/index.php",
+   "note": "We read the invitation in a search result. The page itself did not open for us.",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:40:24+00:00"
+  },
+  {
+   "id": "tribology-aut",
+   "k": "lab",
+   "n": "Tribology and Surface Engineering Laboratory",
+   "by": "Auckland University of Technology",
+   "where": "New Zealand",
+   "topics": [
+    "tribo",
+    "bearing"
+   ],
+   "t": "Friction and wear up to 800 °C, bearings of special alloys, lubricants, contact of wheel and rail.",
+   "ask": "partnerships, and researchers from outside who want to use the test equipment.",
+   "u": "https://s2m2.aut.ac.nz/our-research/tribology-and-surface-engineering-laboratory",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:40:24+00:00"
+  },
+  {
+   "id": "eu-partner-search",
+   "k": "net",
+   "n": "Partner search of the European Commission",
+   "by": "European Commission",
+   "where": "Europe and partner countries",
+   "topics": [
+    "all"
+   ],
+   "t": "Organisations that took part in European projects, by key word, country and past call. Inside an open call you see who is looking for partners.",
+   "ask": "anybody who prepares a proposal for Horizon Europe. Many countries outside Europe may join.",
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/how-to-participate/partner-search",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:40:24+00:00",
+   "note": "Described after the overview of EURAXESS. We did not open the platform itself."
+  },
+  {
+   "id": "euraxess-partnering",
+   "k": "net",
+   "n": "EURAXESS Partnering",
+   "by": "EURAXESS",
+   "where": "Worldwide",
+   "topics": [
+    "all"
+   ],
+   "t": "A register of institutes that want to be found by partners. Searching is free; an institute registers with an account.",
+   "ask": "institutes and researchers of every subject.",
+   "u": "https://euraxess.ec.europa.eu/partnering/organisations/search",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:40:24+00:00",
+   "note": "Described after the overview of EURAXESS. We did not open the platform itself."
+  },
+  {
+   "id": "msca-matchmaking",
+   "k": "net",
+   "n": "MSCA matchmaking platform",
+   "by": "Marie Skłodowska-Curie Actions",
+   "where": "Europe with partners worldwide",
+   "topics": [
+    "all"
+   ],
+   "t": "Universities, companies and supervisors publish profiles and offers to host researchers, for doctoral networks and the exchange of staff.",
+   "ask": "partners for a consortium, and supervisors who would host someone.",
+   "u": "https://msca.b2match.io/",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:40:24+00:00",
+   "note": "Described after the overview of EURAXESS. We did not open the platform itself."
+  },
+  {
+   "id": "enrich-lac",
+   "k": "net",
+   "n": "ENRICH LAC matchmaking",
+   "by": "ENRICH in Latin America and the Caribbean",
+   "where": "Latin America, the Caribbean and Europe",
+   "topics": [
+    "all"
+   ],
+   "t": "Brings together research teams, young companies and institutes from both sides of the Atlantic.",
+   "ask": "organisations from Latin America, the Caribbean and Europe.",
+   "u": "https://europe-lac.b2match.io/",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:40:24+00:00",
+   "note": "Described after the overview of EURAXESS. We did not open the platform itself."
+  },
+  {
+   "id": "cost-actions",
+   "k": "net",
+   "n": "COST Actions",
+   "by": "European Cooperation in Science and Technology",
+   "where": "Europe and partner countries",
+   "topics": [
+    "all"
+   ],
+   "t": "Research networks of four years with meetings, short research visits and training schools. They pay for meeting and travelling, not for salaries.",
+   "ask": "researchers and doctoral students who join a working group, at any time.",
+   "u": "https://www.cost.eu/?p=190722",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T20:40:24+00:00",
+   "note": "Each network has its own way to join. Look for one near your subject."
+  }
+ ]
+}

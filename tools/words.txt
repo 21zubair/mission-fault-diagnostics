@@ -118,6 +118,7 @@ autoenc
 autoencoder
 autoencoders
 autoencoding
+autoflight
 autogram
 automatica
 automaticamente
@@ -274,6 +275,7 @@ cfpn
 cfrp
 chal
 changhua
+chaotan
 chatbot
 checkbox
 chem
@@ -312,6 +314,8 @@ cogsys
 coher
 cointegration
 colab
+collab
+collaborazione
 combcase
 comp
 compchemeng
@@ -383,6 +387,7 @@ cyclostationarity
 cyclostationary
 damlaya
 dampf
+danfoss
 danneggia
 darya
 dasc
@@ -964,6 +969,7 @@ ishaft
 isie
 isinstance
 iske
+isobutane
 isocc
 isospectral
 ispsd
@@ -2117,6 +2123,7 @@ vibrodiagnostics
 vibrometer
 vibrometers
 vibs
+viettel
 visc
 viscoelastic
 vmdc
@@ -2182,6 +2189,7 @@ xlstm
 xmlns
 xref
 xueyi
+yasa
 yawt
 ybrk
 ycnt
