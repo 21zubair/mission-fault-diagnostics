@@ -1,6 +1,12 @@
 [
  {
   "d": "2027-01-02",
+  "t": "Dataset catalogue: choose data for fault diagnosis or for fault prognosis. Each has its own page too.",
+  "r": "datasets-catalogue",
+  "at": "2027-01-01T21:02:24+00:00"
+ },
+ {
+  "d": "2027-01-02",
   "t": "New machine number 102: a turbine that runs on compressed air from a salt cavern. Also new in the world list: a ship with rotor sails and a Korean rocket engine.",
   "r": "live-products",
   "at": "2027-01-01T20:42:13+00:00"

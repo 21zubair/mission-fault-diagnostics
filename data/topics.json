@@ -3602,6 +3602,20 @@
      "group": "Find data"
     },
     {
+     "id": "diagnosis",
+     "title": "For fault diagnosis",
+     "words": "fault diagnosis datasets classification fault types labels classes detection healthy faulty",
+     "related": {},
+     "group": "Find data"
+    },
+    {
+     "id": "prognosis",
+     "title": "For fault prognosis",
+     "words": "fault prognosis datasets prognostics remaining useful life run to failure degradation life test",
+     "related": {},
+     "group": "Find data"
+    },
+    {
      "id": "new",
      "title": "New datasets",
      "words": "new newest latest datasets uploaded today Zenodo Mendeley Data IEEE DataPort Figshare open data bearing gearbox motor pump",

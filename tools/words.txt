@@ -226,6 +226,7 @@ cablecar
 caes
 cagecrack
 cagewear
+caim
 calc
 calib
 calibrat
@@ -316,6 +317,9 @@ coher
 cointegration
 colab
 collab
+collabdoors
+collabjoin
+collabletter
 collaborazione
 combcase
 comp
@@ -550,6 +554,7 @@ estimat
 estogu
 eswa
 etran
+euraxess
 eurocon
 euromechsol
 evaluat
@@ -1272,6 +1277,7 @@ mrcm
 mrmr
 mroad
 mrow
+msca
 mseal
 mshaft
 msmc
@@ -1874,6 +1880,7 @@ spurgear
 sqrt
 srgb
 srigas
+ssad
 ssllab
 sslope
 ssmlab
@@ -2041,10 +2048,12 @@ transparen
 trendability
 trendable
 triangularis
+tribo
 triboelectric
 triboint
 tribologi
 tribological
+tribology
 trispect
 trispectral
 trispectrum

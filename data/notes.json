@@ -983,5 +983,11 @@
  "live-collab": [
   "Ask **one** clear question, and say what you bring.",
   "Agree on authors before the first result."
+ ],
+ "datasets-diagnosis": [
+  "Count the **parts** per fault, not the records."
+ ],
+ "datasets-prognosis": [
+  "Count the **lives**, not the files."
  ]
 }
