@@ -493,5 +493,15 @@
   "how": "A magnetic field holds and turns the wheel, so nothing touches and blood is not crushed. The pump takes blood from the heart chamber and brings it to the main artery. A cable leads through the skin to a controller and batteries outside.",
   "examples": "patients who wait for a new heart, or who live with the pump for good",
   "wiki": "Ventricular assist device"
+ },
+ "sco2": {
+  "how": "A compressor squeezes carbon dioxide that is already dense, which costs little work. Heat from a furnace, the sun or a reactor makes it expand, and it drives the turbine. Coolers bring it back, and the circle is closed.",
+  "examples": "steel plants with waste heat, test plants for solar and nuclear power",
+  "wiki": "Supercritical carbon dioxide"
+ },
+ "chiller": {
+  "how": "A motor between two wheels turns the shaft. Magnets on all sides hold it in the middle, corrected thousands of times a second. The wheels throw the gas outwards, slow it down and so raise its pressure. In the condenser it gives off its heat.",
+  "examples": "cooling of offices, hospitals, data centres",
+  "wiki": "Chiller"
  }
 }

@@ -163,7 +163,7 @@ def main(days):
     except Exception as e:
         print("The news were left as they are |", e)
         news = doc.get("news", {})
-    new = dict(updated=today.isoformat() if papers != old else doc.get("updated", today.isoformat()), papers=papers, datasets=data, calls=calls, plants=plants, craft=craft, news=news)
+    new = dict(updated=today.isoformat() if papers != old else doc.get("updated", today.isoformat()), runs=dict(sorted({**doc.get("runs", {}), today.isoformat(): datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}.items())[-60:]), papers=papers, datasets=data, calls=calls, plants=plants, craft=craft, news=news)
     if any(new[k] != doc.get(k, []) for k in ("papers", "datasets", "calls", "plants", "craft", "news")):
         FILE.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Looked at {len(found)} results since {since}. {len(fresh)} new, {len(papers)} listed.")

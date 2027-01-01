@@ -1,62 +1,86 @@
 [
  {
+  "d": "2027-01-02",
+  "t": "The bell now opens all notifications, the newest first, with day and time",
+  "r": "live-news",
+  "at": "2027-01-01T20:25:48+00:00"
+ },
+ {
+  "d": "2027-01-02",
+  "t": "New page: new machines in the world, looked up every day. The atlas now has 101 machines: a supercritical CO2 turbine and an oil-free chiller compressor are new.",
+  "r": "live-products",
+  "at": "2027-01-01T20:25:48+00:00"
+ },
+ {
   "d": "2026-12-31",
   "t": "New chapter: failure mode analysis. Theory, a worksheet with 203 failure modes of 28 parts, a stress calculation for every part in the browser, sensors against failures, and how often to check.",
-  "r": "fmea-overview"
+  "r": "fmea-overview",
+  "at": "2026-12-31T09:07:42+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "New: ablation studies, what has been studied, and how deep a parameter study should go",
-  "r": "params-ablation"
+  "r": "params-ablation",
+  "at": "2026-12-31T08:51:48+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "New: the mathematics of every step, from vectors to agents, in moving pictures",
-  "r": "maths-overview"
+  "r": "maths-overview",
+  "at": "2026-12-31T08:51:48+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "New: how results are measured, from one number to a surface, with examples from papers",
-  "r": "measures-overview"
+  "r": "measures-overview",
+  "at": "2026-12-31T08:51:48+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "The pipeline walk now has eight examples: gears, rotor, motor, pump, wind turbine, belt, piston engine and bearing",
-  "r": "flow-overview"
+  "r": "flow-overview",
+  "at": "2026-12-31T08:51:48+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "New in Research: what is new in the papers of each day, one column for each journal, side by side.",
-  "r": "research-novelty"
+  "r": "research-novelty",
+  "at": "2026-12-31T07:50:37+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "New: Walk the pipeline. A living simulation from the raw signal to the repair, where each step, kind and feature lights up and explains itself.",
-  "r": "flow-overview"
+  "r": "flow-overview",
+  "at": "2026-12-31T07:50:37+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "New: How parts are made. The history of 28 parts from the beginning until today, 18 moving pictures, what is new, and errors of the workshop in the spectrum.",
-  "r": "craft-all"
+  "r": "craft-all",
+  "at": "2026-12-31T05:51:04+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "Main page: a wheel of 28 parts. Each part opens eight ways: 3D design, function, categories, manufacturing, applications, fault diagnosis, health and life, data.",
-  "r": "intro-what"
+  "r": "intro-what",
+  "at": "2026-12-31T04:54:48+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "New in News: jobs, PhD, master and postdoc places, research funding programmes, and research that you can do online. All three pages and the news renew themselves.",
-  "r": "live-jobs"
+  "r": "live-jobs",
+  "at": "2026-12-31T05:37:14+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "New in News: webinars, tutorials, summer schools and research meetings that are still to come, in your own time and with a calendar button",
-  "r": "live-events"
+  "r": "live-events",
+  "at": "2026-12-31T03:32:09+08:00"
  },
  {
   "d": "2026-12-31",
   "t": "Choose your language at the top: menus in Chinese, Urdu, Sindhi, Arabic, Persian, Bengali, Italian and Russian, and whole pages through Google Translate",
-  "r": "intro-what"
+  "r": "intro-what",
+  "at": "2026-12-31T03:32:09+08:00"
  }
 ]

@@ -363,3 +363,28 @@ N Never take off both batteries at the same time
 - impeller | Wide gaps let the blood cells pass without damage. | tip 0.04 ; head 0.000083 1.2 0.35 1060
 - magnet | The wheel floats in the middle and needs no oil. | bal 0.05 1
 - motor | The same magnets that turn the wheel also hold it. | inv 4 ; torque 0.005
+@sco2
+E waste heat > hot CO2 > turbine > gearbox > generator
+B Fill and warm the circle above 31 °C so that no liquid forms, oil pumps on, seal gas clean and warm
+S A motor turns the compressor, heat comes in slowly, above a part of the speed the turbine carries the compressor itself, then connect to the grid
+R Path of the shaft, leakage of the gas seals, temperature in front of the compressor to a tenth of a degree
+T Take the heat away first, lower the load, let the circle cool evenly, keep the seal gas on
+N Never let much CO2 escape into a closed room: it is heavy and takes away the air to breathe
+- turbine | A few small wheels of nickel steel in gas of about 500 °C and 200 bar. | tip 0.2 ; drop 150 115 0.88
+- compressor | One milled wheel moves a gas almost as dense as water. | tip 0.14 ; hoop 0.14 7850
+- seal | Two faces slide on a gas film of a few micrometres. | bal 30 2.5
+- journal | Five pads tilt freely, so the oil cannot push the shaft around. | film 80 60 3 15 80 ; whirl
+- gear | It brings 20,000 rpm down to the speed of the generator. | mesh 25 ; torque 15000
+- gen | Four poles at 1,500 rpm make 50 hertz. | inv 4 ; torque 15000
+@chiller
+E current > converter > motor > two wheels > cooling gas
+B Cooling water flows, no liquid at the inlet, the capacitor for a power failure is charged
+S The magnets lift the shaft, the controller checks the position, then the speed rises in less than a minute
+R Current of each magnet, position of the shaft, distance to surge, number of landings so far
+T Slow down in flight, and set the shaft down only when it stands still
+N Never switch off the supply of the magnets while the shaft turns
+- wheel | Two aluminium wheels on one shaft, one behind the other. | tip 0.1 ; hoop 0.1 2700
+- magnet | Eight electromagnets pull from all sides; position sensors tell the controller where the shaft is. | bal 10 2.5
+- backup | Ceramic balls that stand still in normal work, with a play of a fraction of a millimetre to the shaft. | bpfo 0.25 ; dn 30
+- motor | Strong magnets in a sleeve, cooled by the gas itself. | inv 2 ; torque 90
+- vanes | Small blades in front of the wheel turn and give the gas a swirl. | mesh 24

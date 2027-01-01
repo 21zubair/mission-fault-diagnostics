@@ -975,5 +975,9 @@
  ],
  "fmea-exercises": [
   "Estimate first, then calculate."
+ ],
+ "live-products": [
+  "A record on paper is not yet a machine at work: look at **prototype** or **built**.",
+  "New design, no history: the first data are the most valuable."
  ]
 }

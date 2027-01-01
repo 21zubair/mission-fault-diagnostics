@@ -1,0 +1,12 @@
+/* New rotating machines in the world: data/products.json, the newest first, each with its picture from the hangar */
+(function () {
+  'use strict';
+  const el = Lab.el, esc = s => App.esc(String(s)), S = { made: 'Built and at work or for sale', test: 'Prototype or trial', soon: 'Announced' };
+  const when = d => d.length > 7 ? new Date(d + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : new Date(d + '-15T12:00:00').toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+  Lab.define('products', async host => {
+    host.classList.add('lab', 'prod'); host.innerHTML = '<p class="wait">Loading…</p>'; let P, M; try { [P, M] = await Promise.all(['products.json', 'machines.json'].map(f => fetch('data/' + f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.json(); }))); } catch { host.innerHTML = '<p class="wait">The list could not be loaded. Check the connection and open the page again.</p>'; return; }
+    if (!host.isConnected) return; const by = Object.fromEntries(M.machines.map(m => [m.id, m])), G = M.groups.filter(g => P.items.some(p => by[p.m]?.group === g.id)); let k = ''; const out = el('div', { class: 'prl' }), chips = el('div', { class: 'chips', role: 'group', 'aria-label': 'Kind of machine' });
+    const paint = () => { chips.replaceChildren(...[['', 'All'], ...G.map(g => [g.id, g.name || g.title || g.n])].map(([i, n]) => el('button', { type: 'button', 'aria-pressed': String(i === k), text: n, onclick: () => { k = i; paint(); } }))); out.innerHTML = [...P.items].filter(p => !k || by[p.m]?.group === k).sort((a, b) => b.d.localeCompare(a.d)).map(p => `<article class="pri"><a href="#machine-${p.m}" aria-label="${esc(by[p.m].name)} in the atlas"><span class="wf" style="--t:url(${new URL(`hangar/thumbs/${p.m}.webp`, location.href)})" aria-hidden="true"></span></a><h3>${esc(p.n)}</h3><div class="m">${esc(p.by)}. ${when(p.d)}. ${S[p.s]}.</div><p>${esc(p.t)}</p><p><b>What to watch:</b> ${esc(p.w)}</p><div class="m"><a href="${esc(p.u)}" rel="noopener" target="_blank">Source</a>, <a href="hangar/#${p.m}">${esc(by[p.m].name)} in 3D</a>, <a href="#manual-${p.m}">how this kind works</a></div></article>`).join(''); }; paint();
+    host.replaceChildren(chips, out, el('p', { class: 'say', text: `${P.items.length} new machines, last look on ${when(P.checked)}. The pictures show the kind of machine, not the product.` }));
+  });
+})();

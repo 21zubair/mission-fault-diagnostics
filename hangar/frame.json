@@ -306,5 +306,14 @@
  "bucketwheel:Discharge bridge": "Brings the earth to the belts of the mine.",
  "motorbike:Seat": "For rider and passenger.",
  "pumpjack:Pitman arms": "Two rods that join the crank to the beam.",
- "drill:Trigger": "The harder it is pressed, the faster the motor turns."
+ "drill:Trigger": "The harder it is pressed, the faster the motor turns.",
+ "Turbine casing": "Holds the hot gas at high pressure. It is thick, so it must be warmed slowly and evenly.",
+ "Compressor casing": "Collects the squeezed gas in a spiral. Its pressure swings first when the flow stalls.",
+ "Gas pipes": "They carry the gas. Their weight and heat may pull at the machine and bend it out of line.",
+ "Heat exchanger": "Many thin channels pass heat from one gas to the other. Dirt in them costs power.",
+ "Gearbox housing": "Holds shafts and oil in line, and passes the sound of the teeth to the sensors.",
+ "Motor housing": "Holds the coils and the magnets that carry the shaft. Cooling gas flows through it.",
+ "First stage housing": "Leads the gas to the first wheel and slows it behind it, which raises the pressure.",
+ "Second stage housing": "The gas comes in denser here, so wheel and passage are smaller.",
+ "Electronics": "The converter feeds the motor, the controller holds the shaft in the middle and records every fault."
 }

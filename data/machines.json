@@ -6301,6 +6301,99 @@
    ]
   },
   {
+   "id": "sco2",
+   "name": "Supercritical CO2 turbine",
+   "group": "energy",
+   "kg": 20000,
+   "mass": "5 to 50 t",
+   "rpm": 20000,
+   "drawn": false,
+   "intro": "It uses carbon dioxide instead of steam. Above 73 bar and 31 °C the gas is almost as dense as a liquid, so a rotor as small as a bucket drives a generator of ten megawatts.",
+   "hard": "Dense gas, high speed and a small rotor: small changes in the seals push the shaft from the side and make it whirl. Close to the critical point the density jumps, and the compressor feels it.",
+   "learn": [
+    "machines-rotor",
+    "signals-order-tracking",
+    "signals-envelope"
+   ],
+   "datasets": [
+    "mafaulda",
+    "hdu-pt500"
+   ],
+   "find": [
+    "rotor",
+    "turbine",
+    "gearbox"
+   ],
+   "parts": [
+    {
+     "id": "turbine",
+     "name": "Turbine wheels",
+     "icon": "turbine",
+     "type": "blade",
+     "n": 32,
+     "rpm": 20000,
+     "fault": "crack",
+     "fails": "Hot, dense gas bends the short blades with great force; scale from the pipes wears them.",
+     "found": "Efficiency falls at the same pressure; tip timing."
+    },
+    {
+     "id": "compressor",
+     "name": "Compressor wheel",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 14,
+     "rpm": 20000,
+     "fault": "whirl",
+     "fails": "Near the critical point density jumps and the flow stalls.",
+     "found": "Noise below the shaft speed, pressure that swings."
+    },
+    {
+     "id": "seal",
+     "name": "Dry gas seal",
+     "icon": "seal",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 20000,
+     "fault": "rub",
+     "fails": "Dirt or ice closes the gap of a few micrometres.",
+     "found": "More leakage gas, warmer faces."
+    },
+    {
+     "id": "journal",
+     "name": "Tilting-pad bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 5,
+     "rpm": 20000,
+     "fault": "wear",
+     "fails": "Too little oil, or a shaft that whirls.",
+     "found": "Shaft path from two probes, metal temperature of the pads."
+    },
+    {
+     "id": "gear",
+     "name": "Reduction gear",
+     "icon": "gear",
+     "type": "gear",
+     "n": 25,
+     "rpm": 20000,
+     "fault": "pitting",
+     "fails": "All the power passes a few teeth at high speed.",
+     "found": "Lines beside the tooth frequency, particles in the oil."
+    },
+    {
+     "id": "gen",
+     "name": "Generator",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 1500,
+     "fault": "electric",
+     "fails": "Shorted windings, heat.",
+     "found": "Current, temperature of the coils."
+    }
+   ]
+  },
+  {
    "id": "pump",
    "name": "Centrifugal pump",
    "group": "industry",
@@ -7885,6 +7978,88 @@
      "fault": "wear",
      "fails": "Knives get blunt.",
      "found": "Tails on the pellets, sound of the cut."
+    }
+   ]
+  },
+  {
+   "id": "chiller",
+   "name": "Oil-free chiller compressor",
+   "group": "industry",
+   "kg": 130,
+   "mass": "100 to 500 kg",
+   "rpm": 30000,
+   "drawn": false,
+   "intro": "It cools offices, hospitals and data centres. Its shaft floats in magnets, so the machine needs no oil at all, and two small wheels squeeze the cooling gas.",
+   "hard": "Nothing touches, so the usual bearing signals do not exist. The fault hides in the currents of the magnets and in the position of the shaft, and the controller covers it up until it cannot any more.",
+   "learn": [
+    "machines-rotor",
+    "sensors-movement",
+    "signals-fourier"
+   ],
+   "datasets": [
+    "paderborn",
+    "uoemd"
+   ],
+   "find": [
+    "magnetic bearing",
+    "compressor",
+    "PMSM"
+   ],
+   "parts": [
+    {
+     "id": "wheel",
+     "name": "Compressor wheels",
+     "icon": "impeller",
+     "type": "impeller",
+     "n": 16,
+     "rpm": 30000,
+     "fault": "whirl",
+     "fails": "Too little flow: the gas runs back (surge). Drops of liquid hit the blades.",
+     "found": "Motor current and shaft position swing together."
+    },
+    {
+     "id": "magnet",
+     "name": "Magnetic bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 8,
+     "rpm": 30000,
+     "fault": "electric",
+     "fails": "A coil, a sensor or an amplifier fails.",
+     "found": "More current for the same shaft position."
+    },
+    {
+     "id": "backup",
+     "name": "Backup bearing",
+     "icon": "ball",
+     "type": "bearing",
+     "n": 14,
+     "rpm": 30000,
+     "fault": "wear",
+     "fails": "It catches the shaft when the power fails. Every landing costs life.",
+     "found": "Count the landings; measure the play at rest."
+    },
+    {
+     "id": "motor",
+     "name": "Permanent-magnet motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 2,
+     "rpm": 30000,
+     "fault": "electric",
+     "fails": "Heat weakens the magnets, the winding ages.",
+     "found": "Current rises for the same cooling."
+    },
+    {
+     "id": "vanes",
+     "name": "Inlet guide vanes",
+     "icon": "gear",
+     "type": "gear",
+     "n": 24,
+     "rpm": 5,
+     "fault": "loose",
+     "fails": "The small drive sticks or loses its step.",
+     "found": "Cooling does not follow the command."
     }
    ]
   },

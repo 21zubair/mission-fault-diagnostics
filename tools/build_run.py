@@ -69,6 +69,7 @@ cablecar | 500 1 | Gearbox oil 5 70 | 3 | 80 in the drive room | Rope speed m/s 
 wind | 3000 3 | Gearbox oil 15 65 | 1.5 | 100 at the hub | Wind m/s 12 1 | 30
 hydro | 200000 3 | Thrust bearing 20 55 | 1 | 90 in the turbine hall | Water flow m³/s 250 1 | 25
 steam | 600000 1 | Bearing metal 40 85 | 2 | 90 at 1 m | Steam pressure bar 180 1 | 40
+sco2 | 15000 2 | Turbine gas 35 500 | 2 | 95 at 1 m | Pressure in front of the turbine bar 200 1 | 60
 gas | 250000 1 | Exhaust gas 25 610 | 2 | 95 at 1 m | Pressure ratio - 19 1.6 | 25
 nuclear | 6500 3 | Bearing water 40 65 | 2 | 95 at 1 m | Water flow t/h 22000 1 | 20
 directdrive | 6000 3 | Generator winding 15 100 | 1 | 100 at the hub | Wind m/s 12 1 | 30
@@ -80,6 +81,7 @@ genset | 2000 1 | Cooling water 40 90 | 8 | 102 at 1 m | Voltage V 400 0 | 1
 flystore | 100 1 | Motor winding 20 80 | .8 | 65 at 1 m | Stored energy kWh 25 2 | 60
 pumpjack | 22 1 | Gearbox oil 10 55 | 4 | 75 at 10 m | Oil m³/day 15 1 | 5
 pump | 45 3 | Bearing housing 25 60 | 2 | 82 at 1 m | Water flow m³/h 180 1 | 2
+chiller | 90 2.5 | Motor winding 25 95 | .5 | 70 at 1 m | Cooling kW 385 1.2 | 20
 compressor | 75 1 | Oil at the outlet 25 85 | 3 | 72 at 1 m | Air pressure bar 7.5 .3 | 3
 blower | 55 3 | Bearing housing 25 65 | 3 | 90 at 1 m | Air flow m³/h 40000 1 | 5
 motor | 15 1 | Winding 25 95 | 1.5 | 68 at 1 m | Torque Nm 97 .2 | 2
@@ -116,5 +118,5 @@ def rows():
 
 if __name__ == "__main__":
     root = Path(__file__).parent.parent; D = dict(rows()); ids = [m["id"] for m in json.loads((root / "data/machines.json").read_text())["machines"]]
-    assert list(D) == ids, set(D) ^ set(ids)
+    assert set(D) == set(ids), set(D) ^ set(ids); D = {i: D[i] for i in ids}
     (root / "data/run.json").write_text(json.dumps(D, ensure_ascii=False, separators=(",", ":")) + "\n"); print(len(D), "machines")

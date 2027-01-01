@@ -1,0 +1,10 @@
+# How to add a machine to the atlas
+
+Only for a **kind** of rotating machine that is not there yet. A new model of a kind that exists goes into `data/products.json` alone. The models are generic teaching shapes: no logos, no names, no copy of a maker's drawing. Good examples to copy from: `sco2` and `chiller`.
+
+1. `data/machines.json`: one entry behind the last of its group (`air space sea land energy industry home`): `id` (new, small letters), `name`, `group`, `kg`, `mass`, `rpm`, `"drawn": false`, `intro`, `hard`, `learn` (three pages), `datasets` (ids of `data/datasets.json`), `find`, and 4 to 7 `parts` with `id name icon type n rpm fault fails found`. Use only values of `icon`, `type` and `fault` that other machines use.
+2. `data/history.json` (year, two or three sentences) and `hangar/anatomy.json` (`how`, `examples`, `wiki` = exact title of the English article).
+3. `tools/build_run.py`: one line in ROWS. `tools/build_posts.py`: the id in the list of the operator who runs it. `tools/manual/4-more.txt`: a block `@id` with E B S R T N and one line for each part; the calculations are the names in `assets/js/manual.js`, with the numbers in the order of `in`. Work the numbers out by hand and look whether they make sense (tip speed of metal wheels mostly below 500 m/s).
+4. `hangar/more.js`: a function with the id. `m.s('Name', …)` = housing (say in `hangar/frame.json` what a piece is for, if its name is new), `m.p('part id', …)` = the working parts, every part of step 1. Building blocks are in `hangar/kit.js`. In `box(w, h, d, x, y, z, grid)` the last number is the width of the grid: about a quarter of the box.
+5. Run, in this order: `python3 tools/build_run.py`, `python3 tools/build_manual.py`, `python3 tools/build_posts.py`, `python3 tools/thumbs.py id`. The last one makes the picture and `/tmp/look-id.png`: open it. Parts must sit inside their housing, pipes must end somewhere, nothing may float.
+6. Name it on `content/live/products.md`, add the event to `data/products.json`, one line to the top of `data/changes.json` (with `at`, the time in UTC), raise VERSION in `app/sw.js`, then `python3 tools/stamp.py` and all checks.

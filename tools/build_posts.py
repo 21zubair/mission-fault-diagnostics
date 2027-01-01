@@ -168,7 +168,7 @@ F chip | rotor | Chipped propeller | overload | A notch in the blade. | It touch
 F demag | motor | One hot motor | heat | This motor gets hotter than the others and must work harder. | Worn bearing, bent shaft, weak magnets. | Feel the four motors after landing; compare their commands in the log.
 F lost | radio | Link breaks | electric | The drone does not answer. | Too far, a hill between, other transmitters. | Signal strength falls first; the drone turns back by itself.
 
-@desk Operator in the control room | rocket turbopump satellite station rover rig tbm wind hydro steam gas nuclear gearbox shuttle directdrive floating vawt tidal pump compressor blower motor conveyor paper mill kiln elevator washer hdd ct centrifuge dental openfan spacearm cablecar pelton genset flystore pumpjack rolling crusher turbomol recip cooltower extruder heatpump watch heartpump
+@desk Operator in the control room | rocket turbopump satellite station rover rig tbm wind hydro steam gas nuclear gearbox shuttle directdrive floating vawt tidal pump compressor blower motor conveyor paper mill kiln elevator washer hdd ct centrifuge dental openfan spacearm cablecar pelton genset flystore pumpjack rolling crusher turbomol recip cooltower extruder heatpump watch heartpump sco2 chiller
 T Most machines have no driver. A person presses start, sets a wish such as speed, pressure or temperature, and a small computer called a controller does the rest: it switches the drive, reads the sensors and corrects. Large plants are watched day and night from a room like this. Small ones, like a washing machine, have the same chain in a small box.
 P pilot | Operator | Starts, watches, decides when something is not as usual, and calls maintenance. | |
 P seat | Chair | Shifts are long. | |
