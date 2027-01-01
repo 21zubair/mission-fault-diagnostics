@@ -315,6 +315,8 @@ cogsys
 coher
 cointegration
 colab
+collab
+collaborazione
 combcase
 comp
 compchemeng
