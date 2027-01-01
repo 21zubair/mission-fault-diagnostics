@@ -1,6 +1,12 @@
 [
  {
   "d": "2027-01-02",
+  "t": "Open for collaboration: two laboratories for friction and wear, in Tampere (Finland) and Leeds (United Kingdom).",
+  "r": "live-collab",
+  "at": "2027-01-01T22:12:52+00:00"
+ },
+ {
+  "d": "2027-01-02",
   "t": "Dataset catalogue: choose data for fault diagnosis or for fault prognosis. Each has its own page too.",
   "r": "datasets-catalogue",
   "at": "2027-01-01T21:02:24+00:00"

@@ -37,7 +37,7 @@
     "phm"
    ],
    "t": "Vibration monitoring of rotating machines under changing load and speed, strength and life of power stations, mines and water works.",
-   "ask": "partners who want to look for a collaboration that serves both sides.",
+   "ask": "partners who look for a collaboration that serves both sides, and visiting researchers in asset management.",
    "u": "https://www.up.ac.za/centre-for-asset-integrity-management",
    "seen": "2027-01-02",
    "found": "2027-01-02",
@@ -55,8 +55,7 @@
    ],
    "t": "Vibration, noise and condition monitoring of machines, now joined with machine learning. The lab also runs its own conference.",
    "ask": "collaboration with universities at home and abroad, and with industry.",
-   "u": "https://thevibrationlab.eng.usm.my/index.php",
-   "note": "We read the invitation in a search result. The page itself did not open for us.",
+   "u": "https://thevibrationlab.eng.usm.my/",
    "seen": "2027-01-02",
    "found": "2027-01-02",
    "at": "2027-01-01T20:40:24+00:00"
@@ -77,6 +76,41 @@
    "seen": "2027-01-02",
    "found": "2027-01-02",
    "at": "2027-01-01T20:40:24+00:00"
+  },
+  {
+   "id": "tribology-tampere",
+   "k": "lab",
+   "n": "Tribology and wear testing",
+   "by": "Tampere University",
+   "where": "Finland",
+   "topics": [
+    "tribo",
+    "bearing",
+    "gear",
+    "rotor"
+   ],
+   "t": "Wear by impact, slurry and heavy abrasion, fretting, and friction in gears, bearings and joints. Also vibration monitoring of machines.",
+   "ask": "partners from outside who want to use the test equipment or need help with their samples. There is a fee.",
+   "u": "https://www.tuni.fi/en/research/tribology-and-wear-testing",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T22:12:52+00:00"
+  },
+  {
+   "id": "mechanical-leeds",
+   "k": "lab",
+   "n": "Research facilities of Mechanical Engineering",
+   "by": "University of Leeds",
+   "where": "United Kingdom",
+   "topics": [
+    "tribo"
+   ],
+   "t": "The Dowson laboratory has test rigs for lubrication, friction and wear. Other laboratories of the school are on the same page.",
+   "ask": "partners from universities and industry who want to share the facilities and the knowledge of the staff.",
+   "u": "https://eps.leeds.ac.uk/mechanical-engineering-research-innovation/doc/research-facilities-5",
+   "seen": "2027-01-02",
+   "found": "2027-01-02",
+   "at": "2027-01-01T22:12:52+00:00"
   },
   {
    "id": "eu-partner-search",
