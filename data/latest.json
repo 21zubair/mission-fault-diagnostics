@@ -1,14 +1,104 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "runs": {
   "2026-12-27": "2026-12-27T02:43:34+00:00",
   "2026-12-28": "2026-12-28T03:01:54+00:00",
   "2026-12-29": "2026-12-29T21:02:39+00:00",
   "2026-12-30": "2026-12-30T23:58:52+00:00",
   "2026-12-31": "2026-12-31T03:58:24+00:00",
-  "2027-01-01": "2027-01-01T03:59:34+00:00"
+  "2027-01-01": "2027-01-01T03:59:34+00:00",
+  "2027-01-02": "2027-01-02T03:40:08+00:00"
  },
  "papers": [
+  {
+   "title": "Stage-shared time–frequency adaptation for diffusion-based augmentation in limited-data rotating machinery fault diagnosis",
+   "authors": "H. Wang, J. Wang, S. Ai, X. Meng, B. Zhang, L. Shi",
+   "year": 2027,
+   "venue": "IEEE Sensors Journal, 1-1",
+   "url": "https://doi.org/10.1109/jsen.2026.3768283",
+   "date": "2027-01-01",
+   "source": "core",
+   "kind": "method",
+   "topics": [
+    "generative",
+    "fusion"
+   ],
+   "machines": [],
+   "found": "2027-01-02",
+   "nov": {
+    "i": [
+     "tfmap",
+     "generative"
+    ],
+    "v": 2
+   }
+  },
+  {
+   "title": "Hybrid and Simpler Models for Turbofan Remaining Useful Life Prediction and Maintenance Decisions",
+   "authors": "A. H. P. Simorangkir, A. Nugroho, M. Hanita, G. Eko Saputro",
+   "year": 2026,
+   "venue": "Journal Of Data Insights 4(2), 338-353",
+   "url": "https://doi.org/10.26714/jodi.v4i2.1341",
+   "date": "2027-01-01",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "prognostics"
+   ],
+   "machines": [
+    "aero-engine"
+   ],
+   "found": "2027-01-02",
+   "nov": {
+    "i": [
+     "rulm",
+     "maint"
+    ],
+    "g": [
+     "few"
+    ],
+    "v": 2,
+    "a": 1,
+    "d": [
+     "simulation"
+    ],
+    "c": [
+     "ablation"
+    ]
+   }
+  },
+  {
+   "title": "FedUAPC: Uncertainty-Calibrated Progressive Contrastive Federated Learning for Edge-Enabled Bearing Fault Diagnosis in Industrial IoT",
+   "authors": "L. Xiang, Q. Sun, G. Zhu, Q. Yao, A. Hu",
+   "year": 2027,
+   "venue": "IEEE Systems Journal, 1-12",
+   "url": "https://doi.org/10.1109/jsyst.2026.3766410",
+   "date": "2027-01-01",
+   "source": "journal",
+   "kind": "method",
+   "topics": [
+    "federated",
+    "deep"
+   ],
+   "machines": [
+    "bearing"
+   ],
+   "found": "2027-01-02",
+   "nov": {
+    "i": [
+     "sensor",
+     "ssl",
+     "federated",
+     "uncert"
+    ],
+    "g": [
+     "small",
+     "private",
+     "doubt"
+    ],
+    "v": 2
+   }
+  },
   {
    "title": "Fault feature extraction for rotating machinery using Bayesian-optimized convolutional sparse coding Promigram",
    "authors": "T. Liu, T. Liu, K. Noman, Z. Wei, Y. Li, Y. Hu",
@@ -31165,274 +31255,6 @@
     ],
     "r": 64.67
    }
-  },
-  {
-   "title": "Vibration signal analysis using Short-Time Fourier Transform and hierarchical convolutional neural networks for multi-level diesel engine fault diagnosis",
-   "authors": "M. A. E. Tobok, A. A. Tasfaout, M. Hendel, H. Bousbaa, I. F. Faafaa",
-   "year": 2026,
-   "venue": "Journal of the Brazilian Society of Mechanical Sciences and Engineering 48(11), 780",
-   "url": "https://doi.org/10.1007/s40430-026-06716-9",
-   "date": "2026-10-03",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "deep",
-    "signal"
-   ],
-   "machines": [],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "tfmap",
-     "cnn",
-     "deepnet"
-    ],
-    "v": 2
-   }
-  },
-  {
-   "title": "Research on Rotor Fault Identification Method Based on Multi-sensor AE Signal Fusion and SVD Orthogonal Mode Frequency Domain Fractal",
-   "authors": "F. Chen, Z. Liu, H. Hu, M. Li, X. Zhu, D. Jin, D. Liu, H. Qiu, S. Dong",
-   "year": 2026,
-   "venue": "Journal of Nondestructive Evaluation 45(4), 140",
-   "url": "https://doi.org/10.1007/s10921-026-01435-6",
-   "date": "2026-10-03",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "fusion",
-    "signal"
-   ],
-   "machines": [
-    "rotor"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "fractal",
-     "fusion"
-    ],
-    "v": 2
-   }
-  },
-  {
-   "title": "Nonlinear dynamics of herringbone gear transmission systems with coupled micro-crack and macro-pitting defects",
-   "authors": "H. Dong, H. Han, Y. j. Wang, G. h. Jin, X. y. Hou",
-   "year": 2026,
-   "venue": "Journal of the Brazilian Society of Mechanical Sciences and Engineering 48(11), 781",
-   "url": "https://doi.org/10.1007/s40430-026-06655-5",
-   "date": "2026-10-03",
-   "source": "journal",
-   "kind": "method",
-   "topics": [],
-   "machines": [
-    "gearbox"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "dynmodel"
-    ],
-    "g": [
-     "early"
-    ],
-    "v": 2
-   }
-  },
-  {
-   "title": "Lightweight Attention CNN–BiLSTM Model with Contrastive Regularization and Explainable Time–Frequency Analysis for Bearing Fault Diagnosis",
-   "authors": "S. Said, E. Aslan, Y. Özüpak",
-   "year": 2026,
-   "venue": "Computers, Materials & Continua 89(3), 89",
-   "url": "https://doi.org/10.32604/cmc.2026.085769",
-   "date": "2026-10-03",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "xai",
-    "deep"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "tfmap",
-     "attention",
-     "cnn",
-     "rnn"
-    ],
-    "g": [
-     "small",
-     "box"
-    ],
-    "v": 2
-   }
-  },
-  {
-   "title": "Interpretable Long-FIR Bi-Mamba network for noise-robust bearing fault diagnosis",
-   "authors": "D. Luo, G. Zhao",
-   "year": 2026,
-   "venue": "Measurement Science and Technology 37(42), 426101",
-   "url": "https://doi.org/10.1088/1361-6501/aeafca",
-   "date": "2026-10-03",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "xai",
-    "deep"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "mamba",
-     "xai"
-    ],
-    "g": [
-     "noise",
-     "box",
-     "load"
-    ],
-    "v": 2,
-    "a": 1,
-    "d": [
-     "CWRU bearings",
-     "Paderborn bearings"
-    ],
-    "r": 90.4
-   }
-  },
-  {
-   "title": "Fault diagnosis of engine accessory gearbox based on arbitrary shaft synchronous analysis",
-   "authors": "K. Wang, W. Zhang, L. Hong, Q. Shen, Y. Zheng, W. Feng, Y. Gu, H. Luo",
-   "year": 2026,
-   "venue": "Journal of the Brazilian Society of Mechanical Sciences and Engineering 48(11), 791",
-   "url": "https://doi.org/10.1007/s40430-026-06730-x",
-   "date": "2026-10-03",
-   "source": "journal",
-   "kind": "method",
-   "topics": [],
-   "machines": [
-    "gearbox",
-    "rotor"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "v": 2
-   }
-  },
-  {
-   "title": "Domain-adaptation fault diagnosis of mechanical transmission system based on multi-modal fusion of vibration signals and time-frequency images",
-   "authors": "H. Fan, J. Liu, J. Li",
-   "year": 2026,
-   "venue": "Engineering Applications of Artificial Intelligence 184, 116425",
-   "url": "https://doi.org/10.1016/j.engappai.2026.116425",
-   "date": "2026-10-03",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "fusion",
-    "signal"
-   ],
-   "machines": [
-    "gearbox"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "tfmap",
-     "fusion"
-    ],
-    "v": 2
-   }
-  },
-  {
-   "title": "Cross-domain semi-supervised stacked broad learning network for bearing fault diagnosis",
-   "authors": "W. Qian, Z. Ding, S. Li",
-   "year": 2026,
-   "venue": "Journal of the Brazilian Society of Mechanical Sciences and Engineering 48(11), 783",
-   "url": "https://doi.org/10.1007/s40430-026-06728-5",
-   "date": "2026-10-03",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "transfer",
-    "deep"
-   ],
-   "machines": [
-    "bearing"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "ssl",
-     "transfer",
-     "ml",
-     "deepnet"
-    ],
-    "g": [
-     "machine",
-     "nolabel"
-    ],
-    "v": 2
-   }
-  },
-  {
-   "title": "A novel infrared thermography-based gearbox fault diagnosis under small samples and different working conditions via few-shot learning",
-   "authors": "X. Mao, X. Zhuang, D. Zhou, W. Sun, A. Kumar, L. Li, J. Xiang",
-   "year": 2026,
-   "venue": "Engineering Applications of Artificial Intelligence 184, 116411",
-   "url": "https://doi.org/10.1016/j.engappai.2026.116411",
-   "date": "2026-10-03",
-   "source": "core",
-   "kind": "method",
-   "topics": [
-    "transfer"
-   ],
-   "machines": [
-    "gearbox"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "sensor",
-     "graph",
-     "meta"
-    ],
-    "g": [
-     "load",
-     "few"
-    ],
-    "v": 2
-   }
-  },
-  {
-   "title": "A novel adaptive dynamic fusion approach for aero-engine remaining useful life estimation",
-   "authors": "B. Barkia, H. Ben Ammar, F. Masmoudi",
-   "year": 2026,
-   "venue": "Journal of the Brazilian Society of Mechanical Sciences and Engineering 48(11), 788",
-   "url": "https://doi.org/10.1007/s40430-026-06732-9",
-   "date": "2026-10-03",
-   "source": "journal",
-   "kind": "method",
-   "topics": [
-    "fusion",
-    "prognostics"
-   ],
-   "machines": [
-    "aero-engine"
-   ],
-   "found": "2026-12-29",
-   "nov": {
-    "i": [
-     "rulm"
-    ],
-    "v": 2
-   }
   }
  ],
  "datasets": [
@@ -35187,6 +35009,20 @@
   ],
   "power": [
    {
+    "title": "Evaluating the added value of electrochemical impedance spectroscopy for battery state-of-health estimation: A NASA PCoE cross-cell study",
+    "authors": "M. M. Bayat, M. Şeker",
+    "venue": "International Journal of Energy Studies 11(4), 2553-2581",
+    "url": "https://doi.org/10.58559/ijes.2053006",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "Estimation of the State of Health for Lithium-Ion Batteries Based on a CNN-Transformer Model",
+    "authors": "Y. Shen, Y. Xu, G. Zou, L. Qin",
+    "venue": "ICCK Transactions on Systems Safety and Reliability 3(1), 1-9",
+    "url": "https://doi.org/10.62762/tssr.2026.513808",
+    "date": "2027-01-01"
+   },
+   {
     "title": "Lithium-ion battery state-of-health estimation using an uncertainty-aware adaptive multi-view graph neural network with temporal-frequency feature fusion",
     "authors": "S. Li, X. Gao, F. Liang, Y. Wu",
     "venue": "Journal of Energy Storage 190, 126530",
@@ -35275,6 +35111,13 @@
     "authors": "M. I. S. Nibir",
     "venue": "American Journal of Data Science and Analytics 6(10), 109-147",
     "url": "https://doi.org/10.63125/kftc5959",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Physics-informed ECM–GBRT framework for cross-battery RUL prediction and anomaly detection of second-life lithium-ion batteries",
+    "authors": "H. Saleh, A. Teke",
+    "venue": "Cukurova University Journal of Natural and Applied Sciences 5(2), 49-63",
+    "url": "https://doi.org/10.70395/cunas.1996381",
     "date": "2026-12-29"
    },
    {
@@ -35584,30 +35427,16 @@
     "venue": "Jurnal Pepadun 7(3), 308-318",
     "url": "https://doi.org/10.23960/pepadun.v7i3.390",
     "date": "2026-12-21"
-   },
-   {
-    "title": "Intelligent fault diagnosis for reliable photovoltaic energy generation using imbalance-aware multi-scale temporal attention learning",
-    "authors": "C. Jeevanantham, C. Vijayalakshmi, S. Kumar, V. Bereznychenko",
-    "venue": "Energy Exploration & Exploitation, 01445987261520007",
-    "url": "https://doi.org/10.1177/01445987261520007",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Fault Ride‐Through Control for Photovoltaic Inverters Based on System‐Level Voltage‐Frequency Coupling",
-    "authors": "Z. Lu, Y. Ge, H. Yin, C. Yang, L. Han",
-    "venue": "IET Power Electronics 19(1), e70358",
-    "url": "https://doi.org/10.1049/pel2.70358",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Failure Forensics of a 31.5 MVA Power Transformer: Cumulative Through-Fault Aging Leading to a Catastrophic Arcing Interturn Fault",
-    "authors": "B. V. Madhav, H. Ganganna, R. S. C. V. Reddy",
-    "venue": "Power Research - A Journal of CPRI 22(1), 105-118",
-    "url": "https://doi.org/10.33686/pwj.22.1.2026.105-118",
-    "date": "2026-12-21"
    }
   ],
   "chip": [
+   {
+    "title": "DaRe-Net: Dual-Axial Reconstruction-Enhanced Network for Wafer Surface Defect Detection",
+    "authors": "A. Ge, J. Huang, J. Lin",
+    "venue": "IEEE Access, 1-1",
+    "url": "https://doi.org/10.1109/access.2026.3769300",
+    "date": "2027-01-01"
+   },
    {
     "title": "A Method for Predicting the Remaining Useful Life of Electronic Components Based on TCN-BiLSTM-AUKF",
     "authors": "F. Xu, J. Cheng, X. Chu, C. Li",
@@ -36020,13 +35849,6 @@
     "venue": "Connectivity 183(5), 103-111",
     "url": "https://doi.org/10.31673/2412-9070.2026.056302",
     "date": "2026-11-13"
-   },
-   {
-    "title": "An intelligent hybrid monitoring framework for robust defect detection in solder paste printing",
-    "authors": "T. N. Tsai, J. C. Jou",
-    "venue": "Journal of Intelligent Manufacturing",
-    "url": "https://doi.org/10.1007/s10845-026-03032-w",
-    "date": "2026-11-13"
    }
   ],
   "quant": [
@@ -36357,6 +36179,13 @@
  "craft": {
   "make": [
    {
+    "title": "SPECIFICS OF GAS TURBINE BLADES FABRICATION VIA WIRE AND ELECTRON BEAM ADDITIVE MANUFACTURING (WEBAM)",
+    "authors": "A. ZYKOVA, A. AMIROV, A. CHUMAEVSKII, E. MOSKVICHEV, A. PETRAKOV, K. OSIPOVICH, A. KORSUNSKY, S. TARASOV, E. KOLUBAEV",
+    "venue": "Fizicheskaya Mezomekhanika 6",
+    "url": "https://doi.org/10.55652/1683-805x_2026_29_6_110-128",
+    "date": "2027-01-01"
+   },
+   {
     "title": "Precision reliability assessment of CNC gear grinding machines under mixed aleatory–epistemic uncertainty based on tooth profile error",
     "authors": "X. Zhang, S. Zhang, S. Du, J. Zhang",
     "venue": "Reliability Engineering & System Safety, 114149",
@@ -36662,6 +36491,51 @@
   ],
   "pv": [
    [
+    "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+    "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+    1798815600
+   ],
+   [
+    "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
+    "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/",
+    1798808400
+   ],
+   [
+    "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+    "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/",
+    1798803900
+   ],
+   [
+    "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
+    "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline/",
+    1798800300
+   ],
+   [
+    "Mexico selects 11 solar projects in second renewable energy tender",
+    "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender/",
+    1798797600
+   ],
+   [
+    "Solar Yearbook 2026: Mexico revives utility-scale PV development",
+    "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development/",
+    1798794900
+   ],
+   [
+    "Greece installs record 2.9 GW of solar in first 10 months of 2026",
+    "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/",
+    1798792200
+   ],
+   [
+    "South Korean investors buy into Australian solar park with 220 MWh BESS",
+    "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+    1798789500
+   ],
+   [
+    "Chile grid restrictions could increase renewable curtailment by 20%",
+    "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20/",
+    1798787700
+   ],
+   [
     "Italian capacity market winners detail awards ahead of Terna report",
     "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
     1798722000
@@ -36705,51 +36579,6 @@
     "Solar Yearbook 2026: Spain’s solar market hits a turning point",
     "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
     1798704000
-   ],
-   [
-    "Chinese machines behind US solar push could add 30 GW of ingot capacity",
-    "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
-    1798702200
-   ],
-   [
-    "Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage",
-    "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/",
-    1798649400
-   ],
-   [
-    "Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency",
-    "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency/",
-    1798635600
-   ],
-   [
-    "Solar carports could boost EV charging profitability through energy communities",
-    "https://www.pv-magazine.com/2026/12/30/solar-carports-could-boost-ev-charging-profitability-through-energy-communities/",
-    1798634700
-   ],
-   [
-    "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
-    "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/",
-    1798632000
-   ],
-   [
-    "Energy Shifts 2026: Silver’s 60% slump defies solar’s copper pivot",
-    "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-silvers-60-slump-defies-solars-copper-pivot/",
-    1798629300
-   ],
-   [
-    "India’s commissioned grid-scale battery storage reaches 21 GWh",
-    "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/",
-    1798628460
-   ],
-   [
-    "Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage",
-    "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/",
-    1798625700
-   ],
-   [
-    "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
-    "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks/",
-    1798622100
    ]
   ],
   "es": [
@@ -37020,6 +36849,56 @@
   ],
   "ce": [
    [
+    "Blue Ammonia Markets: Cost, Carbon and Global Trade Dynamics",
+    "https://www.chemengonline.com/blue-ammonia-markets-cost-carbon-and-global-trade-dynamics/",
+    1798782986
+   ],
+   [
+    "This biotechnology platform converts industrial CO2 into bio-based polymers and hydrocarbons",
+    "https://www.chemengonline.com/this-biotechnology-platform-converts-industrial-co2-into-bio-based-polymers-and-hydrocarbons/",
+    1798761600
+   ],
+   [
+    "Drone test flight uses fuel derived from microbial synthesis and chemical conversion",
+    "https://www.chemengonline.com/drone-test-flight-uses-fuel-derived-from-microbial-synthesis-and-chemical-conversion/",
+    1798761600
+   ],
+   [
+    "125 years of Chemical Engineering magazine",
+    "https://www.chemengonline.com/125-years-of-chemical-engineering-magazine/",
+    1798761600
+   ],
+   [
+    "Solid catalyst and process allow use of CO2 as a feedstock for surfactants and polymers",
+    "https://www.chemengonline.com/solid-catalyst-and-process-allow-use-of-co2-as-a-feedstock-for-surfactants-and-polymers/",
+    1798761600
+   ],
+   [
+    "Plant Watch: January 2027",
+    "https://www.chemengonline.com/plant-watch-january-2027/",
+    1798761600
+   ],
+   [
+    "Modified freeze-drying process makes bio-based aerogels more economical",
+    "https://www.chemengonline.com/modified-freeze-drying-process-makes-bio-based-aerogels-more-economical/",
+    1798761600
+   ],
+   [
+    "Focus On: Pumps",
+    "https://www.chemengonline.com/focus-on-pumps-13/",
+    1798761600
+   ],
+   [
+    "Facts At Your Fingertips: Solid Properties’ Impact on Pneumatic Conveying",
+    "https://www.chemengonline.com/facts-at-your-fingertips-solid-properties-impact-on-pneumatic-conveying/",
+    1798761600
+   ],
+   [
+    "Molten-salt nuclear reactor and recycling process lower costs for small modular reactors (SMRs)",
+    "https://www.chemengonline.com/molten-salt-nuclear-reactor-and-recycling-process-lower-costs-for-small-modular-reactors-smrs/",
+    1798761600
+   ],
+   [
     "Honeywell to provide biocrude upgrading technology licensing to Abundia",
     "https://www.chemengonline.com/honeywell-to-provide-biocrude-upgrading-technology-licensing-to-abundia/",
     1798640527
@@ -37058,29 +36937,14 @@
     "SunHydrogen brings all 16 hydrogen panels online at Austin pilot plant",
     "https://www.chemengonline.com/sunhydrogen-brings-all-16-hydrogen-panels-online-at-austin-pilot-plant/",
     1797953715
-   ],
-   [
-    "DuPont to acquire packaging manufacturer Nelipak",
-    "https://www.chemengonline.com/dupont-to-acquire-packaging-manufacturer-nelipak/",
-    1797953573
-   ],
-   [
-    "Triton Hydrogen opens R&D facility in the U.K.",
-    "https://www.chemengonline.com/triton-hydrogen-opens-rd-facility-in-the-u-k/",
-    1797948465
-   ],
-   [
-    "Aduro and Coperion test full-scale equipment for Netherlands waste-plastics recycling plant",
-    "https://www.chemengonline.com/aduro-and-coperion-test-full-scale-equipment-for-netherlands-waste-plastics-recycling-plant/",
-    1797870601
-   ],
-   [
-    "Evonik to source renewable hydrogen from new 5-MW electrolyzer at Rheinfelden site",
-    "https://www.chemengonline.com/evonik-to-source-renewable-hydrogen-from-new-5-mw-electrolyzer-at-rheinfelden-site/",
-    1797870328
    ]
   ],
   "ss": [
+   [
+    "The Trillion-Dollar Dead Heat in R&D Spending",
+    "https://spectrum.ieee.org/rd-spending",
+    1798812002
+   ],
    [
     "11 Engineering Milestones to Expect in 2027",
     "https://spectrum.ieee.org/engineering-milestones-in-2027",
@@ -37138,6 +37002,16 @@
    ]
   ],
   "ee": [
+   [
+    "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+    "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/",
+    1798812000
+   ],
+   [
+    "Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control",
+    "https://www.eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control/",
+    1798808400
+   ],
    [
     "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
     "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
@@ -37217,16 +37091,6 @@
     "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
     "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
     1798038835
-   ],
-   [
-    "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
-    "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
-    1798030800
-   ],
-   [
-    "Four Giants and a Wedding",
-    "https://www.eetimes.com/four-giants-and-a-wedding/",
-    1797987600
    ]
   ],
   "qi": [
@@ -37845,6 +37709,56 @@
   ],
   "sf": [
    [
+    "Southwest Airlines Flyer Praises CEO After Cold Email, But Still Faults “Lack Of Empathy\"",
+    "https://simpleflying.com/southwest-airlines-flyer-praises-ceo-cold-email-still-faults-lack-empathy/",
+    1798857603
+   ],
+   [
+    "Where Did Delta Air Lines' Boeing 747s Come From?",
+    "https://simpleflying.com/where-delta-air-lines-boeing-747s-came-from/",
+    1798855220
+   ],
+   [
+    "7 United Airlines Washington Dulles Routes With No Other DC-Area Nonstop, From Daily Toulouse To Seasonal Nice",
+    "https://simpleflying.com/7-united-airlines-washington-dulles-routes-no-other-dc-area-nonstop-daily-toulouse-seasonal-nice/",
+    1798855220
+   ],
+   [
+    "The Thunderbirds Fly F-16s Just 18 Inches Apart In Their Tightest Formation",
+    "https://simpleflying.com/thunderbirds-fly-f-16s-18-inches-apart-tightest-formation/",
+    1798851620
+   ],
+   [
+    "$230 Million: Newark Liberty’s Transformation Advances With Approval Of New Terminal B Plans",
+    "https://simpleflying.com/newark-liberty-transformation-advances-approval-new-terminal-b-plans/",
+    1798849568
+   ],
+   [
+    "In Its 38-Year History, This Airline's Flight Attendants Performed Magic Tricks Onboard: Now It Doesn't Exist",
+    "https://simpleflying.com/38-year-history-airline-flight-attendants-magic-tricks-onboard-now-doesnt-exist/",
+    1798848020
+   ],
+   [
+    "How Long Does Lufthansa Plan To Fly Passengers On The Boeing 747-8?",
+    "https://simpleflying.com/how-long-lufthansa-plan-fly-passengers-boeing-747-8/",
+    1798844420
+   ],
+   [
+    "24-Year-Old JetBlue Airbus A320 Emergency Lands Without Nose Gear In Fort Lauderdale",
+    "https://simpleflying.com/breaking-jetblue-airbus-a320-emergency-lands-without-nose-gear-in-fort-lauderdale/",
+    1798842917
+   ],
+   [
+    "Barely Time To Lie Down: American Airlines' Flat Beds On 2-Hour Boeing 777 Flights",
+    "https://simpleflying.com/barely-time-to-lie-down-american-airlines-flat-beds-on-2-hour-boeing-777-flights/",
+    1798837520
+   ],
+   [
+    "5 Carriers Keeping Out-Of-Production Boeing 727s, McDonnell Douglas MD-80s & MD-11s Flying In 2026",
+    "https://simpleflying.com/5-carriers-keeping-out-of-production-boeing-727-mcdonnell-douglas-md-80s-md-11s-flying-2026/",
+    1798837220
+   ],
+   [
     "The Rolls-Royce Engine Fix That Saves Airlines $450,000 Per Aircraft Every Year",
     "https://simpleflying.com/rolls-royce-engine-fix-saves-airlines-year/",
     1798772431
@@ -37883,56 +37797,6 @@
     "Senior Captains Earn $500,000 Because Airlines Spent The 2000s Scaring Pilots Away",
     "https://simpleflying.com/senior-captains-earn-500000-airlines-spent-2000s-scaring-pilots-away/",
     1798754421
-   ],
-   [
-    "Delta Air Lines Facing 2nd Lawsuit Over Alleged AI Surveillance Pricing",
-    "https://simpleflying.com/delta-air-lines-facing-2nd-lawsuit-over-alleged-ai-surveillance-pricing/",
-    1798753121
-   ],
-   [
-    "1 Minute Left In 2026: The Final 49 US Flights Of The Year",
-    "https://simpleflying.com/1-minute-left-in-2026-the-final-49-us-flights-of-the-year/",
-    1798751121
-   ],
-   [
-    "Which Airlines Provide Amenity Kits In Economy Class?",
-    "https://simpleflying.com/airlines-provide-amenity-kits-economy-class/",
-    1798684221
-   ],
-   [
-    "United Airlines Is Pioneering The Starlink Game Even Though It Wasn't The 1st US Carrier To Introduce It",
-    "https://simpleflying.com/united-airlines-pioneering-starlink-game-even-though-1st-us-carrier-introduce/",
-    1798678820
-   ],
-   [
-    "Over 250 Peak Daily Flights: Why Denver Is Southwest Airlines' Largest Airport",
-    "https://simpleflying.com/over-250-peak-daily-flights-why-denver-southwest-airlines-largest-airport/",
-    1798675220
-   ],
-   [
-    "US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35",
-    "https://simpleflying.com/us-navy-pilots-training-carrier-landing-f-a-18-f-35/",
-    1798671620
-   ],
-   [
-    "How Lufthansa Landed On Being The 1st To Fly The Boeing 777-9's Passenger Flight",
-    "https://simpleflying.com/how-lufthansa-landed-1st-fly-boeing-777-9-passenger-flight/",
-    1798668021
-   ],
-   [
-    "Waves On The Tarmac: SFO Airfield Floods After 1-In-500-Year Downpour In 1 Hour",
-    "https://simpleflying.com/sfo-airfield-floods-1-in-500-year-downpour-1-hour/",
-    1798666476
-   ],
-   [
-    "Cargo Airline In Deadly Miami Boeing 767 Crash Faces $65,000 Fine Over Alleged Drug Test Lapses",
-    "https://simpleflying.com/21-air-miami-boeing-767-crash-faa-fine-drug-testing/",
-    1798664697
-   ],
-   [
-    "Air Canada Launching 12 International Routes In 2027: 1st-Ever Nonstops & Launch Dates",
-    "https://simpleflying.com/air-canada-launching-12-international-routes-in-2027-1st-ever-nonstops-launch-dates/",
-    1798661121
    ]
   ],
   "at": [
@@ -38081,6 +37945,21 @@
   ],
   "fr": [
    [
+    "Flightradar24’s most tracked flights of 2026",
+    "https://www.flightradar24.com/blog/flight-tracking-news/flightradar24s-most-tracked-flights-of-2026/",
+    1798835083
+   ],
+   [
+    "AvTalk Episode 401: Our favorite conversations of 2026",
+    "https://www.flightradar24.com/blog/avtalk-podcast/avtalk-401/",
+    1798801232
+   ],
+   [
+    "Airlines that ended operations in 2026",
+    "https://www.flightradar24.com/blog/aviation-news/airlines-that-ended-operations-in-2026/",
+    1798788006
+   ],
+   [
     "Airlines that launched operations in 2026",
     "https://www.flightradar24.com/blog/aviation-news/airlines-that-launched-operations-in-2026/",
     1798760710
@@ -38223,11 +38102,6 @@
     "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
     "https://www.nasa.gov/aeronautics/first-portion-nasa-hybrid-jet-engine-project/",
     1796320800
-   ],
-   [
-    "NASA to Conduct Low-Altitude Flights Over Texas Farmland",
-    "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
-    1794935540
    ]
   ],
   "mi": [
@@ -38523,11 +38397,6 @@
     "Taking an atomic approach to silicon quantum computing",
     "https://physicsworld.com/a/taking-an-atomic-approach-to-silicon-quantum-computing/",
     1795096837
-   ],
-   [
-    "Single-molecule spin qubits can be controlled with light",
-    "https://physicsworld.com/a/single-molecule-spin-qubits-can-be-controlled-with-light/",
-    1794927643
    ]
   ],
   "pe": [
@@ -38712,6 +38581,11 @@
    ]
   ],
   "ne": [
+   [
+    "X-energy, Amazon, Vistra in 3-Way 1 GWe Nuclear Power Deal",
+    "https://neutronbytes.com/2027/01/01/x-energy-amazon-vistra-in-3-way-1-gwe-nuclear-power-deal/",
+    1798838356
+   ],
    [
     "Neutron Bytes 2026 Annual Report",
     "https://neutronbytes.com/2026/12/23/neutron-bytes-2026-annual-report/",
