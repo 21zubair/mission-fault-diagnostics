@@ -319,5 +319,9 @@
  "Salt cavern": "A hollow washed out of salt, hundreds of metres below. In truth it is far larger than the whole machine hall. Salt is tight and closes small cracks by itself.",
  "Air pipes": "Bring the air from the cavern to the heaters and turbines, and out through the roof. Dust and rust from below travel with it.",
  "Air heaters": "Give the stored heat back to the air before each turbine. If a tube leaks, water reaches the blades.",
- "Heat store": "A tank of hot water under pressure. It keeps the heat that the compressors made."
+ "Heat store": "A tank of hot water under pressure. It keeps the heat that the compressors made.",
+ "Flywheel housing": "A strong steel drum around the flywheel. Part of the air is pumped out, because air at such speed brakes and heats the steel.",
+ "Stator core": "Thin iron sheets with copper bars in slots. Here the turning magnets and the grid pull at each other, a hundred times a second.",
+ "Exciter housing": "Covers the small generator that feeds the big magnets. Dust on its diodes keeps heat in, so it stays closed.",
+ "Air cooler": "Water pipes with thin fins. The air inside goes round in a circle and leaves its heat here."
 }

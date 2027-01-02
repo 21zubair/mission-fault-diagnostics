@@ -6487,6 +6487,110 @@
    ]
   },
   {
+   "id": "syncon",
+   "name": "Synchronous condenser with flywheel",
+   "group": "energy",
+   "kg": 400000,
+   "mass": "200 to 700 t",
+   "rpm": 1500,
+   "drawn": false,
+   "intro": "It looks like a generator, but nothing drives it and it drives nothing. It simply turns in step with the grid. Its heavy flywheel holds the frequency for the first seconds after a power station fails, and its magnets hold the voltage. Grids with much wind and sun need this.",
+   "hard": "It runs day and night for months at one fixed speed, so there are few starts that show its natural frequencies. A fault in the grid hits the shaft like a hammer, and the worst damage may come from a second that nobody saw.",
+   "learn": [
+    "machines-rotor",
+    "signals-fourier",
+    "signals-order-tracking"
+   ],
+   "datasets": [
+    "mafaulda",
+    "hdu-pt500"
+   ],
+   "find": [
+    "rotor",
+    "turbomachinery",
+    "unbalance"
+   ],
+   "parts": [
+    {
+     "id": "flywheel",
+     "name": "Flywheel",
+     "icon": "flywheel",
+     "type": "rotor",
+     "n": 1,
+     "rpm": 1500,
+     "fault": "crack",
+     "fails": "A small flaw in the thick steel grows with every start and stop.",
+     "found": "Vibration once and twice per turn changes while it runs down; ultrasound when it stands still."
+    },
+    {
+     "id": "rotor",
+     "name": "Rotor with four poles",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 1500,
+     "fault": "electric",
+     "fails": "Insulation between two turns of a coil breaks. That pole stays cooler, and the rotor bends.",
+     "found": "Vibration once per turn that follows the field current and not the speed."
+    },
+    {
+     "id": "journal",
+     "name": "Journal bearing",
+     "icon": "journal",
+     "type": "journal",
+     "n": 4,
+     "rpm": 1500,
+     "fault": "wear",
+     "fails": "Dirty oil, or too many slow turns before the oil film carries.",
+     "found": "Metal temperature, place of the shaft in the bearing, temperature of the oil."
+    },
+    {
+     "id": "coupling",
+     "name": "Coupling",
+     "icon": "coupling",
+     "type": "couple",
+     "n": 12,
+     "rpm": 1500,
+     "fault": "misalign",
+     "fails": "A short circuit in the grid twists the shaft; bolts slip a little and the line is lost.",
+     "found": "A line at twice the speed, and another phase on the two sides than before."
+    },
+    {
+     "id": "fan",
+     "name": "Cooling fan",
+     "icon": "fan",
+     "type": "blade",
+     "n": 12,
+     "rpm": 1500,
+     "fault": "blade",
+     "fails": "A blade cracks at its root after years of pulsing air.",
+     "found": "A line at 12 times the speed changes, and the winding gets warmer."
+    },
+    {
+     "id": "exciter",
+     "name": "Exciter",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 8,
+     "rpm": 1500,
+     "fault": "electric",
+     "fails": "One of the turning diodes fails, so the field current is no longer smooth.",
+     "found": "Ripple in the small current that feeds the exciter."
+    },
+    {
+     "id": "starter",
+     "name": "Start motor",
+     "icon": "emotor",
+     "type": "motor",
+     "n": 4,
+     "rpm": 1500,
+     "fault": "lube",
+     "fails": "It works for some minutes and then only idles along for months, while its grease ages.",
+     "found": "High-frequency vibration of its bearings, compared from start to start."
+    }
+   ]
+  },
+  {
    "id": "pump",
    "name": "Centrifugal pump",
    "group": "industry",

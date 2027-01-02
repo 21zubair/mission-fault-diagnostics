@@ -993,7 +993,8 @@
     "heartpump",
     "sco2",
     "chiller",
-    "caes"
+    "caes",
+    "syncon"
    ],
    "name": "Operator in the control room",
    "text": "Most machines have no driver. A person presses start, sets a wish such as speed, pressure or temperature, and a small computer called a controller does the rest: it switches the drive, reads the sensors and corrects. Large plants are watched day and night from a room like this. Small ones, like a washing machine, have the same chain in a small box.",

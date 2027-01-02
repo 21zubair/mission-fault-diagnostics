@@ -103,6 +103,7 @@ asce
 ascolta
 ascoltare
 aset
+asgl
 asin
 asoc
 assi
@@ -112,6 +113,7 @@ atan
 ation
 atob
 attcalc
+attr
 auditable
 autcon
 autest
@@ -196,6 +198,7 @@ bladeloss
 blisk
 blisks
 blockchain
+bnlearn
 boashash
 bogo
 boltl
@@ -359,6 +362,7 @@ cooltower
 copm
 cordbreak
 corr
+corrcoef
 corrd
 correntropy
 corrmap
@@ -414,6 +418,7 @@ dawaran
 dayl
 dcase
 dcmu
+dcor
 ddcls
 debonding
 deburring
@@ -528,6 +533,7 @@ enconman
 endian
 endif
 endring
+enet
 enganabound
 engappai
 engfailanal
@@ -692,6 +698,7 @@ geophone
 getattr
 gfan
 gfeet
+gfisher
 gframe
 gfrp
 ghabl
@@ -699,6 +706,7 @@ ghatre
 gini
 gira
 github
+glasso
 globalsouthopportunities
 glowacz
 gnnstep
@@ -832,6 +840,7 @@ hypergraphs
 hyperparameter
 hyperparameters
 hypot
+hyppo
 hywind
 ibridi
 icarob
@@ -1010,6 +1019,7 @@ jadid
 jahiz
 jahs
 jakobrunge
+janitza
 jardine
 javma
 jcde
@@ -1075,6 +1085,7 @@ katz
 kavianpour
 kbit
 kelmarsh
+kendalltau
 kerb
 keydown
 keyways
@@ -1091,6 +1102,7 @@ kimm
 kiwisolver
 klank
 knccez
+knockpy
 knosys
 koks
 kolmogorov
@@ -1098,6 +1110,7 @@ koopman
 kori
 korun
 koshish
+kpca
 kpeters
 kriging
 krsko
@@ -1193,6 +1206,7 @@ mahalanobis
 mainbrg
 maint
 manis
+mannwhitneyu
 mano
 manoeuvre
 manoeuvres
@@ -1224,6 +1238,7 @@ mbolts
 mcfs
 mcost
 mcsa
+mealpy
 measureboard
 meca
 mech
@@ -1265,6 +1280,7 @@ mikonad
 millikelvin
 mimii
 mimo
+minepy
 minigrinders
 minimax
 minirocket
@@ -1278,7 +1294,9 @@ misure
 mkcalc
 mline
 mlpa
+mlxtend
 mmol
+mmpc
 mmshm
 modeid
 modi
@@ -1360,6 +1378,7 @@ nasa
 nasas
 navs
 ncmapss
+ncvreg
 ndteint
 nduction
 neepu
@@ -1645,6 +1664,7 @@ pyodide
 pyparsing
 pyplot
 pysindy
+pyswarms
 pytorch
 pytz
 pywt
@@ -1772,6 +1792,7 @@ saan
 sabh
 saconet
 sadm
+safs
 sagar
 salama
 salp
@@ -1812,6 +1833,9 @@ secur
 sedikit
 seglearn
 segnale
+selarena
+selbook
+selchoose
 selcuk
 selezione
 selfball
@@ -1835,6 +1859,8 @@ severities
 shao
 shap
 shapelet
+shapint
+shapiq
 shapley
 sharex
 sharma
@@ -1860,8 +1886,11 @@ siny
 sito
 situ
 sizespeed
+skfeature
+skglm
 sklearn
 skmax
+skrebate
 sktime
 slerp
 slewgear
@@ -1896,6 +1925,7 @@ sparsogram
 spatio
 spaziale
 spazio
+spearmanr
 specgram
 specread
 spect
@@ -1978,6 +2008,7 @@ synchroni
 synchrosqueez
 synchrosqueezed
 synchrosqueezing
+syncon
 syncw
 synentropy
 synergizing
@@ -2271,3 +2302,4 @@ zheng
 zhiqan
 zono
 zonotopic
+zoofs

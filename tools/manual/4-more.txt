@@ -401,3 +401,17 @@ N Never run it with cold heaters: air that expands from room temperature leaves 
 - journal | The shaft floats on oil. Below a few hundred rpm pumps must lift it. | film 400 300 150 25 300 ; whirl
 - coupling | Bolted flanges make one long shaft out of three rotors. | torque 300000 ; shear 300000 0.5 0
 - gen | Two poles at 3,000 rpm make 50 hertz. | inv 2 ; hoop 1.1 7850
+@syncon
+E grid > magnetic field > turning mass > the same way back, within the same second
+B Oil pumps on, shaft lifted on oil, cooling water flows, low pressure in the flywheel housing, nobody near the shaft
+S The start motor needs about twenty minutes to 1,500 rpm. Switch on the field, match voltage, frequency and phase, then connect to the grid
+R Vibration at each bearing, oil and winding temperature, field current. After every fault in the grid, compare with the day before
+T Disconnect, switch off the field, let it run down. This can take hours, and the oil must flow until it stands still
+N Never connect it out of phase: the grid would pull the rotor into step with one blow that can bend the shaft
+- flywheel | Three steel discs of 3 m, together 100 tonnes. A solid disc carries less than half of the stress that the formula gives for a thin ring. | tip 3 ; spin 112500 ; hoop 3 7850 ; bal 100000 2.5
+- rotor | Four magnets on one shaft. Each holds on to the turning field of the stator. | tip 2 ; inv 4
+- journal | Four bearings carry nearly 200 tonnes on a thin film of oil. | film 450 350 500 25 350 ; whirl
+- coupling | In quiet hours it carries almost nothing. If the grid loses one hertz in a second, about 55 megawatts flow through it. | torque 55000 ; shear 55000 0.4 0
+- fan | It sits on the shaft and blows the air through rotor, stator and cooler. | tip 1.9 ; cool 1800 30 1005
+- exciter | A small generator on the same shaft. Diodes turn with it and feed the big magnets without brushes. | inv 8 ; torque 600
+- starter | An electric motor that only fills the store once. Other plants use a frequency converter instead. | inv 4 ; torque 3000

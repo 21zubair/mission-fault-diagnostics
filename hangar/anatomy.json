@@ -508,5 +508,10 @@
   "how": "A motor between two wheels turns the shaft. Magnets on all sides hold it in the middle, corrected thousands of times a second. The wheels throw the gas outwards, slow it down and so raise its pressure. In the condenser it gives off its heat.",
   "examples": "cooling of offices, hospitals, data centres",
   "wiki": "Chiller"
+ },
+ "syncon": {
+  "how": "A start motor brings it to the speed of the grid, then the switch closes and the grid keeps it turning. If the frequency falls, the heavy rotor pushes power out by itself, without any computer. More field current lifts the voltage, less lowers it. It loses one or two percent of its rating as heat.",
+  "examples": "Moneypoint in Ireland, South Australia, Scotland, Italy",
+  "wiki": "Synchronous_condenser"
  }
 }

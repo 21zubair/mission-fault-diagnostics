@@ -3,6 +3,32 @@
  "note": "New rotating machines in the world. Read from the page under u; figures are those of the maker. m = machine of the hangar that shows how this kind works. s: made = built and at work or for sale, test = prototype or trial, soon = announced. d = day of the event, found = day on which it came here. w = what an engineer would watch, our own thought. at = that day with the time (UTC), for the bell.",
  "items": [
   {
+   "id": "shanghai-25mw",
+   "n": "Wind turbine of the 25 MW class for the sea",
+   "by": "Shanghai Electric Wind Power, China",
+   "m": "wind",
+   "s": "test",
+   "d": "2026-12-29",
+   "t": "The first one is built, in a factory in Shantou. Its power can be set between 22 and 25 MW. Next it shall be connected to the grid at a test base on the coast of Guangdong, before series production.",
+   "w": "A test base on land is the best place to learn: put in more sensors than a series machine will have, and keep the first healthy weeks as the reference.",
+   "u": "https://www.offshorewind.biz/2026/12/29/shanghai-electric-finishes-production-of-its-first-25-mw-offshore-wind-turbine",
+   "found": "2027-01-02",
+   "at": "2027-01-02T05:14:15+00:00"
+  },
+  {
+   "id": "spirit-of-toulouse",
+   "n": "Spirit of Toulouse, cargo ship with six rotor sails",
+   "by": "Wuchang Shipbuilding for LD Armateurs; sails by Norsepower",
+   "m": "rotorship",
+   "s": "made",
+   "d": "2026-12-04",
+   "t": "A ship of about 169 m that will carry aircraft parts over the Atlantic for Airbus. Six turning cylinders, each 35 m by 5 m, help two-fuel engines for methanol or diesel. The report gives 15 to 20 percent less engine power in the best sea conditions.",
+   "w": "Six equal rotors in the same wind: compare their motor power and vibration. Salt water and the rolling of the ship load the bearings at the foot of each one.",
+   "u": "https://www.marineinsight.com/china-delivers-ro-ro-ship-six-rotor-sails-china-ro-ro-ship-six-rotor-sails-airbu/",
+   "found": "2027-01-02",
+   "at": "2027-01-02T05:14:15+00:00"
+  },
+  {
    "id": "mol-harmony-winds",
    "n": "Harmony Winds, bulk carrier with sails",
    "by": "Oshima Shipbuilding for MOL, Japan",

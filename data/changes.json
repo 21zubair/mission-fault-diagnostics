@@ -1,6 +1,12 @@
 [
  {
   "d": "2027-01-02",
+  "t": "New machine number 103: a synchronous condenser, a heavy flywheel that keeps the grid steady. Also new in the world list: a 25 MW wind turbine and a ship with six rotor sails.",
+  "r": "live-products",
+  "at": "2027-01-02T05:14:15+00:00"
+ },
+ {
+  "d": "2027-01-02",
   "t": "New part: feature selection. 64 methods with formula, steps, traps and sources, and a table on which 45 of them choose before your eyes.",
   "r": "select-overview",
   "at": "2027-01-02T01:13:22+00:00"
