@@ -2,7 +2,7 @@
 
 Fresh numbers each time. Do them with paper first.
 
-[lab:solved set=maths]
+[lab:calc kind=maths]
 
 ## Think
 

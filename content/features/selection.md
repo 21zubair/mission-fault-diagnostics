@@ -49,3 +49,7 @@ $$ \text{PCA: }\max_{\|v\|=1}v^\top\Sigma v,\qquad \text{LDA: }\max_v\frac{v^\to
 ## The mistake to avoid
 
 Choose features with the **training data only**, inside each fold of the cross-validation. If you rank features on all data first, the test set has already helped to choose them, and the result is too good. This happens often, because the ranking feels like preparation and not like learning.
+
+## All methods
+
+This page shows six. The part [feature selection](#select-overview) explains 64 methods and lets 45 of them choose from the same table.

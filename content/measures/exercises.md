@@ -2,7 +2,7 @@
 
 Fresh numbers each time. Calculate by hand first, then open the steps.
 
-[lab:solved set=measures]
+[lab:calc kind=measures]
 
 ## Think
 

@@ -67,6 +67,7 @@
     "flow",
     "signals",
     "features",
+    "select",
     "learning",
     "measures",
     "params",
@@ -2248,6 +2249,98 @@
     }
    ],
    "icon": "features-map"
+  },
+  {
+   "id": "select",
+   "title": "Feature selection",
+   "icon": "flow-select",
+   "blurb": "Which numbers stay, and how to choose them without fooling yourself: 64 methods, explained and compared.",
+   "topics": [
+    {
+     "id": "overview",
+     "title": "Feature selection at a glance",
+     "words": "feature selection overview families filter wrapper embedded hybrid causal map methods",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "live",
+     "title": "All methods, one table",
+     "words": "compare feature selection methods live run test table choose",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "choose",
+     "title": "Which method for me?",
+     "words": "choose feature selection method recommendation few samples many features",
+     "related": {},
+     "group": "Start here"
+    },
+    {
+     "id": "filter",
+     "title": "Filters",
+     "words": "filter methods variance pearson spearman kendall fisher anova welch kruskal chi-square mutual information gain ratio gini distance correlation hsic mic relieff surf laplacian spec mcfs udfs",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "sets",
+     "title": "Filters for sets",
+     "words": "mrmr cfs fcbf cmim jmi disr redundancy joint mutual information subset",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "wrapper",
+     "title": "Wrappers",
+     "words": "wrapper exhaustive branch and bound forward backward floating plus-l minus-r rfe rfecv boruta vita genetic algorithm particle swarm grey wolf whale ant colony simulated annealing tabu",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "embedded",
+     "title": "Embedded methods",
+     "words": "lasso elastic net group lasso adaptive lasso scad mcp tree importance permutation shap l1 svm ard concrete autoencoder gumbel integrated gradients deeplift",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "hybrid",
+     "title": "Hybrid and ensembles",
+     "words": "hybrid filter then wrapper ensemble selection borda reciprocal rank fusion two stage",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "control",
+     "title": "Luck, control and causes",
+     "words": "stability selection knockoffs false discovery rate benjamini hochberg bonferroni markov blanket iamb hiton invariant causal prediction shapley interaction",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "axes",
+     "title": "Selection or new axes?",
+     "words": "dimensionality reduction pca svd kernel pca lda ica nmf t-sne umap isomap lle autoencoder feature extraction",
+     "related": {},
+     "group": "The methods"
+    },
+    {
+     "id": "honest",
+     "title": "Choose without cheating",
+     "words": "leakage nested cross-validation selection bias recordings group split report",
+     "related": {},
+     "group": "Do it well"
+    },
+    {
+     "id": "exercises",
+     "title": "Exercises",
+     "words": "exercises feature selection fisher score cfs merit soft threshold borda",
+     "related": {},
+     "group": "Do it well"
+    }
+   ]
   },
   {
    "id": "learning",

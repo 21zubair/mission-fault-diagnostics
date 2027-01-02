@@ -1,0 +1,1988 @@
+{
+"families": [
+[
+"filter",
+"Filters",
+"Each feature gets a mark, without a classifier."
+],
+[
+"sets",
+"Filters for sets",
+"They look at what is already chosen."
+],
+[
+"wrapper",
+"Wrappers",
+"The classifier itself is the judge."
+],
+[
+"embedded",
+"Embedded",
+"The choice happens during training, or is read from the finished model."
+],
+[
+"hybrid",
+"Hybrid",
+"Several steps, or several opinions."
+],
+[
+"control",
+"Control and causes",
+"How much of it is luck, and what is a cause?"
+],
+[
+"axes",
+"New axes",
+"Not a selection: features are mixed into new ones."
+]
+],
+"items": [
+{
+"id": "variance",
+"n": "Variance threshold",
+"f": "filter",
+"g": "Without labels, alone",
+"l": "n",
+"s": 1,
+"c": 1,
+"r": [
+"Guyon and Elisseeff",
+2003,
+"https://jmlr.org/papers/v3/guyon03a.html"
+],
+"run": "variance",
+"p": "sklearn.feature_selection.VarianceThreshold",
+"q": "A number that never changes cannot say anything.",
+"m": [
+"\\mathrm{Var}(x_j)=\\frac1n\\sum_{i=1}^n(x_{ij}-\\bar x_j)^2\\;>\\;\\tau",
+"x_ij: feature j in window i; τ: the limit"
+],
+"h": [
+"Calculate the variance of each column.",
+"Drop the columns below a small limit."
+],
+"y": "Finding stuck sensors and empty columns before anything else.",
+"t": "Variance depends on the unit. The same signal in millivolts has a million times the variance. Use it to throw out constants, never to rank."
+},
+{
+"id": "pearson",
+"n": "Pearson correlation",
+"f": "filter",
+"g": "Correlation with a number",
+"l": "b",
+"s": 1,
+"c": 1,
+"r": [
+"Guyon and Elisseeff",
+2003,
+"https://jmlr.org/papers/v3/guyon03a.html"
+],
+"run": "pearson",
+"p": "numpy.corrcoef, sklearn.feature_selection.r_regression",
+"q": "Do the feature and the target rise along a straight line?",
+"m": [
+"r_j=\\frac{\\sum_i(x_{ij}-\\bar x_j)(y_i-\\bar y)}{\\sqrt{\\sum_i(x_{ij}-\\bar x_j)^2\\,\\sum_i(y_i-\\bar y)^2}}",
+"r = ±1: a perfect line; r = 0: no straight relation"
+],
+"h": [
+"Correlate each feature with the target, for example with crack length.",
+"Rank by |r|. For twins: correlate the features with each other and keep one of each pair above about 0.9."
+],
+"y": "Regression on wear or remaining life, and finding twins.",
+"t": "It sees only straight lines, and one wild value can make or destroy it. With three or more fault classes the class numbers 1, 2, 3 have no order, so r means nothing there."
+},
+{
+"id": "spearman",
+"n": "Spearman rank correlation",
+"f": "filter",
+"g": "Correlation with a number",
+"l": "b",
+"s": 1,
+"c": 1,
+"r": [
+"Spearman",
+1904,
+"https://doi.org/10.2307/1412159"
+],
+"run": "spearman",
+"p": "scipy.stats.spearmanr",
+"q": "Pearson on the ranks: does one rise whenever the other rises?",
+"m": [
+"\\rho_j=r\\big(\\mathrm{rank}(x_j),\\,\\mathrm{rank}(y)\\big)",
+"rank: 1 for the smallest value, n for the largest"
+],
+"h": [
+"Replace every value by its rank.",
+"Calculate the Pearson correlation of the ranks."
+],
+"y": "Health indicators that always grow with damage, but not in a straight line.",
+"t": "It needs an order in the target: crack length or time, not the names of faults. It misses curves that go up and down again."
+},
+{
+"id": "kendall",
+"n": "Kendall rank correlation",
+"f": "filter",
+"g": "Correlation with a number",
+"l": "b",
+"s": 1,
+"c": 1,
+"r": [
+"Kendall",
+1938,
+"https://doi.org/10.1093/biomet/30.1-2.81"
+],
+"run": "kendall",
+"p": "scipy.stats.kendalltau",
+"q": "Take two windows. Do both numbers agree on which one is larger?",
+"m": [
+"\\tau_b=\\frac{C-D}{\\sqrt{(n_0-n_x)(n_0-n_y)}}",
+"C, D: pairs that agree and disagree; n_0: all pairs; n_x, n_y: ties"
+],
+"h": [
+"Look at every pair of windows.",
+"Count the pairs in the same order and those in the opposite order."
+],
+"y": "Small samples, and targets with many equal values.",
+"t": "As for Spearman: an order is needed. It is slower for very long tables."
+},
+{
+"id": "fisher",
+"n": "Fisher score",
+"f": "filter",
+"g": "Difference between classes",
+"l": "y",
+"s": 1,
+"c": 1,
+"r": [
+"Fisher",
+1936,
+"https://doi.org/10.1111/j.1469-1809.1936.tb02137.x"
+],
+"run": "fisher",
+"p": "skfeature: fisher_score",
+"q": "How far apart are the classes, compared with their width?",
+"m": [
+"F_j=\\frac{\\sum_c n_c(\\mu_{cj}-\\mu_j)^2}{\\sum_c n_c\\,\\sigma_{cj}^2}",
+"μ_cj, σ_cj: mean and scatter of feature j in class c; n_c: windows in class c"
+],
+"h": [
+"Mean and scatter of the feature in each class.",
+"Divide the distance between the means by the scatter inside."
+],
+"y": "A first look at a large table. Fast and easy to explain.",
+"t": "It gives twins the same high mark, and a feature with equal means gets zero even if its curve tells everything."
+},
+{
+"id": "gfisher",
+"n": "Generalized Fisher score",
+"f": "filter",
+"g": "Difference between classes",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Gu et al.",
+2011,
+"https://arxiv.org/abs/1202.3725"
+],
+"p": "no standard package; see the paper",
+"q": "Choose the whole set at once, so that together it separates the classes.",
+"m": [
+"\\max_{p\\in\\{0,1\\}^d,\\;\\mathbf 1^\\top p=m}\\mathrm{tr}\\Big[\\big(\\mathrm{diag}(p)\\,\\tilde S_t\\,\\mathrm{diag}(p)+\\gamma I\\big)^{-1}\\mathrm{diag}(p)\\,\\tilde S_b\\,\\mathrm{diag}(p)\\Big]",
+"p_j = 1: feature j is in; m: how many; S_b, S_t: scatter between classes and total"
+],
+"h": [
+"Write the choice as a list of zeros and ones.",
+"Relax this hard problem to a smooth one and solve it step by step."
+],
+"y": "Tables with many twins, where single Fisher marks repeat themselves.",
+"t": "It is an approximation of a hard problem, and the number m must be chosen."
+},
+{
+"id": "anova",
+"n": "ANOVA F-test",
+"f": "filter",
+"g": "Difference between classes",
+"l": "y",
+"s": 1,
+"c": 1,
+"r": [
+"Fisher",
+1936,
+"https://doi.org/10.1111/j.1469-1809.1936.tb02137.x"
+],
+"run": "fisher",
+"p": "sklearn.feature_selection.f_classif, f_regression",
+"q": "The Fisher score with a probability attached.",
+"m": [
+"F_j=\\frac{\\sum_c n_c(\\mu_{cj}-\\mu_j)^2/(K-1)}{\\sum_c\\sum_{i\\in c}(x_{ij}-\\mu_{cj})^2/(n-K)}",
+"K: number of classes; n: number of windows"
+],
+"h": [
+"Calculate F.",
+"Read from the F distribution how often chance alone gives such a value."
+],
+"y": "Several fault classes at once, with a p-value.",
+"t": "It ranks exactly like the Fisher score: only a factor differs. The p-value assumes independent windows. Overlapping windows of one recording are not independent, so it comes out far too small."
+},
+{
+"id": "welch",
+"n": "Welch's t-test",
+"f": "filter",
+"g": "Difference between classes",
+"l": "y",
+"s": 1,
+"c": 1,
+"r": [
+"Welch",
+1947,
+"https://doi.org/10.1093/biomet/34.1-2.28"
+],
+"run": "welch",
+"p": "scipy.stats.ttest_ind(equal_var=False)",
+"q": "Two means compared, each with its own scatter.",
+"m": [
+"t_j=\\frac{\\mu_{1j}-\\mu_{2j}}{\\sqrt{s_{1j}^2/n_1+s_{2j}^2/n_2}}",
+"s: standard deviation in the class; n: windows in the class"
+],
+"h": [
+"Calculate t for each feature.",
+"Take the p-value with the degrees of freedom of Welch."
+],
+"y": "Healthy against one fault. Damaged machines usually scatter more, and this test allows it.",
+"t": "Two classes only. For more, use the Welch form of ANOVA. With hundreds of features the p-values need a correction."
+},
+{
+"id": "kruskal",
+"n": "Kruskal–Wallis and Mann–Whitney",
+"f": "filter",
+"g": "Difference between classes",
+"l": "y",
+"s": 1,
+"c": 1,
+"r": [
+"Kruskal and Wallis",
+1952,
+"https://doi.org/10.1080/01621459.1952.10483441"
+],
+"run": "kruskal",
+"p": "scipy.stats.kruskal, mannwhitneyu",
+"q": "The same question, asked of the ranks.",
+"m": [
+"H_j=\\frac{12}{n(n+1)}\\sum_c\\frac{R_{cj}^2}{n_c}-3(n+1)",
+"R_cj: sum of the ranks of class c; Mann–Whitney is the case of two classes"
+],
+"h": [
+"Put all windows in order and give ranks.",
+"Compare the sums of the ranks of the classes."
+],
+"y": "Kurtosis, crest factor and other features with wild values.",
+"t": "It answers whether one class tends to be larger. Two classes with the same middle and another width look equal to it."
+},
+{
+"id": "chi",
+"n": "Chi-square test",
+"f": "filter",
+"g": "Difference between classes",
+"l": "y",
+"s": 1,
+"c": 1,
+"r": [
+"Guyon and Elisseeff",
+2003,
+"https://jmlr.org/papers/v3/guyon03a.html"
+],
+"run": "chi",
+"p": "scipy.stats.chi2_contingency; sklearn.feature_selection.chi2",
+"q": "Do the classes fill the bins differently from what chance would give?",
+"m": [
+"\\chi^2_j=\\sum_{b,c}\\frac{(O_{bc}-E_{bc})^2}{E_{bc}},\\qquad E_{bc}=\\frac{n_b\\,n_c}{n}",
+"O: windows counted in bin b and class c; E: expected without any relation"
+],
+"h": [
+"Cut the feature into bins, or use a feature that is a count.",
+"Compare the table of counts with the expected one."
+],
+"y": "Counts and categories: alarm codes, maintenance notes, oil particles per size.",
+"t": "The function chi2 of scikit-learn does not build bins. It adds up the values themselves, so it needs counts. On RMS in another unit it gives another answer."
+},
+{
+"id": "mi",
+"n": "Mutual information, information gain",
+"f": "filter",
+"g": "Information",
+"l": "y",
+"s": 1,
+"c": 2,
+"r": [
+"Battiti",
+1994,
+"https://doi.org/10.1109/72.298224"
+],
+"run": "mi",
+"p": "sklearn.feature_selection.mutual_info_classif",
+"q": "How much does the feature reduce our doubt about the fault?",
+"m": [
+"I(X_j;Y)=\\sum_{x,y}p(x,y)\\log_2\\frac{p(x,y)}{p(x)\\,p(y)}=H(Y)-H(Y\\mid X_j)",
+"H: entropy, the doubt in bits"
+],
+"h": [
+"Estimate how often each value meets each class, with bins or nearest neighbours.",
+"Add up the formula."
+],
+"y": "Curved relations of any form, also when the means are equal.",
+"t": "The result depends on the bins and the number of windows. Small samples give values above zero even for noise."
+},
+{
+"id": "gain",
+"n": "Gain ratio",
+"f": "filter",
+"g": "Information",
+"l": "y",
+"s": 1,
+"c": 2,
+"r": [
+"Quinlan",
+1986,
+"https://doi.org/10.1007/bf00116251"
+],
+"run": "gain",
+"p": "Weka: GainRatioAttributeEval",
+"q": "Information gain, divided by the effort of asking.",
+"m": [
+"GR_j=\\frac{I(X_j;Y)}{H(X_j)}",
+"H(X_j): entropy of the feature itself"
+],
+"h": [
+"Calculate the information gain.",
+"Divide it by the entropy of the feature."
+],
+"y": "Categories with very different numbers of values, such as machine number against shift.",
+"t": "A feature that is nearly constant has a tiny entropy and can then get a mark that is too high."
+},
+{
+"id": "su",
+"n": "Symmetrical uncertainty",
+"f": "filter",
+"g": "Information",
+"l": "y",
+"s": 1,
+"c": 2,
+"r": [
+"Yu and Liu",
+2004,
+"https://jmlr.org/papers/v5/yu04a.html"
+],
+"run": "su",
+"p": "skfeature: su_calculation",
+"q": "Information gain on a scale from 0 to 1.",
+"m": [
+"SU(X,Y)=\\frac{2\\,I(X;Y)}{H(X)+H(Y)}",
+"0: independent; 1: each tells the other completely"
+],
+"h": [
+"Entropy of both.",
+"Twice the shared information, divided by the sum."
+],
+"y": "Comparing features fairly, and as the ruler inside CFS and FCBF.",
+"t": "It works on bins or categories, so continuous features must be cut first."
+},
+{
+"id": "gini",
+"n": "Gini index as a filter",
+"f": "filter",
+"g": "Information",
+"l": "y",
+"s": 1,
+"c": 1,
+"r": [
+"Breiman",
+2001,
+"https://doi.org/10.1023/a:1010933404324"
+],
+"run": "gini",
+"p": "skfeature: gini_index",
+"q": "If the feature sorts the windows, how pure are the heaps?",
+"m": [
+"\\Delta G_j=G(Y)-\\sum_b\\frac{n_b}{n}G(Y\\mid b),\\qquad G=1-\\sum_c p_c^2",
+"p_c: share of class c in the heap; b: bin"
+],
+"h": [
+"Sort the windows into heaps by the feature.",
+"Measure how much purer the heaps are than the whole."
+],
+"y": "A quick mark that matches what a decision tree will do later.",
+"t": "Features with many different values look better than they are."
+},
+{
+"id": "dcor",
+"n": "Distance correlation",
+"f": "filter",
+"g": "Any kind of dependence",
+"l": "b",
+"s": 1,
+"c": 3,
+"r": [
+"Székely et al.",
+2007,
+"https://doi.org/10.1214/009053607000000505"
+],
+"run": "dcor",
+"p": "dcor.distance_correlation",
+"q": "Windows that are far apart in the feature: are they also far apart in the target?",
+"m": [
+"\\mathrm{dCor}^2(X,Y)=\\frac{\\mathrm{dCov}^2(X,Y)}{\\sqrt{\\mathrm{dVar}^2(X)\\,\\mathrm{dVar}^2(Y)}}",
+"dCov: mean product of the two centred tables of distances"
+],
+"h": [
+"Table of distances between all windows, for feature and target.",
+"Centre both tables, multiply, take the mean."
+],
+"y": "Curved relations without bins. It is zero only for true independence.",
+"t": "Time and memory grow with the square of the number of windows. In a finite sample noise does not give exactly zero."
+},
+{
+"id": "hsic",
+"n": "HSIC, kernel independence",
+"f": "filter",
+"g": "Any kind of dependence",
+"l": "b",
+"s": 1,
+"c": 3,
+"r": [
+"Gretton et al.",
+2005,
+"https://doi.org/10.1007/11564089_7"
+],
+"run": "hsic",
+"p": "hyppo.independence.Hsic",
+"q": "The same idea with kernels: are windows that look alike in the feature also alike in the class?",
+"m": [
+"\\mathrm{HSIC}=\\frac{1}{n^2}\\,\\mathrm{tr}(K H L H),\\qquad H=I-\\tfrac1n\\mathbf 1\\mathbf 1^\\top",
+"K, L: similarity of all pairs in feature and target"
+],
+"h": [
+"Choose a kernel, often a bell curve, for the feature and for the target.",
+"Calculate both tables of similarity, centre them, compare them."
+],
+"y": "Targets that are not numbers: classes, curves, whole spectra.",
+"t": "The width of the kernel decides what is seen. The value has no fixed upper end, so compare only with the same kernels."
+},
+{
+"id": "mic",
+"n": "Maximal information coefficient",
+"f": "filter",
+"g": "Any kind of dependence",
+"l": "b",
+"s": 1,
+"c": 3,
+"r": [
+"Reshef et al.",
+2011,
+"https://doi.org/10.1126/science.1205438"
+],
+"p": "minepy.MINE",
+"q": "Try many grids and keep the one that shows the relation best.",
+"m": [
+"\\mathrm{MIC}=\\max_{a\\,b<B(n)}\\frac{\\max_{\\text{grids }a\\times b}I}{\\log_2\\min(a,b)}",
+"a, b: columns and rows of the grid; B(n): limit that grows with the sample"
+],
+"h": [
+"Lay grids of many sizes over the scatter plot.",
+"Normalise the information of each and keep the largest."
+],
+"y": "Exploring, when nobody knows which form the relation has.",
+"t": "Its promise to treat all forms of relation equally was questioned by Kinney and Atwal (2014), who found plain mutual information the better choice. It is slow."
+},
+{
+"id": "relief",
+"n": "Relief, ReliefF, RReliefF",
+"f": "filter",
+"g": "Neighbours",
+"l": "y",
+"s": 2,
+"c": 3,
+"r": [
+"Robnik-Šikonja and Kononenko",
+2003,
+"https://doi.org/10.1023/a:1025667309714"
+],
+"run": "relief",
+"p": "skrebate.ReliefF",
+"q": "A good feature differs between near windows of different classes, and agrees between near windows of the same class.",
+"m": [
+"W_j\\leftarrow W_j-\\frac{|x_j-\\text{hit}_j|}{n\\,k}+\\sum_{c\\ne y}\\frac{P(c)}{1-P(y)}\\,\\frac{|x_j-\\text{miss}_{c,j}|}{n\\,k}",
+"hit, miss: neighbours of the same and of another class; k: how many; P: share of a class"
+],
+"h": [
+"Take a window.",
+"Find its nearest neighbours in the same class and in the other classes.",
+"Lower the mark for a difference to a hit, raise it for a difference to a miss.",
+"Repeat for all windows. RReliefF does the same for a number as target."
+],
+"y": "Features that only work together. In our test table it finds the two phases, which no single mark can see.",
+"t": "Twins all get high marks. Many useless features spoil the distances, so throw out the worst in rounds. Scale the features first."
+},
+{
+"id": "surf",
+"n": "SURF and MultiSURF",
+"f": "filter",
+"g": "Neighbours",
+"l": "y",
+"s": 2,
+"c": 3,
+"r": [
+"Urbanowicz et al.",
+2018,
+"https://doi.org/10.1016/j.jbi.2018.07.014"
+],
+"p": "skrebate.SURF, skrebate.MultiSURF",
+"q": "ReliefF without the question how many neighbours.",
+"m": [
+"N_i=\\{\\,q:\\ d(i,q)<T_i-\\tfrac12\\sigma_i\\,\\}",
+"T_i, σ_i: mean and scatter of the distances from window i (MultiSURF)"
+],
+"h": [
+"Measure the distances from each window to all others.",
+"Everybody nearer than the limit counts as a neighbour.",
+"Then hits and misses as in ReliefF."
+],
+"y": "No number k to choose. Classes of uneven density.",
+"t": "All distances are needed: slow above some ten thousand windows."
+},
+{
+"id": "laplacian",
+"n": "Laplacian score",
+"f": "filter",
+"g": "Without labels, by neighbourhood",
+"l": "n",
+"s": 2,
+"c": 3,
+"r": [
+"He et al.",
+2005,
+"https://papers.nips.cc/paper/2909-laplacian-score-for-feature-selection"
+],
+"run": "laplace",
+"p": "skfeature: lap_score",
+"q": "A good feature changes little between windows that are neighbours.",
+"m": [
+"L_j=\\frac{\\tilde f_j^\\top L\\,\\tilde f_j}{\\tilde f_j^\\top D\\,\\tilde f_j}",
+"L = D − S: graph of the neighbours; f: the centred feature; small is good"
+],
+"h": [
+"Connect each window with its nearest neighbours.",
+"Measure how much each feature jumps along the connections, divided by its variance."
+],
+"y": "Much data without labels, such as years of a wind turbine in service.",
+"t": "Here a small value is good. It follows the strongest structure in the data, which may be the load and not the fault."
+},
+{
+"id": "spec",
+"n": "SPEC, spectral selection",
+"f": "filter",
+"g": "Without labels, by neighbourhood",
+"l": "b",
+"s": 2,
+"c": 3,
+"r": [
+"Zhao and Liu",
+2007,
+"https://doi.org/10.1145/1273496.1273641"
+],
+"p": "skfeature: SPEC",
+"q": "One family for many scores: how smooth is the feature on a graph of similarity?",
+"m": [
+"\\varphi_j=\\hat f_j^\\top\\,\\gamma(\\mathcal L)\\,\\hat f_j",
+"𝓛: normalised graph; γ: a function that weighs its frequencies"
+],
+"h": [
+"Build the graph from neighbours, or from labels if there are any.",
+"Measure the smoothness of each feature on it."
+],
+"y": "Seeing that Laplacian score, Fisher score and ReliefF are relatives.",
+"t": "The choice of graph and of γ decides the answer. Twins are not removed."
+},
+{
+"id": "mcfs",
+"n": "MCFS, multi-cluster selection",
+"f": "filter",
+"g": "Without labels, by neighbourhood",
+"l": "n",
+"s": 3,
+"c": 3,
+"r": [
+"Cai et al.",
+2010,
+"https://doi.org/10.1145/1835804.1835848"
+],
+"p": "skfeature: MCFS",
+"q": "First find the groups, then ask which features draw them.",
+"m": [
+"\\min_{a_k}\\|y_k-X a_k\\|^2+\\beta\\|a_k\\|_1,\\qquad \\mathrm{MCFS}(j)=\\max_k|a_{kj}|",
+"y_k: k-th axis of the clusters; a_k: its weights"
+],
+"h": [
+"Spread the windows out with the graph of neighbours.",
+"Explain each axis with few features by a LASSO.",
+"Mark of a feature: its largest weight."
+],
+"y": "Unlabelled data with several groups, such as operating states.",
+"t": "The number of groups must be given, and groups need not be faults."
+},
+{
+"id": "udfs",
+"n": "UDFS",
+"f": "filter",
+"g": "Without labels, by neighbourhood",
+"l": "n",
+"s": 3,
+"c": 3,
+"r": [
+"Yang et al.",
+2011,
+"https://ijcai.org/proceedings/2011/267"
+],
+"p": "skfeature: UDFS",
+"q": "Separate local groups without labels, and switch off whole features at the same time.",
+"m": [
+"\\min_{W^\\top W=I}\\ \\mathrm{tr}(W^\\top M W)+\\gamma\\|W\\|_{2,1}",
+"M: local scatter; the norm adds up the length of each row, one row per feature"
+],
+"h": [
+"Describe the local separation in one matrix.",
+"Look for a projection in which many rows are zero.",
+"Rank the features by the length of their rows."
+],
+"y": "Sets of features for unlabelled data, chosen together.",
+"t": "Several settings without labels to tune them on. The matrix with a side as long as the number of features gets large."
+},
+{
+"id": "mrmr",
+"n": "mRMR",
+"f": "sets",
+"g": "Relevant and not repeated",
+"l": "y",
+"s": 2,
+"c": 2,
+"r": [
+"Peng et al.",
+2005,
+"https://doi.org/10.1109/tpami.2005.159"
+],
+"run": "mrmr",
+"p": "mrmr_selection; feature_engine.selection.MRMR",
+"q": "Useful, and not a repetition of what we already have.",
+"m": [
+"\\max_{j\\notin S}\\Big[I(X_j;Y)-\\frac1{|S|}\\sum_{s\\in S}I(X_j;X_s)\\Big]",
+"S: features chosen so far"
+],
+"h": [
+"Start with the most informative feature.",
+"For all others: information about the class minus the mean repetition of the chosen ones.",
+"Add the best and repeat."
+],
+"y": "A strong first choice for tables of vibration features, which are full of twins.",
+"t": "Pure noise repeats nothing. Late in the list it can overtake a useful twin. Stop early."
+},
+{
+"id": "cfs",
+"n": "CFS, correlation-based selection",
+"f": "sets",
+"g": "Relevant and not repeated",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Hall",
+2000,
+"https://ml.cms.waikato.ac.nz/publications/2000/00MH-Correlation.pdf"
+],
+"run": "cfs",
+"p": "Weka: CfsSubsetEval; skfeature: CFS",
+"q": "One mark for a whole set.",
+"m": [
+"M_S=\\frac{k\\,\\bar r_{cf}}{\\sqrt{k+k(k-1)\\,\\bar r_{ff}}}",
+"k: size of the set; r_cf: mean link to the class; r_ff: mean link between the features"
+],
+"h": [
+"Measure all links, often with symmetrical uncertainty.",
+"Search forward for the set with the highest mark.",
+"Stop when the mark no longer grows."
+],
+"y": "It ends by itself and gives small sets.",
+"t": "It judges the features as if each one worked alone, so pairs that only work together are lost."
+},
+{
+"id": "fcbf",
+"n": "FCBF, fast correlation filter",
+"f": "sets",
+"g": "Relevant and not repeated",
+"l": "y",
+"s": 2,
+"c": 1,
+"r": [
+"Yu and Liu",
+2004,
+"https://jmlr.org/papers/v5/yu04a.html"
+],
+"run": "fcbf",
+"p": "skfeature: FCBF",
+"q": "The strongest feature removes all its weaker twins.",
+"m": [
+"\\text{drop }q\\text{ if }SU(X_p,X_q)\\ge SU(X_q,Y)\\ \\text{ and }\\ SU(X_p,Y)\\ge SU(X_q,Y)",
+"SU: symmetrical uncertainty; p: a feature that stays"
+],
+"h": [
+"Rank by symmetrical uncertainty with the class.",
+"Take the first and strike out everything that is closer to it than to the class.",
+"Go on with the next one that is left."
+],
+"y": "Thousands of features in seconds.",
+"t": "Strict: a twin that would have brought a little more is gone."
+},
+{
+"id": "cmim",
+"n": "CMIM",
+"f": "sets",
+"g": "New information",
+"l": "y",
+"s": 2,
+"c": 2,
+"r": [
+"Fleuret",
+2004,
+"https://jmlr.org/papers/v5/fleuret04a.html"
+],
+"run": "cmim",
+"p": "skfeature: CMIM",
+"q": "How much is still new, even next to the most similar feature we have?",
+"m": [
+"\\max_{j\\notin S}\\ \\min_{s\\in S}\\,I(X_j;Y\\mid X_s)",
+"I(·;·|X_s): information that is left when X_s is known"
+],
+"h": [
+"For each candidate: the new information given each chosen feature.",
+"Keep the smallest of these values.",
+"Take the candidate whose smallest value is largest."
+],
+"y": "Strong protection against twins.",
+"t": "One similar feature is enough to lose, also by accident in a small sample."
+},
+{
+"id": "jmi",
+"n": "JMI, joint mutual information",
+"f": "sets",
+"g": "New information",
+"l": "y",
+"s": 2,
+"c": 2,
+"r": [
+"Yang and Moody",
+1999,
+"https://papers.neurips.cc/paper_files/paper/1999/hash/8c01a75941549a705cf7275e41b21f0d-Abstract.html"
+],
+"run": "jmi",
+"p": "skfeature: JMI",
+"q": "Ask each candidate together with each chosen feature: what do the two say as a team?",
+"m": [
+"\\max_{j\\notin S}\\ \\sum_{s\\in S}I(X_j,X_s;\\,Y)",
+"I(X_j, X_s; Y): what the pair tells about the class"
+],
+"h": [
+"Information of each pair of candidate and chosen feature.",
+"Add up over the chosen ones."
+],
+"y": "A good balance. In the comparison of Brown et al. (2012) it was among the best and steadiest.",
+"t": "It looks at pairs only. The first feature must already be in the set for its partner to shine."
+},
+{
+"id": "disr",
+"n": "DISR",
+"f": "sets",
+"g": "New information",
+"l": "y",
+"s": 2,
+"c": 2,
+"r": [
+"Meyer et al.",
+2008,
+"https://doi.org/10.1109/jstsp.2008.923858"
+],
+"run": "disr",
+"p": "skfeature: DISR",
+"q": "JMI, with each pair measured on a scale from 0 to 1.",
+"m": [
+"\\max_{j\\notin S}\\ \\sum_{s\\in S}\\frac{I(X_j,X_s;\\,Y)}{H(X_j,X_s,Y)}",
+"H: entropy of the three together"
+],
+"h": [
+"As JMI, but divide by the entropy of pair and class."
+],
+"y": "Teams of features that complete each other.",
+"t": "Triples need many windows to be estimated well."
+},
+{
+"id": "all",
+"n": "Exhaustive search",
+"f": "wrapper",
+"g": "Complete search",
+"l": "y",
+"s": 3,
+"c": 4,
+"r": [
+"Kohavi and John",
+1997,
+"https://doi.org/10.1016/s0004-3702(97)00043-x"
+],
+"p": "mlxtend: ExhaustiveFeatureSelector",
+"q": "Try every set.",
+"m": [
+"2^d-1\\ \\text{sets}:\\quad d=10\\to1023,\\quad d=30\\to\\approx10^9",
+"d: number of features"
+],
+"h": [
+"Train and test the classifier for every possible set.",
+"Keep the best."
+],
+"y": "Up to about 15 features. The reference for all the others.",
+"t": "The best of thousands of results is partly luck. A fresh test set is a must."
+},
+{
+"id": "bb",
+"n": "Branch and bound",
+"f": "wrapper",
+"g": "Complete search",
+"l": "y",
+"s": 3,
+"c": 4,
+"r": [
+"Narendra and Fukunaga",
+1977,
+"https://doi.org/10.1109/tc.1977.1674939"
+],
+"p": "no common Python package",
+"q": "Cut whole branches that cannot win any more.",
+"m": [
+"S_1\\subset S_2\\ \\Rightarrow\\ J(S_1)\\le J(S_2)",
+"J: the quality; it must never rise when a feature is taken away"
+],
+"h": [
+"Start with all features and remove one after the other, as in a tree.",
+"If a branch is already worse than the best complete set, skip everything below it."
+],
+"y": "The guaranteed best set of a given size, if the rule holds.",
+"t": "Accuracy in cross-validation breaks the rule: it may rise when a useless feature goes. Then the guarantee is gone. Distances between classes keep the rule."
+},
+{
+"id": "sfs",
+"n": "Forward selection (SFS)",
+"f": "wrapper",
+"g": "Step by step",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Whitney",
+1971,
+"https://doi.org/10.1109/t-c.1971.223410"
+],
+"run": "sfs",
+"p": "sklearn.feature_selection.SequentialFeatureSelector",
+"q": "Begin with nothing. Add the one that helps most.",
+"m": [
+"S\\leftarrow S\\cup\\big\\{\\arg\\max_{j\\notin S}J(S\\cup\\{j\\})\\big\\}",
+"J: result of the classifier in cross-validation"
+],
+"h": [
+"Test each remaining feature together with the chosen ones.",
+"Keep the best one. Repeat."
+],
+"y": "Small sets from a medium table.",
+"t": "It never takes anything back, and it cannot see a pair whose halves are useless alone."
+},
+{
+"id": "sbs",
+"n": "Backward elimination (SBS)",
+"f": "wrapper",
+"g": "Step by step",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Marill and Green",
+1963,
+"https://doi.org/10.1109/tit.1963.1057810"
+],
+"run": "sbs",
+"p": "SequentialFeatureSelector(direction=\"backward\")",
+"q": "Begin with everything. Remove the one that is missed least.",
+"m": [
+"S\\leftarrow S\\setminus\\big\\{\\arg\\max_{j\\in S}J(S\\setminus\\{j\\})\\big\\}",
+"J: result of the classifier in cross-validation"
+],
+"h": [
+"Leave out each feature once.",
+"Remove the one whose absence hurts least. Repeat."
+],
+"y": "Pairs that work together: both are there from the start.",
+"t": "The first rounds train on all features. That is slow, and with few windows the marks are poor."
+},
+{
+"id": "float",
+"n": "Floating search (SFFS, SFBS)",
+"f": "wrapper",
+"g": "Step by step",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Pudil et al.",
+1994,
+"https://doi.org/10.1016/0167-8655(94)90127-9"
+],
+"run": "float",
+"p": "mlxtend: SequentialFeatureSelector(floating=True)",
+"q": "Forward, but after every step ask whether an old choice may go.",
+"m": [
+"\\text{add best};\\ \\text{while }J(S\\setminus\\{j\\})>J_{|S|-1}:\\ \\text{remove }j",
+"J_k: best result so far with k features"
+],
+"h": [
+"Add the best feature.",
+"Remove features as long as this gives a better set of that size than ever before.",
+"Go on adding."
+],
+"y": "Usually better than plain forward search for two or three times the work.",
+"t": "More steps, more chances to fit the noise of the validation."
+},
+{
+"id": "plr",
+"n": "Plus L, minus R",
+"f": "wrapper",
+"g": "Step by step",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Pudil et al.",
+1994,
+"https://doi.org/10.1016/0167-8655(94)90127-9"
+],
+"run": "plr",
+"p": "easily written with SequentialFeatureSelector",
+"q": "Three steps forward, two steps back.",
+"m": [
+"|S|\\leftarrow|S|+L-R,\\qquad L>R",
+"L: features added in a round; R: features removed"
+],
+"h": [
+"Add L features, one after the other.",
+"Remove R features, one after the other."
+],
+"y": "A simple way to undo early mistakes.",
+"t": "Nobody knows the right L and R before. Floating search finds them by itself."
+},
+{
+"id": "rfe",
+"n": "Recursive elimination (RFE, RFECV)",
+"f": "wrapper",
+"g": "Step by step",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Guyon et al.",
+2002,
+"https://doi.org/10.1023/a:1012487302797"
+],
+"run": "rfe",
+"p": "sklearn.feature_selection.RFE, RFECV",
+"q": "Train, remove the feature with the smallest weight, train again.",
+"m": [
+"j^*=\\arg\\min_j\\,w_j^2",
+"w_j: weight of feature j in the model"
+],
+"h": [
+"Standardise and train a model with weights.",
+"Remove the weakest feature, or the weakest tenth.",
+"Repeat. RFECV chooses the number by cross-validation."
+],
+"y": "Hundreds of features with a linear model or a forest.",
+"t": "Weights are comparable only after standardising. Twins share their weight, and both can look weak."
+},
+{
+"id": "boruta",
+"n": "Boruta",
+"f": "wrapper",
+"g": "All that matter",
+"l": "y",
+"s": 3,
+"c": 4,
+"r": [
+"Kursa and Rudnicki",
+2010,
+"https://doi.org/10.18637/jss.v036.i11"
+],
+"run": "boruta",
+"p": "boruta: BorutaPy; R: Boruta",
+"q": "A feature must beat the best of its own shuffled shadows.",
+"m": [
+"\\text{hit}_j=\\big[\\,\\mathrm{Imp}_j>\\max_k\\mathrm{Imp}(\\text{shadow}_k)\\,\\big]",
+"shadow: a copy of a feature with its values shuffled"
+],
+"h": [
+"Add a shuffled copy of every feature.",
+"Train a random forest and note who beats the best shadow.",
+"Repeat many times and keep those who win more often than chance."
+],
+"y": "Understanding the machine: it wants all useful features, twins included.",
+"t": "Not the smallest set. Slow. What is useful for a forest need not be useful for a linear model."
+},
+{
+"id": "vita",
+"n": "Vita",
+"f": "wrapper",
+"g": "All that matter",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Janitza et al.",
+2016,
+"https://doi.org/10.1007/s11634-016-0276-4"
+],
+"p": "R: ranger, importance_pvalues(method = \"janitza\")",
+"q": "Useless features show how large luck can get.",
+"m": [
+"\\hat F_0\\ \\text{from}\\ \\{\\mathrm{VI}_j\\le0\\}\\ \\text{and their mirror image}",
+"VI_j: importance of feature j on data the trees have not seen"
+],
+"h": [
+"Measure the importance on held-out data.",
+"Take the values at or below zero and mirror them: this is the picture of pure chance.",
+"Compare each feature with it and read a p-value."
+],
+"y": "Thousands of features, where Boruta takes too long.",
+"t": "It needs many useless features to draw the picture of chance. A table of 30 selected features is too small."
+},
+{
+"id": "ga",
+"n": "Genetic algorithm",
+"f": "wrapper",
+"g": "Inspired by nature",
+"l": "y",
+"s": 3,
+"c": 4,
+"r": [
+"Siedlecki and Sklansky",
+1989,
+"https://doi.org/10.1016/0167-8655(89)90037-8"
+],
+"run": "ga",
+"p": "sklearn-genetic-opt: GAFeatureSelectionCV",
+"q": "Sets are parents. Good ones have children.",
+"m": [
+"\\text{fitness}=J(S)-\\alpha\\,\\frac{|S|}{d}",
+"each set is a row of zeros and ones; α: the price of a feature"
+],
+"h": [
+"Start with random sets.",
+"Choose good ones, mix two of them, flip a few places by chance.",
+"Keep the best and go on for many generations."
+],
+"y": "Large tables in which features work together.",
+"t": "Thousands of trainings against the same validation data: it learns that data by heart. Report several seeds and a fresh test."
+},
+{
+"id": "pso",
+"n": "Binary particle swarm",
+"f": "wrapper",
+"g": "Inspired by nature",
+"l": "y",
+"s": 3,
+"c": 4,
+"r": [
+"Kennedy and Eberhart",
+1997,
+"https://doi.org/10.1109/icsmc.1997.637339"
+],
+"run": "pso",
+"p": "pyswarms.discrete.BinaryPSO",
+"q": "A swarm of sets. Each remembers its best, and all know the best of the swarm.",
+"m": [
+"P(x_{j}=1)=\\frac1{1+e^{-v_j}},\\qquad v_j\\leftarrow\\omega v_j+c_1r_1(p_j-x_j)+c_2r_2(g_j-x_j)",
+"v: speed; p: own best; g: best of the swarm; r: chance"
+],
+"h": [
+"Every particle is a set of zeros and ones with a speed for each place.",
+"Pull the speed towards the own best and the best of all.",
+"The speed gives the probability of a one."
+],
+"y": "As the genetic algorithm, with fewer settings.",
+"t": "The swarm can agree too early. The same danger of learning the validation data."
+},
+{
+"id": "swarm",
+"n": "Grey wolf, whale, ant colony",
+"f": "wrapper",
+"g": "Inspired by nature",
+"l": "y",
+"s": 3,
+"c": 4,
+"r": [
+"Emary et al.",
+2016,
+"https://doi.org/10.1016/j.neucom.2015.06.083"
+],
+"p": "mealpy; zoofs",
+"q": "Other pictures from nature for the same search through zeros and ones.",
+"m": [
+"p_{j}=\\frac{\\tau_j^{\\alpha}\\,\\eta_j^{\\beta}}{\\sum_l\\tau_l^{\\alpha}\\,\\eta_l^{\\beta}}\\quad\\text{(ants)}",
+"τ: trail left by good sets; η: mark of a filter; α, β: their weight"
+],
+"h": [
+"Wolves and whales move sets towards the best ones found.",
+"Ants choose features by a trail that good sets have strengthened."
+],
+"y": "Large searches, when somebody has the computing time.",
+"t": "A new animal is not a new idea. Compare at the same number of trainings with random search and floating search, or the result says nothing."
+},
+{
+"id": "sa",
+"n": "Simulated annealing, tabu search",
+"f": "wrapper",
+"g": "Inspired by nature",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Kirkpatrick et al.",
+1983,
+"https://doi.org/10.1126/science.220.4598.671"
+],
+"run": "sa",
+"p": "scipy.optimize.dual_annealing as a base; R: caret::safs",
+"q": "Flip one feature at a time. At first also accept worse sets, later hardly ever.",
+"m": [
+"P(\\text{accept})=\\min\\big(1,\\,e^{\\Delta J/T}\\big),\\quad T\\downarrow0",
+"ΔJ: change of the result; T: temperature"
+],
+"h": [
+"Flip one place of the set.",
+"Better: accept. Worse: accept with a chance that shrinks as it cools.",
+"Tabu search instead takes the best neighbour and forbids going back for a while."
+],
+"y": "Leaving dead ends in which step-by-step searches stay.",
+"t": "The cooling has to be tuned. One run is one throw of the dice."
+},
+{
+"id": "lasso",
+"n": "LASSO (L1)",
+"f": "embedded",
+"g": "Penalty on the weights",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Tibshirani",
+1996,
+"https://doi.org/10.1111/j.2517-6161.1996.tb02080.x"
+],
+"run": "lasso",
+"p": "sklearn: LassoCV, LogisticRegressionCV with L1",
+"q": "Every unit of weight costs the same. Small ones are not worth it and become zero.",
+"m": [
+"\\min_w\\ \\frac1{2n}\\|y-Xw\\|^2+\\lambda\\sum_j|w_j|",
+"λ: the price; weights that are exactly zero drop the feature"
+],
+"h": [
+"Standardise the features.",
+"Raise the price λ from zero and watch the weights go out.",
+"Choose λ by cross-validation."
+],
+"y": "Many more features than recordings, with a linear relation.",
+"t": "Of several twins it keeps one, more or less by chance. Large weights are shrunk as well. At most as many features as windows can stay."
+},
+{
+"id": "enet",
+"n": "Elastic net (L1 + L2)",
+"f": "embedded",
+"g": "Penalty on the weights",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Zou and Hastie",
+2005,
+"https://doi.org/10.1111/j.1467-9868.2005.00503.x"
+],
+"run": "enet",
+"p": "sklearn: ElasticNetCV",
+"q": "LASSO, with a second price that lets twins stay together.",
+"m": [
+"\\min_w\\ \\frac1{2n}\\|y-Xw\\|^2+\\lambda\\Big(\\alpha\\|w\\|_1+\\frac{1-\\alpha}2\\|w\\|_2^2\\Big)",
+"α = 1: LASSO; α = 0: ridge, which removes nothing"
+],
+"h": [
+"As LASSO, with a mixture of both prices.",
+"Choose λ and α by cross-validation."
+],
+"y": "Groups of similar features, such as the same number from several sensors.",
+"t": "It keeps more features than LASSO. Two settings instead of one."
+},
+{
+"id": "glasso",
+"n": "Group LASSO, sparse group LASSO",
+"f": "embedded",
+"g": "Penalty on the weights",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Yuan and Lin",
+2005,
+"https://doi.org/10.1111/j.1467-9868.2005.00532.x"
+],
+"p": "group-lasso; asgl; skglm",
+"q": "A whole block stays or goes: one sensor, one scale, one family.",
+"m": [
+"\\min_w\\ \\frac1{2n}\\|y-Xw\\|^2+\\lambda\\sum_g\\sqrt{d_g}\\,\\|w_g\\|_2\\;(+\\;\\lambda_1\\|w\\|_1)",
+"w_g: weights of block g; d_g: its size; last part: also zeros inside a block"
+],
+"h": [
+"Put the features into blocks before training.",
+"Price the length of each block.",
+"Blocks that are not worth it go out as a whole."
+],
+"y": "Deciding which sensors to buy.",
+"t": "The blocks are your decision. One good feature in a poor block may be lost."
+},
+{
+"id": "ada",
+"n": "Adaptive LASSO",
+"f": "embedded",
+"g": "Penalty on the weights",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Zou",
+2006,
+"https://doi.org/10.1198/016214506000000735"
+],
+"run": "ada",
+"p": "asgl; or rescale the columns and use Lasso",
+"q": "Strong features pay less.",
+"m": [
+"\\min_w\\ \\frac1{2n}\\|y-Xw\\|^2+\\lambda\\sum_j\\frac{|w_j|}{|\\hat w_j|^{\\gamma}}",
+"ŵ: weights of a first simple fit"
+],
+"h": [
+"Fit once with ridge.",
+"Price each feature by the inverse of its first weight.",
+"Solve the LASSO with these prices."
+],
+"y": "Cleaner choice and less shrinking of the strong ones.",
+"t": "A poor first fit gives poor prices."
+},
+{
+"id": "scad",
+"n": "SCAD and MCP",
+"f": "embedded",
+"g": "Penalty on the weights",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Fan and Li",
+2001,
+"https://doi.org/10.1198/016214501753382273"
+],
+"run": "scad",
+"p": "skglm; R: ncvreg",
+"q": "The price stops rising for large weights.",
+"m": [
+"p'_\\lambda(w)=\\lambda\\Big(1-\\frac{|w|}{a\\lambda}\\Big)_+\\quad\\text{(MCP)}",
+"the price per unit falls to zero at aλ; SCAD begins like LASSO and then falls"
+],
+"h": [
+"Small weights: like LASSO.",
+"Middle ones: a falling price.",
+"Large ones: free."
+],
+"y": "Strong features keep their true weight.",
+"t": "The valley of the error can have several lowest points, so the start matters."
+},
+{
+"id": "l1svm",
+"n": "L1 support vector machine, sparse discriminant",
+"f": "embedded",
+"g": "Penalty on the weights",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Zhu et al.",
+2003,
+"https://papers.nips.cc/paper/2450-1-norm-support-vector-machines"
+],
+"p": "sklearn: LinearSVC(penalty=\"l1\", dual=False); R: sparseLDA",
+"q": "The border between the classes may use only a few features.",
+"m": [
+"\\min_{w,b}\\ \\|w\\|_1+C\\sum_i\\big[1-y_i(w^\\top x_i+b)\\big]_+^{\\,2}",
+"C: price of a mistake; small C, few features (squared form of scikit-learn)"
+],
+"h": [
+"Train the classifier with the price on its weights.",
+"Read which weights are zero."
+],
+"y": "Classification directly, without the detour of a regression.",
+"t": "Straight borders only. Twins are chosen by chance, as with LASSO."
+},
+{
+"id": "ard",
+"n": "ARD, automatic relevance",
+"f": "embedded",
+"g": "Penalty on the weights",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Tipping",
+2001,
+"https://jmlr.org/papers/v1/tipping01a.html"
+],
+"run": "ard",
+"p": "sklearn: ARDRegression; GPy, GPflow kernels with ARD",
+"q": "Each feature gets its own doubt. Where the doubt grows without end, the weight is zero.",
+"m": [
+"w_j\\sim\\mathcal N(0,\\alpha_j^{-1}),\\qquad \\alpha_j\\leftarrow\\frac{1-\\alpha_j\\Sigma_{jj}}{\\mu_j^2}",
+"α_j: how strongly feature j is held at zero; μ, Σ: mean and spread of the weights"
+],
+"h": [
+"Start with the same α for all.",
+"Fit the weights, then update each α. Repeat.",
+"Features with a huge α are out."
+],
+"y": "No price to tune, and the answer comes with its uncertainty.",
+"t": "It can be stuck at a local best. Slow for thousands of features."
+},
+{
+"id": "impurity",
+"n": "Tree importance (MDI, gain)",
+"f": "embedded",
+"g": "Trees",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Breiman",
+2001,
+"https://doi.org/10.1023/a:1010933404324"
+],
+"run": "impurity",
+"p": "feature_importances_ of forests and boosting",
+"q": "How much purer did the heaps get whenever this feature was asked?",
+"m": [
+"\\mathrm{MDI}_j=\\frac1T\\sum_{\\text{trees}}\\ \\sum_{\\text{nodes asking }j}\\frac{n_\\nu}{n}\\,\\Delta G_\\nu",
+"n_ν: windows at the node; ΔG: gain in purity"
+],
+"h": [
+"Train the forest or the boosting.",
+"Add up the gain of all questions about the feature."
+],
+"y": "Free with every forest, and curves are no problem.",
+"t": "It is counted on the training data and prefers features with many different values, as Strobl et al. (2007) showed. Twins share the credit."
+},
+{
+"id": "cae",
+"n": "Concrete autoencoder, Gumbel gates",
+"f": "embedded",
+"g": "Neural networks",
+"l": "b",
+"s": 3,
+"c": 4,
+"r": [
+"Abid et al.",
+2019,
+"https://arxiv.org/abs/1901.09346"
+],
+"p": "concrete-autoencoder; PyTorch: gumbel_softmax",
+"q": "The first layer learns which few columns to let through.",
+"m": [
+"m_j=\\frac{e^{(\\log\\alpha_j+g_j)/T}}{\\sum_l e^{(\\log\\alpha_l+g_l)/T}}",
+"g: chance from the Gumbel distribution; T: temperature that is cooled; α: learned"
+],
+"h": [
+"Put k soft switches before the network.",
+"Train and cool at the same time.",
+"At the end each switch points at one column."
+],
+"y": "Very many raw inputs, such as all lines of a spectrum, also without labels.",
+"t": "Two switches can choose the same column. Results change with the seed. Needs much data."
+},
+{
+"id": "l21",
+"n": "Group-sparse input layer (L2,1)",
+"f": "embedded",
+"g": "Neural networks",
+"l": "y",
+"s": 3,
+"c": 4,
+"r": [
+"Scardapane et al.",
+2017,
+"https://doi.org/10.1016/j.neucom.2017.02.029"
+],
+"p": "PyTorch: add the norm of the first layer to the loss",
+"q": "All cables of an input are priced together. A weak input loses all of them.",
+"m": [
+"\\mathcal L+\\lambda\\sum_j\\|W_{\\cdot j}\\|_2",
+"W_·j: all weights that leave input j"
+],
+"h": [
+"Add the price to the loss.",
+"Train, best with a step that can really reach zero.",
+"Inputs without cables are out."
+],
+"y": "Selection inside an ordinary network.",
+"t": "Ordinary gradient descent makes the weights small but not zero. Use a proximal step or a limit."
+},
+{
+"id": "permute",
+"n": "Permutation importance (MDA)",
+"f": "embedded",
+"g": "Asking a finished model",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Fisher et al.",
+2019,
+"https://arxiv.org/abs/1801.01489"
+],
+"run": "permute",
+"p": "sklearn.inspection.permutation_importance",
+"q": "Shuffle one column. How much worse does the model get?",
+"m": [
+"\\mathrm{PI}_j=J(\\text{model},X)-\\frac1R\\sum_{r=1}^R J(\\text{model},X^{\\pi_r(j)})",
+"π_r(j): column j in shuffled order; R: repetitions"
+],
+"h": [
+"Train once and measure the result on held-out data.",
+"Shuffle one column and measure again.",
+"The loss is the importance."
+],
+"y": "Any model, and the unit is easy: lost accuracy.",
+"t": "Of two twins each replaces the other, so both look useless. Shuffling also makes windows that no machine can produce."
+},
+{
+"id": "shap",
+"n": "SHAP",
+"f": "embedded",
+"g": "Asking a finished model",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Lundberg and Lee",
+2017,
+"https://arxiv.org/abs/1705.07874"
+],
+"run": "shap",
+"p": "shap.TreeExplainer, shap.Explainer",
+"q": "Share the answer fairly among the features, as the profit among partners.",
+"m": [
+"\\phi_j=\\sum_{S\\subseteq F\\setminus\\{j\\}}\\frac{|S|!\\,(d-|S|-1)!}{d!}\\big[f(S\\cup\\{j\\})-f(S)\\big]",
+"φ_j: share of feature j for one window; the mean of |φ_j| gives a ranking"
+],
+"h": [
+"For one window: add the features in all orders and note what each brings.",
+"Take the mean. Trees allow an exact shortcut.",
+"For a ranking: mean size over many windows."
+],
+"y": "Explaining a single alarm, and looking at each class separately.",
+"t": "It explains the model, not the machine. A wrong model is explained just as nicely. Twins share, and the treatment of dependent features is a choice."
+},
+{
+"id": "ig",
+"n": "Integrated gradients, DeepLIFT",
+"f": "embedded",
+"g": "Asking a finished model",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Sundararajan et al.",
+2017,
+"https://arxiv.org/abs/1703.01365"
+],
+"p": "captum.attr.IntegratedGradients, DeepLift",
+"q": "Walk from an empty input to the real one and add up what each place contributed.",
+"m": [
+"\\mathrm{IG}_j(x)=(x_j-x'_j)\\int_0^1\\frac{\\partial f\\big(x'+a(x-x')\\big)}{\\partial x_j}\\,da",
+"x': the starting point, for example silence"
+],
+"h": [
+"Choose a starting point.",
+"Add up the slopes along the way.",
+"Take the mean over many windows and drop weak inputs."
+],
+"y": "Deep networks on spectra and raw signals.",
+"t": "The starting point changes the answer. Train again after the cut and test, since an explanation is not yet a selection."
+},
+{
+"id": "fw",
+"n": "Filter, then wrapper",
+"f": "hybrid",
+"g": "Two stages",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Guyon and Elisseeff",
+2003,
+"https://jmlr.org/papers/v3/guyon03a.html"
+],
+"p": "sklearn Pipeline: SelectKBest, then RFECV or SFS",
+"q": "A quick guard at the door, a slow examiner inside.",
+"m": [
+"d\\ \\xrightarrow{\\text{filter}}\\ d_1\\ \\xrightarrow{\\text{wrapper}}\\ k,\\qquad k<d_1\\ll d",
+"d: all features; d_1: about 20 to 50"
+],
+"h": [
+"Rank by a quick filter and keep some dozens.",
+"Search among them with the classifier."
+],
+"y": "Hundreds of features on an ordinary computer.",
+"t": "The guard throws out pairs that are weak alone. Use ReliefF or JMI at the door if you expect them."
+},
+{
+"id": "rr",
+"n": "Relevance, then redundancy",
+"f": "hybrid",
+"g": "Two stages",
+"l": "y",
+"s": 2,
+"c": 1,
+"r": [
+"Yu and Liu",
+2004,
+"https://jmlr.org/papers/v5/yu04a.html"
+],
+"p": "SelectKBest, then drop by correlation",
+"q": "First: does it help? Then: do we have it already?",
+"m": [
+"\\{j:\\ F_j>\\tau\\}\\ \\to\\ \\text{drop }q\\text{ if }|r_{pq}|>0.9\\text{ and }F_q<F_p",
+"F: mark of the filter; r: correlation between two features"
+],
+"h": [
+"Rank by Fisher score, ReliefF or information.",
+"Walk down the list and skip whatever is a twin of a better one."
+],
+"y": "A clear method that every reader understands.",
+"t": "Both limits are decisions. Fix them inside the training data."
+},
+{
+"id": "ens",
+"n": "Ensemble selection",
+"f": "hybrid",
+"g": "Many opinions",
+"l": "y",
+"s": 2,
+"c": 3,
+"r": [
+"Saeys et al.",
+2008,
+"https://doi.org/10.1007/978-3-540-87481-2_21"
+],
+"run": "ensemble",
+"p": "write it: mean rank, Borda count, reciprocal rank fusion",
+"q": "Ask several methods, or one method on many samples, and join the lists.",
+"m": [
+"\\mathrm{RRF}_j=\\sum_{m}\\frac1{\\kappa+\\mathrm{rank}_m(j)}",
+"rank_m(j): place of feature j in list m; κ: softens the lead of the first places, often 60"
+],
+"h": [
+"Make several rankings: other methods, or other samples.",
+"Add up places (Borda) or their inverse (RRF).",
+"Take the best of the joined list."
+],
+"y": "A steadier choice when few machines are available.",
+"t": "Five methods that all look at one feature alone are one opinion five times. Mix the families."
+},
+{
+"id": "stable",
+"n": "Stability selection",
+"f": "control",
+"g": "Against luck",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Meinshausen and Bühlmann",
+2010,
+"https://doi.org/10.1111/j.1467-9868.2010.00740.x"
+],
+"run": "stable",
+"p": "stability-selection; R: stabs",
+"q": "Choose again and again on half of the data. Keep what always comes back.",
+"m": [
+"\\hat\\Pi_j=\\frac1B\\sum_{b=1}^B\\big[j\\in\\hat S(\\text{half }b)\\big]\\ \\ge\\ \\pi,\\qquad E[V]\\le\\frac{q^2}{(2\\pi-1)\\,d}",
+"π: limit, 0.6 to 0.9; q: features chosen per round; V: false ones"
+],
+"h": [
+"Draw half of the windows at random, best whole recordings.",
+"Select with LASSO or any other method.",
+"Repeat about 100 times and count."
+],
+"y": "Showing in a paper that the choice is no accident.",
+"t": "Twins take turns, and each of them may fall below the limit. The bound needs assumptions."
+},
+{
+"id": "bh",
+"n": "Benjamini–Hochberg and Bonferroni",
+"f": "control",
+"g": "Against luck",
+"l": "y",
+"s": 1,
+"c": 1,
+"r": [
+"Benjamini and Hochberg",
+1995,
+"https://doi.org/10.1111/j.2517-6161.1995.tb02031.x"
+],
+"run": "bh",
+"p": "scipy.stats.false_discovery_control; sklearn: SelectFdr, SelectFwe",
+"q": "Who tests 100 useless features at 5 percent finds about five \"discoveries\".",
+"m": [
+"p_{(i)}\\le\\frac{i}{d}\\,q\\ \\ (\\text{BH}),\\qquad p_j\\le\\frac{\\alpha}{d}\\ \\ (\\text{Bonferroni})",
+"p_(i): the i-th smallest p-value; q: accepted share of false ones; d: number of tests"
+],
+"h": [
+"Sort the p-values.",
+"BH: find the last one below its rising line and keep all up to there.",
+"Bonferroni: one strict line for all."
+],
+"y": "Any list of single tests.",
+"t": "These are corrections, no selectors: they need p-values that are right. Overlapping windows make them wrong, and no correction repairs that."
+},
+{
+"id": "knock",
+"n": "Knockoffs",
+"f": "control",
+"g": "Against luck",
+"l": "y",
+"s": 3,
+"c": 3,
+"r": [
+"Candès et al.",
+2018,
+"https://doi.org/10.1111/rssb.12265"
+],
+"run": "knock",
+"p": "knockpy; R: knockoff",
+"q": "Every feature gets a decoy with the same relations to the others, but no link to the fault.",
+"m": [
+"W_j=|w_j|-|\\tilde w_j|,\\qquad T=\\min\\Big\\{t:\\frac{1+\\#\\{W_j\\le-t\\}}{\\#\\{W_j\\ge t\\}}\\le q\\Big\\}",
+"w̃: weight of the decoy; q: accepted share of false ones"
+],
+"h": [
+"Build decoys that could be swapped with the originals unnoticed.",
+"Train on both and compare the weights.",
+"Negative W count the luck. Set the limit by them."
+],
+"y": "Many features, and a promise about the share of false ones.",
+"t": "One must know how the features are distributed. At q = 0.2 it needs at least five finds, or it names none. Twins have weak decoys."
+},
+{
+"id": "iamb",
+"n": "Markov blanket (IAMB, HITON, MMMB)",
+"f": "control",
+"g": "Cause and effect",
+"l": "y",
+"s": 3,
+"c": 2,
+"r": [
+"Aliferis et al.",
+2010,
+"https://jmlr.org/papers/v11/aliferis10a.html"
+],
+"run": "iamb",
+"p": "R: bnlearn (iamb, mmpc)",
+"q": "The smallest set after which no other feature adds anything.",
+"m": [
+"Y\\perp X_j\\ \\mid\\ \\mathrm{MB}(Y)\\quad\\text{for all }j\\notin\\mathrm{MB}(Y)",
+"MB: causes, effects, and the other causes of these effects"
+],
+"h": [
+"Grow: add the feature with the strongest link, given those already in.",
+"Shrink: remove each one that has become unnecessary."
+],
+"y": "In theory the best set there is, and a step towards causes.",
+"t": "Needs a good test of independence and the assumption that no cause is hidden. Two exact twins break it: each makes the other unnecessary."
+},
+{
+"id": "icp",
+"n": "Invariant causal prediction",
+"f": "control",
+"g": "Cause and effect",
+"l": "y",
+"s": 3,
+"c": 4,
+"r": [
+"Peters et al.",
+2016,
+"https://doi.org/10.1111/rssb.12167"
+],
+"p": "R: InvariantCausalPrediction",
+"q": "A cause acts the same way at every load. A coincidence does not.",
+"m": [
+"\\hat S=\\bigcap_{S:\\ H_{0,S}\\text{ not rejected}}S",
+"H_0,S: with the features S the relation is the same in all environments"
+],
+"h": [
+"Take data from several environments: loads, speeds, machines.",
+"For each set test whether the relation stays the same.",
+"Keep what all passing sets share."
+],
+"y": "Models that shall work at a new load or on a new machine.",
+"t": "The change must not act on the target itself. It tests very many sets, and it often answers carefully with an empty set."
+},
+{
+"id": "shapint",
+"n": "Shapley interactions",
+"f": "control",
+"g": "Cause and effect",
+"l": "y",
+"s": 3,
+"c": 4,
+"r": [
+"Grabisch and Roubens",
+1999,
+"https://doi.org/10.1007/s001820050125"
+],
+"p": "shap: shap_interaction_values; shapiq",
+"q": "What do two features bring together that neither brings alone?",
+"m": [
+"\\delta_{ij}(S)=f(S\\cup\\{i,j\\})-f(S\\cup\\{i\\})-f(S\\cup\\{j\\})+f(S)",
+"the mean of δ over all sets S gives the interaction of the pair i, j"
+],
+"h": [
+"Measure the extra of the pair in many sets.",
+"Rank pairs as well as single features."
+],
+"y": "Load and RMS, or two phases: pairs that must stay together.",
+"t": "Thirty features have 435 pairs. It explains the model, and the cost is high."
+},
+{
+"id": "pca",
+"n": "PCA and SVD",
+"f": "axes",
+"g": "Straight axes",
+"l": "n",
+"s": 3,
+"c": 1,
+"r": [
+"Pearson",
+1901,
+"https://doi.org/10.1080/14786440109462720"
+],
+"p": "sklearn.decomposition.PCA, TruncatedSVD",
+"q": "Turn the cloud of points and look along its longest sides.",
+"m": [
+"X=U\\Sigma V^\\top,\\qquad z=V_k^\\top(x-\\bar x)",
+"columns of V: new axes; Σ: how long the cloud is there. PCA is the SVD of the centred table"
+],
+"h": [
+"Standardise and centre.",
+"Calculate the axes and keep the first k."
+],
+"y": "Many twins, and noise that is equal in all directions.",
+"t": "The longest side is often the load. A small fault can lie in the short axes that were thrown away."
+},
+{
+"id": "lda",
+"n": "LDA, linear discriminant",
+"f": "axes",
+"g": "Straight axes",
+"l": "y",
+"s": 3,
+"c": 1,
+"r": [
+"Fisher",
+1936,
+"https://doi.org/10.1111/j.1469-1809.1936.tb02137.x"
+],
+"p": "sklearn.discriminant_analysis.LinearDiscriminantAnalysis",
+"q": "The axes along which the classes are farthest apart.",
+"m": [
+"\\max_v\\frac{v^\\top S_B\\,v}{v^\\top S_W\\,v}",
+"S_B, S_W: scatter between and inside the classes; at most K − 1 axes for K classes"
+],
+"h": [
+"Calculate both scatters.",
+"Take the directions with the best ratio."
+],
+"y": "Few clear axes before a simple classifier.",
+"t": "It uses the labels: fit it on training data only. With more features than windows add shrinkage."
+},
+{
+"id": "ica",
+"n": "ICA",
+"f": "axes",
+"g": "Straight axes",
+"l": "n",
+"s": 3,
+"c": 2,
+"r": [
+"Hyvärinen and Oja",
+2000,
+"https://doi.org/10.1016/s0893-6080(00)00026-5"
+],
+"p": "sklearn.decomposition.FastICA",
+"q": "Two talk at once. Find the single voices.",
+"m": [
+"x=A\\,s,\\qquad \\hat s=Wx,\\quad W:\\ \\max\\ \\text{non-Gaussianity of }\\hat s",
+"s: independent sources; A: how they are mixed"
+],
+"h": [
+"Centre and whiten.",
+"Turn the axes until each output is as unlike a bell curve as possible."
+],
+"y": "Separating machines that several sensors hear together.",
+"t": "Order, sign and size of the sources stay unknown."
+},
+{
+"id": "nmf",
+"n": "NMF",
+"f": "axes",
+"g": "Straight axes",
+"l": "n",
+"s": 3,
+"c": 2,
+"r": [
+"Lee and Seung",
+1999,
+"https://doi.org/10.1038/44565"
+],
+"p": "sklearn.decomposition.NMF",
+"q": "Build every spectrum from a few parts. Parts can only be added.",
+"m": [
+"X\\approx WH,\\qquad W,H\\ge0",
+"H: the parts; W: how much of each"
+],
+"h": [
+"Start with positive numbers.",
+"Improve W and H in turn."
+],
+"y": "Spectrograms and other tables without negative values.",
+"t": "The result depends on the start. The number of parts is yours to choose."
+},
+{
+"id": "kpca",
+"n": "Kernel PCA",
+"f": "axes",
+"g": "Curved axes",
+"l": "n",
+"s": 3,
+"c": 3,
+"r": [
+"Schölkopf et al.",
+1998,
+"https://doi.org/10.1162/089976698300017467"
+],
+"p": "sklearn.decomposition.KernelPCA",
+"q": "PCA in a space in which curves become straight.",
+"m": [
+"K\\alpha=n\\lambda\\,\\alpha,\\qquad z_k(x)=\\sum_i\\alpha_{ki}\\,k(x_i,x)",
+"k: similarity of two windows; K: table of all, centred"
+],
+"h": [
+"Table of similarities.",
+"Its main directions are the new axes."
+],
+"y": "Curved structures in tables of moderate size.",
+"t": "The kernel decides. The axes have no simple meaning any more."
+},
+{
+"id": "manifold",
+"n": "Isomap and LLE",
+"f": "axes",
+"g": "Curved axes",
+"l": "n",
+"s": 3,
+"c": 3,
+"r": [
+"Tenenbaum et al.",
+2000,
+"https://doi.org/10.1126/science.290.5500.2319"
+],
+"p": "sklearn.manifold.Isomap, LocallyLinearEmbedding",
+"q": "Unroll a rolled sheet.",
+"m": [
+"d_{\\text{Isomap}}(i,j)=\\text{shortest way along neighbours}",
+"LLE instead keeps how each point is mixed from its neighbours"
+],
+"h": [
+"Connect neighbours.",
+"Isomap: measure along the net and draw the map. LLE: keep the local mixtures."
+],
+"y": "Data on a smooth curve, such as slow wear over time.",
+"t": "Holes, noise and uneven density tear the net."
+},
+{
+"id": "tsne",
+"n": "t-SNE and UMAP",
+"f": "axes",
+"g": "Curved axes",
+"l": "n",
+"s": 3,
+"c": 3,
+"r": [
+"McInnes et al.",
+2018,
+"https://doi.org/10.21105/joss.00861"
+],
+"p": "sklearn.manifold.TSNE; umap-learn",
+"q": "A map on which neighbours stay neighbours.",
+"m": [
+"\\min\\ \\mathrm{KL}(P\\,\\|\\,Q)=\\sum_{i\\ne j}p_{ij}\\log\\frac{p_{ij}}{q_{ij}}\\quad\\text{(t-SNE)}",
+"p, q: how close two windows are in the table and on the map"
+],
+"h": [
+"Measure closeness in the table.",
+"Move the points on the map until it fits."
+],
+"y": "Looking at the data.",
+"t": "For pictures, not for features. Distances between groups and the size of groups mean little. t-SNE has no rule for a new window."
+},
+{
+"id": "ae",
+"n": "Autoencoder",
+"f": "axes",
+"g": "Curved axes",
+"l": "n",
+"s": 3,
+"c": 4,
+"r": [
+"Hinton and Salakhutdinov",
+2006,
+"https://doi.org/10.1126/science.1127647"
+],
+"p": "PyTorch, Keras",
+"q": "Press the signal through a narrow door and build it again.",
+"m": [
+"\\min\\ \\big\\|x-g(f(x))\\big\\|^2,\\qquad z=f(x)",
+"f: presses together; g: builds again; z: the new short features"
+],
+"h": [
+"Train on many windows, often only healthy ones.",
+"Use z as features, or the error as a warning."
+],
+"y": "Much data without labels.",
+"t": "It keeps what is large, and the fault may be small. Needs more data than PCA."
+}
+]
+}

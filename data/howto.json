@@ -1156,5 +1156,35 @@
   "How many plates stand in the red field?",
   "At least two or three checks before the failure.",
   "The time between sign and failure scatters a lot from machine to machine."
+ ],
+ "selpair": [
+  "Each axis is one feature, scaled so that its mean is 0 and its scatter 1. Each mark is one recording.",
+  "A border that you could draw between circles and triangles. For load and RMS it runs from corner to corner.",
+  "Two features can be weak alone and strong together. The line below the picture gives the numbers.",
+  "The data are simulated. Real borders are less clean, and with many features you cannot look at all pairs."
+ ],
+ "sellattice": [
+  "Each row holds the sets with the same number of features, each circle is one set. Darker means more right answers.",
+  "The black line is the way of the search. The black ring is what it found, the red ring is the best set of all.",
+  "If the rings lie on different circles, the search missed the best set. Forward search often does when two features need each other.",
+  "The best of 63 sets is partly luck. On fresh recordings it will be a little worse than shown here."
+ ],
+ "selpath": [
+  "Left: the weight before and after the price. Right: the price λ on a logarithmic axis, and one line for each of the 14 weights.",
+  "Where does each line reach zero? That is the price at which the feature is dropped.",
+  "Lines that stay longest belong to the features that the linear model needs most. SCAD and MCP leave large weights at full size.",
+  "Red lines away from zero are chance that was chosen. A linear model also never finds the curve of the heat shift."
+ ],
+ "selstable": [
+  "Each bar counts in how many of 50 rounds a feature was chosen. In each round the method saw another half of the recordings.",
+  "Bars that pass the dashed limit, and red bars, which belong to useless features.",
+  "A long bar means that the choice does not depend on which recordings you happened to have.",
+  "Twins share their votes, so both may stay below the limit. And a method can be wrong in the same way every time."
+ ],
+ "selleak": [
+  "Across: the share of right answers. Each point is one complete study with its own random numbers.",
+  "The distance between the two rows. Both used the same numbers and the same classifier.",
+  "Everything right of 50 percent in the upper row is an illusion, made by choosing with all labels.",
+  "The fewer recordings and the more features, the larger the illusion. Large published gains on small data deserve this question."
  ]
 }

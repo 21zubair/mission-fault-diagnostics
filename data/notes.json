@@ -989,5 +989,43 @@
  ],
  "datasets-prognosis": [
   "Count the **lives**, not the files."
+ ],
+ "select-overview": [
+  "Ask two questions: does it **help**, and is it **new**?",
+  "A feature can be useless alone and needed in company."
+ ],
+ "select-live": [
+  "No method is best everywhere."
+ ],
+ "select-choose": [
+  "Begin simple. Compare with **chance** and with **all features**."
+ ],
+ "select-filter": [
+  "A filter for single features cannot see pairs.",
+  "Class numbers have **no order**: no correlation with three classes."
+ ],
+ "select-sets": [
+  "Stop early: at the end of the list even noise looks new."
+ ],
+ "select-wrapper": [
+  "Each question to the classifier is also a chance to be lucky."
+ ],
+ "select-embedded": [
+  "**Standardise** first, or the price is unfair."
+ ],
+ "select-hybrid": [
+  "Everything inside the training part."
+ ],
+ "select-control": [
+  "Stable is not the same as right."
+ ],
+ "select-axes": [
+  "New axes do not save a sensor."
+ ],
+ "select-honest": [
+  "Split **first**, choose later."
+ ],
+ "select-exercises": [
+  "Estimate first, then calculate."
  ]
 }

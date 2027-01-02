@@ -2,7 +2,7 @@
 
 Fresh numbers each time.
 
-[lab:solved set=fmea]
+[lab:calc kind=fmea]
 
 ## Think
 

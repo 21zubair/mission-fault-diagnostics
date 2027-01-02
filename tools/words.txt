@@ -73,6 +73,7 @@ amud
 ancora
 anni
 anomal
+anova
 ansys
 antialias
 antiresonances
@@ -150,6 +151,7 @@ bandt
 banta
 baraka
 baraniuk
+barare
 basescore
 bauler
 bayescubes
@@ -168,6 +170,7 @@ beler
 bellall
 bellcard
 bene
+benjamini
 bently
 besser
 bevelc
@@ -196,9 +199,12 @@ blockchain
 boashash
 bogo
 boltl
+bonferroni
 boond
 bootc
+borda
 borescope
+boruta
 bozchalooi
 bpasts
 bpfi
@@ -301,6 +307,7 @@ clutchdisc
 clutchslip
 cmapss
 cmes
+cmim
 cmpb
 cmse
 cmsx
@@ -343,6 +350,7 @@ contactless
 contactors
 contourpy
 contrib
+controllo
 conv
 conver
 convf
@@ -414,6 +422,7 @@ decoherence
 decomp
 deconv
 deconvolution
+deeplift
 deepnet
 deepvib
 deepxde
@@ -450,6 +459,7 @@ disconnector
 discretized
 disp
 displaceable
+disr
 dist
 distanza
 distr
@@ -577,6 +587,7 @@ fanno
 faultis
 faultlab
 faulttree
+fcbf
 fchips
 fclog
 fday
@@ -754,11 +765,13 @@ hifz
 highp
 higuchi
 hist
+hiton
 hjorth
 hmfe
 hmvu
 hobbed
 hobbing
+hochberg
 holo
 hologr
 hongjun
@@ -791,6 +804,7 @@ hsco
 hscover
 hscr
 hscrews
+hsic
 hskid
 hspr
 hsseal
@@ -819,6 +833,7 @@ hyperparameter
 hyperparameters
 hypot
 hywind
+ibridi
 icarob
 icasi
 icassp
@@ -933,6 +948,7 @@ inbo
 inbr
 ince
 incontri
+incorporati
 incos
 incr
 indexgram
@@ -946,6 +962,8 @@ inpinion
 insar
 inshaft
 insi
+insieme
+insiemi
 intechopen
 intelli
 intelligente
@@ -977,6 +995,7 @@ isinstance
 iske
 isobutane
 isocc
+isomap
 isospectral
 ispsd
 isscaa
@@ -1082,6 +1101,7 @@ koshish
 kpeters
 kriging
 krsko
+kruskal
 kuch
 kujh
 kurtogram
@@ -1094,6 +1114,7 @@ laminarity
 landplane
 langs
 lapidem
+laplacian
 laspi
 laszukdawid
 latam
@@ -1126,6 +1147,7 @@ linspace
 lkurt
 lmtd
 lnlm
+loadingdone
 loadshift
 locali
 logit
@@ -1199,6 +1221,7 @@ maudslay
 mbar
 mblade
 mbolts
+mcfs
 mcost
 mcsa
 measureboard
@@ -1219,6 +1242,8 @@ menjadi
 mesi
 metadata
 metaheuristic
+metodi
+metodo
 metroaerospace
 mfcc
 mfglet
@@ -1385,6 +1410,7 @@ numericals
 numpy
 nums
 nunique
+nuovi
 nuovo
 nust
 nvsensor
@@ -1691,6 +1717,7 @@ ress
 reversers
 reweighted
 reweighting
+rfecv
 rgba
 ricerca
 richman
@@ -1786,7 +1813,13 @@ sedikit
 seglearn
 segnale
 selcuk
+selezione
 selfball
+sellattice
+selleak
+selpair
+selpath
+selstable
 sensorbook
 sensorfault
 sensori
@@ -1794,6 +1827,7 @@ sensorless
 sensorlie
 sensorline
 sensorlist
+senza
 servitization
 settore
 settrace
@@ -1913,6 +1947,7 @@ subdomain
 subf
 subpixel
 subsynchronous
+subtree
 sumph
 sunh
 sunmp
@@ -1951,6 +1986,7 @@ synr
 synrel
 synthe
 systol
+tabella
 tabindex
 tabpfn
 tacho
@@ -2088,6 +2124,7 @@ txjz
 typeof
 tyres
 uconn
+udfs
 udtl
 uestc
 ujneed
